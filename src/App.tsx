@@ -1,9 +1,7 @@
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { HashRouter, Route, Routes, useLocation } from 'react-router';
 import { Layout } from './components/Layout.tsx';
 import Einstufung from './pages/Einstufung.tsx';
-import Karte from './pages/Karte.tsx';
-import Kartenspiel from './pages/Kartenspiel.tsx';
 import Entdecken from './pages/Entdecken.tsx';
 import Laender from './pages/Laender.tsx';
 import Land from './pages/Land.tsx';
@@ -13,6 +11,10 @@ import Rangliste from './pages/Rangliste.tsx';
 import Tageslektion from './pages/Tageslektion.tsx';
 import Training from './pages/Training.tsx';
 import Vergleich from './pages/Vergleich.tsx';
+
+// the map library is big: load it only on the map pages
+const Karte = lazy(() => import('./pages/Karte.tsx'));
+const Kartenspiel = lazy(() => import('./pages/Kartenspiel.tsx'));
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -36,6 +38,7 @@ export default function App() {
     <HashRouter>
       <ScrollManager />
       <Layout>
+        <Suspense fallback={null}>
         <Routes>
           <Route path="/" element={<LernenStart />} />
           <Route path="/training" element={<Training />} />
@@ -50,6 +53,7 @@ export default function App() {
           <Route path="/vergleich" element={<Vergleich />} />
           <Route path="*" element={<NichtGefunden />} />
         </Routes>
+        </Suspense>
       </Layout>
     </HashRouter>
   );

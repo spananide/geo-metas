@@ -1,12 +1,15 @@
+import * as maplibregl from 'maplibre-gl';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { Flag } from '../components/Flag.tsx';
 import { categoryById, countryById, metas } from '../data/index.ts';
-import { EXTRA_POINTS, isDark, loadCountries, loadRegions, mainBounds, thumb, useGoogleMap, type Geometry, type Outline } from '../lib/gmaps.ts';
-import { CONTINENT_LABEL, COVERAGE_LABEL, type Continent, type Meta } from '../types.ts';
+import { EXTRA_POINTS, loadCountries, loadRegions, mainBounds, thumb, type Outline } from '../lib/geo.ts';
+import { photoPin, useMap, worldZoom } from '../lib/maps.ts';
+import { CONTINENT_LABEL, COVERAGE_LABEL, type Continent, type Coverage, type Meta } from '../types.ts';
 
-type Theme = 'fahrseite' | 'schrift' | 'kennzeichen' | 'masten' | 'poller' | 'google-car' | 'markierungen';
+type Theme = 'abdeckung' | 'fahrseite' | 'schrift' | 'kennzeichen' | 'masten' | 'poller' | 'google-car' | 'markierungen';
 const THEMES: { id: Theme; label: string }[] = [
+  { id: 'abdeckung', label: 'Abdeckung' },
   { id: 'fahrseite', label: 'Fahrseite' },
   { id: 'kennzeichen', label: 'Kennzeichen' },
   { id: 'masten', label: 'Masten' },
@@ -17,27 +20,33 @@ const THEMES: { id: Theme; label: string }[] = [
 ];
 const PHOTO_THEMES = new Set<Theme>(['kennzeichen', 'masten', 'poller', 'google-car', 'markierungen']);
 const SCRIPT_COLORS = ['#0d9488', '#f97316', '#6366f1', '#e11d48', '#ca8a04', '#0891b2', '#9333ea', '#16a34a', '#db2777', '#64748b'];
+const COVERAGE_COLOR: Record<Coverage, string> = {
+  offiziell: '#2563eb',
+  teilweise: '#38bdf8',
+  'nur-trekker': '#a855f7',
+  unsicher: '#94a3b8',
+};
+
+// fixed frames: label points would stretch Europe to Siberia and Greenland
+const CONTINENT_FRAME: Record<Continent, [[number, number], [number, number]]> = {
+  europa: [[-12, 35], [40, 70]],
+  amerika: [[-125, -55], [-35, 60]],
+  asien: [[35, -10], [145, 55]],
+  afrika: [[-18, -35], [51, 37]],
+  ozeanien: [[112, -47], [180, 20]],
+};
+
+// keep the framed area clear of the bottom sheet (phone, iPad) or side panel (desktop)
+const framePadding = (sheetOpen: boolean) =>
+  window.matchMedia('(min-width: 1024px)').matches
+    ? { top: 60, left: 20, right: 400, bottom: 20 }
+    : { top: 60, left: 16, right: 16, bottom: sheetOpen ? Math.round((window.innerHeight - 118) * 0.62) + 12 : 130 };
 
 interface View {
   continent?: Continent;
   country?: string;
   region?: string; // German region name
 }
-
-// fixed frames: label points would stretch Europe to Siberia and Greenland
-const CONTINENT_FRAME: Record<Continent, [number, number, number, number]> = {
-  europa: [35, -12, 70, 40], // south, west, north, east
-  amerika: [-55, -125, 60, -35],
-  asien: [-10, 35, 55, 145],
-  afrika: [-35, -18, 37, 51],
-  ozeanien: [-47, 112, 20, -150],
-};
-
-// keep the zoomed area clear of the bottom sheet (phone) or side panel (desktop)
-const framePadding = (sheetOpen: boolean): google.maps.Padding =>
-  window.matchMedia('(min-width: 1024px)').matches
-    ? { top: 60, left: 20, right: 400, bottom: 20 }
-    : { top: 60, left: 16, right: 16, bottom: sheetOpen ? Math.round((window.innerHeight - 118) * 0.62) + 12 : 130 };
 
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 // "Bayern", "Katalonien", "Lappland" … match the region outline by German or local name
@@ -47,18 +56,20 @@ const regionMatches = (metaRegion: string, de: string, name?: string) =>
 const metasByCountry = new Map<string, Meta[]>();
 for (const m of metas) metasByCountry.set(m.country, [...(metasByCountry.get(m.country) ?? []), m]);
 const firstPhoto = (cc: string, cat: string) => metasByCountry.get(cc)?.find((m) => m.category === cat && m.image);
+const EMPTY: Outline = { type: 'FeatureCollection', features: [] };
 
 export default function Karte() {
   const box = useRef<HTMLDivElement | null>(null);
-  const { map, error } = useGoogleMap(box, {});
+  const { map, dark } = useMap(box);
   const [outline, setOutline] = useState<Outline | null>(null);
   const [regions, setRegions] = useState<Outline | null>(null);
   const [view, setView] = useState<View>({});
-  const [theme, setTheme] = useState<Theme | null>(null);
-  const [coverage, setCoverage] = useState(false);
+  const [theme, setTheme] = useState<Theme | null>('abdeckung');
   const [sheetOpen, setSheetOpen] = useState(false);
-  const countryLayer = useRef<google.maps.Data | null>(null);
-  const regionLayer = useRef<google.maps.Data | null>(null);
+  const viewRef = useRef(view);
+  useEffect(() => {
+    viewRef.current = view;
+  }, [view]);
 
   useEffect(() => {
     document.title = 'Karte · Metawissen';
@@ -66,89 +77,92 @@ export default function Karte() {
   }, []);
 
   const featureById = useMemo(() => new Map(outline?.features.map((f) => [f.properties.id!, f]) ?? []), [outline]);
-  const point = (cc: string): google.maps.LatLngLiteral | null => {
-    const f = featureById.get(cc);
-    if (f) return { lat: f.properties.ly, lng: f.properties.lx };
-    const p = EXTRA_POINTS[cc];
-    return p ? { lat: p[1], lng: p[0] } : null;
-  };
   const scripts = useMemo(() => [...new Set([...countryById.values()].map((c) => c.script))].sort(), []);
+  const point = (cc: string): [number, number] | null => {
+    const f = featureById.get(cc);
+    return f ? [f.properties.lx, f.properties.ly] : (EXTRA_POINTS[cc] ?? null);
+  };
 
-  // country outlines, clickable
+  // sources and layers, under the place labels
   useEffect(() => {
     if (!map || !outline) return;
-    const layer = new google.maps.Data({ map });
-    layer.addGeoJson(outline);
-    countryLayer.current = layer;
-    return () => layer.setMap(null);
-  }, [map, outline]);
+    const labels = map.getStyle().layers.find((l) => l.type === 'symbol')?.id;
+    map.addSource('countries', { type: 'geojson', data: outline, promoteId: 'id' });
+    map.addSource('regions', { type: 'geojson', data: EMPTY });
+    map.addLayer({ id: 'c-fill', type: 'fill', source: 'countries', paint: { 'fill-color': ['coalesce', ['feature-state', 'color'], '#0d9488'], 'fill-opacity': ['coalesce', ['feature-state', 'op'], 0] } }, labels);
+    map.addLayer({ id: 'r-fill', type: 'fill', source: 'regions', paint: { 'fill-color': ['case', ['==', ['get', 'sel'], 1], '#f97316', '#0d9488'], 'fill-opacity': ['case', ['==', ['get', 'sel'], 1], 0.5, ['==', ['get', 'hm'], 1], 0.3, 0.05] } }, labels);
+    map.addLayer({ id: 'r-line', type: 'line', source: 'regions', paint: { 'line-color': '#ffffff', 'line-opacity': dark ? 0.5 : 0.9, 'line-width': 1.2 } }, labels);
+    map.addLayer(
+      {
+        id: 'c-line',
+        type: 'line',
+        source: 'countries',
+        paint: {
+          'line-color': ['case', ['boolean', ['feature-state', 'sel'], false], '#f97316', dark ? '#52525b' : '#a1a1aa'],
+          'line-width': ['case', ['boolean', ['feature-state', 'sel'], false], 3, 0.6],
+        },
+      },
+      labels,
+    );
 
-  // clicks: world -> continent -> country
+    const subs = [
+      map.on('click', 'c-fill', (e) => {
+        const cc = e.features?.[0]?.properties?.id as string | undefined;
+        const c = cc ? countryById.get(cc) : undefined;
+        if (!c) return;
+        const v = viewRef.current;
+        if (v.country === cc) return; // region clicks handle the rest
+        if (v.continent !== c.continent && !v.country) setView({ continent: c.continent });
+        else {
+          setView({ continent: c.continent, country: c.id });
+          setSheetOpen(true);
+        }
+      }),
+      map.on('click', 'r-fill', (e) => {
+        const de = e.features?.[0]?.properties?.de as string | undefined;
+        if (de) {
+          setView((v) => ({ ...v, region: de }));
+          setSheetOpen(true);
+        }
+      }),
+      map.on('mouseenter', 'c-fill', () => (map.getCanvas().style.cursor = 'pointer')),
+      map.on('mouseleave', 'c-fill', () => (map.getCanvas().style.cursor = '')),
+    ];
+    return () => subs.forEach((s) => s.unsubscribe());
+  }, [map, outline, dark]);
+
+  // colours per country: theme, continent focus, selection
   useEffect(() => {
-    const layer = countryLayer.current;
-    if (!layer) return;
-    const h = layer.addListener('click', (e: google.maps.Data.MouseEvent) => {
-      const cc = e.feature.getProperty('id') as string;
-      const c = countryById.get(cc);
-      if (!c) return;
-      if (view.continent !== c.continent && !view.country) setView({ continent: c.continent });
-      else {
-        setView({ continent: c.continent, country: cc });
-        setSheetOpen(true);
-      }
-    });
-    return () => h.remove();
-  }, [map, outline, view]);
+    if (!map || !outline || !map.getSource('countries')) return;
+    for (const f of outline.features) {
+      const id = f.properties.id!;
+      const c = countryById.get(id);
+      let color = '#0d9488';
+      let op = 0;
+      if (c && theme === 'abdeckung') [color, op] = [COVERAGE_COLOR[c.coverage], 0.6];
+      else if (c && theme === 'fahrseite') [color, op] = [c.drivingSide === 'links' ? '#f97316' : '#0d9488', 0.5];
+      else if (c && theme === 'schrift') [color, op] = [SCRIPT_COLORS[scripts.indexOf(c.script) % SCRIPT_COLORS.length], 0.5];
+      else if (c) op = 0.18;
+      if (view.continent && c?.continent !== view.continent) op *= 0.25;
+      if (view.country) op = id === view.country && !regions ? op : 0;
+      map.setFeatureState({ source: 'countries', id }, { color, op, sel: id === view.country });
+    }
+  }, [map, outline, theme, view, scripts, regions]);
 
-  // styling per view and theme
-  useEffect(() => {
-    const layer = countryLayer.current;
-    if (!layer) return;
-    const dark = isDark();
-    layer.setStyle((f) => {
-      const cc = f.getProperty('id') as string;
-      const c = countryById.get(cc);
-      const selected = cc === view.country;
-      let fill = 'transparent';
-      let opacity = 0;
-      if (c && theme === 'fahrseite') {
-        fill = c.drivingSide === 'links' ? '#f97316' : '#0d9488';
-        opacity = 0.5;
-      } else if (c && theme === 'schrift') {
-        fill = SCRIPT_COLORS[scripts.indexOf(c.script) % SCRIPT_COLORS.length];
-        opacity = 0.5;
-      } else if (c && !view.country) {
-        fill = '#0d9488';
-        opacity = view.continent && c.continent !== view.continent ? 0.04 : 0.16;
-      }
-      return {
-        fillColor: fill,
-        fillOpacity: view.country && !selected && !theme ? 0 : opacity,
-        strokeColor: selected ? '#f97316' : dark ? '#52525b' : '#a1a1aa',
-        strokeWeight: selected ? 2.5 : 0.6,
-        clickable: Boolean(c),
-        zIndex: selected ? 2 : 1,
-      };
-    });
-  }, [map, outline, view, theme, scripts]);
-
-  // zoom to the current level
+  // camera
   useEffect(() => {
     if (!map || !outline) return;
+    const opts = { padding: framePadding(Boolean(view.country)), duration: 1400 };
     if (view.country) {
       const f = featureById.get(view.country);
       const p = point(view.country);
-      if (f) map.fitBounds(mainBounds(f.geometry as Geometry), framePadding(true));
-      else if (p) {
-        map.panTo(p);
-        map.setZoom(9);
-      }
+      if (f) map.fitBounds(mainBounds(f.geometry), { ...opts, maxZoom: 8 });
+      else if (p) map.flyTo({ center: p, zoom: 9, duration: 1400 });
     } else if (view.continent) {
-      const [s, w, n, e] = CONTINENT_FRAME[view.continent];
-      map.fitBounds({ south: s, west: w, north: n, east: e }, framePadding(false));
+      map.fitBounds(CONTINENT_FRAME[view.continent], opts);
     } else {
-      map.setCenter({ lat: 25, lng: 10 });
-      map.setZoom(map.get('minZoom') ?? 2);
+      const padding = framePadding(false);
+      map.flyTo({ center: [12, 30], zoom: worldZoom(map, padding), padding, duration: 1400 });
     }
     // point/featureById only change with the outline
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -156,12 +170,12 @@ export default function Karte() {
 
   // regions of the selected country
   useEffect(() => {
-    setRegions(null);
     if (!view.country) return;
     let alive = true;
     loadRegions(view.country).then((r) => alive && setRegions(r));
     return () => {
       alive = false;
+      setRegions(null);
     };
   }, [view.country]);
 
@@ -169,64 +183,41 @@ export default function Karte() {
   const regionNames = useMemo(() => [...new Set(countryMetas.map((m) => m.region).filter(Boolean))] as string[], [countryMetas]);
 
   useEffect(() => {
-    if (!map || !regions) return;
-    const layer = new google.maps.Data({ map });
-    layer.addGeoJson(regions);
-    layer.setStyle((f) => {
-      const de = f.getProperty('de') as string;
-      const name = f.getProperty('name') as string;
-      const hasMetas = regionNames.some((r) => regionMatches(r, de, name));
-      const selected = de === view.region;
-      return {
-        fillColor: selected ? '#f97316' : '#0d9488',
-        fillOpacity: selected ? 0.45 : hasMetas ? 0.28 : 0.04,
-        strokeColor: '#ffffff',
-        strokeOpacity: isDark() ? 0.55 : 0.9,
-        strokeWeight: 1.2,
-        zIndex: 3,
-      };
-    });
-    const h = layer.addListener('click', (e: google.maps.Data.MouseEvent) => {
-      setView((v) => ({ ...v, region: e.feature.getProperty('de') as string }));
-      setSheetOpen(true);
-    });
-    regionLayer.current = layer;
-    return () => {
-      h.remove();
-      layer.setMap(null);
-    };
-  }, [map, regions, regionNames, view.region]);
+    const src = map?.getSource('regions') as maplibregl.GeoJSONSource | undefined;
+    if (!src) return;
+    src.setData(
+      regions
+        ? {
+            ...regions,
+            features: regions.features.map((f) => ({
+              ...f,
+              properties: {
+                ...f.properties,
+                hm: regionNames.some((r) => regionMatches(r, f.properties.de, f.properties.name)) ? 1 : 0,
+                sel: f.properties.de === view.region ? 1 : 0,
+              },
+            })),
+          }
+        : EMPTY,
+    );
+  }, [map, outline, regions, regionNames, view.region]);
 
-  // exact Street View coverage from Google
-  useEffect(() => {
-    if (!map) return;
-    const layer = new google.maps.StreetViewCoverageLayer();
-    layer.setMap(coverage ? map : null);
-    return () => layer.setMap(null);
-  }, [map, coverage]);
-
-  // photo markers for the chosen topic
+  // photo pins for the chosen topic
   useEffect(() => {
     if (!map || !outline || !theme || !PHOTO_THEMES.has(theme)) return;
-    const markers: google.maps.Marker[] = [];
+    const pins: maplibregl.Marker[] = [];
     for (const c of countryById.values()) {
       if (view.continent && c.continent !== view.continent) continue;
       const m = firstPhoto(c.id, theme);
       const p = point(c.id);
       if (!m || !p) continue;
-      const marker = new google.maps.Marker({
-        map,
-        position: p,
-        title: `${c.name}: ${m.title}`,
-        icon: { url: thumb(m.image!.src, 120), scaledSize: new google.maps.Size(64, 48) },
-      });
-      marker.addListener('click', () => {
+      const el = photoPin(thumb(m.image!.src, 120), `${c.name}: ${m.title}`, () => {
         setView({ continent: c.continent, country: c.id });
         setSheetOpen(true);
       });
-      markers.push(marker);
+      pins.push(new maplibregl.Marker({ element: el }).setLngLat(p).addTo(map));
     }
-    return () => markers.forEach((mk) => mk.setMap(null));
+    return () => pins.forEach((p) => p.remove());
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [map, outline, theme, view.continent]);
 
@@ -246,26 +237,19 @@ export default function Karte() {
 
   return (
     <div className="fixed inset-x-0 top-[61px] bottom-[calc(57px+env(safe-area-inset-bottom))] z-10 md:top-0 md:bottom-0 md:left-[232px]">
-      <div ref={box} className="absolute inset-0 bg-zinc-100 dark:bg-zinc-900" />
-      {error && <p className="absolute inset-x-4 top-16 rounded-xl bg-red-50 p-3 text-sm text-red-700 dark:bg-red-950 dark:text-red-300">{error}</p>}
+      <div className="absolute inset-0 bg-zinc-100 dark:bg-zinc-950">
+        <div ref={box} className="h-full w-full" />
+      </div>
 
-      {/* layer chips */}
-      <div className="absolute inset-x-0 top-0 flex gap-1.5 overflow-x-auto p-2.5 lg:right-[380px]">
-        <button
-          type="button"
-          aria-pressed={coverage}
-          onClick={() => setCoverage((c) => !c)}
-          className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-bold shadow-md ${coverage ? 'bg-sky-500 text-white' : 'bg-white text-zinc-800 dark:bg-zinc-900 dark:text-zinc-100'}`}
-        >
-          Abdeckung
-        </button>
+      {/* topic chips */}
+      <div className="absolute inset-x-0 top-0 z-10 flex gap-1.5 overflow-x-auto p-2.5 lg:right-[380px]">
         {THEMES.map((t) => (
           <button
             key={t.id}
             type="button"
             aria-pressed={theme === t.id}
             onClick={() => setTheme((cur) => (cur === t.id ? null : t.id))}
-            className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-bold shadow-md ${theme === t.id ? 'bg-accent text-white' : 'bg-white text-zinc-800 dark:bg-zinc-900 dark:text-zinc-100'}`}
+            className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-bold shadow-md transition-colors ${theme === t.id ? 'bg-accent text-white' : 'bg-white/95 text-zinc-800 backdrop-blur dark:bg-zinc-900/95 dark:text-zinc-100'}`}
           >
             {t.label}
           </button>
@@ -274,7 +258,7 @@ export default function Karte() {
 
       {/* sheet (phone, iPad) / side panel (desktop) */}
       <aside
-        className={`absolute inset-x-0 bottom-0 flex flex-col rounded-t-3xl bg-white shadow-[0_-4px_24px_rgba(0,0,0,0.15)] transition-[height] duration-200 lg:inset-y-0 lg:right-0 lg:left-auto lg:h-auto lg:w-[380px] lg:rounded-none lg:shadow-none lg:border-l lg:border-zinc-200 dark:bg-zinc-950 dark:lg:border-zinc-800 ${
+        className={`absolute inset-x-0 bottom-0 z-10 flex flex-col rounded-t-3xl bg-white shadow-[0_-4px_24px_rgba(0,0,0,0.25)] transition-[height] duration-200 lg:inset-y-0 lg:right-0 lg:left-auto lg:h-auto lg:w-[380px] lg:rounded-none lg:border-l lg:border-zinc-200 lg:shadow-none dark:bg-zinc-950 dark:lg:border-zinc-800 ${
           sheetOpen ? 'h-[62%]' : 'h-[116px]'
         }`}
       >
@@ -293,10 +277,8 @@ export default function Karte() {
 
           {!country ? (
             <div className="mt-2 space-y-3">
-              <p className="text-lg font-bold text-zinc-900 dark:text-zinc-100">
-                {view.continent ? 'Tippe auf ein Land' : 'Tippe auf einen Kontinent'}
-              </p>
-              <Legend theme={theme} scripts={scripts} coverage={coverage} />
+              <p className="text-lg font-bold text-zinc-900 dark:text-zinc-100">{view.continent ? 'Tippe auf ein Land' : 'Tippe auf einen Kontinent'}</p>
+              <Legend theme={theme} scripts={scripts} />
             </div>
           ) : (
             <div className="mt-2 space-y-3">
@@ -319,9 +301,7 @@ export default function Karte() {
                   ))}
                 </dl>
               )}
-              {regionNames.length > 0 && !view.region && (
-                <p className="text-xs text-zinc-500 dark:text-zinc-400">Grüne Regionen haben eigene Metas. Tippe darauf.</p>
-              )}
+              {regionNames.length > 0 && !view.region && <p className="text-xs text-zinc-500 dark:text-zinc-400">Grüne Regionen haben eigene Metas. Tippe darauf.</p>}
               {shown.length === 0 ? (
                 <p className="text-sm text-zinc-500 dark:text-zinc-400">Dazu gibt es hier noch keine Metas.</p>
               ) : (
@@ -354,17 +334,19 @@ export default function Karte() {
   );
 }
 
-function Legend({ theme, scripts, coverage }: { theme: Theme | null; scripts: string[]; coverage: boolean }) {
+function Legend({ theme, scripts }: { theme: Theme | null; scripts: string[] }) {
   const rows: [string, string][] =
-    theme === 'fahrseite'
-      ? [['#0d9488', 'Rechtsverkehr'], ['#f97316', 'Linksverkehr']]
-      : theme === 'schrift'
-        ? scripts.map((s, i) => [SCRIPT_COLORS[i % SCRIPT_COLORS.length], s])
-        : [];
+    theme === 'abdeckung'
+      ? (Object.keys(COVERAGE_COLOR) as Coverage[]).map((k) => [COVERAGE_COLOR[k], COVERAGE_LABEL[k]])
+      : theme === 'fahrseite'
+        ? [['#0d9488', 'Rechtsverkehr'], ['#f97316', 'Linksverkehr']]
+        : theme === 'schrift'
+          ? scripts.map((s, i) => [SCRIPT_COLORS[i % SCRIPT_COLORS.length], s])
+          : [];
   return (
     <div className="space-y-2 text-sm text-zinc-600 dark:text-zinc-400">
-      {coverage && <p><span className="mr-2 inline-block h-1 w-5 rounded bg-sky-500 align-middle" />Blau: Street-View-Abdeckung von Google</p>}
-      {theme && PHOTO_THEMES.has(theme) && <p>Fotos auf der Karte zeigen das Merkmal je Land. Tippe auf ein Foto.</p>}
+      {theme === 'abdeckung' && <p>Street-View-Abdeckung je Land.</p>}
+      {theme && PHOTO_THEMES.has(theme) && <p>Die Fotos auf der Karte zeigen das Merkmal je Land. Tippe auf ein Foto.</p>}
       {rows.length > 0 && (
         <ul className="grid grid-cols-2 gap-1.5">
           {rows.map(([c, l]) => (
@@ -375,7 +357,7 @@ function Legend({ theme, scripts, coverage }: { theme: Theme | null; scripts: st
           ))}
         </ul>
       )}
-      {!theme && !coverage && <p>Oben Ebenen einschalten: Abdeckung, Fahrseite, Kennzeichen, Masten und mehr.</p>}
+      {!theme && <p>Oben ein Thema wählen: Abdeckung, Fahrseite, Kennzeichen, Masten und mehr.</p>}
     </div>
   );
 }

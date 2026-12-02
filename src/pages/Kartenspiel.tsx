@@ -1,9 +1,11 @@
+import * as maplibregl from 'maplibre-gl';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { Flag } from '../components/Flag.tsx';
 import { primaryBtn, secondaryBtn } from '../components/Runner.tsx';
 import { countryById, trainPool } from '../data/index.ts';
-import { contains, EXTRA_POINTS, loadCountries, mainBounds, useGoogleMap, type Geometry, type Outline } from '../lib/gmaps.ts';
+import { contains, extend, EXTRA_POINTS, km, loadCountries, mainBounds, type Outline } from '../lib/geo.ts';
+import { useMap, worldZoom } from '../lib/maps.ts';
 import type { Meta } from '../types.ts';
 import { addXp } from '../lib/useStore.ts';
 
@@ -28,16 +30,16 @@ export function score(km: number, inside: boolean): number {
 
 export default function Kartenspiel() {
   const box = useRef<HTMLDivElement | null>(null);
-  const { map, error } = useGoogleMap(box, { draggableCursor: 'crosshair' });
+  const { map } = useMap(box);
   const [outline, setOutline] = useState<Outline | null>(null);
   const [rounds, setRounds] = useState<Meta[]>([]);
   const [i, setI] = useState(0);
-  const [guess, setGuess] = useState<google.maps.LatLngLiteral | null>(null);
+  const [guess, setGuess] = useState<[number, number] | null>(null);
   const [results, setResults] = useState<{ points: number; km: number }[]>([]);
   const revealed = results.length > i;
   const finished = rounds.length > 0 && i >= rounds.length;
   const meta = rounds[i];
-  const shapes = useRef<(google.maps.Marker | google.maps.Polyline | google.maps.Data)[]>([]);
+  const answerShown = useRef(false);
   const panel = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
@@ -49,49 +51,82 @@ export default function Kartenspiel() {
   }, []);
 
   const clearShapes = () => {
-    shapes.current.forEach((s) => s.setMap(null));
-    shapes.current = [];
+    const src = map?.getSource('answer') as maplibregl.GeoJSONSource | undefined;
+    src?.setData({ type: 'FeatureCollection', features: [] });
+    answerShown.current = false;
   };
+
+
+  // whole globe, clear of the panel
+  const showWorld = (m: maplibregl.Map, duration: number) => {
+    const wide = window.matchMedia('(min-width: 1024px)').matches;
+    const padding = wide ? { top: 50, left: 20, right: 400, bottom: 20 } : { top: 50, left: 0, right: 0, bottom: (panel.current?.offsetHeight ?? 200) + 10 };
+    m.flyTo({ center: [12, 30], zoom: worldZoom(m, padding), padding, duration });
+  };
+
+  // answer layers: country outline and the line from guess to answer
+  useEffect(() => {
+    if (!map) return;
+    map.getCanvas().style.cursor = 'crosshair';
+    map.addSource('answer', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    map.addLayer({ id: 'a-fill', type: 'fill', source: 'answer', filter: ['==', ['geometry-type'], 'Polygon'], paint: { 'fill-color': '#0d9488', 'fill-opacity': 0.4 } });
+    map.addLayer({ id: 'a-poly-line', type: 'line', source: 'answer', filter: ['==', ['geometry-type'], 'Polygon'], paint: { 'line-color': '#0d9488', 'line-width': 2 } });
+    map.addLayer({ id: 'a-line', type: 'line', source: 'answer', filter: ['==', ['geometry-type'], 'LineString'], paint: { 'line-color': '#f97316', 'line-width': 3, 'line-dasharray': [2, 1] } });
+    showWorld(map, 0);
+  }, [map]);
 
   // tap to place the guess
   useEffect(() => {
     if (!map) return;
-    const h = map.addListener('click', (e: google.maps.MapMouseEvent) => {
-      if (!revealed && e.latLng) setGuess(e.latLng.toJSON());
+    const sub = map.on('click', (e) => {
+      if (!revealed) setGuess([e.lngLat.lng, e.lngLat.lat]);
     });
-    return () => h.remove();
+    return () => sub.unsubscribe();
   }, [map, revealed]);
 
   useEffect(() => {
-    if (!map || !guess || revealed) return;
-    const mk = new google.maps.Marker({ map, position: guess });
-    return () => mk.setMap(null);
-  }, [map, guess, revealed]);
+    if (!map || !guess) return;
+    const mk = new maplibregl.Marker({ color: '#f97316' }).setLngLat(guess).addTo(map);
+    return () => {
+      mk.remove();
+    };
+  }, [map, guess]);
+
+  const [target, setTarget] = useState<[number, number] | null>(null);
+  useEffect(() => {
+    if (!map || !target) return;
+    const mk = new maplibregl.Marker({ color: '#0d9488' }).setLngLat(target).addTo(map);
+    return () => {
+      mk.remove();
+    };
+  }, [map, target]);
 
   const submit = () => {
     if (!map || !guess || !outline || !meta) return;
     const f = outline.features.find((x) => x.properties.id === meta.country);
-    const target = f ? { lat: f.properties.ly, lng: f.properties.lx } : { lat: EXTRA_POINTS[meta.country][1], lng: EXTRA_POINTS[meta.country][0] };
-    const inside = f ? contains(f.geometry as Geometry, guess.lng, guess.lat) : false;
-    const km = google.maps.geometry.spherical.computeDistanceBetween(guess, target) / 1000;
-    const points = score(km, inside || km < 50);
-    setResults((r) => [...r, { points, km }]);
+    const t: [number, number] = f ? [f.properties.lx, f.properties.ly] : EXTRA_POINTS[meta.country];
+    const inside = f ? contains(f.geometry, guess[0], guess[1]) : false;
+    const dist = km(guess, t);
+    const points = score(dist, inside || dist < 50);
+    setResults((r) => [...r, { points, km: dist }]);
+    setTarget(t);
 
-    clearShapes();
-    const layer = new google.maps.Data({ map });
-    if (f) layer.addGeoJson({ type: 'FeatureCollection', features: [f] });
-    layer.setStyle({ fillColor: '#0d9488', fillOpacity: 0.35, strokeColor: '#0d9488', strokeWeight: 2, clickable: false });
-    shapes.current.push(
-      layer,
-      new google.maps.Marker({ map, position: guess }),
-      new google.maps.Marker({ map, position: target, icon: { path: google.maps.SymbolPath.CIRCLE, scale: 8, fillColor: '#0d9488', fillOpacity: 1, strokeColor: '#fff', strokeWeight: 2 } }),
-      new google.maps.Polyline({ map, path: [guess, target], geodesic: true, strokeColor: '#f97316', strokeWeight: 3, strokeOpacity: 0.9 }),
-    );
-    const b = f ? mainBounds(f.geometry as Geometry) : new google.maps.LatLngBounds(target);
-    b.extend(guess);
+    (map.getSource('answer') as maplibregl.GeoJSONSource).setData({
+      type: 'FeatureCollection',
+      features: [
+        ...(f ? [{ type: 'Feature' as const, properties: {}, geometry: f.geometry }] : []),
+        { type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: [guess, t] } },
+      ],
+    });
+    answerShown.current = true;
     // keep guess and answer clear of the panel
     const wide = window.matchMedia('(min-width: 1024px)').matches;
-    map.fitBounds(b, wide ? { top: 60, left: 40, right: 420, bottom: 40 } : { top: 60, left: 30, right: 30, bottom: (panel.current?.offsetHeight ?? 260) + 20 });
+    const box = extend(f ? mainBounds(f.geometry) : [t, t], guess);
+    map.fitBounds(box, {
+      padding: wide ? { top: 60, left: 40, right: 420, bottom: 40 } : { top: 60, left: 30, right: 30, bottom: (panel.current?.offsetHeight ?? 260) + 20 },
+      maxZoom: 7,
+      duration: 1200,
+    });
   };
 
   const next = () => {
@@ -99,13 +134,14 @@ export default function Kartenspiel() {
     setGuess(null);
     if (i + 1 >= rounds.length) addXp(Math.round(results.reduce((n, r) => n + r.points, 0) / 1000));
     setI(i + 1);
-    map?.setZoom(map.get('minZoom') ?? 2);
-    map?.setCenter({ lat: 25, lng: 10 });
+    setTarget(null);
+    if (map) showWorld(map, 1000);
   };
 
   const restart = () => {
     if (!outline) return;
     clearShapes();
+    setTarget(null);
     setRounds(pickRounds(outline));
     setResults([]);
     setGuess(null);
@@ -117,14 +153,15 @@ export default function Kartenspiel() {
 
   return (
     <div className="fixed inset-x-0 top-[61px] bottom-[calc(57px+env(safe-area-inset-bottom))] z-10 md:top-0 md:bottom-0 md:left-[232px]">
-      <div ref={box} className="absolute inset-0 bg-zinc-100 dark:bg-zinc-900" />
-      {error && <p className="absolute inset-x-4 top-4 rounded-xl bg-red-50 p-3 text-sm text-red-700 dark:bg-red-950 dark:text-red-300">{error}</p>}
+      <div className="absolute inset-0 bg-zinc-100 dark:bg-zinc-950">
+        <div ref={box} className="h-full w-full" />
+      </div>
 
-      <div className="absolute top-2.5 right-2.5 rounded-full bg-white px-3 py-1.5 text-xs font-bold text-zinc-900 shadow-md lg:right-[392px] dark:bg-zinc-900 dark:text-zinc-100">
+      <div className="absolute top-2.5 right-2.5 z-10 rounded-full bg-white px-3 py-1.5 text-xs font-bold text-zinc-900 shadow-md lg:right-[392px] dark:bg-zinc-900 dark:text-zinc-100">
         {finished ? 'Fertig' : `Foto ${i + 1}/${ROUNDS}`} · {total} Punkte
       </div>
 
-      <aside ref={panel} className="absolute inset-x-0 bottom-0 max-h-[58%] overflow-y-auto rounded-t-3xl bg-white p-4 shadow-[0_-4px_24px_rgba(0,0,0,0.15)] lg:inset-y-0 lg:right-0 lg:left-auto lg:max-h-none lg:w-[380px] lg:rounded-none lg:border-l lg:border-zinc-200 lg:shadow-none dark:bg-zinc-950 dark:lg:border-zinc-800">
+      <aside ref={panel} className="absolute inset-x-0 bottom-0 z-10 max-h-[58%] overflow-y-auto rounded-t-3xl bg-white p-4 shadow-[0_-4px_24px_rgba(0,0,0,0.15)] lg:inset-y-0 lg:right-0 lg:left-auto lg:max-h-none lg:w-[380px] lg:rounded-none lg:border-l lg:border-zinc-200 lg:shadow-none dark:bg-zinc-950 dark:lg:border-zinc-800">
         {finished ? (
           <div className="space-y-4 text-center">
             <p className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Kartenspiel</p>
