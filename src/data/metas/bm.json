@@ -1,0 +1,46 @@
+[
+ {
+  "id": "bm-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Stufendächer",
+  "text": "Weiße, gestufte Kalksteindächer zum Regenwasser-Sammeln, Häuser in Pastell.",
+  "mnemonic": "Weiße Treppendächer = Bermuda."
+ },
+ {
+  "id": "bm-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Linksverkehr, schmale Straßen",
+  "text": "Linksverkehr auf schmalen Straßen; Mittellinien teils doppelt.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "doppelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "keine"
+   }
+  }
+ },
+ {
+  "id": "bm-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Kurze Nummern",
+  "text": "Kurze Kennzeichen; kleine Autos und viele Roller."
+ },
+ {
+  "id": "bm-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch",
+  "text": "Englisch, britisch geprägte Schilder."
+ }
+]

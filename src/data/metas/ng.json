@@ -1,0 +1,26 @@
+[
+ {
+  "id": "ng-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Weiß mit grüner Schrift und Bundesstaat",
+  "text": "Weiß mit grüner Schrift, oben der Bundesstaat, unten ein Slogan."
+ },
+ {
+  "id": "ng-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch",
+  "text": "Englisch; sehr belebte Städte (Lagos)."
+ },
+ {
+  "id": "ng-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Rechtsverkehr",
+  "text": "Rechtsverkehr, Markierungen oft verblasst."
+ }
+]

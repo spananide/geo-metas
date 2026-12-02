@@ -1,0 +1,43 @@
+[
+ {
+  "id": "sg-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Schwarz, beginnt mit S",
+  "text": "Schwarz mit weißer Schrift, Nummern beginnen mit S (z. B. SBA 1234 A).",
+  "visual": {
+   "type": "plate",
+   "bg": "#111111",
+   "text": "#ffffff",
+   "sample": "SBA 1234A"
+  }
+ },
+ {
+  "id": "sg-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Linksverkehr, sehr sauber",
+  "text": "Gefahren wird links. Weiße Linien, gepflegte Grünstreifen.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "sg-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch als Hauptsprache",
+  "text": "Schilder auf Englisch, Hochhaussiedlungen (HDB)."
+ }
+]

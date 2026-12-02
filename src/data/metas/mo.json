@@ -1,0 +1,49 @@
+[
+ {
+  "id": "mo-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Schwarzes Kennzeichen",
+  "text": "Schwarz mit weißer Schrift, Format AB-12-34.",
+  "visual": {
+   "type": "plate",
+   "bg": "#111111",
+   "text": "#ffffff",
+   "sample": "MA-12-34"
+  }
+ },
+ {
+  "id": "mo-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Linksverkehr",
+  "text": "Gefahren wird links. Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "mo-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Chinesisch und Portugiesisch",
+  "text": "Schilder auf Chinesisch und Portugiesisch („Rua“, „Avenida“), portugiesisches Pflaster.",
+  "confusions": [
+   {
+    "country": "hk",
+    "hint": "Hongkong: Englisch statt Portugiesisch."
+   }
+  ]
+ }
+]

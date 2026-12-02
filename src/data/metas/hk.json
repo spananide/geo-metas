@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hk-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Vorn weiß, hinten gelb",
+  "text": "Wie in Großbritannien: vorn weiß, hinten gelb, kurze Nummern (AB 1234).",
+  "confusions": [
+   {
+    "country": "gb",
+    "hint": "Großbritannien: andere Schrift auf Schildern."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "AB 1234",
+   "rearBg": "#f7c600"
+  }
+ },
+ {
+  "id": "hk-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Linksverkehr, gelbe Parkverbotslinien",
+  "text": "Gefahren wird links. Mittellinien weiß, am Rand oft gelbe Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "doppelt"
+   }
+  }
+ },
+ {
+  "id": "hk-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Chinesisch und Englisch",
+  "text": "Zweisprachige Schilder, traditionelle Zeichen. Sehr dicht, Hochhäuser."
+ }
+]

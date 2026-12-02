@@ -1,0 +1,102 @@
+[
+ {
+  "id": "br-landschaft-nordosten",
+  "category": "landschaft",
+  "region": "Nordosten",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Trockener Busch (Caatinga)",
+  "text": "Trockener Busch (Caatinga), sehr heiß."
+ },
+ {
+  "id": "br-vegetation-suden",
+  "category": "vegetation",
+  "region": "Süden",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Araukarien",
+  "text": "Araukarien (Schirmtannen), europäisch geprägte Orte, kühler."
+ },
+ {
+  "id": "br-landschaft-amazonas",
+  "category": "landschaft",
+  "region": "Amazonas",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Regenwald und breite Flüsse",
+  "text": "Dichter Regenwald, breite Flüsse, rote Pisten."
+ },
+ {
+  "id": "br-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Mercosur-Schild, alt grau",
+  "text": "Neu: weiß mit blauem Band „BRASIL“. Alt: grau mit Stadtname.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ABC1D23",
+   "band": "#003399",
+   "code": "BR"
+  }
+ },
+ {
+  "id": "br-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Mitte, weiße Ränder",
+  "text": "Doppelte gelbe Mittellinien sind häufig.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "doppelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "br-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Portugiesisch: „Rua“, „ã“, „ç“",
+  "text": "Portugiesisch, „Rua“, „Avenida“, „-ção“.",
+  "confusions": [
+   {
+    "country": "pt",
+    "hint": "Portugal: EU-Kennzeichen."
+   }
+  ]
+ },
+ {
+  "id": "br-telefon-domain",
+  "category": "telefon-domain",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Zweistellige Vorwahl in Klammern",
+  "text": "Telefonnummern auf Werbung mit Ortsvorwahl in Klammern, z. B. (11) für São Paulo."
+ },
+ {
+  "id": "br-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Roter Boden",
+  "text": "Rote Erde, viel Grün, Bananen und Zuckerrohr."
+ },
+ {
+  "id": "br-masten",
+  "category": "masten",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Betonmasten mit eckigem Querschnitt",
+  "text": "Betonmasten, oft mit Kreuzprofil oder rechteckig."
+ }
+]

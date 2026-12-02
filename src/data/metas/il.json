@@ -1,0 +1,60 @@
+[
+ {
+  "id": "il-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbes Kennzeichen „IL“",
+  "text": "Gelb mit schwarzer Schrift und blauem Band „IL“ links.",
+  "mnemonic": "Gelb mit Band im Nahen Osten = Israel.",
+  "visual": {
+   "type": "plate",
+   "bg": "#f7c600",
+   "text": "#111111",
+   "band": "#0038b8",
+   "code": "IL",
+   "sample": "123-45-678"
+  }
+ },
+ {
+  "id": "il-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Hebräisch, oft mit Arabisch und Englisch",
+  "text": "Hebräische Quadratschrift; Schilder dreisprachig.",
+  "confusions": [
+   {
+    "country": "ps",
+    "hint": "Palästina: Arabisch."
+   }
+  ]
+ },
+ {
+  "id": "il-strassen",
+  "category": "strassen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Bunte Bordsteine",
+  "text": "Rot-weiß oder blau-weiß bemalte Bordsteine regeln das Parken."
+ },
+ {
+  "id": "il-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße Mitte, gelbe Ränder",
+  "text": "Mittellinien weiß, Randlinien oft gelb; nicht sicher geprüft.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "durchgezogen"
+   }
+  }
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "rw-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Rechtsverkehr, anders als die Nachbarn",
+  "text": "Ruanda fährt rechts, Kenia, Uganda und Tansania links.",
+  "mnemonic": "Ostafrika rechts = Ruanda.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "rw-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Beginnt mit „RA“",
+  "text": "Kennzeichen beginnen mit R (RAB 123A).",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "RAB 123A"
+  }
+ },
+ {
+  "id": "rw-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Kinyarwanda, Englisch, Französisch",
+  "text": "Kinyarwanda, Englisch und Französisch."
+ },
+ {
+  "id": "rw-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Tausend Hügel",
+  "text": "Sehr hügelig, grün, Terrassenfelder, sehr sauber."
+ }
+]

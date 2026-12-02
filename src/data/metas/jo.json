@@ -1,0 +1,40 @@
+[
+ {
+  "id": "jo-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Weiß mit Landesnamen, zweisprachig",
+  "text": "Weiß mit Ziffern und „JORDAN“ auf Englisch und Arabisch.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "12-34567"
+  }
+ },
+ {
+  "id": "jo-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Arabisch und Englisch",
+  "text": "Zweisprachige Schilder."
+ },
+ {
+  "id": "jo-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Kalkstein-Würfelhäuser",
+  "text": "Helle, würfelförmige Häuser aus Kalkstein, Wüste."
+ },
+ {
+  "id": "jo-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien; nicht sicher geprüft."
+ }
+]

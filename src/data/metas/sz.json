@@ -1,0 +1,45 @@
+[
+ {
+  "id": "sz-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Grüne Hügel, Zuckerrohr",
+  "text": "Hügelig und grüner als Südafrika, Zuckerrohr und Forste."
+ },
+ {
+  "id": "sz-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Gelbe Randlinien, Linksverkehr",
+  "text": "Gefahren wird links.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "sz-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Swazi und Englisch",
+  "text": "Englische Schilder."
+ },
+ {
+  "id": "sz-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Eigene Kennzeichen",
+  "text": "Eigene Kennzeichen; Details nicht sicher geprüft."
+ }
+]

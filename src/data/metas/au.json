@@ -1,0 +1,124 @@
+[
+ {
+  "id": "au-masten-southaustralia",
+  "category": "masten",
+  "region": "South Australia",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Stobie-Masten",
+  "text": "Masten aus zwei Stahlträgern mit Beton dazwischen.",
+  "mnemonic": "Stahl-Beton-Mast = South Australia."
+ },
+ {
+  "id": "au-landschaft-westernaustralia",
+  "category": "landschaft",
+  "region": "Western Australia",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Sehr rote Erde",
+  "text": "Sehr rote Erde, weite Busch- und Wüstenlandschaft."
+ },
+ {
+  "id": "au-landschaft-tasmanien",
+  "category": "landschaft",
+  "region": "Tasmanien",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Grün und kühl im Süden",
+  "text": "Grün, hügelig, kühles Klima, Wald."
+ },
+ {
+  "id": "au-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Je Bundesstaat anders",
+  "text": "Format wie in Europa lang, Farbe und Slogan je Staat (NSW gelb oder weiß, Victoria weiß mit blau).",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#1f4fa0",
+   "sample": "ABC 123"
+  }
+ },
+ {
+  "id": "au-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Mittellinien",
+  "text": "Gefahren wird links. Alle Linien weiß.",
+  "confusions": [
+   {
+    "country": "nz",
+    "hint": "Neuseeland: ebenfalls weiß."
+   },
+   {
+    "country": "us",
+    "hint": "USA: gelbe Mitte."
+   }
+  ],
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "au-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Warnrauten",
+  "text": "Warnschilder gelbe Rauten, Tempo in km/h im roten Kreis.",
+  "visual": {
+   "type": "sign",
+   "shape": "raute",
+   "bg": "#f7c600",
+   "border": "#111111"
+  }
+ },
+ {
+  "id": "au-poller",
+  "category": "poller",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Weißer Pfosten mit rotem Reflektor",
+  "text": "Weiße Leitpfosten mit schwarzem Kopf und rotem Reflektor auf der linken Straßenseite.",
+  "visual": {
+   "type": "bollard",
+   "body": "#f4f4f4",
+   "reflector": "#d0021b",
+   "cap": "#111111",
+   "shape": "eckig"
+  }
+ },
+ {
+  "id": "au-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Rote Erde und Eukalyptus",
+  "text": "Rote Erde im Outback, Eukalyptusbäume, sehr weite Landschaft."
+ },
+ {
+  "id": "au-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch, viele Ortsnamen aus Aborigine-Sprachen",
+  "text": "Englisch; viele Orte tragen Namen aus Aborigine-Sprachen (Wagga Wagga, Woolloomooloo, Toowoomba).",
+  "confusions": [
+   {
+    "country": "nz",
+    "hint": "Neuseeland: Māori-Namen mit „Wh“ und „ng“."
+   }
+  ]
+ }
+]

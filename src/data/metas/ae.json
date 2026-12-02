@@ -1,0 +1,37 @@
+[
+ {
+  "id": "ae-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Jedes Teilgebiet mit eigenen Kennzeichen",
+  "text": "Jedes Emirat hat eigene Kennzeichen; Dubai weiß mit Buchstabe und Nummer."
+ },
+ {
+  "id": "ae-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Arabisch und Englisch",
+  "text": "Zweisprachige Schilder; Wüste, moderne Hochhäuser, breite Autobahnen."
+ },
+ {
+  "id": "ae-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße Mitte, gelber Rand links",
+  "text": "Auf Schnellstraßen ist der linke Rand gelb; nicht sicher geprüft.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "durchgezogen"
+   }
+  }
+ }
+]

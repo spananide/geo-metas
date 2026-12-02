@@ -1,0 +1,58 @@
+[
+ {
+  "id": "cl-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Vier Buchstaben, zwei Ziffern",
+  "text": "Weiß mit schwarzer Schrift, Format AB CD 12, unten „CHILE“.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "BC DF 12",
+   "shape": "us"
+  }
+ },
+ {
+  "id": "cl-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße Linien",
+  "text": "Mittellinien meist weiß; hier nicht sicher geprüft.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "cl-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch, „Ruta“",
+  "text": "Spanisch."
+ },
+ {
+  "id": "cl-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Lang und schmal",
+  "text": "Wüste im Norden, Weinbau in der Mitte, Wald und Fjorde im Süden; die Anden immer im Osten.",
+  "confusions": [
+   {
+    "country": "ar",
+    "hint": "Argentinien: Anden im Westen."
+   }
+  ]
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "id": "bw-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Gelbe Randlinien, Linksverkehr",
+  "text": "Gefahren wird links. Wie in Südafrika.",
+  "confusions": [
+   {
+    "country": "za",
+    "hint": "Südafrika: mehr Hügel, andere Kennzeichen."
+   }
+  ],
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "bw-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "Gelbe Kennzeichen",
+  "text": "Gelbes Kennzeichen; nicht sicher geprüft."
+ },
+ {
+  "id": "bw-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch und Tswana",
+  "text": "Englische Schilder."
+ },
+ {
+  "id": "bw-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Flach, Dornbusch, Kalahari",
+  "text": "Sehr flach, trocken, Dornbüsche, sandiger Boden, Rinder und Esel."
+ }
+]

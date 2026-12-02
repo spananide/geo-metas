@@ -19,7 +19,7 @@ m('kr', 'sprache', 'e', 's', 'Hangul: Kreise und Striche', 'Koreanische Schrift 
 m('kr', 'kamera', 'f', 'm', 'Oft ältere Aufnahmen', 'Die Abdeckung ist eingeschränkt und oft älter.');
 
 // ---------- Taiwan ----------
-m('tw', 'kennzeichen', 'f', 'm', 'Weiß mit „TAIWAN“', 'Weiß mit schwarzer Schrift, Format ABC-1234, klein „TAIWAN“.', { v: plate(W, K, null, null, 'ABC-1234') });
+m('tw', 'kennzeichen', 'f', 'm', 'Weiß, Format ABC-1234', 'Weiß mit schwarzer Schrift, Format ABC-1234, klein „TAIWAN“.', { v: plate(W, K, null, null, 'ABC-1234') });
 m('tw', 'markierungen', 'e', 'm', 'Gelbe Mitte', 'Mittellinien meist gelb, viele Markierungen für Roller.', { v: YDW });
 m('tw', 'sprache', 'e', 's', 'Traditionelle chinesische Zeichen', 'Nur chinesische Schriftzeichen, traditionelle Form; oft mit lateinischer Umschrift.', { cf: [['jp', 'Japan: zusätzlich Silbenschrift.'], ['hk', 'Hongkong: Linksverkehr, Englisch auf Schildern.']] });
 m('tw', 'fahrzeuge', 'e', 's', 'Sehr viele Roller', 'Roller in Massen, eigene Wartezonen an Ampeln.');
@@ -35,19 +35,19 @@ m('mo', 'markierungen', 'e', 'm', 'Linksverkehr', LEFT + ' Weiße Linien.', { v:
 m('mo', 'sprache', 'e', 's', 'Chinesisch und Portugiesisch', 'Schilder auf Chinesisch und Portugiesisch („Rua“, „Avenida“), portugiesisches Pflaster.', { cf: [['hk', 'Hongkong: Englisch statt Portugiesisch.']] });
 
 // ---------- Thailand ----------
-m('th', 'kennzeichen', 'e', 's', 'Weiß mit Thai-Schrift und Provinz', 'Weiß, schwarze Thai-Zeichen und Ziffern, darunter der Provinzname.', { v: plate(W, K, null, null, 'กข 1234', { shape: 'kurz' }) });
+m('th', 'kennzeichen', 'e', 's', 'Weiß mit Landesschrift und Provinz', 'Weiß, schwarze Thai-Zeichen und Ziffern, darunter der Provinzname.', { v: plate(W, K, null, null, 'กข 1234', { shape: 'kurz' }) });
 m('th', 'markierungen', 'e', 'm', 'Gelbe Mitte, weiße Ränder', LEFT + ' Mittellinien meist gelb.', { v: YW });
-m('th', 'sprache', 'e', 's', 'Thai-Schrift: Kringel und Haken', 'Thai-Schrift mit kleinen Kringeln am Anfang der Zeichen und Zeichen über der Zeile.', { cf: [['la', 'Laotisch: runder, weniger Kringel.'], ['kh', 'Khmer: breiter, viele Zeichen unter der Zeile.']] });
+m('th', 'sprache', 'e', 's', 'Schrift mit Kringeln und Haken', 'Thai-Schrift mit kleinen Kringeln am Anfang der Zeichen und Zeichen über der Zeile.', { cf: [['la', 'Laotisch: runder, weniger Kringel.'], ['kh', 'Khmer: breiter, viele Zeichen unter der Zeile.']] });
 m('th', 'masten', 'f', 'm', 'Betonmasten mit vielen Kabeln', 'Betonmasten, oft mit dicken Kabelbündeln.');
 
 // ---------- Kambodscha ----------
-m('kh', 'sprache', 'e', 's', 'Khmer-Schrift', 'Khmer mit vielen Zeichenteilen unter der Grundlinie.', { cf: [['th', 'Thai: Kringel, Linksverkehr.']] });
+m('kh', 'sprache', 'e', 's', 'Viele Zeichenteile unter der Zeile', 'Khmer mit vielen Zeichenteilen unter der Grundlinie.', { cf: [['th', 'Thai: Kringel, Linksverkehr.']] });
 m('kh', 'markierungen', 'e', 'u', 'Kaum Markierungen', 'Viele Straßen ohne Markierung; Rechtsverkehr.');
-m('kh', 'kennzeichen', 'p', 'u', 'Kennzeichen mit „CAMBODIA“', 'Weiß oder blau mit Provinzname in Khmer und „CAMBODIA“.');
+m('kh', 'kennzeichen', 'p', 'u', 'Kennzeichen mit Landesnamen', 'Weiß oder blau mit Provinzname in Khmer und „CAMBODIA“.');
 m('kh', 'landschaft', 'e', 's', 'Flach, Reis und Zuckerpalmen', 'Flache Reisfelder mit einzelnen Zuckerpalmen, Stelzenhäuser, roter Boden.');
 
 // ---------- Laos ----------
-m('la', 'sprache', 'e', 's', 'Laotische Schrift: rund', 'Laotisch ähnelt Thai, wirkt aber runder und schlichter.', { cf: [['th', 'Thai: Linksverkehr.']] });
+m('la', 'sprache', 'e', 's', 'Runde Schrift, ähnlich Thai', 'Laotisch ähnelt Thai, wirkt aber runder und schlichter.', { cf: [['th', 'Thai: Linksverkehr.']] });
 m('la', 'markierungen', 'e', 'u', 'Wenig Markierung', 'Rechtsverkehr, oft unmarkierte Straßen.');
 m('la', 'kennzeichen', 'p', 'u', 'Gelbe Kennzeichen', 'Privatwagen haben meist gelbe Kennzeichen; nicht sicher geprüft.');
 m('la', 'landschaft', 'e', 'm', 'Bergig und grün', 'Bergiges, dicht bewachsenes Land, Holzhäuser.');
@@ -55,7 +55,7 @@ m('la', 'landschaft', 'e', 'm', 'Bergig und grün', 'Bergiges, dicht bewachsenes
 // ---------- Malaysia ----------
 m('my', 'kennzeichen', 'e', 's', 'Schwarzes Kennzeichen', 'Schwarz mit weißer Schrift, Anfangsbuchstabe zeigt den Bundesstaat (W = Kuala Lumpur).', { v: plate(K, W, null, null, 'WXY 1234'), cf: [['sg', 'Singapur: auch schwarz, beginnt mit S.'], ['id', 'Indonesien: schwarz oder weiß.']] });
 m('my', 'markierungen', 'e', 'u', 'Weiße Mitte, gelbe Ränder', LEFT + ' Mittellinien weiß, Randlinien oft gelb; nicht sicher geprüft.', { v: mark(W, 'gestrichelt', '#f2c200', 'durchgezogen') });
-m('my', 'sprache', 'e', 's', 'Malaiisch: „Jalan“', 'Malaiisch in Lateinschrift: „Jalan“ (Straße), „Kampung“ (Dorf).', { cf: [['id', 'Indonesisch: sehr ähnlich, „Jl.“.']] });
+m('my', 'sprache', 'e', 's', '„Jalan“ ausgeschrieben', 'Malaiisch in Lateinschrift: „Jalan“ (Straße), „Kampung“ (Dorf).', { cf: [['id', 'Indonesisch: sehr ähnlich, „Jl.“.']] });
 m('my', 'vegetation', 'e', 's', 'Ölpalmen', 'Riesige Ölpalmen-Plantagen.');
 
 // ---------- Singapur ----------
@@ -66,7 +66,7 @@ m('sg', 'sprache', 'e', 's', 'Englisch als Hauptsprache', 'Schilder auf Englisch
 // ---------- Indonesien ----------
 m('id', 'kennzeichen', 'e', 's', 'Schwarz oder weiß, Regionsbuchstabe', 'Alt schwarz mit weißer Schrift, seit 2022 weiß mit schwarzer Schrift. Beginnt mit Regionskürzel (B = Jakarta).', { v: plate(K, W, null, null, 'B 1234 ABC') });
 m('id', 'markierungen', 'e', 'm', 'Weiße Linien, Linksverkehr', LEFT + ' Weiße Linien.', { v: WL });
-m('id', 'sprache', 'e', 's', 'Indonesisch: „Jl.“', 'Indonesisch in Lateinschrift, Straßen „Jl.“ (Jalan), „Desa“ (Dorf).', { cf: [['my', 'Malaysia: „Jalan“ ausgeschrieben, schwarze Kennzeichen.']] });
+m('id', 'sprache', 'e', 's', '„Jl.“ als Straßenkürzel', 'Indonesisch in Lateinschrift, Straßen „Jl.“ (Jalan), „Desa“ (Dorf).', { cf: [['my', 'Malaysia: „Jalan“ ausgeschrieben, schwarze Kennzeichen.']] });
 m('id', 'fahrzeuge', 'e', 's', 'Sehr viele Mopeds', 'Mopeds überall, Moscheen, Reisterrassen.');
 
 // ---------- Philippinen ----------
@@ -82,13 +82,13 @@ m('in', 'sprache', 'e', 's', 'Devanagari und viele Schriften', 'Hindi in Devanag
 m('in', 'fahrzeuge', 'e', 's', 'Autorikschas', 'Gelb-grüne oder schwarz-gelbe Autorikschas, Kühe auf der Straße.');
 
 // ---------- Bangladesch ----------
-m('bd', 'sprache', 'e', 's', 'Bengalische Schrift', 'Bengalisch mit durchgehender Oberlinie, ähnlich Devanagari.', { cf: [['in', 'Indien: Devanagari und Englisch.']] });
+m('bd', 'sprache', 'e', 's', 'Schrift mit Oberlinie, nicht Devanagari', 'Bengalisch mit durchgehender Oberlinie, ähnlich Devanagari.', { cf: [['in', 'Indien: Devanagari und Englisch.']] });
 m('bd', 'markierungen', 'e', 'u', 'Linksverkehr', LEFT + ' Wenig Markierung.');
-m('bd', 'kennzeichen', 'p', 'u', 'Bengalische Schrift', 'Kennzeichen in bengalischer Schrift.');
+m('bd', 'kennzeichen', 'p', 'u', 'Schrift mit Oberlinie, nicht Devanagari', 'Kennzeichen in bengalischer Schrift.');
 m('bd', 'fahrzeuge', 'e', 's', 'Fahrradrikschas', 'Sehr viele Fahrrad- und Autorikschas, dichtes Gedränge.');
 
 // ---------- Sri Lanka ----------
-m('lk', 'sprache', 'e', 's', 'Singhalesisch: runde Schrift', 'Singhalesisch besteht aus runden, schleifenartigen Zeichen; daneben Tamil und Englisch.', { mn: 'Kringelschrift = Sri Lanka.' });
+m('lk', 'sprache', 'e', 's', 'Runde Kringelschrift', 'Singhalesisch besteht aus runden, schleifenartigen Zeichen; daneben Tamil und Englisch.', { mn: 'Kringelschrift = Sri Lanka.' });
 m('lk', 'kennzeichen', 'f', 'u', 'Vorn weiß, hinten gelb', 'Vorn weiß, hinten gelb; nicht sicher geprüft.', { v: plate(W, K, null, null, 'CAB-1234', { rearBg: Y }) });
 m('lk', 'markierungen', 'e', 'm', 'Linksverkehr', LEFT + ' Weiße Linien.', { v: WL });
 m('lk', 'fahrzeuge', 'e', 's', 'Tuk-Tuks', 'Viele Tuk-Tuks, Palmen, tropisches Grün.');
@@ -103,7 +103,7 @@ m('bt', 'kennzeichen', 'p', 'u', 'Rote Kennzeichen', 'Privatwagen mit roten Kenn
 m('mn', 'sprache', 'e', 's', 'Kyrillisch mit „ө“ und „ү“', 'Mongolisch kyrillisch mit ө und ү.', { cf: [['kz', 'Kasachisch: zusätzlich ә, қ, ғ.'], ['ru', 'Russisch: kein ө, ү.']] });
 m('mn', 'landschaft', 'e', 's', 'Steppe und Jurten', 'Weite, baumlose Steppe, weiße Jurten (Ger).');
 m('mn', 'markierungen', 'e', 'u', 'Weiße Linien, viele Pisten', 'Weiße Linien auf Asphalt; viel Abdeckung auf Schotterpisten.');
-m('mn', 'kennzeichen', 'p', 'u', 'Weiß mit mongolischer Kennung', 'Weißes Kennzeichen; Details nicht sicher geprüft.');
+m('mn', 'kennzeichen', 'p', 'u', 'Weißes Kennzeichen', 'Weißes Kennzeichen; Details nicht sicher geprüft.');
 
 // ---------- Kasachstan ----------
 m('kz', 'sprache', 'f', 's', 'Kyrillisch mit „ә“, „қ“, „ғ“', 'Kasachisch hat ә, ғ, қ, ң, ө, ұ, ү, һ, і; daneben Russisch.', { cf: [['kg', 'Kirgisisch: nur ң, ө, ү.']] });
@@ -129,24 +129,24 @@ m('ps', 'sprache', 'e', 's', 'Arabisch', 'Arabische Schrift, Häuser aus hellem 
 m('ps', 'markierungen', 'e', 'u', 'Weiße Linien', 'Weiße Linien; nicht sicher geprüft.');
 
 // ---------- Jordanien ----------
-m('jo', 'kennzeichen', 'f', 'm', 'Weiß mit „JORDAN“', 'Weiß mit Ziffern und „JORDAN“ auf Englisch und Arabisch.', { v: plate(W, K, null, null, '12-34567') });
+m('jo', 'kennzeichen', 'f', 'm', 'Weiß mit Landesnamen, zweisprachig', 'Weiß mit Ziffern und „JORDAN“ auf Englisch und Arabisch.', { v: plate(W, K, null, null, '12-34567') });
 m('jo', 'sprache', 'e', 's', 'Arabisch und Englisch', 'Zweisprachige Schilder.');
 m('jo', 'architektur', 'e', 's', 'Kalkstein-Würfelhäuser', 'Helle, würfelförmige Häuser aus Kalkstein, Wüste.');
 m('jo', 'markierungen', 'e', 'u', 'Weiße Linien', 'Weiße Linien; nicht sicher geprüft.');
 
 // ---------- VAE ----------
-m('ae', 'kennzeichen', 'f', 'm', 'Je Emirat anders', 'Jedes Emirat hat eigene Kennzeichen; Dubai weiß mit Buchstabe und Nummer.');
+m('ae', 'kennzeichen', 'f', 'm', 'Jedes Teilgebiet mit eigenen Kennzeichen', 'Jedes Emirat hat eigene Kennzeichen; Dubai weiß mit Buchstabe und Nummer.');
 m('ae', 'sprache', 'e', 's', 'Arabisch und Englisch', 'Zweisprachige Schilder; Wüste, moderne Hochhäuser, breite Autobahnen.');
 m('ae', 'markierungen', 'e', 'u', 'Weiße Mitte, gelber Rand links', 'Auf Schnellstraßen ist der linke Rand gelb; nicht sicher geprüft.', { v: mark(W, 'gestrichelt', '#f2c200', 'durchgezogen') });
 
 // ---------- Katar ----------
-m('qa', 'kennzeichen', 'f', 'u', 'Weiß mit weinrotem Teil „QATAR“', 'Kennzeichen mit weinrotem Abschnitt und „QATAR“; nicht sicher geprüft.', { v: plate(W, K, '#8a1538', 'QA', '123456') });
+m('qa', 'kennzeichen', 'f', 'u', 'Weiß mit weinrotem Teil', 'Kennzeichen mit weinrotem Abschnitt und „QATAR“; nicht sicher geprüft.', { v: plate(W, K, '#8a1538', 'QA', '123456') });
 m('qa', 'sprache', 'e', 's', 'Arabisch und Englisch', 'Zweisprachige Schilder, flache Wüste, Doha mit Hochhäusern.');
 m('qa', 'markierungen', 'e', 'u', 'Weiße Linien', 'Weiße Linien; nicht sicher geprüft.');
 
 // ---------- Türkei ----------
 m('tr', 'kennzeichen', 'e', 's', 'EU-ähnlich mit „TR“', 'Weiß mit blauem Band „TR“, beginnt mit der Provinznummer (34 = Istanbul).', { v: plate(W, K, '#003399', 'TR', '34 ABC 123') });
-m('tr', 'sprache', 'e', 's', 'Türkisch: „ı“, „ğ“, „ş“', 'Türkisch mit punktlosem ı, ğ und ş. „Caddesi“, „Sokak“.');
+m('tr', 'sprache', 'e', 's', 'Punktloses „ı“, „ğ“, „ş“', 'Türkisch mit punktlosem ı, ğ und ş. „Caddesi“, „Sokak“.');
 m('tr', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien.', { v: WL });
 
 // ---------- Libanon ----------
@@ -158,7 +158,7 @@ m('om', 'sprache', 'e', 's', 'Arabisch und Englisch', 'Zweisprachige Schilder, W
 m('om', 'sonstiges', 'p', 'u', 'Abdeckung unsicher', 'Ob und wo es offizielle Abdeckung gibt, ist hier nicht sicher geprüft.');
 
 // ---------- Vietnam ----------
-m('vn', 'sprache', 'e', 's', 'Vietnamesisch: viele Akzente', 'Lateinschrift mit sehr vielen Tonzeichen (ơ, ư, đ, ạ, ế …).', { mn: 'Zwei Akzente auf einem Buchstaben = Vietnam.' });
+m('vn', 'sprache', 'e', 's', 'Mehrere Akzente auf einem Buchstaben', 'Lateinschrift mit sehr vielen Tonzeichen (ơ, ư, đ, ạ, ế …).', { mn: 'Zwei Akzente auf einem Buchstaben = Vietnam.' });
 m('vn', 'fahrzeuge', 'e', 's', 'Mopeds überall', 'Mopeds in großen Mengen.');
 m('vn', 'sonstiges', 'p', 'u', 'Abdeckung unsicher', 'Ob und wo es offizielle Abdeckung gibt, ist hier nicht sicher geprüft.');
 
@@ -184,7 +184,7 @@ m('as', 'kennzeichen', 'f', 'm', 'US-Format', 'Kennzeichen im US-Format mit „A
 m('as', 'markierungen', 'e', 'u', 'Gelbe Mitte', 'Gelbe Mittellinien wie in den USA; nicht sicher geprüft.', { v: YW });
 
 // ---------- Guam ----------
-m('gu', 'kennzeichen', 'f', 'm', 'US-Format „Guam“', 'Kennzeichen im US-Format.', { v: plate(W, K, null, null, 'ABC 123', { shape: 'us' }) });
+m('gu', 'kennzeichen', 'f', 'm', 'US-Format', 'Kennzeichen im US-Format.', { v: plate(W, K, null, null, 'ABC 123', { shape: 'us' }) });
 m('gu', 'markierungen', 'e', 'm', 'Gelbe Mitte, weiße Ränder', 'US-Markierungen.', { v: YW });
 m('gu', 'sprache', 'e', 's', 'Englisch und Chamorro', 'US-Schilder, tropisch, Militärstützpunkte.', { cf: [['mp', 'Nördliche Marianen: sehr ähnlich.']] });
 
@@ -202,3 +202,4 @@ m('cx', 'sprache', 'f', 's', 'Englisch, chinesische und malaiische Schrift', 'En
 m('cc', 'markierungen', 'p', 'u', 'Linksverkehr, kaum Markierung', LEFT + ' Sehr schmale Straßen.');
 m('cc', 'kennzeichen', 'p', 'u', 'Wenige Autos', 'Kaum Autos, eigene Kennzeichen; nicht sicher geprüft.');
 m('cc', 'sprache', 'f', 'm', 'Englisch und Malaiisch', 'Englisch, Kokos-Malaiisch; flaches Atoll mit Kokospalmen.');
+m('au', 'sprache', 'e', 's', 'Englisch, viele Ortsnamen aus Aborigine-Sprachen', 'Englisch; viele Orte tragen Namen aus Aborigine-Sprachen (Wagga Wagga, Woolloomooloo, Toowoomba).', { cf: [['nz', 'Neuseeland: Māori-Namen mit „Wh“ und „ng“.']] });

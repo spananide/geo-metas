@@ -1,0 +1,58 @@
+[
+ {
+  "id": "kr-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Weiß mit Hangul-Zeichen in der Mitte",
+  "text": "Weißes, langes Kennzeichen, Ziffern mit einem Hangul-Zeichen dazwischen (z. B. 12가 3456).",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "12가 3456"
+  }
+ },
+ {
+  "id": "kr-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Mitte, weiße Ränder",
+  "text": "Doppelte gelbe Mittellinien sind häufig.",
+  "confusions": [
+   {
+    "country": "jp",
+    "hint": "Japan: weiße Mitte, Linksverkehr."
+   }
+  ],
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "doppelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "kr-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Hangul: Kreise und Striche",
+  "text": "Koreanische Schrift mit vielen Kreisen (ㅇ) in Silbenblöcken.",
+  "mnemonic": "Kreise in den Zeichen = Korea."
+ },
+ {
+  "id": "kr-kamera",
+  "category": "kamera",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Oft ältere Aufnahmen",
+  "text": "Die Abdeckung ist eingeschränkt und oft älter."
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "id": "ph-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Weiß mit „PILIPINAS“",
+  "text": "Weiß mit schwarzer oder grüner Schrift und „PILIPINAS“.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ABC 1234"
+  }
+ },
+ {
+  "id": "ph-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße und gelbe Linien",
+  "text": "Rechtsverkehr; Mittellinien weiß, gelb bei Überholverbot; nicht sicher geprüft."
+ },
+ {
+  "id": "ph-fahrzeuge",
+  "category": "fahrzeuge",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Jeepneys und Tricycles",
+  "text": "Bunte Jeepneys und Motorräder mit Beiwagen."
+ },
+ {
+  "id": "ph-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch und Filipino",
+  "text": "Schilder meist Englisch, Werbung Filipino; Basketballkörbe überall."
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "cc-markierungen",
+  "category": "markierungen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Linksverkehr, kaum Markierung",
+  "text": "Gefahren wird links. Sehr schmale Straßen."
+ },
+ {
+  "id": "cc-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Wenige Autos",
+  "text": "Kaum Autos, eigene Kennzeichen; nicht sicher geprüft."
+ },
+ {
+  "id": "cc-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Englisch und Malaiisch",
+  "text": "Englisch, Kokos-Malaiisch; flaches Atoll mit Kokospalmen."
+ }
+]

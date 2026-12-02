@@ -1,0 +1,51 @@
+[
+ {
+  "id": "re-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Französisches Kennzeichen mit 974",
+  "text": "Französisches EU-Kennzeichen, rechts das Département 974.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "F",
+   "sample": "AB-123-CD"
+  }
+ },
+ {
+  "id": "re-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Französische Markierung",
+  "text": "Weiße Linien wie in Frankreich, aber tropisch.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "re-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Französisch in den Tropen",
+  "text": "Französische Schilder, Vulkan, Zuckerrohr, steile Berge.",
+  "confusions": [
+   {
+    "country": "fr",
+    "hint": "Frankreich: kein tropisches Grün."
+   }
+  ]
+ }
+]

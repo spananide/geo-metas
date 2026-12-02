@@ -1,0 +1,50 @@
+[
+ {
+  "id": "mp-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "US-Format",
+  "text": "Kennzeichen im US-Format.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ABC 123",
+   "shape": "us"
+  }
+ },
+ {
+  "id": "mp-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Gelbe Mitte, weiße Ränder",
+  "text": "US-Markierungen.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "mp-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch und Chamorro",
+  "text": "US-Schilder, kleine tropische Inseln (Saipan).",
+  "confusions": [
+   {
+    "country": "gu",
+    "hint": "Guam: sehr ähnlich, größer."
+   }
+  ]
+ }
+]

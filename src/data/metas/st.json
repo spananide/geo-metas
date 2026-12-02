@@ -1,0 +1,18 @@
+[
+ {
+  "id": "st-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Portugiesisch",
+  "text": "Portugiesisch, tropische Insel mit Regenwald."
+ },
+ {
+  "id": "st-sonstiges",
+  "category": "sonstiges",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Abdeckung unsicher",
+  "text": "Ob und wo es Abdeckung gibt, ist hier nicht sicher geprüft."
+ }
+]

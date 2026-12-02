@@ -1,0 +1,34 @@
+[
+ {
+  "id": "bt-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Bemalte Fensterrahmen",
+  "text": "Traditionelle Häuser mit bunt bemalten Holzfenstern und flachen Dächern."
+ },
+ {
+  "id": "bt-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Dzongkha in tibetischer Schrift",
+  "text": "Tibetische Schrift mit Punkten zwischen den Silben, dazu Englisch."
+ },
+ {
+  "id": "bt-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Linksverkehr in den Bergen",
+  "text": "Gefahren wird links. Schmale Bergstraßen."
+ },
+ {
+  "id": "bt-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Rote Kennzeichen",
+  "text": "Privatwagen mit roten Kennzeichen; nicht sicher geprüft."
+ }
+]

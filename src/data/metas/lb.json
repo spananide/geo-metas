@@ -1,0 +1,18 @@
+[
+ {
+  "id": "lb-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Arabisch und Französisch",
+  "text": "Schilder Arabisch mit französischer Umschrift."
+ },
+ {
+  "id": "lb-sonstiges",
+  "category": "sonstiges",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Abdeckung unsicher",
+  "text": "Ob und wo es offizielle Abdeckung gibt, ist hier nicht sicher geprüft."
+ }
+]

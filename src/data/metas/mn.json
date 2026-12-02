@@ -1,0 +1,44 @@
+[
+ {
+  "id": "mn-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Kyrillisch mit „ө“ und „ү“",
+  "text": "Mongolisch kyrillisch mit ө und ү.",
+  "confusions": [
+   {
+    "country": "kz",
+    "hint": "Kasachisch: zusätzlich ә, қ, ғ."
+   },
+   {
+    "country": "ru",
+    "hint": "Russisch: kein ө, ү."
+   }
+  ]
+ },
+ {
+  "id": "mn-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Steppe und Jurten",
+  "text": "Weite, baumlose Steppe, weiße Jurten (Ger)."
+ },
+ {
+  "id": "mn-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße Linien, viele Pisten",
+  "text": "Weiße Linien auf Asphalt; viel Abdeckung auf Schotterpisten."
+ },
+ {
+  "id": "mn-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Weißes Kennzeichen",
+  "text": "Weißes Kennzeichen; Details nicht sicher geprüft."
+ }
+]

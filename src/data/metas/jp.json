@@ -1,0 +1,79 @@
+[
+ {
+  "id": "jp-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Klein, weiß mit grüner Schrift oder gelb",
+  "text": "Privatwagen: weiß mit grüner Schrift. Kleinstwagen (Kei-Cars): gelb mit schwarzer Schrift. Oben Ortsname in japanischer Schrift.",
+  "mnemonic": "Grüne Schrift auf Weiß = Japan.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#1f7a3a",
+   "sample": "12-34",
+   "shape": "kurz"
+  }
+ },
+ {
+  "id": "jp-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Mitte, gelb heißt Überholverbot",
+  "text": "Mittellinien weiß; gelbe Mittellinie = Überholverbot. Gefahren wird links.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "jp-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Warnrauten, Stopp als rotes Dreieck",
+  "text": "Warnschilder sind gelbe Rauten. Stoppschilder sind auf der Spitze stehende rote Dreiecke mit „止まれ“.",
+  "mnemonic": "Rotes Dreieck nach unten = Japan.",
+  "visual": {
+   "type": "sign",
+   "shape": "dreieck",
+   "bg": "#d0021b",
+   "border": "#ffffff",
+   "label": "止まれ"
+  }
+ },
+ {
+  "id": "jp-masten",
+  "category": "masten",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Betonmasten mit gelb-schwarzen Manschetten",
+  "text": "Viele Leitungen, Betonmasten mit gelb-schwarz gestreiftem Schutz unten."
+ },
+ {
+  "id": "jp-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Kanji, Hiragana, Katakana",
+  "text": "Gemischte Schrift aus Kanji und runden Silbenzeichen (Hiragana), eckigen Katakana.",
+  "confusions": [
+   {
+    "country": "tw",
+    "hint": "Taiwan: nur chinesische Zeichen, keine Silbenzeichen."
+   },
+   {
+    "country": "kr",
+    "hint": "Korea: Hangul mit Kreisen."
+   }
+  ]
+ }
+]

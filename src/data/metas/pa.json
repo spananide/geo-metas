@@ -1,0 +1,37 @@
+[
+ {
+  "id": "pa-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Gelbe Mitte",
+  "text": "Gelbe Mittellinien; nicht sicher geprüft.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "pa-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Kennzeichen im US-Format",
+  "text": "Kennzeichen im US-Format; Details nicht sicher geprüft."
+ },
+ {
+  "id": "pa-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch, tropisch",
+  "text": "Spanisch; tropisch-feuchtes Grün, Panama-Stadt mit Hochhäusern."
+ }
+]

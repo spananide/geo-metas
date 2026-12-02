@@ -1,0 +1,61 @@
+[
+ {
+  "id": "tw-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Weiß, Format ABC-1234",
+  "text": "Weiß mit schwarzer Schrift, Format ABC-1234, klein „TAIWAN“.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ABC-1234"
+  }
+ },
+ {
+  "id": "tw-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Gelbe Mitte",
+  "text": "Mittellinien meist gelb, viele Markierungen für Roller.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "doppelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "tw-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Traditionelle chinesische Zeichen",
+  "text": "Nur chinesische Schriftzeichen, traditionelle Form; oft mit lateinischer Umschrift.",
+  "confusions": [
+   {
+    "country": "jp",
+    "hint": "Japan: zusätzlich Silbenschrift."
+   },
+   {
+    "country": "hk",
+    "hint": "Hongkong: Linksverkehr, Englisch auf Schildern."
+   }
+  ]
+ },
+ {
+  "id": "tw-fahrzeuge",
+  "category": "fahrzeuge",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Sehr viele Roller",
+  "text": "Roller in Massen, eigene Wartezonen an Ampeln."
+ }
+]

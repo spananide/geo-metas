@@ -1,0 +1,51 @@
+[
+ {
+  "id": "gh-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Weiß mit Flagge und „GH“",
+  "text": "Weißes Kennzeichen mit Regionskürzel (z. B. GR für Greater Accra) und kleiner Flagge.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "GR 1234-20"
+  }
+ },
+ {
+  "id": "gh-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Rechtsverkehr, weiße Linien",
+  "text": "Rechtsverkehr, weiße Mittellinien, Ränder oft gelb.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "gh-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch",
+  "text": "Englische Schilder, viele Kirchenwerbung und Sprüche auf Läden."
+ },
+ {
+  "id": "gh-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Rote Erde, Palmen",
+  "text": "Rote Erde, Palmen, im Norden Savanne."
+ }
+]

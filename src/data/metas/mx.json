@@ -1,0 +1,88 @@
+[
+ {
+  "id": "mx-landschaft-bajacalifornia",
+  "category": "landschaft",
+  "region": "Baja California",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Wüste mit Säulenkakteen am Meer",
+  "text": "Trocken, Säulenkakteen, Meer nah."
+ },
+ {
+  "id": "mx-landschaft-yucatan",
+  "category": "landschaft",
+  "region": "Yucatán",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Flach, Kalkstein, niedriger Wald",
+  "text": "Völlig flach, dichter niedriger Wald, Kalkstein."
+ },
+ {
+  "id": "mx-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Je Bundesstaat anders",
+  "text": "Format ähnlich den USA, Motive pro Bundesstaat, oft mit „MÉXICO“.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ABC-123-D",
+   "shape": "us"
+  }
+ },
+ {
+  "id": "mx-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Gelbe Mitte, weiße Ränder",
+  "text": "Mittellinien meist gelb, Randlinien weiß.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "mx-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Stoppschild „ALTO“",
+  "text": "Stoppschilder sagen „ALTO“. Viele Bodenschwellen („topes“).",
+  "confusions": [
+   {
+    "country": "pr",
+    "hint": "Puerto Rico: „PARE“."
+   },
+   {
+    "country": "gt",
+    "hint": "Guatemala: auch „ALTO“."
+   }
+  ]
+ },
+ {
+  "id": "mx-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch, „Calle“, „Av.“",
+  "text": "Spanisch, viel bunte handgemalte Werbung an Hauswänden."
+ },
+ {
+  "id": "mx-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Flachdächer, Bewehrungsstäbe",
+  "text": "Flachdachhäuser aus Beton, oft unfertig mit herausstehenden Eisenstäben, bunt gestrichen."
+ }
+]

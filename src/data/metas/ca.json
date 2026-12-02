@@ -1,0 +1,106 @@
+[
+ {
+  "id": "ca-kennzeichen-ontario",
+  "category": "kennzeichen",
+  "region": "Ontario",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "„Yours to Discover“ mit Krone",
+  "text": "Weiß mit blauer Schrift und Krone."
+ },
+ {
+  "id": "ca-kennzeichen-britishcolumbia",
+  "category": "kennzeichen",
+  "region": "British Columbia",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Kennzeichen mit Sonne und blauer Schrift",
+  "text": "Weiß mit blauer Schrift und Sonne."
+ },
+ {
+  "id": "ca-landschaft-prarie",
+  "category": "landschaft",
+  "region": "Prärie",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Flache Prärie mit Getreidesilos",
+  "text": "Saskatchewan, Manitoba, Alberta-Osten: völlig flach, Weizen, Getreidesilos."
+ },
+ {
+  "id": "ca-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Je Provinz anders",
+  "text": "Ontario: weiß-blau, Québec: nur hinten mit „Je me souviens“, Alberta: nur hinten. Viele Provinzen ohne Frontkennzeichen.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#1b2a6b",
+   "sample": "ABCD 123",
+   "shape": "us"
+  }
+ },
+ {
+  "id": "ca-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Mitte, weiße Ränder",
+  "text": "Wie in den USA.",
+  "confusions": [
+   {
+    "country": "us",
+    "hint": "USA: gleiche Farben, aber Meilen."
+   }
+  ],
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "ca-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "km/h und „MAXIMUM“",
+  "text": "Tempolimits in km/h, oft mit dem Wort „MAXIMUM“. In Québec Stoppschilder „ARRÊT“.",
+  "mnemonic": "Kilometer + gelbe Rauten = Kanada.",
+  "confusions": [
+   {
+    "country": "us",
+    "hint": "USA: „SPEED LIMIT“ in mph."
+   }
+  ]
+ },
+ {
+  "id": "ca-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Französisch auf Schildern in Amerika",
+  "text": "Québec und Teile von New Brunswick beschriften Französisch, sonst Englisch.",
+  "confusions": [
+   {
+    "country": "fr",
+    "hint": "Frankreich: ganz andere Schilder und Linien."
+   }
+  ]
+ },
+ {
+  "id": "ca-masten",
+  "category": "masten",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Holzmasten",
+  "text": "Holzmasten wie in den USA."
+ }
+]

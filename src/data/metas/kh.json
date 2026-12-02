@@ -1,0 +1,40 @@
+[
+ {
+  "id": "kh-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Viele Zeichenteile unter der Zeile",
+  "text": "Khmer mit vielen Zeichenteilen unter der Grundlinie.",
+  "confusions": [
+   {
+    "country": "th",
+    "hint": "Thai: Kringel, Linksverkehr."
+   }
+  ]
+ },
+ {
+  "id": "kh-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Kaum Markierungen",
+  "text": "Viele Straßen ohne Markierung; Rechtsverkehr."
+ },
+ {
+  "id": "kh-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Kennzeichen mit Landesnamen",
+  "text": "Weiß oder blau mit Provinzname in Khmer und „CAMBODIA“."
+ },
+ {
+  "id": "kh-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Flach, Reis und Zuckerpalmen",
+  "text": "Flache Reisfelder mit einzelnen Zuckerpalmen, Stelzenhäuser, roter Boden."
+ }
+]

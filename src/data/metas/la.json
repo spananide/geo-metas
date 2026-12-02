@@ -1,0 +1,40 @@
+[
+ {
+  "id": "la-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Runde Schrift, ähnlich Thai",
+  "text": "Laotisch ähnelt Thai, wirkt aber runder und schlichter.",
+  "confusions": [
+   {
+    "country": "th",
+    "hint": "Thai: Linksverkehr."
+   }
+  ]
+ },
+ {
+  "id": "la-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Wenig Markierung",
+  "text": "Rechtsverkehr, oft unmarkierte Straßen."
+ },
+ {
+  "id": "la-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Gelbe Kennzeichen",
+  "text": "Privatwagen haben meist gelbe Kennzeichen; nicht sicher geprüft."
+ },
+ {
+  "id": "la-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Bergig und grün",
+  "text": "Bergiges, dicht bewachsenes Land, Holzhäuser."
+ }
+]

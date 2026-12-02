@@ -1,0 +1,37 @@
+[
+ {
+  "id": "cx-markierungen",
+  "category": "markierungen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Linksverkehr, australische Schilder",
+  "text": "Gefahren wird links. Australische Schilder und Markierungen.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "cx-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Eigene Kennzeichen",
+  "text": "Eigene Inselkennzeichen; nicht sicher geprüft."
+ },
+ {
+  "id": "cx-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Englisch, chinesische und malaiische Schrift",
+  "text": "Englisch, dazu chinesische Tempel und Moscheen. Regenwald."
+ }
+]

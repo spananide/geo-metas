@@ -1,0 +1,51 @@
+[
+ {
+  "id": "kg-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Kyrillisch mit „ң“, „ө“, „ү“",
+  "text": "Kirgisisch kyrillisch mit ң, ө, ү, daneben Russisch.",
+  "confusions": [
+   {
+    "country": "kz",
+    "hint": "Kasachisch: zusätzlich ә, қ, ғ."
+   }
+  ]
+ },
+ {
+  "id": "kg-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "kg-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Weiß mit Flagge und „KG“",
+  "text": "Weißes Kennzeichen mit Flagge links; nicht sicher geprüft."
+ },
+ {
+  "id": "kg-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Hohe Berge",
+  "text": "Hochgebirge, Bergwiesen, Pferde und Jurten."
+ }
+]

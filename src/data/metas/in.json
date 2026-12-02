@@ -1,0 +1,50 @@
+[
+ {
+  "id": "in-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiß privat, gelb gewerblich",
+  "text": "Privat weiß mit schwarzer Schrift, Taxis gelb. Beginnt mit Bundesstaat (DL, MH, KA).",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "MH 12 AB 1234"
+  }
+ },
+ {
+  "id": "in-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Wenig Markierung, Linksverkehr",
+  "text": "Gefahren wird links. Markierungen oft weiß oder fehlend."
+ },
+ {
+  "id": "in-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Devanagari und viele Schriften",
+  "text": "Hindi in Devanagari mit durchgehender Oberlinie, dazu regionale Schriften und Englisch.",
+  "confusions": [
+   {
+    "country": "bd",
+    "hint": "Bangladesch: Bengalisch."
+   },
+   {
+    "country": "lk",
+    "hint": "Sri Lanka: Singhalesisch, runde Zeichen."
+   }
+  ]
+ },
+ {
+  "id": "in-fahrzeuge",
+  "category": "fahrzeuge",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Autorikschas",
+  "text": "Gelb-grüne oder schwarz-gelbe Autorikschas, Kühe auf der Straße."
+ }
+]

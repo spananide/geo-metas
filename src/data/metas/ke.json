@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ke-google-car",
+  "category": "google-car",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Schnorchel am Google-Auto",
+  "text": "Auf vielen Bildern ist ein Schnorchel (Luftansaugrohr) am Auto zu sehen.",
+  "mnemonic": "Schnorchel = Kenia."
+ },
+ {
+  "id": "ke-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Vorn weiß, hinten gelb, „K“",
+  "text": "Wie in Großbritannien: vorn weiß, hinten gelb, beginnt mit K (KAB 123A).",
+  "confusions": [
+   {
+    "country": "ug",
+    "hint": "Uganda: beginnt mit U."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "KAB 123A",
+   "rearBg": "#f7c600"
+  }
+ },
+ {
+  "id": "ke-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Linksverkehr",
+  "text": "Gefahren wird links. Weiße Linien, Ränder oft gelb.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "ke-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Swahili und Englisch",
+  "text": "Englische Schilder, Werbung auf Swahili."
+ },
+ {
+  "id": "ke-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Rote Erde",
+  "text": "Rote Erde, Akazien, Matatus (Minibusse)."
+ }
+]

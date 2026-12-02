@@ -1,0 +1,32 @@
+[
+ {
+  "id": "do-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Kennzeichen „REPÚBLICA DOMINICANA“",
+  "text": "Kennzeichen tragen den Landesnamen oben; viele Motorräder (Motoconchos)."
+ },
+ {
+  "id": "do-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Gelbe und weiße Linien",
+  "text": "Linien teils gelb, teils weiß; nicht sicher geprüft."
+ },
+ {
+  "id": "do-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch, Karibik",
+  "text": "Spanisch, Palmen, bunte Betonhäuser, viele Motorräder.",
+  "confusions": [
+   {
+    "country": "pr",
+    "hint": "Puerto Rico: US-Schilder."
+   }
+  ]
+ }
+]

@@ -1,0 +1,53 @@
+[
+ {
+  "id": "lk-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Runde Kringelschrift",
+  "text": "Singhalesisch besteht aus runden, schleifenartigen Zeichen; daneben Tamil und Englisch.",
+  "mnemonic": "Kringelschrift = Sri Lanka."
+ },
+ {
+  "id": "lk-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "Vorn weiß, hinten gelb",
+  "text": "Vorn weiß, hinten gelb; nicht sicher geprüft.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "CAB-1234",
+   "rearBg": "#f7c600"
+  }
+ },
+ {
+  "id": "lk-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Linksverkehr",
+  "text": "Gefahren wird links. Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "lk-fahrzeuge",
+  "category": "fahrzeuge",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Tuk-Tuks",
+  "text": "Viele Tuk-Tuks, Palmen, tropisches Grün."
+ }
+]

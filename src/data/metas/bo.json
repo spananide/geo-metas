@@ -1,0 +1,45 @@
+[
+ {
+  "id": "bo-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Altiplano",
+  "text": "Hochebene über 3500 m, karg und braun, Lehmziegelhäuser."
+ },
+ {
+  "id": "bo-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Gelbe Mitte",
+  "text": "Mittellinien meist gelb; nicht sicher geprüft.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "bo-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Weiß mit Landesnamen",
+  "text": "Weiße Kennzeichen mit Landesnamen; nicht sicher geprüft."
+ },
+ {
+  "id": "bo-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch, auch Aymara und Quechua",
+  "text": "Spanisch, daneben indigene Sprachen."
+ }
+]

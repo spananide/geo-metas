@@ -1,0 +1,18 @@
+[
+ {
+  "id": "eg-sonstiges",
+  "category": "sonstiges",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Nur Sehenswürdigkeiten",
+  "text": "Street View nur zu Fuß an Sehenswürdigkeiten wie den Pyramiden von Gizeh."
+ },
+ {
+  "id": "eg-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Arabisch",
+  "text": "Arabische Schrift."
+ }
+]

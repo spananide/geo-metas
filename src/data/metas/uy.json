@@ -1,0 +1,34 @@
+[
+ {
+  "id": "uy-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Mercosur-Schild, drei Buchstaben",
+  "text": "Weiß mit blauem Band oben.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ABC 1234",
+   "band": "#003399",
+   "code": "ROU"
+  }
+ },
+ {
+  "id": "uy-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße Linien",
+  "text": "Mittellinien meist weiß; nicht sicher geprüft."
+ },
+ {
+  "id": "uy-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch, flaches Grasland",
+  "text": "Spanisch; flach bis hügelig, Weideland."
+ }
+]

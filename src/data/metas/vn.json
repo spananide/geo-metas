@@ -1,0 +1,27 @@
+[
+ {
+  "id": "vn-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Mehrere Akzente auf einem Buchstaben",
+  "text": "Lateinschrift mit sehr vielen Tonzeichen (ơ, ư, đ, ạ, ế …).",
+  "mnemonic": "Zwei Akzente auf einem Buchstaben = Vietnam."
+ },
+ {
+  "id": "vn-fahrzeuge",
+  "category": "fahrzeuge",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Mopeds überall",
+  "text": "Mopeds in großen Mengen."
+ },
+ {
+  "id": "vn-sonstiges",
+  "category": "sonstiges",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Abdeckung unsicher",
+  "text": "Ob und wo es offizielle Abdeckung gibt, ist hier nicht sicher geprüft."
+ }
+]

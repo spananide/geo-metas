@@ -17,7 +17,7 @@ m('us', 'sprache', 'e', 's', 'Englisch, im Süden auch Spanisch', 'Englisch, an 
 m('ca', 'kennzeichen', 'e', 's', 'Je Provinz anders', 'Ontario: weiß-blau, Québec: nur hinten mit „Je me souviens“, Alberta: nur hinten. Viele Provinzen ohne Frontkennzeichen.', { v: plate(W, '#1b2a6b', null, null, 'ABCD 123', { shape: 'us' }) });
 m('ca', 'markierungen', 'e', 's', 'Gelbe Mitte, weiße Ränder', 'Wie in den USA.', { v: YW, cf: [['us', 'USA: gleiche Farben, aber Meilen.']] });
 m('ca', 'schilder', 'e', 's', 'km/h und „MAXIMUM“', 'Tempolimits in km/h, oft mit dem Wort „MAXIMUM“. In Québec Stoppschilder „ARRÊT“.', { mn: 'Kilometer + gelbe Rauten = Kanada.', cf: [['us', 'USA: „SPEED LIMIT“ in mph.']] });
-m('ca', 'sprache', 'e', 's', 'Französisch in Québec', 'Québec und Teile von New Brunswick beschriften Französisch, sonst Englisch.', { cf: [['fr', 'Frankreich: ganz andere Schilder und Linien.']] });
+m('ca', 'sprache', 'e', 's', 'Französisch auf Schildern in Amerika', 'Québec und Teile von New Brunswick beschriften Französisch, sonst Englisch.', { cf: [['fr', 'Frankreich: ganz andere Schilder und Linien.']] });
 m('ca', 'masten', 'e', 's', 'Holzmasten', 'Holzmasten wie in den USA.');
 
 // ---------- Mexiko ----------
@@ -36,7 +36,7 @@ m('gt', 'landschaft', 'f', 'm', 'Vulkane und Hochland', 'Grünes Hochland, Vulka
 
 // ---------- Costa Rica ----------
 m('cr', 'markierungen', 'e', 'm', 'Gelbe Mitte, weiße Ränder', 'Gelbe Mittellinien, weiße Ränder.', { v: YW });
-m('cr', 'kennzeichen', 'p', 'u', 'Kennzeichen mit „COSTA RICA“', 'Weiß mit blauer Schrift und Landesnamen; nicht sicher geprüft.');
+m('cr', 'kennzeichen', 'p', 'u', 'Weiß mit Landesnamen', 'Weiß mit blauer Schrift und Landesnamen; nicht sicher geprüft.');
 m('cr', 'sprache', 'e', 's', 'Spanisch, Regenwald', 'Spanisch; sehr grün, tropische Vegetation, Häuser mit Wellblechdach.');
 
 // ---------- Panama ----------
@@ -74,7 +74,7 @@ m('bm', 'sprache', 'e', 's', 'Englisch', 'Englisch, britisch geprägte Schilder.
 
 // ---------- Grönland ----------
 m('gl', 'architektur', 'e', 's', 'Bunte Holzhäuser auf Fels', 'Rote, blaue, gelbe Holzhäuser auf nacktem Fels, keine Bäume.');
-m('gl', 'sprache', 'e', 's', 'Grönländisch: sehr lange Wörter', 'Grönländisch mit sehr langen Wörtern und vielen q; daneben Dänisch.');
+m('gl', 'sprache', 'e', 's', 'Sehr lange Wörter mit vielen q', 'Grönländisch mit sehr langen Wörtern und vielen q; daneben Dänisch.');
 m('gl', 'sonstiges', 'f', 'm', 'Wenig Abdeckung', 'Nur wenige Orte, vor allem Nuuk.');
 
 // ---------- Kolumbien ----------
@@ -99,11 +99,11 @@ m('pe', 'sprache', 'e', 's', 'Spanisch', 'Spanisch, Wahlwerbung auf Mauern gemal
 // ---------- Bolivien ----------
 m('bo', 'landschaft', 'e', 's', 'Altiplano', 'Hochebene über 3500 m, karg und braun, Lehmziegelhäuser.');
 m('bo', 'markierungen', 'e', 'u', 'Gelbe Mitte', 'Mittellinien meist gelb; nicht sicher geprüft.', { v: YW });
-m('bo', 'kennzeichen', 'p', 'u', 'Weiß mit „BOLIVIA“', 'Weiße Kennzeichen mit Landesnamen; nicht sicher geprüft.');
+m('bo', 'kennzeichen', 'p', 'u', 'Weiß mit Landesnamen', 'Weiße Kennzeichen mit Landesnamen; nicht sicher geprüft.');
 m('bo', 'sprache', 'e', 's', 'Spanisch, auch Aymara und Quechua', 'Spanisch, daneben indigene Sprachen.');
 
 // ---------- Chile ----------
-m('cl', 'kennzeichen', 'f', 'm', 'Vier Buchstaben, zwei Ziffern, „CHILE“', 'Weiß mit schwarzer Schrift, Format AB CD 12, unten „CHILE“.', { v: plate(W, K, null, null, 'BC DF 12', { shape: 'us' }) });
+m('cl', 'kennzeichen', 'f', 'm', 'Vier Buchstaben, zwei Ziffern', 'Weiß mit schwarzer Schrift, Format AB CD 12, unten „CHILE“.', { v: plate(W, K, null, null, 'BC DF 12', { shape: 'us' }) });
 m('cl', 'markierungen', 'e', 'u', 'Weiße Linien', 'Mittellinien meist weiß; hier nicht sicher geprüft.', { v: WHITE_LINES_AM() });
 m('cl', 'sprache', 'e', 's', 'Spanisch, „Ruta“', 'Spanisch.');
 m('cl', 'landschaft', 'e', 's', 'Lang und schmal', 'Wüste im Norden, Weinbau in der Mitte, Wald und Fjorde im Süden; die Anden immer im Osten.', { cf: [['ar', 'Argentinien: Anden im Westen.']] });
@@ -115,12 +115,12 @@ m('ar', 'sprache', 'e', 's', 'Spanisch, „Ruta Nacional“', 'Spanisch; Fernstr
 m('ar', 'landschaft', 'e', 'm', 'Pampa', 'Weite, flache Pampa mit Rindern und Eukalyptus-Reihen.', { cf: [['uy', 'Uruguay: ähnlich flach.']] });
 
 // ---------- Uruguay ----------
-m('uy', 'kennzeichen', 'e', 'm', 'Mercosur-Schild „URUGUAY“', 'Weiß mit blauem Band oben.', { v: MERCOSUR('ROU', 'ABC 1234') });
+m('uy', 'kennzeichen', 'e', 'm', 'Mercosur-Schild, drei Buchstaben', 'Weiß mit blauem Band oben.', { v: MERCOSUR('ROU', 'ABC 1234') });
 m('uy', 'markierungen', 'e', 'u', 'Weiße Linien', 'Mittellinien meist weiß; nicht sicher geprüft.');
 m('uy', 'sprache', 'e', 's', 'Spanisch, flaches Grasland', 'Spanisch; flach bis hügelig, Weideland.');
 
 // ---------- Brasilien ----------
-m('br', 'kennzeichen', 'e', 's', 'Mercosur-Schild „BRASIL“, alt grau', 'Neu: weiß mit blauem Band „BRASIL“. Alt: grau mit Stadtname.', { v: MERCOSUR('BR', 'ABC1D23') });
+m('br', 'kennzeichen', 'e', 's', 'Mercosur-Schild, alt grau', 'Neu: weiß mit blauem Band „BRASIL“. Alt: grau mit Stadtname.', { v: MERCOSUR('BR', 'ABC1D23') });
 m('br', 'markierungen', 'e', 's', 'Gelbe Mitte, weiße Ränder', 'Doppelte gelbe Mittellinien sind häufig.', { v: YDW });
 m('br', 'sprache', 'e', 's', 'Portugiesisch: „Rua“, „ã“, „ç“', 'Portugiesisch, „Rua“, „Avenida“, „-ção“.', { cf: [['pt', 'Portugal: EU-Kennzeichen.']] });
 m('br', 'telefon-domain', 'f', 's', 'Zweistellige Vorwahl in Klammern', 'Telefonnummern auf Werbung mit Ortsvorwahl in Klammern, z. B. (11) für São Paulo.');

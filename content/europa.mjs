@@ -8,7 +8,7 @@ m('pl', 'kennzeichen', 'e', 's', 'Weißes EU-Kennzeichen „PL“', 'Weiß mit s
 m('pl', 'markierungen', 'e', 's', 'Weiße Linien', 'Mittel- und Randlinien sind weiß, die Mittellinie meist gestrichelt.', { v: WHITE_LINES });
 m('pl', 'schilder', 'e', 's', 'Gelbe Warnschilder', 'Warndreiecke haben einen gelben Grund und roten Rand. In Mitteleuropa fast ein Alleinstellungsmerkmal; die Nachbarn Deutschland, Tschechien und die Slowakei haben weiße.', { mn: 'Polen warnt in Gelb.', v: sign('dreieck', Y, RED), cf: [['se', 'Schweden: ebenfalls gelbe Warnschilder, aber ganz andere Landschaft und Sprache.'], ['cz', 'Tschechien: weißer Grund.']] });
 m('pl', 'wegweiser', 'f', 's', 'Rote Nummernschilder der Landesstraßen', 'Nummern der Landesstraßen (drogi krajowe) stehen weiß auf rotem Rechteck, Woiwodschaftsstraßen schwarz auf gelbem.', { mn: 'Rot-weiß wie die Flagge: die wichtigen Straßen.' });
-m('pl', 'sprache', 'e', 's', '„ł“ kommt nur in Polen vor', 'Polnisch nutzt ą ć ę ł ń ó ś ź ż. Das durchgestrichene ł gibt es in keinem anderen Street-View-Land. Häufig: „ul.“ (ulica, Straße), „sklep“ (Laden), „wieś“ (Dorf).', { mn: 'Strich durchs l = Polen.', cf: [['lt', 'Litauen hat auch ą und ę, aber kein ł und dafür ė, į, ų.']] });
+m('pl', 'sprache', 'e', 's', 'Durchgestrichenes „ł“', 'Polnisch nutzt ą ć ę ł ń ó ś ź ż. Das durchgestrichene ł gibt es in keinem anderen Street-View-Land. Häufig: „ul.“ (ulica, Straße), „sklep“ (Laden), „wieś“ (Dorf).', { mn: 'Strich durchs l = Polen.', cf: [['lt', 'Litauen hat auch ą und ę, aber kein ł und dafür ė, į, ų.']] });
 m('pl', 'masten', 'f', 'm', 'Betonmasten mit Löchern', 'Schmale Betonmasten mit einer Reihe von Löchern sind in Polen häufig, ebenso in Tschechien, der Slowakei und Ungarn.');
 m('pl', 'architektur', 'f', 'm', 'Zeltdächer und Putzhäuser', 'Viele Einfamilienhäuser mit flachem Walm- oder Zeltdach, verputzt in Pastelltönen, oft mit Metallzaun auf gemauertem Sockel.');
 
@@ -18,20 +18,20 @@ m('cz', 'poller', 'e', 'm', 'Weißer Poller mit schwarzer Kappe und orangem Refl
 m('cz', 'markierungen', 'e', 's', 'Weiße Linien', 'Mittel- und Randlinien sind weiß.', { v: WHITE_LINES });
 m('cz', 'schilder', 'e', 's', 'Weiße Warnschilder', 'Warndreiecke weiß mit rotem Rand.', { v: sign('dreieck', W, RED), cf: [['pl', 'Polen: gelber Grund.']] });
 m('cz', 'wegweiser', 'f', 'm', 'Blaue Wegweiser, grün auf Autobahnen', 'Normale Wegweiser sind blau mit weißer Schrift, Autobahnen (dálnice) grün.', { cf: [['ch', 'Schweiz und Italien: dieselbe Farbaufteilung blau/grün.']] });
-m('cz', 'sprache', 'e', 's', '„ř“ und „ů“ gibt es nur auf Tschechisch', 'Tschechisch hat ř und ů, beides kommt im Slowakischen nicht vor. Häufig: „ulice“, „náměstí“ (Platz), „obec“ (Gemeinde).', { mn: 'Kringel auf dem u = Tschechien.', cf: [['sk', 'Slowakisch: ä, ô, ľ, ĺ, ŕ statt ř und ů.']] });
+m('cz', 'sprache', 'e', 's', '„ř“ und „ů“', 'Tschechisch hat ř und ů, beides kommt im Slowakischen nicht vor. Häufig: „ulice“, „náměstí“ (Platz), „obec“ (Gemeinde).', { mn: 'Kringel auf dem u = Tschechien.', cf: [['sk', 'Slowakisch: ä, ô, ľ, ĺ, ŕ statt ř und ů.']] });
 m('cz', 'masten', 'f', 'm', 'Betonmasten mit Löchern', 'Wie in Polen und der Slowakei: schlanke Betonmasten mit Löchern.');
 
 // ---------- Slowakei ----------
 m('sk', 'kennzeichen', 'e', 's', 'EU-Kennzeichen „SK“ mit Wappen', 'Weiß mit EU-Band „SK“. Zwischen den zwei Buchstaben des Bezirks und der Nummer steht das kleine slowakische Wappen (rotes Feld, weißes Doppelkreuz).', { v: EU('SK', 'BA 123AB'), cf: [['cz', 'Tschechien: kein Wappen, beginnt mit Ziffer.']] });
 m('sk', 'markierungen', 'e', 's', 'Weiße Linien', 'Mittel- und Randlinien sind weiß.', { v: WHITE_LINES });
-m('sk', 'sprache', 'e', 's', '„ä“, „ô“, „ľ“: Slowakisch', 'Slowakisch hat ä, ô, ľ, ĺ und ŕ, die es im Tschechischen nicht gibt. Häufig: „ulica“, „obec“.', { cf: [['cz', 'Tschechisch: ř und ů.']] });
+m('sk', 'sprache', 'e', 's', '„ä“, „ô“, „ľ“', 'Slowakisch hat ä, ô, ľ, ĺ und ŕ, die es im Tschechischen nicht gibt. Häufig: „ulica“, „obec“.', { cf: [['cz', 'Tschechisch: ř und ů.']] });
 m('sk', 'poller', 'f', 'u', 'Poller ähnlich wie in Tschechien', 'Weiße Leitpfosten mit dunkler Kappe; die Unterschiede zu Tschechien sind gering.', { cf: [['cz', 'Tschechien: weiß, schwarze Kappe, oranger Reflektor.']] });
 m('sk', 'landschaft', 'f', 'm', 'Hohe Tatra und Hügelland', 'Im Norden Gebirge (Tatra), im Süden flaches Ackerland an der Grenze zu Ungarn, wo Ortsschilder oft zweisprachig Slowakisch/Ungarisch sind.');
 
 // ---------- Ungarn ----------
 m('hu', 'kennzeichen', 'e', 's', 'EU-Kennzeichen „H“', 'Weiß mit EU-Band „H“. Ältere Schilder: drei Buchstaben, drei Ziffern (ABC-123). Seit 2022 vier Buchstaben und drei Ziffern (AA BB-123) mit kleinem Wappen.', { v: EU('H', 'AA BB-123') });
 m('hu', 'markierungen', 'e', 's', 'Weiße Linien', 'Mittel- und Randlinien weiß.', { v: WHITE_LINES });
-m('hu', 'sprache', 'e', 's', '„ő“ und „ű“: Ungarisch', 'Die Doppel-Akzente ő und ű gibt es nur im Ungarischen. Häufig: „utca“ (Straße), „út“ (Weg), viele Wörter mit „sz“, „gy“, „cs“.', { mn: 'Zwei Striche auf dem o = Ungarn.' });
+m('hu', 'sprache', 'e', 's', '„ő“ und „ű“', 'Die Doppel-Akzente ő und ű gibt es nur im Ungarischen. Häufig: „utca“ (Straße), „út“ (Weg), viele Wörter mit „sz“, „gy“, „cs“.', { mn: 'Zwei Striche auf dem o = Ungarn.' });
 m('hu', 'masten', 'f', 'm', 'Betonmasten mit Löchern', 'Betonmasten mit regelmäßigen Löchern sind sehr verbreitet.');
 m('hu', 'landschaft', 'e', 'm', 'Flache Tiefebene', 'Große Teile sind flach (Große Ungarische Tiefebene) mit weiten Feldern und Alleen.');
 
@@ -75,13 +75,13 @@ m('be', 'sprache', 'e', 's', 'Niederländisch im Norden, Französisch im Süden'
 // ---------- Luxemburg ----------
 m('lu', 'kennzeichen', 'e', 's', 'Gelbes Kennzeichen „L“', 'Gelb mit EU-Band „L“, kurze Nummer aus zwei Buchstaben und vier Ziffern.', { v: plate(Y, K, 'eu', 'L', 'AB 1234'), cf: [['nl', 'Niederlande: auch gelb, Band „NL“, mit Bindestrichen.']] });
 m('lu', 'markierungen', 'e', 's', 'Weiße Linien', 'Weiße Mittel- und Randlinien.', { v: WHITE_LINES });
-m('lu', 'sprache', 'e', 's', 'Französische Schilder, luxemburgische Ortsnamen', 'Straßenschilder meist Französisch („rue“, „route“), Ortsschilder zusätzlich auf Luxemburgisch.');
+m('lu', 'sprache', 'e', 's', 'Französische Schilder, eigene Ortsnamen', 'Straßenschilder meist Französisch („rue“, „route“), Ortsschilder zusätzlich auf Luxemburgisch.');
 
 // ---------- Frankreich ----------
 m('fr', 'kennzeichen', 'e', 's', 'Blaue Bänder links und rechts', 'Weiß, links EU-Band „F“, rechts ein blaues Band mit Regionslogo und Département-Nummer. Format AB-123-CD.', { mn: 'Zwei blaue Ränder: Frankreich oder Italien.', v: EU('F', 'AB-123-CD'), cf: [['it', 'Italien: rechts auch blau, aber Format AB 123CD ohne Bindestriche.']] });
 m('fr', 'markierungen', 'f', 'm', 'Weiß, Randlinien gestrichelt', 'Alle Linien weiß. Auf Landstraßen sind die Randlinien oft lang gestrichelt.', { v: mark(W, 'gestrichelt', W, 'gestrichelt') });
 m('fr', 'wegweiser', 'f', 's', 'Grüne und weiße Wegweiser', 'Fernziele grün mit weißer Schrift, lokale Ziele weiß mit schwarzer Schrift, Autobahn blau. Straßennummern: N = rot, D = gelb.');
-m('fr', 'sprache', 'e', 's', 'Französisch: „rue“, „route“, „é è ê ç“', 'Viele Akzente, „rue“, „route“, „place“, „boulangerie“, „tabac“.', { cf: [['be', 'Belgien (Wallonien): auch Französisch.']] });
+m('fr', 'sprache', 'e', 's', '„rue“, „route“, viele Akzente', 'Viele Akzente, „rue“, „route“, „place“, „boulangerie“, „tabac“.', { cf: [['be', 'Belgien (Wallonien): auch Französisch.']] });
 m('fr', 'schilder', 'f', 'm', 'Ortsschild weiß mit rotem Rand', 'Ortseingangsschilder sind weiß mit rotem Rand und schwarzer Schrift.');
 
 // ---------- Monaco ----------
@@ -93,7 +93,7 @@ m('mc', 'sprache', 'e', 's', 'Französisch, Stadtstaat am Meer', 'Alles Französ
 m('it', 'kennzeichen', 'e', 's', 'Blaue Bänder links und rechts', 'Weiß, links EU-Band „I“, rechts blaues Band mit Jahreszahl und Provinzkürzel. Format AB 123CD.', { v: EU('I', 'AB 123CD'), cf: [['fr', 'Frankreich: Bindestriche zwischen den Gruppen.']] });
 m('it', 'markierungen', 'e', 's', 'Weiße Linien', 'Mittel- und Randlinien weiß, Ränder durchgezogen.', { v: WHITE_LINES });
 m('it', 'wegweiser', 'e', 's', 'Blaue Wegweiser, Autobahn grün', 'Normale Straßen blau, Autostrada grün, innerorts weiß.', { cf: [['ch', 'Schweiz: gleiche Farben.']] });
-m('it', 'sprache', 'e', 's', 'Italienisch: „Via“, „Piazza“', 'Straßen heißen „Via“, Plätze „Piazza“. Wörter enden oft auf Vokal.', { cf: [['sm', 'San Marino: auch Italienisch.'], ['ch', 'Tessin (Schweiz): Italienisch, aber Schweizer Kennzeichen.']] });
+m('it', 'sprache', 'e', 's', '„Via“ und „Piazza“', 'Straßen heißen „Via“, Plätze „Piazza“. Wörter enden oft auf Vokal.', { cf: [['sm', 'San Marino: auch Italienisch.'], ['ch', 'Tessin (Schweiz): Italienisch, aber Schweizer Kennzeichen.']] });
 m('it', 'architektur', 'e', 's', 'Ziegeldächer und Putz in Ocker', 'Terrakotta-Dächer, Häuser in Ocker, Gelb und Rosa, Fensterläden. In der Toskana Zypressenalleen.');
 
 // ---------- San Marino ----------
@@ -132,7 +132,7 @@ m('gi', 'sprache', 'e', 's', 'Englisch am Felsen', 'Englische Schilder, britisch
 // ---------- Malta ----------
 m('mt', 'kennzeichen', 'e', 'm', 'EU-Kennzeichen „M“', 'Weiß mit EU-Band „M“, drei Buchstaben und drei Ziffern.', { v: EU('M', 'ABC 123') });
 m('mt', 'markierungen', 'e', 'm', 'Weiße Linien, Linksverkehr', 'Weiße Linien, gefahren wird links.', { v: WHITE_LINES });
-m('mt', 'sprache', 'e', 's', '„ħ“, „ġ“, „ż“: Maltesisch', 'Maltesisch nutzt ħ, ġ, ċ und ż; „Triq“ heißt Straße. Daneben Englisch.', { mn: 'Triq = Straße = Malta.' });
+m('mt', 'sprache', 'e', 's', '„ħ“, „ġ“, „ż“ und „Triq“', 'Maltesisch nutzt ħ, ġ, ċ und ż; „Triq“ heißt Straße. Daneben Englisch.', { mn: 'Triq = Straße = Malta.' });
 m('mt', 'architektur', 'e', 's', 'Kalkstein und bunte Holzbalkone', 'Fast alles aus hellem, gelblichem Kalkstein, mit bunten geschlossenen Holzbalkonen.');
 
 // ---------- Griechenland ----------
@@ -146,7 +146,7 @@ m('gr', 'vegetation', 'e', 's', 'Olivenbäume und Macchia', 'Trocken, Olivenhain
 // ---------- Albanien ----------
 m('al', 'kennzeichen', 'e', 'm', 'EU-ähnliches Kennzeichen „AL“', 'Weiß mit blauem Band „AL“ links, Format AA 123 BB.', { v: EU('AL', 'AA 123 BB') });
 m('al', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien, oft verblasst.', { v: WHITE_LINES });
-m('al', 'sprache', 'e', 's', '„ë“ und „ç“: Albanisch', 'Albanisch nutzt viel ë und ç. Häufig: „Rruga“ (Straße), „Bashkia“ (Gemeinde).', { mn: 'Rruga mit Doppel-R = Albanien.' });
+m('al', 'sprache', 'e', 's', '„ë“, „ç“ und „Rruga“', 'Albanisch nutzt viel ë und ç. Häufig: „Rruga“ (Straße), „Bashkia“ (Gemeinde).', { mn: 'Rruga mit Doppel-R = Albanien.' });
 m('al', 'sonstiges', 'f', 's', 'Bunker und alte Mercedes', 'Kleine Betonbunker in der Landschaft und auffallend viele ältere Mercedes-Benz.');
 
 // ---------- Nordmazedonien ----------
@@ -162,7 +162,7 @@ m('bg', 'sprache', 'f', 's', 'Kyrillisch mit vielen „ъ“', 'Bulgarisch nutzt
 // ---------- Rumänien ----------
 m('ro', 'kennzeichen', 'e', 's', 'EU-Kennzeichen „RO“ mit Kreiskürzel', 'Weiß mit EU-Band „RO“. Format: Kreis (z. B. B, CJ), zwei Ziffern, drei Buchstaben.', { v: EU('RO', 'CJ 12 ABC') });
 m('ro', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien.', { v: WHITE_LINES });
-m('ro', 'sprache', 'e', 's', '„ș“, „ț“, „ă“: Rumänisch', 'Rumänisch mit ș, ț, ă, â, î. Häufig: „Strada“, „Primăria“ (Rathaus).');
+m('ro', 'sprache', 'e', 's', '„ș“, „ț“, „ă“', 'Rumänisch mit ș, ț, ă, â, î. Häufig: „Strada“, „Primăria“ (Rathaus).');
 m('ro', 'masten', 'f', 'm', 'Betonmasten mit Löchern', 'Betonmasten mit Löchern, oft mit Straßenlampe daran.');
 
 // ---------- Serbien ----------
@@ -183,12 +183,12 @@ m('ba', 'sonstiges', 'p', 'u', 'Abdeckung unsicher', 'Ob und wo es offizielle Ab
 // ---------- Kroatien ----------
 m('hr', 'kennzeichen', 'e', 's', 'Schachbrett-Wappen auf dem Kennzeichen', 'Weiß mit EU-Band „HR“. Zwischen Städtekürzel und Nummer steht das rot-weiße Schachbrett-Wappen.', { mn: 'Schachbrett = Kroatien.', v: EU('HR', 'ZG 123-AB') });
 m('hr', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien.', { v: WHITE_LINES });
-m('hr', 'sprache', 'e', 's', 'Kroatisch: č, ć, đ', 'Kroatisch in Lateinschrift. „ulica“, „trg“ (Platz). Häufig Karstlandschaft an der Küste.', { cf: [['si', 'Slowenisch: kein ć und đ.']] });
+m('hr', 'sprache', 'e', 's', '„č“, „ć“, „đ“ und „trg“', 'Kroatisch in Lateinschrift. „ulica“, „trg“ (Platz). Häufig Karstlandschaft an der Küste.', { cf: [['si', 'Slowenisch: kein ć und đ.']] });
 
 // ---------- Slowenien ----------
 m('si', 'kennzeichen', 'f', 'u', 'EU-Kennzeichen „SLO“ mit Stadtwappen', 'Weiß mit EU-Band „SLO“, Städtekürzel (z. B. LJ) und kleinem Wappen.', { v: EU('SLO', 'LJ AB-123') });
 m('si', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien.', { v: WHITE_LINES });
-m('si', 'sprache', 'f', 's', 'Slowenisch: nur č, š, ž', 'Slowenisch hat č, š und ž, aber kein ć und đ. „ulica“, „cesta“.', { cf: [['hr', 'Kroatisch: auch ć und đ.']] });
+m('si', 'sprache', 'f', 's', 'Nur „č“, „š“, „ž“, kein „ć“', 'Slowenisch hat č, š und ž, aber kein ć und đ. „ulica“, „cesta“.', { cf: [['hr', 'Kroatisch: auch ć und đ.']] });
 
 // ---------- Großbritannien ----------
 m('gb', 'kennzeichen', 'e', 's', 'Vorn weiß, hinten gelb', 'Vorn weiß, hinten gelb, Format AB12 CDE. Das Länderband ist freiwillig.', { mn: 'Gelber Rücken = Großbritannien (und Kanalinseln/Isle of Man).', v: plate(W, K, null, null, 'AB12 CDE', { rearBg: Y }), cf: [['nl', 'Niederlande: vorn und hinten gelb.'], ['ie', 'Irland: weiß, Format mit Jahreszahl.']] });
@@ -218,7 +218,7 @@ m('je', 'sprache', 'f', 's', 'Französische Straßennamen', 'Englisch, aber viel
 // ---------- Dänemark ----------
 m('dk', 'kennzeichen', 'e', 's', 'Roter Rand', 'Weiß mit rotem Rand und EU-Band „DK“, Format AB 12 345.', { mn: 'Roter Rahmen wie die Flagge.', v: EU('DK', 'AB 12 345') });
 m('dk', 'markierungen', 'e', 's', 'Weiße Linien', 'Weiße Mittel- und Randlinien.', { v: WHITE_LINES, cf: [['no', 'Norwegen: gelbe Mittellinie.']] });
-m('dk', 'sprache', 'e', 's', 'Dänisch: „vej“, æ, ø, å', 'Straßen heißen „vej“ oder „gade“.', { cf: [['no', 'Norwegisch: „vei“ oder „veg“.'], ['se', 'Schwedisch: ä und ö statt æ und ø.']] });
+m('dk', 'sprache', 'e', 's', '„vej“, æ, ø, å', 'Straßen heißen „vej“ oder „gade“.', { cf: [['no', 'Norwegisch: „vei“ oder „veg“.'], ['se', 'Schwedisch: ä und ö statt æ und ø.']] });
 m('dk', 'landschaft', 'e', 's', 'Flach, Felder, Backstein', 'Flaches Ackerland, Backsteinhöfe in Rot und Gelb, Windräder.');
 
 // ---------- Norwegen ----------
@@ -226,14 +226,14 @@ m('no', 'kennzeichen', 'e', 'm', 'Weiß, zwei Buchstaben, fünf Ziffern', 'Weiß
 m('no', 'markierungen', 'e', 's', 'Gelbe Mittellinie', 'Mittellinie gelb, Ränder weiß.', { mn: 'Gelb in der Mitte: Norwegen oder Finnland.', v: mark('#f2c200', 'gestrichelt', W, 'durchgezogen'), cf: [['fi', 'Finnland: auch gelbe Mittellinie.'], ['se', 'Schweden: weiß.']] });
 m('no', 'poller', 'f', 'm', 'Schwarzer Poller mit gelbem Reflektor', 'Schwarze Leitpfosten mit gelbem Reflektor.', { v: bol('#1c1c1c', '#f2c200', { shape: 'eckig' }) });
 m('no', 'schilder', 'e', 's', 'Gelbe Warnschilder', 'Warndreiecke gelb mit rotem Rand.', { v: sign('dreieck', Y, RED) });
-m('no', 'sprache', 'e', 's', 'Norwegisch: „vei“/„veg“, æ, ø', 'Straßen heißen „vei“, „veg“ oder „gate“.', { cf: [['dk', 'Dänisch: „vej“.']] });
+m('no', 'sprache', 'e', 's', '„vei“/„veg“, æ, ø', 'Straßen heißen „vei“, „veg“ oder „gate“.', { cf: [['dk', 'Dänisch: „vej“.']] });
 m('no', 'landschaft', 'e', 's', 'Fjorde und Holzhäuser', 'Steile Fjorde, Holzhäuser in Rot, Weiß und Gelb.');
 
 // ---------- Schweden ----------
 m('se', 'kennzeichen', 'e', 's', 'EU-Kennzeichen „S“', 'Weiß mit EU-Band „S“, drei Buchstaben und drei Zeichen (ABC 123 oder ABC 12D).', { v: EU('S', 'ABC 12D') });
 m('se', 'markierungen', 'e', 's', 'Weiße Linien', 'Alle Linien weiß.', { v: WHITE_LINES, cf: [['no', 'Norwegen: gelbe Mitte.'], ['fi', 'Finnland: gelbe Mitte.']] });
 m('se', 'schilder', 'e', 's', 'Gelbe Warnschilder', 'Warndreiecke gelb mit rotem Rand.', { v: sign('dreieck', Y, RED) });
-m('se', 'sprache', 'e', 's', 'Schwedisch: „väg“, „gatan“, å, ä, ö', 'Schwedisch mit å, ä, ö. Häufig: „gatan“, „vägen“.', { cf: [['fi', 'Finnland: an der Küste auch Schwedisch, sonst Finnisch.']] });
+m('se', 'sprache', 'e', 's', '„väg“, „gatan“, å, ä, ö', 'Schwedisch mit å, ä, ö. Häufig: „gatan“, „vägen“.', { cf: [['fi', 'Finnland: an der Küste auch Schwedisch, sonst Finnisch.']] });
 m('se', 'architektur', 'e', 's', 'Falunrote Holzhäuser', 'Rote Holzhäuser mit weißen Ecken.');
 m('se', 'poller', 'f', 'u', 'Schwarzer Poller', 'Schwarze Leitpfosten mit weißem Reflektor; Details hier nicht sicher geprüft.');
 
@@ -245,14 +245,14 @@ m('fi', 'sprache', 'e', 's', 'Doppelbuchstaben: „aa“, „ää“, „kk“',
 m('fi', 'landschaft', 'e', 's', 'Birken, Kiefern, Seen', 'Flach, Wälder aus Birken und Kiefern, viele Seen.');
 
 // ---------- Island ----------
-m('is', 'sprache', 'e', 's', '„þ“ und „ð“: Isländisch', 'Isländisch nutzt þ und ð.', { cf: [['fo', 'Färöisch: ð, aber kein þ.']] });
+m('is', 'sprache', 'e', 's', '„þ“ und „ð“', 'Isländisch nutzt þ und ð.', { cf: [['fo', 'Färöisch: ð, aber kein þ.']] });
 m('is', 'kennzeichen', 'f', 'u', 'Weiß mit blauer Schrift', 'Weißes Schild mit blauen Zeichen und kleiner Flagge.', { v: plate(W, BLU, null, null, 'AB 123') });
 m('is', 'markierungen', 'e', 'u', 'Weiße und gelbe Linien', 'Mittellinien teils gelb, teils weiß; Ränder weiß. Hier nicht sicher geprüft.');
 m('is', 'schilder', 'e', 's', 'Gelbe Warnschilder', 'Warndreiecke gelb mit rotem Rand.', { v: sign('dreieck', Y, RED) });
 m('is', 'landschaft', 'e', 's', 'Baumlos, Lava, Moos', 'Kaum Bäume, schwarzes Lavagestein, grünes Moos, Schotterstraßen.');
 
 // ---------- Färöer ----------
-m('fo', 'sprache', 'e', 's', 'Färöisch: „ð“ ohne „þ“', 'Färöisch hat ð, ø und æ, aber kein þ.', { cf: [['is', 'Isländisch: þ.']] });
+m('fo', 'sprache', 'e', 's', '„ð“ ohne „þ“', 'Färöisch hat ð, ø und æ, aber kein þ.', { cf: [['is', 'Isländisch: þ.']] });
 m('fo', 'kennzeichen', 'p', 'u', 'Kennzeichen mit Flagge', 'Färöische Kennzeichen tragen die Flagge links.');
 m('fo', 'markierungen', 'e', 'u', 'Weiße Linien', 'Weiße Linien, viele einspurige Straßen und Tunnel.');
 m('fo', 'landschaft', 'e', 's', 'Steile grüne Hänge, keine Bäume', 'Grün, steil, baumlos, Schafe, Meer überall.');
@@ -261,7 +261,7 @@ m('fo', 'google-car', 'p', 's', 'Sheep View', 'Ein Teil der Bilder stammt von Ka
 // ---------- Estland ----------
 m('ee', 'kennzeichen', 'e', 'm', 'EU-Kennzeichen „EST“', 'Weiß mit EU-Band „EST“, drei Ziffern und drei Buchstaben.', { v: EU('EST', '123 ABC') });
 m('ee', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien.', { v: WHITE_LINES });
-m('ee', 'sprache', 'e', 's', '„õ“: Estnisch', 'Estnisch hat õ, ä, ö, ü. „tänav“ (Straße), „maantee“ (Landstraße).', { cf: [['fi', 'Finnisch: kein õ.']] });
+m('ee', 'sprache', 'e', 's', '„õ“ mit Tilde', 'Estnisch hat õ, ä, ö, ü. „tänav“ (Straße), „maantee“ (Landstraße).', { cf: [['fi', 'Finnisch: kein õ.']] });
 
 // ---------- Lettland ----------
 m('lv', 'kennzeichen', 'e', 'm', 'EU-Kennzeichen „LV“', 'Weiß mit EU-Band „LV“, zwei Buchstaben, Bindestrich, Zahlen.', { v: EU('LV', 'AB-1234') });
@@ -271,7 +271,7 @@ m('lv', 'sprache', 'e', 's', 'Striche über Vokalen: ā, ē, ī, ū', 'Lettisch 
 // ---------- Litauen ----------
 m('lt', 'kennzeichen', 'e', 'm', 'EU-Kennzeichen „LT“', 'Weiß mit EU-Band „LT“, drei Buchstaben und drei Ziffern.', { v: EU('LT', 'ABC 123') });
 m('lt', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien.', { v: WHITE_LINES });
-m('lt', 'sprache', 'e', 's', '„ė“, „į“, „ų“: Litauisch', 'Litauisch hat ė, į, ų, ą, ę. „gatvė“ (Straße).', { cf: [['lv', 'Lettisch: „iela“.'], ['pl', 'Polnisch: ł.']] });
+m('lt', 'sprache', 'e', 's', '„ė“, „į“, „ų“', 'Litauisch hat ė, į, ų, ą, ę. „gatvė“ (Straße).', { cf: [['lv', 'Lettisch: „iela“.'], ['pl', 'Polnisch: ł.']] });
 
 // ---------- Russland ----------
 m('ru', 'kennzeichen', 'e', 's', 'Region in Kasten rechts', 'Weiß, ohne Band links. Rechts ein Kasten mit Regionsnummer und kleiner Flagge „RUS“.', { mn: 'Die Region steht rechts.', v: plate(W, K, null, null, 'A123BC 77') });

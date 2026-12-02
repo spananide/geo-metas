@@ -1,0 +1,60 @@
+[
+ {
+  "id": "gt-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Beginnt mit „P“",
+  "text": "Privatwagen haben Nummern, die mit „P“ beginnen.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#1f4fa0",
+   "sample": "P 123ABC",
+   "shape": "us"
+  }
+ },
+ {
+  "id": "gt-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Gelbe Mitte",
+  "text": "Mittellinien meist gelb; nicht sicher geprüft.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "gt-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch",
+  "text": "Spanisch, „ALTO“ auf Stoppschildern."
+ },
+ {
+  "id": "gt-fahrzeuge",
+  "category": "fahrzeuge",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Bunte „Chicken Buses“",
+  "text": "Alte US-Schulbusse, knallbunt lackiert."
+ },
+ {
+  "id": "gt-landschaft",
+  "category": "landschaft",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Vulkane und Hochland",
+  "text": "Grünes Hochland, Vulkankegel, Maisfelder an Hängen."
+ }
+]

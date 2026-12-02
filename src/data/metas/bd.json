@@ -1,0 +1,40 @@
+[
+ {
+  "id": "bd-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Schrift mit Oberlinie, nicht Devanagari",
+  "text": "Bengalisch mit durchgehender Oberlinie, ähnlich Devanagari.",
+  "confusions": [
+   {
+    "country": "in",
+    "hint": "Indien: Devanagari und Englisch."
+   }
+  ]
+ },
+ {
+  "id": "bd-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Linksverkehr",
+  "text": "Gefahren wird links. Wenig Markierung."
+ },
+ {
+  "id": "bd-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Schrift mit Oberlinie, nicht Devanagari",
+  "text": "Kennzeichen in bengalischer Schrift."
+ },
+ {
+  "id": "bd-fahrzeuge",
+  "category": "fahrzeuge",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Fahrradrikschas",
+  "text": "Sehr viele Fahrrad- und Autorikschas, dichtes Gedränge."
+ }
+]

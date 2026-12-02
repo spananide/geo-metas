@@ -1,0 +1,58 @@
+[
+ {
+  "id": "ug-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Vorn weiß, hinten gelb, „U“",
+  "text": "Beginnt mit U (UAB 123C).",
+  "confusions": [
+   {
+    "country": "ke",
+    "hint": "Kenia: beginnt mit K."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "UAB 123C",
+   "rearBg": "#f7c600"
+  }
+ },
+ {
+  "id": "ug-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Linksverkehr",
+  "text": "Gefahren wird links. Viele unbefestigte rote Straßen.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "ug-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch",
+  "text": "Englische Schilder, Luganda in Werbung."
+ },
+ {
+  "id": "ug-fahrzeuge",
+  "category": "fahrzeuge",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Boda-Bodas",
+  "text": "Sehr viele Motorrad-Taxis (Boda-Boda), rote Erde, Bananenstauden."
+ }
+]

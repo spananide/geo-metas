@@ -1,0 +1,73 @@
+[
+ {
+  "id": "nz-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiß mit schwarzer Schrift",
+  "text": "Weiß, Format ABC123.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ABC123"
+  }
+ },
+ {
+  "id": "nz-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Gefahren wird links. Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "nz-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Warnrauten",
+  "text": "Warnschilder gelbe Rauten.",
+  "visual": {
+   "type": "sign",
+   "shape": "raute",
+   "bg": "#f7c600",
+   "border": "#111111"
+  }
+ },
+ {
+  "id": "nz-poller",
+  "category": "poller",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "Weißer Pfosten mit rotem Band",
+  "text": "Weiße Leitpfosten mit rotem Band oder Reflektor; nicht sicher geprüft."
+ },
+ {
+  "id": "nz-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Grüne Hügel, Schafe, Farne",
+  "text": "Sehr grüne, hügelige Weiden mit Schafen und Baumfarnen."
+ },
+ {
+  "id": "nz-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch und Māori",
+  "text": "Englisch, viele Māori-Ortsnamen (Wh-, -ngā, Kai-)."
+ }
+]

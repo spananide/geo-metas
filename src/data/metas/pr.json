@@ -1,0 +1,59 @@
+[
+ {
+  "id": "pr-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "US-Schilder auf Spanisch, „PARE“",
+  "text": "Schilder im US-Stil, aber spanisch: Stoppschild „PARE“. Entfernungen in Kilometern, Tempo in Meilen.",
+  "mnemonic": "PARE = Puerto Rico.",
+  "confusions": [
+   {
+    "country": "mx",
+    "hint": "Mexiko: „ALTO“."
+   }
+  ]
+ },
+ {
+  "id": "pr-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "US-Format",
+  "text": "Kennzeichen im US-Format mit „Puerto Rico“.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ABC-123",
+   "shape": "us"
+  }
+ },
+ {
+  "id": "pr-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Mitte, weiße Ränder",
+  "text": "Wie in den USA.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "pr-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch",
+  "text": "Werbung und Straßennamen auf Spanisch."
+ }
+]

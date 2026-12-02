@@ -1,0 +1,52 @@
+[
+ {
+  "id": "as-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Offene Fale-Häuser",
+  "text": "Traditionelle offene Rundhäuser (Fale), bunte Kirchen."
+ },
+ {
+  "id": "as-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Samoanisch und Englisch",
+  "text": "Samoanisch mit vielen Vokalen und ʻ, US-Schilder."
+ },
+ {
+  "id": "as-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "US-Format",
+  "text": "Kennzeichen im US-Format mit „American Samoa“.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "1234",
+   "shape": "us"
+  }
+ },
+ {
+  "id": "as-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Gelbe Mitte",
+  "text": "Gelbe Mittellinien wie in den USA; nicht sicher geprüft.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ }
+]

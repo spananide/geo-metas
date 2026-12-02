@@ -1,0 +1,51 @@
+[
+ {
+  "id": "tn-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Schwarz mit arabischem „تونس“",
+  "text": "Schwarz mit weißer Schrift, in der Mitte das Wort für Tunesien.",
+  "visual": {
+   "type": "plate",
+   "bg": "#111111",
+   "text": "#ffffff",
+   "sample": "123 تونس 4567"
+  }
+ },
+ {
+  "id": "tn-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Arabisch und Französisch",
+  "text": "Schilder zweisprachig Arabisch und Französisch."
+ },
+ {
+  "id": "tn-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiß mit blauen Türen",
+  "text": "Weiße Häuser mit blauen Fenstern und Türen, Olivenhaine."
+ },
+ {
+  "id": "tn-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ }
+]

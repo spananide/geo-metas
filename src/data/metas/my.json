@@ -1,0 +1,67 @@
+[
+ {
+  "id": "my-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Schwarzes Kennzeichen",
+  "text": "Schwarz mit weißer Schrift, Anfangsbuchstabe zeigt den Bundesstaat (W = Kuala Lumpur).",
+  "confusions": [
+   {
+    "country": "sg",
+    "hint": "Singapur: auch schwarz, beginnt mit S."
+   },
+   {
+    "country": "id",
+    "hint": "Indonesien: schwarz oder weiß."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#111111",
+   "text": "#ffffff",
+   "sample": "WXY 1234"
+  }
+ },
+ {
+  "id": "my-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße Mitte, gelbe Ränder",
+  "text": "Gefahren wird links. Mittellinien weiß, Randlinien oft gelb; nicht sicher geprüft.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "my-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„Jalan“ ausgeschrieben",
+  "text": "Malaiisch in Lateinschrift: „Jalan“ (Straße), „Kampung“ (Dorf).",
+  "confusions": [
+   {
+    "country": "id",
+    "hint": "Indonesisch: sehr ähnlich, „Jl.“."
+   }
+  ]
+ },
+ {
+  "id": "my-vegetation",
+  "category": "vegetation",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Ölpalmen",
+  "text": "Riesige Ölpalmen-Plantagen."
+ }
+]

@@ -88,32 +88,32 @@ m('eg', 'sprache', 'e', 's', 'Arabisch', 'Arabische Schrift.');
 
 // ================= Regionen =================
 // USA
-m('us', 'kennzeichen', 'f', 's', 'Kalifornien: rote Schreibschrift', 'Weißes Kennzeichen, oben „California“ in roter Schreibschrift, Nummer dunkelblau.', { region: 'Kalifornien', v: plate(W, '#1b2a6b', null, null, '8ABC123', { shape: 'us' }) });
-m('us', 'markierungen', 'f', 's', 'Kalifornien: Botts’ Dots', 'Statt gemalter Linien oft kleine runde Bodenknöpfe (Botts’ Dots).', { region: 'Kalifornien' });
-m('us', 'wegweiser', 'f', 's', 'Texas: „Farm to Market“', 'Viele Landstraßen sind „Farm to Market Road“ mit eigenem Schild.', { region: 'Texas' });
-m('us', 'kennzeichen', 'f', 'm', 'New York: gelb-orange', 'Gelb-orange mit blauer Schrift.', { region: 'New York', v: plate('#f3b23a', '#1b2a6b', null, null, 'ABC-1234', { shape: 'us' }) });
-m('us', 'kennzeichen', 'f', 'm', 'Florida: Orange in der Mitte', 'Weiß mit einer Orange zwischen den Zeichen.', { region: 'Florida' });
-m('us', 'landschaft', 'e', 's', 'Südwesten: Wüste und Kakteen', 'Arizona und New Mexico: Wüste, Saguaro-Kakteen (Arizona), rote Felsen.', { region: 'Südwesten' });
-m('us', 'landschaft', 'e', 's', 'Mittlerer Westen: Mais und Raster', 'Flache Mais- und Sojafelder, schnurgerade Straßen im Meilenraster.', { region: 'Mittlerer Westen' });
-m('us', 'landschaft', 'e', 's', 'Hawaii: Vulkaninseln', 'Tropisch, schwarze Lava, Regenbogen-Kennzeichen.', { region: 'Hawaii' });
+m('us', 'kennzeichen', 'f', 's', 'Rote Schreibschrift auf weißem Kennzeichen', 'Weißes Kennzeichen, oben „California“ in roter Schreibschrift, Nummer dunkelblau.', { region: 'Kalifornien', v: plate(W, '#1b2a6b', null, null, '8ABC123', { shape: 'us' }) });
+m('us', 'markierungen', 'f', 's', 'Botts’ Dots statt Linien', 'Statt gemalter Linien oft kleine runde Bodenknöpfe (Botts’ Dots).', { region: 'Kalifornien' });
+m('us', 'wegweiser', 'f', 's', '„Farm to Market“-Straßen', 'Viele Landstraßen sind „Farm to Market Road“ mit eigenem Schild.', { region: 'Texas' });
+m('us', 'kennzeichen', 'f', 'm', 'Gelb-orange Kennzeichen', 'Gelb-orange mit blauer Schrift.', { region: 'New York', v: plate('#f3b23a', '#1b2a6b', null, null, 'ABC-1234', { shape: 'us' }) });
+m('us', 'kennzeichen', 'f', 'm', 'Orange in der Kennzeichenmitte', 'Weiß mit einer Orange zwischen den Zeichen.', { region: 'Florida' });
+m('us', 'landschaft', 'e', 's', 'Wüste und Saguaro-Kakteen', 'Arizona und New Mexico: Wüste, Saguaro-Kakteen (Arizona), rote Felsen.', { region: 'Südwesten' });
+m('us', 'landschaft', 'e', 's', 'Mais, Soja und Meilenraster', 'Flache Mais- und Sojafelder, schnurgerade Straßen im Meilenraster.', { region: 'Mittlerer Westen' });
+m('us', 'landschaft', 'e', 's', 'Vulkaninseln, Regenbogen-Kennzeichen', 'Tropisch, schwarze Lava, Regenbogen-Kennzeichen.', { region: 'Hawaii' });
 // Kanada
-m('ca', 'kennzeichen', 'f', 'm', 'Ontario: „Yours to Discover“', 'Weiß mit blauer Schrift und Krone.', { region: 'Ontario' });
-m('ca', 'kennzeichen', 'f', 'm', 'British Columbia: „Beautiful British Columbia“', 'Weiß mit blauer Schrift und Sonne.', { region: 'British Columbia' });
-m('ca', 'landschaft', 'e', 's', 'Prärie: flach und endlos', 'Saskatchewan, Manitoba, Alberta-Osten: völlig flach, Weizen, Getreidesilos.', { region: 'Prärie' });
+m('ca', 'kennzeichen', 'f', 'm', '„Yours to Discover“ mit Krone', 'Weiß mit blauer Schrift und Krone.', { region: 'Ontario' });
+m('ca', 'kennzeichen', 'f', 'm', 'Kennzeichen mit Sonne und blauer Schrift', 'Weiß mit blauer Schrift und Sonne.', { region: 'British Columbia' });
+m('ca', 'landschaft', 'e', 's', 'Flache Prärie mit Getreidesilos', 'Saskatchewan, Manitoba, Alberta-Osten: völlig flach, Weizen, Getreidesilos.', { region: 'Prärie' });
 // Mexiko
-m('mx', 'landschaft', 'e', 's', 'Baja California: Wüste mit Kakteen', 'Trocken, Säulenkakteen, Meer nah.', { region: 'Baja California' });
-m('mx', 'landschaft', 'e', 'm', 'Yucatán: flach und buschig', 'Völlig flach, dichter niedriger Wald, Kalkstein.', { region: 'Yucatán' });
+m('mx', 'landschaft', 'e', 's', 'Wüste mit Säulenkakteen am Meer', 'Trocken, Säulenkakteen, Meer nah.', { region: 'Baja California' });
+m('mx', 'landschaft', 'e', 'm', 'Flach, Kalkstein, niedriger Wald', 'Völlig flach, dichter niedriger Wald, Kalkstein.', { region: 'Yucatán' });
 // Brasilien
-m('br', 'landschaft', 'f', 'm', 'Nordosten: trockener Sertão', 'Trockener Busch (Caatinga), sehr heiß.', { region: 'Nordosten' });
-m('br', 'vegetation', 'f', 'm', 'Süden: Araukarien', 'Araukarien (Schirmtannen), europäisch geprägte Orte, kühler.', { region: 'Süden' });
-m('br', 'landschaft', 'e', 'm', 'Amazonas: Regenwald und Flüsse', 'Dichter Regenwald, breite Flüsse, rote Pisten.', { region: 'Amazonas' });
+m('br', 'landschaft', 'f', 'm', 'Trockener Busch (Caatinga)', 'Trockener Busch (Caatinga), sehr heiß.', { region: 'Nordosten' });
+m('br', 'vegetation', 'f', 'm', 'Araukarien', 'Araukarien (Schirmtannen), europäisch geprägte Orte, kühler.', { region: 'Süden' });
+m('br', 'landschaft', 'e', 'm', 'Regenwald und breite Flüsse', 'Dichter Regenwald, breite Flüsse, rote Pisten.', { region: 'Amazonas' });
 // Australien
-m('au', 'masten', 'f', 's', 'South Australia: Stobie-Masten', 'Masten aus zwei Stahlträgern mit Beton dazwischen.', { region: 'South Australia', mn: 'Stahl-Beton-Mast = South Australia.' });
-m('au', 'landschaft', 'e', 's', 'Western Australia: rote Erde', 'Sehr rote Erde, weite Busch- und Wüstenlandschaft.', { region: 'Western Australia' });
-m('au', 'landschaft', 'e', 'm', 'Tasmanien: grün und kühl', 'Grün, hügelig, kühles Klima, Wald.', { region: 'Tasmanien' });
+m('au', 'masten', 'f', 's', 'Stobie-Masten', 'Masten aus zwei Stahlträgern mit Beton dazwischen.', { region: 'South Australia', mn: 'Stahl-Beton-Mast = South Australia.' });
+m('au', 'landschaft', 'e', 's', 'Sehr rote Erde', 'Sehr rote Erde, weite Busch- und Wüstenlandschaft.', { region: 'Western Australia' });
+m('au', 'landschaft', 'e', 'm', 'Grün und kühl im Süden', 'Grün, hügelig, kühles Klima, Wald.', { region: 'Tasmanien' });
 // Russland
-m('ru', 'fahrzeuge', 'f', 's', 'Ferner Osten: Rechtslenker', 'Viele importierte japanische Autos mit Lenkrad rechts, obwohl rechts gefahren wird.', { region: 'Ferner Osten' });
-m('ru', 'landschaft', 'e', 'm', 'Sibirien: Taiga', 'Endlose Nadel- und Birkenwälder, Holzhäuser.', { region: 'Sibirien' });
+m('ru', 'fahrzeuge', 'f', 's', 'Rechtslenker trotz Rechtsverkehr', 'Viele importierte japanische Autos mit Lenkrad rechts, obwohl rechts gefahren wird.', { region: 'Ferner Osten' });
+m('ru', 'landschaft', 'e', 'm', 'Taiga', 'Endlose Nadel- und Birkenwälder, Holzhäuser.', { region: 'Sibirien' });
 // Argentinien
-m('ar', 'landschaft', 'e', 's', 'Patagonien: windige Steppe', 'Flach, trocken, Gras und Büsche, sehr wenig Bäume.', { region: 'Patagonien' });
-m('ar', 'landschaft', 'f', 'm', 'Nordwesten: bunte Berge', 'Jujuy und Salta: Anden, bunte Felsen, Kakteen.', { region: 'Nordwesten' });
+m('ar', 'landschaft', 'e', 's', 'Windige Steppe', 'Flach, trocken, Gras und Büsche, sehr wenig Bäume.', { region: 'Patagonien' });
+m('ar', 'landschaft', 'f', 'm', 'Bunte Berge und Kakteen', 'Jujuy und Salta: Anden, bunte Felsen, Kakteen.', { region: 'Nordwesten' });

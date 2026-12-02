@@ -1,0 +1,45 @@
+[
+ {
+  "id": "vi-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Linksverkehr mit US-Autos",
+  "text": "Gefahren wird links, die Autos haben aber das Lenkrad links wie in den USA. Gelbe Mittellinien.",
+  "mnemonic": "Links fahren, US-Schilder = Jungferninseln.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "vi-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "US-Format",
+  "text": "Kennzeichen im US-Format.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ABC 123",
+   "shape": "us"
+  }
+ },
+ {
+  "id": "vi-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch, Karibik",
+  "text": "Englisch, steile grüne Hügel, Meer."
+ }
+]

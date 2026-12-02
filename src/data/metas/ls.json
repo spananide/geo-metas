@@ -1,0 +1,46 @@
+[
+ {
+  "id": "ls-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Hochgebirge, Rundhütten",
+  "text": "Ganz Lesotho liegt hoch, baumlose Berge, runde Steinhütten mit Strohdach.",
+  "mnemonic": "Berge + Rundhütten + Linksverkehr = Lesotho."
+ },
+ {
+  "id": "ls-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Gelbe Randlinien, Linksverkehr",
+  "text": "Gefahren wird links.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "ls-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Sesotho und Englisch",
+  "text": "Sesotho, Menschen in Wolldecken."
+ },
+ {
+  "id": "ls-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Eigene Kennzeichen",
+  "text": "Eigene Kennzeichen; Details nicht sicher geprüft."
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "id": "cr-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Gelbe Mitte, weiße Ränder",
+  "text": "Gelbe Mittellinien, weiße Ränder.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "cr-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Weiß mit Landesnamen",
+  "text": "Weiß mit blauer Schrift und Landesnamen; nicht sicher geprüft."
+ },
+ {
+  "id": "cr-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch, Regenwald",
+  "text": "Spanisch; sehr grün, tropische Vegetation, Häuser mit Wellblechdach."
+ }
+]

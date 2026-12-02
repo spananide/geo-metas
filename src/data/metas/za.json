@@ -1,0 +1,58 @@
+[
+ {
+  "id": "za-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Je Provinz anders",
+  "text": "Muster und Endung je Provinz: GP (Gauteng), CA (Westkap), ZN (KwaZulu-Natal).",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "CA 123-456"
+  }
+ },
+ {
+  "id": "za-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Randlinien",
+  "text": "Gefahren wird links. Mittellinien weiß, Randlinien gelb; der Seitenstreifen dient zum Ausweichen.",
+  "mnemonic": "Gelber Rand + Linksverkehr = Südliches Afrika.",
+  "confusions": [
+   {
+    "country": "ie",
+    "hint": "Irland: auch gelber Rand, aber grün und europäisch."
+   }
+  ],
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "za-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch und Afrikaans",
+  "text": "Viele Afrikaans-Wörter wie „straat“, „weg“, „winkel“; insgesamt elf Amtssprachen."
+ },
+ {
+  "id": "za-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Trockenes Hochland, Townships",
+  "text": "Weites trockenes Grasland (Highveld), Wellblech-Siedlungen, Hochsicherheitsmauern um Häuser."
+ }
+]

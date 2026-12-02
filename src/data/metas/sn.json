@@ -1,0 +1,51 @@
+[
+ {
+  "id": "sn-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Französisch",
+  "text": "Französische Schilder; Wolof in Werbung.",
+  "confusions": [
+   {
+    "country": "tn",
+    "hint": "Tunesien: Französisch mit Arabisch."
+   }
+  ]
+ },
+ {
+  "id": "sn-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Sand und Baobabs",
+  "text": "Flach, sandig, Baobab-Bäume."
+ },
+ {
+  "id": "sn-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Rechtsverkehr, weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "sn-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Weiß mit „SN“",
+  "text": "Weißes Kennzeichen; nicht sicher geprüft."
+ }
+]

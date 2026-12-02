@@ -1,0 +1,34 @@
+[
+ {
+  "id": "qa-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "Weiß mit weinrotem Teil",
+  "text": "Kennzeichen mit weinrotem Abschnitt und „QATAR“; nicht sicher geprüft.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "#8a1538",
+   "code": "QA",
+   "sample": "123456"
+  }
+ },
+ {
+  "id": "qa-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Arabisch und Englisch",
+  "text": "Zweisprachige Schilder, flache Wüste, Doha mit Hochhäusern."
+ },
+ {
+  "id": "qa-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien; nicht sicher geprüft."
+ }
+]

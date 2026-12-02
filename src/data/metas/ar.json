@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ar-landschaft-patagonien",
+  "category": "landschaft",
+  "region": "Patagonien",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Windige Steppe",
+  "text": "Flach, trocken, Gras und Büsche, sehr wenig Bäume."
+ },
+ {
+  "id": "ar-landschaft-nordwesten",
+  "category": "landschaft",
+  "region": "Nordwesten",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Bunte Berge und Kakteen",
+  "text": "Jujuy und Salta: Anden, bunte Felsen, Kakteen."
+ },
+ {
+  "id": "ar-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Mercosur-Schild oder altes schwarzes",
+  "text": "Neu: weiß mit blauem Band „ARGENTINA“ oben. Alt: schwarz mit weißer Schrift.",
+  "mnemonic": "Schwarzes Schild in Südamerika = Argentinien.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "AB 123 CD",
+   "band": "#003399",
+   "code": "RA"
+  }
+ },
+ {
+  "id": "ar-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße und gelbe Linien",
+  "text": "Mittellinien weiß oder gelb; nicht sicher geprüft."
+ },
+ {
+  "id": "ar-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch, „Ruta Nacional“",
+  "text": "Spanisch; Fernstraßen heißen „Ruta“."
+ },
+ {
+  "id": "ar-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Pampa",
+  "text": "Weite, flache Pampa mit Rindern und Eukalyptus-Reihen.",
+  "confusions": [
+   {
+    "country": "uy",
+    "hint": "Uruguay: ähnlich flach."
+   }
+  ]
+ }
+]

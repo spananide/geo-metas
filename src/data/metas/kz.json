@@ -1,0 +1,51 @@
+[
+ {
+  "id": "kz-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Kyrillisch mit „ә“, „қ“, „ғ“",
+  "text": "Kasachisch hat ә, ғ, қ, ң, ө, ұ, ү, һ, і; daneben Russisch.",
+  "confusions": [
+   {
+    "country": "kg",
+    "hint": "Kirgisisch: nur ң, ө, ү."
+   }
+  ]
+ },
+ {
+  "id": "kz-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "Weiß mit Flagge und „KZ“",
+  "text": "Weißes Kennzeichen mit kleiner Flagge und „KZ“ links."
+ },
+ {
+  "id": "kz-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "kz-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Endlose Steppe",
+  "text": "Flache, trockene Steppe."
+ }
+]

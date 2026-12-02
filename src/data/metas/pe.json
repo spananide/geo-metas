@@ -1,0 +1,66 @@
+[
+ {
+  "id": "pe-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Weiß mit „PERÚ“ oben",
+  "text": "Weiß mit schwarzer Schrift und „PERÚ“ in einem Band oben.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ABC-123",
+   "shape": "us"
+  }
+ },
+ {
+  "id": "pe-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Gelbe Mitte",
+  "text": "Mittellinien meist gelb.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "pe-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Küstenwüste und Hochanden",
+  "text": "Die Küste ist Wüste mit Sand und Lehmziegeln, das Hochland karg und hoch.",
+  "confusions": [
+   {
+    "country": "cl",
+    "hint": "Chile: Atacama ähnlich, aber andere Kennzeichen."
+   }
+  ]
+ },
+ {
+  "id": "pe-fahrzeuge",
+  "category": "fahrzeuge",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Mototaxis",
+  "text": "Dreirädrige Mototaxis sind überall."
+ },
+ {
+  "id": "pe-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch",
+  "text": "Spanisch, Wahlwerbung auf Mauern gemalt."
+ }
+]

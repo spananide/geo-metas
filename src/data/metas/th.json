@@ -1,0 +1,62 @@
+[
+ {
+  "id": "th-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiß mit Landesschrift und Provinz",
+  "text": "Weiß, schwarze Thai-Zeichen und Ziffern, darunter der Provinzname.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "กข 1234",
+   "shape": "kurz"
+  }
+ },
+ {
+  "id": "th-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Gelbe Mitte, weiße Ränder",
+  "text": "Gefahren wird links. Mittellinien meist gelb.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "th-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Schrift mit Kringeln und Haken",
+  "text": "Thai-Schrift mit kleinen Kringeln am Anfang der Zeichen und Zeichen über der Zeile.",
+  "confusions": [
+   {
+    "country": "la",
+    "hint": "Laotisch: runder, weniger Kringel."
+   },
+   {
+    "country": "kh",
+    "hint": "Khmer: breiter, viele Zeichen unter der Zeile."
+   }
+  ]
+ },
+ {
+  "id": "th-masten",
+  "category": "masten",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Betonmasten mit vielen Kabeln",
+  "text": "Betonmasten, oft mit dicken Kabelbündeln."
+ }
+]

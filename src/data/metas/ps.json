@@ -1,0 +1,26 @@
+[
+ {
+  "id": "ps-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "Weiß mit grüner Schrift",
+  "text": "Palästinensische Kennzeichen sind weiß mit grüner Schrift und „P“; israelische gelbe sind auch häufig."
+ },
+ {
+  "id": "ps-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Arabisch",
+  "text": "Arabische Schrift, Häuser aus hellem Stein, Olivenbäume."
+ },
+ {
+  "id": "ps-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien; nicht sicher geprüft."
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "gl-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Bunte Holzhäuser auf Fels",
+  "text": "Rote, blaue, gelbe Holzhäuser auf nacktem Fels, keine Bäume."
+ },
+ {
+  "id": "gl-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Sehr lange Wörter mit vielen q",
+  "text": "Grönländisch mit sehr langen Wörtern und vielen q; daneben Dänisch."
+ },
+ {
+  "id": "gl-sonstiges",
+  "category": "sonstiges",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Wenig Abdeckung",
+  "text": "Nur wenige Orte, vor allem Nuuk."
+ }
+]

@@ -1,0 +1,73 @@
+[
+ {
+  "id": "co-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbes Kennzeichen mit Stadtname",
+  "text": "Vorn und hinten gelb mit schwarzer Schrift, darunter der Name der Stadt.",
+  "mnemonic": "Gelb mit Stadt drunter = Kolumbien.",
+  "confusions": [
+   {
+    "country": "nl",
+    "hint": "Niederlande: auch gelb, aber mit EU-Band."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#f7c600",
+   "text": "#111111",
+   "sample": "ABC 123",
+   "shape": "us"
+  }
+ },
+ {
+  "id": "co-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Mitte, weiße Ränder",
+  "text": "Gelbe Mittellinien, weiße Ränder.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "doppelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "co-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Warnrauten",
+  "text": "Warnschilder gelbe Rauten wie in Amerika.",
+  "visual": {
+   "type": "sign",
+   "shape": "raute",
+   "bg": "#f7c600",
+   "border": "#111111"
+  }
+ },
+ {
+  "id": "co-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Spanisch, „Carrera“ und „Calle“",
+  "text": "Städte haben nummerierte „Calle“ und „Carrera“."
+ },
+ {
+  "id": "co-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Grüne Anden",
+  "text": "Steile, grüne Berge, Kaffee- und Bananenpflanzungen."
+ }
+]

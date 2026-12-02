@@ -1,0 +1,45 @@
+[
+ {
+  "id": "tr-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "EU-ähnlich mit „TR“",
+  "text": "Weiß mit blauem Band „TR“, beginnt mit der Provinznummer (34 = Istanbul).",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "#003399",
+   "code": "TR",
+   "sample": "34 ABC 123"
+  }
+ },
+ {
+  "id": "tr-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Punktloses „ı“, „ğ“, „ş“",
+  "text": "Türkisch mit punktlosem ı, ğ und ş. „Caddesi“, „Sokak“."
+ },
+ {
+  "id": "tr-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ }
+]

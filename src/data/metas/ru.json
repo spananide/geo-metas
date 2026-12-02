@@ -1,5 +1,23 @@
 [
  {
+  "id": "ru-fahrzeuge-fernerosten",
+  "category": "fahrzeuge",
+  "region": "Ferner Osten",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Rechtslenker trotz Rechtsverkehr",
+  "text": "Viele importierte japanische Autos mit Lenkrad rechts, obwohl rechts gefahren wird."
+ },
+ {
+  "id": "ru-landschaft-sibirien",
+  "category": "landschaft",
+  "region": "Sibirien",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Taiga",
+  "text": "Endlose Nadel- und Birkenwälder, Holzhäuser."
+ },
+ {
   "id": "ru-kennzeichen",
   "category": "kennzeichen",
   "difficulty": "einsteiger",

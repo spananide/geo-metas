@@ -1,0 +1,18 @@
+[
+ {
+  "id": "mg-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Madagassisch",
+  "text": "Madagassisch mit langen Wörtern, viele Ortsnamen auf -tra, -vo."
+ },
+ {
+  "id": "mg-sonstiges",
+  "category": "sonstiges",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Abdeckung unsicher",
+  "text": "Ob und wo es Abdeckung gibt, ist hier nicht sicher geprüft."
+ }
+]
