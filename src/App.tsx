@@ -1,15 +1,15 @@
 import { useEffect } from 'react';
 import { HashRouter, Route, Routes, useLocation } from 'react-router';
 import { Layout } from './components/Layout.tsx';
-import Kategorie from './pages/Kategorie.tsx';
-import Kategorien from './pages/Kategorien.tsx';
+import Einstufung from './pages/Einstufung.tsx';
+import Entdecken from './pages/Entdecken.tsx';
 import Laender from './pages/Laender.tsx';
 import Land from './pages/Land.tsx';
-import Lernen from './pages/Lernen.tsx';
+import LernenStart from './pages/LernenStart.tsx';
+import Lektion from './pages/Lektion.tsx';
 import NichtGefunden from './pages/NichtGefunden.tsx';
-import Quiz from './pages/Quiz.tsx';
-import Start from './pages/Start.tsx';
-import Statistik from './pages/Statistik.tsx';
+import Rangliste from './pages/Rangliste.tsx';
+import Tageslektion from './pages/Tageslektion.tsx';
 import Vergleich from './pages/Vergleich.tsx';
 
 function ScrollManager() {
@@ -35,15 +35,15 @@ export default function App() {
       <ScrollManager />
       <Layout>
         <Routes>
-          <Route path="/" element={<Start />} />
+          <Route path="/" element={<LernenStart />} />
+          <Route path="/lektion/:id" element={<Lektion />} />
+          <Route path="/tageslektion" element={<Tageslektion />} />
+          <Route path="/einstufung" element={<Einstufung />} />
+          <Route path="/entdecken" element={<Entdecken />} />
+          <Route path="/rangliste" element={<Rangliste />} />
           <Route path="/laender" element={<Laender />} />
           <Route path="/laender/:id" element={<Land />} />
           <Route path="/vergleich" element={<Vergleich />} />
-          <Route path="/kategorien" element={<Kategorien />} />
-          <Route path="/kategorien/:id" element={<Kategorie />} />
-          <Route path="/lernen" element={<Lernen />} />
-          <Route path="/quiz" element={<Quiz />} />
-          <Route path="/statistik" element={<Statistik />} />
           <Route path="*" element={<NichtGefunden />} />
         </Routes>
       </Layout>

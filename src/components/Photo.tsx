@@ -16,7 +16,10 @@ export function Photo({
         alt={alt}
         loading="lazy"
         decoding="async"
-        className="aspect-[4/3] w-full rounded-lg bg-zinc-100 object-cover dark:bg-zinc-900"
+        className={`aspect-[4/3] w-full rounded-lg ${
+          // drawings (traffic-sign SVGs) must not be cropped and need a light background
+          /\.svg/i.test(image.src) ? 'bg-white object-contain p-4' : 'bg-zinc-100 object-cover dark:bg-zinc-900'
+        }`}
       />
       <figcaption className="mt-1.5 flex items-center gap-1 text-[11px] leading-tight text-zinc-500 dark:text-zinc-400">
         <span className="min-w-0 truncate">Foto: {image.credit}</span>

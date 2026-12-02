@@ -57,7 +57,7 @@ function readHidePreference(): boolean {
   }
 }
 
-export default function Start() {
+export default function Entdecken() {
   const [searchParams, setSearchParams] = useSearchParams();
   const [orderedMetas, setOrderedMetas] = useState<Meta[]>(getFeedOrder);
   const [hideCountry, setHideCountry] = useState<boolean>(readHidePreference);
@@ -66,7 +66,7 @@ export default function Start() {
   const sentinelRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
-    document.title = 'Metawissen';
+    document.title = 'Entdecken · Metawissen';
   }, []);
 
   const filter = useMemo(() => filterFromParams(searchParams), [searchParams]);
@@ -245,7 +245,7 @@ export default function Start() {
             Für diese Auswahl gibt es noch keine Metas.
           </p>
           <Link
-            to="/"
+            to="/entdecken"
             onClick={() => setVisibleCount(CHUNK_SIZE)}
             className="mt-3 inline-block text-sm font-medium text-accent underline-offset-4 hover:underline dark:text-teal-400"
           >

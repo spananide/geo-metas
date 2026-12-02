@@ -518,7 +518,8 @@ export function lessonKnown(
     const country = countryById.get(meta.country);
     if (!country) return false;
     const masteredDiff = placement.mastered[country.continent];
-    if (!masteredDiff) return false;
+    // one lucky answer is not enough: the continent must be flawless in the test
+    if (!masteredDiff || (placement.byContinent[country.continent]?.w ?? 1) > 0) return false;
     return DIFFICULTY_RANK[meta.difficulty] <= DIFFICULTY_RANK[masteredDiff];
   });
 }
@@ -572,7 +573,11 @@ export function forYou(opts: {
     scored.push({ lesson, score, index: i, continent });
   }
 
-  scored.sort((a, b) => b.score - a.score || a.index - b.index);
+  // on a tie, groups with more content first (well-researched, well-known countries before Andorra)
+  const groupSize = new Map<string, number>();
+  for (const l of lessons) groupSize.set(l.group, (groupSize.get(l.group) ?? 0) + l.metaIds.length);
+  const size = (l: Lesson) => groupSize.get(l.group) ?? 0;
+  scored.sort((a, b) => b.score - a.score || size(b.lesson) - size(a.lesson) || a.index - b.index);
 
   const picked = new Set<string>();
   const contCount = new Map<Continent, number>();

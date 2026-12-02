@@ -6,6 +6,7 @@ import { PageHeader } from '../components/PageHeader.tsx';
 import {
   categories,
   countryById,
+  lessonById,
   metas,
   metasByCountry,
 } from '../data/index.ts';
@@ -131,12 +132,14 @@ export default function Land() {
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
-            <Link
-              to={`/lernen?l=${country.id}`}
-              className="rounded-lg bg-accent px-3.5 py-2 text-sm font-medium text-white transition-colors duration-150 hover:bg-accent-800"
-            >
-              Lernen
-            </Link>
+            {lessonById.has(`land-${country.id}-1`) && (
+              <Link
+                to={`/lektion/land-${country.id}-1`}
+                className="rounded-lg bg-accent px-3.5 py-2 text-sm font-medium text-white transition-colors duration-150 hover:bg-accent-800"
+              >
+                Lernen
+              </Link>
+            )}
             <Link
               to={`/vergleich?l=${country.id}`}
               className="rounded-lg border border-zinc-200 px-3.5 py-2 text-sm font-medium text-zinc-700 transition-colors duration-150 hover:border-zinc-300 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-300 dark:hover:border-zinc-700 dark:hover:text-zinc-100"

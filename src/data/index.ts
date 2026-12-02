@@ -1,5 +1,5 @@
 import type { Category, Country, Meta } from '../types.ts';
-import { uniqueTitleMetas } from '../lib/lessons.ts';
+import { buildLessons, uniqueTitleMetas, type Lesson } from '../lib/lessons.ts';
 import rawCategories from './categories.json';
 import rawCountries from './countries.json';
 
@@ -68,3 +68,8 @@ export function loadWorld(): Promise<Record<string, string>> {
 export const cardMetas: Meta[] = uniqueTitleMetas(metas);
 export const cardMetasByCountry = new Map<string, Meta[]>();
 for (const m of cardMetas) cardMetasByCountry.set(m.country, [...(cardMetasByCountry.get(m.country) ?? []), m]);
+
+export const lessons: Lesson[] = buildLessons({ metas: cardMetas, countries, categories });
+export const lessonById = new Map<string, Lesson>(lessons.map((l) => [l.id, l]));
+export const metaById = new Map<string, Meta>(metas.map((m) => [m.id, m]));
+export const cardMetaIds = new Set(cardMetas.map((m) => m.id));
