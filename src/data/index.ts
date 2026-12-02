@@ -1,5 +1,5 @@
 import type { Category, Country, Meta } from '../types.ts';
-import { buildLessons, uniqueTitleMetas, type Lesson } from '../lib/lessons.ts';
+import { buildLessons, buildPath, uniqueTitleMetas, type Lesson } from '../lib/lessons.ts';
 import rawCategories from './categories.json';
 import rawCountries from './countries.json';
 
@@ -73,3 +73,4 @@ export const lessons: Lesson[] = buildLessons({ metas: cardMetas, countries, cat
 export const lessonById = new Map<string, Lesson>(lessons.map((l) => [l.id, l]));
 export const metaById = new Map<string, Meta>(metas.map((m) => [m.id, m]));
 export const cardMetaIds = new Set(cardMetas.map((m) => m.id));
+export const learningPath = buildPath(lessons);

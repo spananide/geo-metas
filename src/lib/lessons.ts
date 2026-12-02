@@ -8,7 +8,7 @@ import {
 } from '../types.ts';
 import { generateQuiz, mulberry32, type Question, type QuizType } from './quiz.ts';
 
-export type LessonKind = 'land' | 'kategorie' | 'region' | 'fehler';
+export type LessonKind = 'land' | 'kategorie' | 'region' | 'pruefung' | 'fehler';
 
 export interface Lesson {
   id: string;
@@ -19,7 +19,7 @@ export interface Lesson {
   pool?: string[];
 }
 
-export interface RegionGroup {
+export interface Unit {
   id: string;
   name: string;
   countries: string[];
@@ -41,6 +41,8 @@ export interface LessonStats {
 }
 
 export const DAILY_GOAL = 30;
+export const EXAM_SIZE = 10;
+export const EXAM_BONUS = 10;
 
 const DIFFICULTIES: readonly Difficulty[] = ['einsteiger', 'fortgeschritten', 'profi'];
 const DIFFICULTY_RANK: Record<Difficulty, number> = {
@@ -57,28 +59,29 @@ const CONTINENTS: readonly Continent[] = [
   'ozeanien',
 ];
 
-export const REGION_GROUPS: RegionGroup[] = [
-  { id: 'skandinavien', name: 'Skandinavien', countries: ['no', 'se', 'dk', 'fi', 'is', 'fo'] },
-  { id: 'baltikum', name: 'Baltikum und Nachbarn', countries: ['ee', 'lv', 'lt', 'fi', 'pl'] },
-  { id: 'balkan', name: 'Balkan', countries: ['si', 'hr', 'ba', 'rs', 'me', 'mk', 'al', 'bg', 'ro'] },
-  { id: 'benelux', name: 'Benelux und Nachbarn', countries: ['be', 'nl', 'lu', 'fr', 'de'] },
+// The learning path: every country belongs to exactly one unit, familiar places first.
+export const UNITS: Unit[] = [
+  { id: 'alpen', name: 'Deutschland und Alpen', countries: ['de', 'at', 'ch', 'li'] },
+  { id: 'benelux', name: 'Frankreich und Benelux', countries: ['fr', 'be', 'nl', 'lu', 'mc'] },
   { id: 'britische-inseln', name: 'Britische Inseln', countries: ['gb', 'ie', 'im', 'je'] },
-  { id: 'alpen', name: 'Alpenländer', countries: ['de', 'at', 'ch', 'li'] },
   { id: 'iberien', name: 'Iberien', countries: ['es', 'pt', 'ad', 'gi'] },
-  { id: 'mitteleuropa', name: 'Mitteleuropa', countries: ['pl', 'cz', 'sk', 'hu'] },
-  { id: 'osteuropa', name: 'Osteuropa und Zentralasien', countries: ['ru', 'ua', 'kz', 'kg', 'mn'] },
-  { id: 'andenlaender', name: 'Andenländer', countries: ['co', 'ec', 'pe', 'bo', 'cl', 'ar'] },
-  { id: 'mittelamerika', name: 'Mittelamerika', countries: ['mx', 'gt', 'cr', 'pa'] },
-  { id: 'nordamerika', name: 'Nordamerika', countries: ['us', 'ca'] },
-  { id: 'karibik', name: 'Karibik', countries: ['do', 'pr', 'cw', 'vi', 'bm'] },
-  { id: 'suedostasien', name: 'Südostasien', countries: ['th', 'vn', 'kh', 'la', 'my', 'id', 'ph', 'sg'] },
+  { id: 'mittelmeer', name: 'Italien und Mittelmeer', countries: ['it', 'gr', 'mt', 'sm', 'va'] },
+  { id: 'skandinavien', name: 'Skandinavien', countries: ['no', 'se', 'dk', 'fi', 'is', 'fo'] },
+  { id: 'mittelosteuropa', name: 'Mittelosteuropa und Baltikum', countries: ['pl', 'cz', 'sk', 'hu', 'ee', 'lv', 'lt'] },
+  { id: 'balkan', name: 'Balkan', countries: ['si', 'hr', 'ba', 'rs', 'me', 'mk', 'al', 'bg', 'ro'] },
+  { id: 'osteuropa', name: 'Russland und Zentralasien', countries: ['ru', 'ua', 'kz', 'kg', 'mn'] },
+  { id: 'nordamerika', name: 'Nordamerika', countries: ['us', 'ca', 'mx', 'gl', 'bm'] },
+  { id: 'suedamerika', name: 'Südamerika', countries: ['br', 'ar', 'uy', 'cl'] },
+  { id: 'andenlaender', name: 'Andenländer', countries: ['co', 'ec', 'pe', 'bo'] },
+  { id: 'mittelamerika', name: 'Mittelamerika und Karibik', countries: ['gt', 'cr', 'pa', 'do', 'pr', 'cw', 'vi'] },
   { id: 'ostasien', name: 'Ostasien', countries: ['jp', 'kr', 'tw', 'hk', 'mo'] },
+  { id: 'suedostasien', name: 'Südostasien', countries: ['th', 'vn', 'kh', 'la', 'my', 'id', 'ph', 'sg'] },
   { id: 'suedasien', name: 'Südasien', countries: ['in', 'bd', 'lk', 'bt'] },
   { id: 'naher-osten', name: 'Naher Osten', countries: ['tr', 'il', 'ps', 'jo', 'lb', 'ae', 'qa', 'om'] },
-  { id: 'ostafrika', name: 'Ostafrika', countries: ['ke', 'ug', 'rw', 'mg'] },
-  { id: 'westafrika', name: 'Westafrika', countries: ['sn', 'gh', 'ng'] },
+  { id: 'ozeanien', name: 'Ozeanien', countries: ['au', 'nz', 'cc', 'cx', 'as', 'gu', 'mp'] },
   { id: 'suedliches-afrika', name: 'Südliches Afrika', countries: ['za', 'bw', 'ls', 'sz'] },
-  { id: 'ozeanien', name: 'Australien und Neuseeland', countries: ['au', 'nz'] },
+  { id: 'ostafrika', name: 'Ostafrika', countries: ['ke', 'ug', 'rw', 'mg', 're'] },
+  { id: 'westafrika', name: 'West- und Nordafrika', countries: ['sn', 'gh', 'ng', 'st', 'eg', 'tn'] },
 ];
 
 export function uniqueTitleMetas(metas: Meta[]): Meta[] {
@@ -226,37 +229,43 @@ export function buildLessons(opts: {
     }
   }
 
-  // 3. Region lessons
-  for (const rg of REGION_GROUPS) {
-    const pool = rg.countries.filter((cid) => (metasByCountry.get(cid)?.length ?? 0) > 0);
-    // generateQuiz needs 3 wrong answers from the group
-    if (pool.length < 4) continue;
+  // 3. Per unit: "Unterscheiden" lessons (answers only from the unit) and two exams
+  for (const unit of UNITS) {
+    const pool = unit.countries.filter((cid) => (metasByCountry.get(cid)?.length ?? 0) > 0);
+    if (pool.length === 0) continue;
 
-    const queues = pool.map((cid) => [...metasByCountry.get(cid)!].sort(byDifficulty));
-    const mixed: Meta[] = [];
-    let idx = 0;
-    let added = true;
-    while (added) {
-      added = false;
-      for (const q of queues) {
-        if (idx < q.length) {
-          mixed.push(q[idx]);
-          added = true;
-        }
+    // generateQuiz needs 3 wrong answers from the group
+    if (pool.length >= 4) {
+      const queues = pool.map((cid) => [...metasByCountry.get(cid)!].sort(byDifficulty));
+      const mixed: Meta[] = [];
+      for (let idx = 0; ; idx += 1) {
+        const before = mixed.length;
+        for (const q of queues) if (idx < q.length) mixed.push(q[idx]);
+        if (mixed.length === before) break;
       }
-      idx += 1;
+      const parts = chunk(mixed);
+      for (let i = 0; i < parts.length; i += 1) {
+        const n = i + 1;
+        lessons.push({
+          id: `region-${unit.id}-${n}`,
+          kind: 'region',
+          title: `${unit.name} · Unterscheiden${parts.length > 1 ? ` ${n}` : ''}`,
+          group: unit.id,
+          metaIds: parts[i].map((m) => m.id),
+          pool: [...pool],
+        });
+      }
     }
 
-    const parts = chunk(mixed);
-    for (let i = 0; i < parts.length; i += 1) {
-      const n = i + 1;
+    const unitMetaIds = pool.flatMap((cid) => metasByCountry.get(cid)!.map((m) => m.id));
+    for (const section of [1, 2]) {
       lessons.push({
-        id: `region-${rg.id}-${n}`,
-        kind: 'region',
-        title: parts.length > 1 ? `${rg.name} ${n}` : rg.name,
-        group: rg.id,
-        metaIds: parts[i].map((m) => m.id),
-        pool: [...pool],
+        id: `pruefung-${unit.id}-${section}`,
+        kind: 'pruefung',
+        title: `${unit.name} · Prüfung${section === 2 ? ' 2' : ''}`,
+        group: unit.id,
+        metaIds: unitMetaIds,
+        ...(pool.length >= 4 ? { pool: [...pool] } : {}),
       });
     }
   }
@@ -303,9 +312,10 @@ export function lessonQuestions(
     allMetas = ctx.metas.filter((m) => poolSet.has(m.country));
   }
 
+  const ids = lesson.kind === 'pruefung' ? shuffleWith(lesson.metaIds, rng).slice(0, EXAM_SIZE) : lesson.metaIds;
   const questions: Question[] = [];
-  for (let i = 0; i < lesson.metaIds.length; i += 1) {
-    const meta = metaById.get(lesson.metaIds[i]);
+  for (let i = 0; i < ids.length; i += 1) {
+    const meta = metaById.get(ids[i]);
     if (!meta) continue;
     const primary: QuizType = i % 2 === 0 ? 'meta-land' : 'land-meta';
     const fallback: QuizType = primary === 'meta-land' ? 'land-meta' : 'meta-land';
@@ -524,83 +534,56 @@ export function lessonKnown(
   });
 }
 
-export function forYou(opts: {
-  lessons: Lesson[];
-  stats: Record<string, LessonStats>;
-  placement: Placement | null;
-  mistakes: Lesson | null;
-  metaById: Map<string, Meta>;
-  countryById: Map<string, Country>;
-  n?: number;
-}): Lesson[] {
-  const { lessons, stats, placement, mistakes, metaById, countryById, n = 5 } = opts;
-  if (n <= 0) return [];
+export interface PathUnit {
+  unit: Unit;
+  number: number;
+  nodes: Lesson[];
+}
 
-  const result: Lesson[] = [];
-  if (mistakes) {
-    result.push(mistakes);
-    if (result.length >= n) return result;
+export interface PathSection {
+  number: number;
+  title: string;
+  units: PathUnit[];
+}
+
+// Section 1: per unit each country's first lesson (countries with >= 4 metas), Unterscheiden 1, exam.
+// Section 2: the remaining country parts, Unterscheiden 2, exam 2.
+export function buildPath(lessons: Lesson[]): PathSection[] {
+  const byId = new Map(lessons.map((l) => [l.id, l]));
+  const landByCountry = new Map<string, Lesson[]>();
+  for (const l of lessons) {
+    if (l.kind === 'land') landByCountry.set(l.group, [...(landByCountry.get(l.group) ?? []), l]);
   }
-
-  const preferEasy = !placement || placement.level === 'einsteiger';
-  const scored: { lesson: Lesson; score: number; index: number; continent?: Continent }[] = [];
-
-  for (let i = 0; i < lessons.length; i += 1) {
-    const lesson = lessons[i];
-    const st = stats[lesson.id];
-    if (st && st.done > 0) continue;
-    if (lessonKnown(lesson, placement, metaById, countryById)) continue;
-
-    const firstMeta = lesson.metaIds.length > 0 ? metaById.get(lesson.metaIds[0]) : undefined;
-    const continent = firstMeta ? countryById.get(firstMeta.country)?.continent : undefined;
-    const contStats = continent ? placement?.byContinent[continent] : undefined;
-    const totalCont = contStats ? contStats.r + contStats.w : 0;
-    let score = totalCont > 0 && contStats ? contStats.w / totalCont : 0.5;
-
-    if (st && st.done === 0) score += 1;
-    if (lesson.kind === 'land' && lesson.id.endsWith('-1')) score += 0.3;
-    if (lesson.kind === 'kategorie') score -= 0.2;
-
-    for (const id of lesson.metaIds) {
-      const m = metaById.get(id);
-      if (!m) continue;
-      if (m.image) score += 0.02;
-      if (preferEasy ? m.difficulty === 'einsteiger' : m.difficulty !== 'einsteiger') {
-        score += 0.05;
-      }
+  const clean = (list: (Lesson | undefined)[]) => list.filter((l): l is Lesson => Boolean(l));
+  const sections: PathSection[] = [
+    { number: 1, title: 'Grundlagen', units: [] },
+    { number: 2, title: 'Vertiefung', units: [] },
+  ];
+  UNITS.forEach((unit, i) => {
+    const big = unit.countries
+      .map((cid) => landByCountry.get(cid) ?? [])
+      .filter((parts) => parts.reduce((n, l) => n + l.metaIds.length, 0) >= 4);
+    const nodes1 = clean([...big.map((parts) => parts[0]), byId.get(`region-${unit.id}-1`), byId.get(`pruefung-${unit.id}-1`)]);
+    const nodes2 = clean([...big.flatMap((parts) => parts.slice(1)), byId.get(`region-${unit.id}-2`)]);
+    if (nodes1.length > 0) sections[0].units.push({ unit, number: i + 1, nodes: nodes1 });
+    if (nodes2.length > 0) {
+      sections[1].units.push({ unit, number: i + 1, nodes: clean([...nodes2, byId.get(`pruefung-${unit.id}-2`)]) });
     }
+  });
+  return sections;
+}
 
-    scored.push({ lesson, score, index: i, continent });
-  }
+export function pathNodes(path: PathSection[]): Lesson[] {
+  return path.flatMap((s) => s.units.flatMap((u) => u.nodes));
+}
 
-  // on a tie, groups with more content first (well-researched, well-known countries before Andorra)
-  const groupSize = new Map<string, number>();
-  for (const l of lessons) groupSize.set(l.group, (groupSize.get(l.group) ?? 0) + l.metaIds.length);
-  const size = (l: Lesson) => groupSize.get(l.group) ?? 0;
-  scored.sort((a, b) => b.score - a.score || size(b.lesson) - size(a.lesson) || a.index - b.index);
-
-  const picked = new Set<string>();
-  const contCount = new Map<Continent, number>();
-
-  for (const item of scored) {
-    if (result.length >= n) break;
-    if (item.continent && (contCount.get(item.continent) ?? 0) >= 2) continue;
-    result.push(item.lesson);
-    picked.add(item.lesson.id);
-    if (item.continent) {
-      contCount.set(item.continent, (contCount.get(item.continent) ?? 0) + 1);
-    }
-  }
-
-  if (result.length < n) {
-    for (const item of scored) {
-      if (result.length >= n) break;
-      if (picked.has(item.lesson.id)) continue;
-      result.push(item.lesson);
-    }
-  }
-
-  return result;
+// First node not finished and not already known from the placement test; null when the path is done.
+export function currentNode(
+  path: PathSection[],
+  stats: Record<string, LessonStats>,
+  known: (l: Lesson) => boolean,
+): Lesson | null {
+  return pathNodes(path).find((l) => !((stats[l.id]?.done ?? 0) > 0) && !known(l)) ?? null;
 }
 
 export function lessonStatus(stats: LessonStats | undefined): 'neu' | 'angefangen' | 'fertig' {

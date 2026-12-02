@@ -7,7 +7,11 @@ import {
   buildLessons,
   chunk,
   dailyQuestions,
-  forYou,
+  buildPath,
+  currentNode,
+  EXAM_SIZE,
+  pathNodes,
+  UNITS,
   lessonKnown,
   lessonQuestions,
   lessonStatus,
@@ -93,7 +97,7 @@ test('buildLessons covers every unique-title meta in land lessons with 1-7 metas
   for (const l of lessons) {
     assert.ok(!ids.has(l.id), `duplicate lesson id: ${l.id}`);
     ids.add(l.id);
-    assert.ok(l.metaIds.length >= 1 && l.metaIds.length <= 7, `bad size in ${l.id}: ${l.metaIds.length}`);
+    assert.ok(l.metaIds.length >= 1 && (l.kind === 'pruefung' || l.metaIds.length <= 7), `bad size in ${l.id}: ${l.metaIds.length}`);
   }
 
   const covered = new Set<string>();
@@ -189,7 +193,7 @@ test('placementQuestions returns 15 distinct questions and placementResult score
   assert.deepEqual(allWrong.mastered, {});
 });
 
-test('lessonKnown and forYou filter known/finished lessons and prioritize mistakes', () => {
+test('lessonKnown uses the placement test', () => {
   const sampleLand = lessons.find((l) => l.kind === 'land')!;
   assert.equal(lessonKnown(sampleLand, null, metaById, countryById), false);
 
@@ -207,23 +211,6 @@ test('lessonKnown and forYou filter known/finished lessons and prioritize mistak
   const mistakes = mistakesLesson([real.uniqueMetas[0].id], new Set(real.uniqueMetas.map((m) => m.id)))!;
   assert.equal(lessonKnown(mistakes, knownPlacement, metaById, countryById), false);
 
-  const finishedLesson = lessons.find((l) => l.id !== sampleLand.id)!;
-  const stats: Record<string, LessonStats> = {
-    [finishedLesson.id]: { done: 1, best: 100 },
-  };
-  const recs = forYou({
-    lessons,
-    stats,
-    placement: knownPlacement,
-    mistakes,
-    metaById,
-    countryById,
-    n: 5,
-  });
-  assert.ok(recs.length <= 5 && recs.length > 0);
-  assert.equal(recs[0].id, 'fehler');
-  assert.ok(!recs.some((l) => l.id === finishedLesson.id));
-  assert.ok(!recs.some((l) => l.id === sampleLand.id));
 });
 
 test('lessonXp and lessonStatus return expected values', () => {
@@ -232,4 +219,51 @@ test('lessonXp and lessonStatus return expected values', () => {
   assert.equal(lessonStatus(undefined), 'neu');
   assert.equal(lessonStatus({ done: 0, best: 0 }), 'angefangen');
   assert.equal(lessonStatus({ done: 1, best: 80 }), 'fertig');
+});
+
+test('every country belongs to exactly one unit', () => {
+  const seen = new Map<string, string>();
+  for (const unit of UNITS) {
+    for (const cid of unit.countries) {
+      assert.ok(!seen.has(cid), `${cid} in ${seen.get(cid)} and ${unit.id}`);
+      seen.set(cid, unit.id);
+    }
+  }
+  for (const c of real.countries) assert.ok(seen.has(c.id), `${c.id} has no unit`);
+  for (const cid of seen.keys()) assert.ok(countryById.has(cid), `unknown country ${cid} in UNITS`);
+});
+
+test('exams ask at most EXAM_SIZE questions, answers only from the unit', () => {
+  const rng = mulberry32(7);
+  const exams = lessons.filter((l) => l.kind === 'pruefung');
+  assert.ok(exams.length > 0);
+  for (const exam of exams) {
+    const qs = lessonQuestions(exam, ctx, rng);
+    assert.ok(qs.length > 0 && qs.length <= EXAM_SIZE, `${exam.id}: ${qs.length} questions`);
+    if (!exam.pool) continue;
+    const pool = new Set(exam.pool);
+    for (const q of qs) {
+      if (q.type === 'meta-land') for (const o of q.options) assert.ok(pool.has(o.id), `${exam.id}: ${o.id} not in unit`);
+    }
+  }
+});
+
+test('path only holds existing lessons, no nodes for tiny countries, current node is the first unfinished', () => {
+  const path = buildPath(lessons);
+  const ids = new Set(lessons.map((l) => l.id));
+  const nodes = pathNodes(path);
+  assert.ok(nodes.length > 20);
+  for (const n of nodes) assert.ok(ids.has(n.id), `missing ${n.id}`);
+  assert.equal(new Set(nodes.map((n) => n.id)).size, nodes.length, 'node used twice');
+
+  const size = (cid: string) => lessons.filter((l) => l.kind === 'land' && l.group === cid).reduce((n, l) => n + l.metaIds.length, 0);
+  for (const n of nodes) if (n.kind === 'land') assert.ok(size(n.group) >= 4, `${n.id} is a tiny country`);
+
+  assert.equal(path[0].units[0].unit.id, 'alpen');
+  assert.equal(currentNode(path, {}, () => false)?.id, nodes[0].id);
+  const stats: Record<string, LessonStats> = { [nodes[0].id]: { done: 1, best: 90 }, [nodes[1].id]: { done: 0, best: 0 } };
+  assert.equal(currentNode(path, stats, () => false)?.id, nodes[1].id);
+  assert.equal(currentNode(path, stats, (l) => l.id === nodes[1].id)?.id, nodes[2].id);
+  const allDone = Object.fromEntries(nodes.map((n) => [n.id, { done: 1, best: 100 }]));
+  assert.equal(currentNode(path, allDone, () => false), null);
 });

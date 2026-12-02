@@ -1,8 +1,17 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
 import { LessonRunner, primaryBtn, ResultView, secondaryBtn, type LessonResult } from '../components/LessonRunner.tsx';
-import { cardMetaIds, cardMetas, countries, countryById, lessonById, lessons, metaById } from '../data/index.ts';
-import { forYou, lessonQuestions, lessonXp, mistakesLesson, type Lesson } from '../lib/lessons.ts';
+import { cardMetaIds, cardMetas, countries, countryById, learningPath, lessonById, lessons, metaById } from '../data/index.ts';
+import {
+  currentNode,
+  EXAM_BONUS,
+  lessonKnown,
+  lessonQuestions,
+  lessonXp,
+  mistakesLesson,
+  pathNodes,
+  type Lesson,
+} from '../lib/lessons.ts';
 import { finishLesson, startLesson, useProgress } from '../lib/useStore.ts';
 import type { Meta } from '../types.ts';
 
@@ -20,7 +29,7 @@ function LessonPage({ id }: { id: string }) {
   );
   const [questions] = useState(() => (lesson ? lessonQuestions(lesson, { metas: cardMetas, countries }, Math.random) : []));
   const [intro] = useState<Meta[]>(() =>
-    !lesson || lesson.kind === 'fehler' || (progress.lessons[id]?.done ?? 0) > 0
+    !lesson || lesson.kind === 'fehler' || lesson.kind === 'pruefung' || (progress.lessons[id]?.done ?? 0) > 0
       ? []
       : lesson.metaIds.map((m) => metaById.get(m)).filter((m): m is Meta => Boolean(m)),
   );
@@ -46,13 +55,14 @@ function LessonPage({ id }: { id: string }) {
   }
 
   if (result) {
-    const xp = lessonXp(result.firstTryCorrect);
+    const xp = lessonXp(result.firstTryCorrect) + (lesson.kind === 'pruefung' ? EXAM_BONUS : 0);
+    // next stop: the following path node, else the next lesson of the same list, else wherever the path stands
+    const path = pathNodes(learningPath);
     const sameGroup = lessons.filter((l) => l.kind === lesson.kind && l.group === lesson.group);
+    const inPath = path.findIndex((l) => l.id === lesson.id);
     const next =
-      sameGroup[sameGroup.findIndex((l) => l.id === lesson.id) + 1] ??
-      forYou({ lessons, stats: progress.lessons, placement: progress.placement, mistakes: null, metaById, countryById }).find(
-        (l) => l.id !== lesson.id,
-      );
+      (inPath >= 0 ? path[inPath + 1] : sameGroup[sameGroup.findIndex((l) => l.id === lesson.id) + 1]) ??
+      currentNode(learningPath, progress.lessons, (l) => l.id === lesson.id || lessonKnown(l, progress.placement, metaById, countryById));
     return (
       <ResultView xp={xp} firstTryCorrect={result.firstTryCorrect} total={result.total}>
         {next && (
@@ -61,7 +71,7 @@ function LessonPage({ id }: { id: string }) {
           </Link>
         )}
         <Link to="/" className={secondaryBtn}>
-          Zur Übersicht
+          Zum Lernpfad
         </Link>
       </ResultView>
     );
@@ -74,7 +84,11 @@ function LessonPage({ id }: { id: string }) {
       questions={questions}
       onExit={() => navigate('/')}
       onFinish={(r) => {
-        finishLesson(lesson.id, Math.round((r.firstTryCorrect / r.total) * 100), lessonXp(r.firstTryCorrect));
+        finishLesson(
+          lesson.id,
+          Math.round((r.firstTryCorrect / r.total) * 100),
+          lessonXp(r.firstTryCorrect) + (lesson.kind === 'pruefung' ? EXAM_BONUS : 0),
+        );
         setResult(r);
       }}
     />
