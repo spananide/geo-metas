@@ -32,14 +32,14 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Mercosur-Schild, alt grau",
-  "text": "Neu: weiß mit blauem Band „BRASIL“. Alt: grau mit Stadtname.",
+  "text": "Neu: weiß mit blauem Band oben, dort „BRASIL“ und (auf Portugiesisch) „MERCOSUL“. Alt: grau mit Stadtname.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
    "text": "#111111",
    "sample": "ABC1D23",
-   "band": "#003399",
-   "code": "BR"
+   "top": "#003399",
+   "topText": "MERCOSUL"
   }
  },
  {
@@ -71,7 +71,7 @@
   "confusions": [
    {
     "country": "pt",
-    "hint": "Portugal: EU-Kennzeichen."
+    "hint": "EU-Kennzeichen."
    }
   ]
  },

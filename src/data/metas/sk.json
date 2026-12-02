@@ -9,7 +9,7 @@
   "confusions": [
    {
     "country": "cz",
-    "hint": "Tschechien: kein Wappen, beginnt mit Ziffer."
+    "hint": "Kein Wappen, beginnt mit Ziffer."
    }
   ],
   "visual": {
@@ -64,7 +64,7 @@
   "confusions": [
    {
     "country": "cz",
-    "hint": "Tschechien: weiß, schwarze Kappe, oranger Reflektor."
+    "hint": "Weiß, schwarze Kappe, oranger Reflektor."
    }
   ]
  },

@@ -99,7 +99,7 @@ m('us', 'landschaft', 'e', 's', 'Vulkaninseln, Regenbogen-Kennzeichen', 'Tropisc
 // Kanada
 m('ca', 'kennzeichen', 'f', 'm', '„Yours to Discover“ mit Krone', 'Weiß mit blauer Schrift und Krone.', { region: 'Ontario' });
 m('ca', 'kennzeichen', 'f', 'm', 'Kennzeichen mit Sonne und blauer Schrift', 'Weiß mit blauer Schrift und Sonne.', { region: 'British Columbia' });
-m('ca', 'landschaft', 'e', 's', 'Flache Prärie mit Getreidesilos', 'Saskatchewan, Manitoba, Alberta-Osten: völlig flach, Weizen, Getreidesilos.', { region: 'Prärie' });
+m('ca', 'landschaft', 'e', 's', 'Flach, Weizen und Getreidesilos', 'Saskatchewan, Manitoba, Alberta-Osten: völlig flach, Weizen, Getreidesilos.', { region: 'Prärie' });
 // Mexiko
 m('mx', 'landschaft', 'e', 's', 'Wüste mit Säulenkakteen am Meer', 'Trocken, Säulenkakteen, Meer nah.', { region: 'Baja California' });
 m('mx', 'landschaft', 'e', 'm', 'Flach, Kalkstein, niedriger Wald', 'Völlig flach, dichter niedriger Wald, Kalkstein.', { region: 'Yucatán' });

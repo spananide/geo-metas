@@ -56,7 +56,7 @@ m('li', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Mittel- und Randlinie
 m('li', 'sprache', 'e', 's', 'Deutsch ohne ß', 'Wie in der Schweiz wird „ss“ statt ß geschrieben. Das Land liegt im Rheintal zwischen Schweiz und Österreich.', { cf: [['ch', 'Schweiz: kaum zu unterscheiden außer am Kennzeichen.']] });
 
 // ---------- Niederlande ----------
-m('nl', 'kennzeichen', 'e', 's', 'Gelbes Kennzeichen „NL“', 'Vorn und hinten gelb mit EU-Band „NL“ und Bindestrichen (z. B. AB-123-C).', { mn: 'Gelb vorn und hinten: Niederlande oder Luxemburg.', v: plate(Y, K, 'eu', 'NL', 'AB-123-C'), cf: [['lu', 'Luxemburg: auch gelb, Band „L“, kürzere Nummer.'], ['gb', 'Großbritannien: nur hinten gelb.']] });
+m('nl', 'kennzeichen', 'e', 's', 'Gelbes Kennzeichen „NL“', 'Vorn und hinten gelb mit EU-Band „NL“ und Bindestrichen (z. B. AB-123-C).', { mn: 'Gelb vorn und hinten: Niederlande oder Luxemburg.', v: plate(Y, K, 'eu', 'NL', 'AB-123-C'), cf: [['lu', 'Luxemburg: auch gelb, Band „L“, kürzere Nummer.'], ['gb', 'Vereinigtes Königreich: nur hinten gelb.']] });
 m('nl', 'markierungen', 'e', 's', 'Weiße Haifischzähne und gestrichelte Ränder', 'Weiße Linien. Schmale Straßen haben oft keine Mittellinie, dafür gestrichelte Randlinien. Vorfahrt wird mit weißen Dreiecken („Haifischzähnen“) markiert.', { v: mark(W, 'keine', W, 'gestrichelt') });
 m('nl', 'strassen', 'e', 's', 'Rote Radwege', 'Radwege sind mit rotem Asphalt belegt, getrennt von der Fahrbahn. Viele Straßen aus Klinker.', { mn: 'Roter Radweg = Niederlande.' });
 m('nl', 'landschaft', 'e', 's', 'Flach, Kanäle, Deiche', 'Völlig flach, Wassergräben neben den Feldern, Deiche, Windmühlen, Reihen von Pappeln.');
@@ -127,7 +127,7 @@ m('pt', 'strassen', 'f', 'm', 'Pflastermosaik', 'Gehwege aus kleinen weißen und
 // ---------- Gibraltar ----------
 m('gi', 'kennzeichen', 'p', 'u', 'Kennzeichen mit „G“', 'Gibraltarische Kennzeichen beginnen mit „G“; spanische Autos sind häufig.');
 m('gi', 'markierungen', 'e', 'm', 'Weiße Linien, Rechtsverkehr', 'Weiße Linien. Anders als in Großbritannien wird rechts gefahren.', { v: WHITE_LINES });
-m('gi', 'sprache', 'e', 's', 'Englisch am Felsen', 'Englische Schilder, britische Telefonzellen und der große Kalkfelsen.', { cf: [['gb', 'Großbritannien: Linksverkehr.']] });
+m('gi', 'sprache', 'e', 's', 'Englisch am Felsen', 'Englische Schilder, britische Telefonzellen und der große Kalkfelsen.', { cf: [['gb', 'Vereinigtes Königreich: Linksverkehr.']] });
 
 // ---------- Malta ----------
 m('mt', 'kennzeichen', 'e', 'm', 'EU-Kennzeichen „M“', 'Weiß mit EU-Band „M“, drei Buchstaben und drei Ziffern.', { v: EU('M', 'ABC 123') });
@@ -200,8 +200,8 @@ m('gb', 'strassen', 'e', 's', 'Hecken und Steinmauern', 'Schmale Landstraßen zw
 
 // ---------- Irland ----------
 m('ie', 'kennzeichen', 'e', 's', 'Jahr, Grafschaft, Nummer', 'Weiß mit EU-Band „IRL“. Format Jahr – Grafschaft – Nummer (z. B. 191-D-12345). Darüber steht der Grafschaftsname auf Irisch.', { v: EU('IRL', '191-D-1234') });
-m('ie', 'markierungen', 'e', 's', 'Gelbe Randlinien', 'Mittellinie weiß, die Randlinien auf Landstraßen sind gelb, oft gestrichelt.', { mn: 'Gelber Rand = Irland.', v: mark(W, 'gestrichelt', '#f2c200', 'gestrichelt'), cf: [['gb', 'Großbritannien: weiße Randlinien.']] });
-m('ie', 'schilder', 'e', 's', 'Gelbe Warn-Rauten', 'Warnschilder sind gelbe Rauten mit schwarzem Rand wie in Amerika.', { v: sign('raute', Y, K), cf: [['gb', 'Großbritannien: rote Dreiecke.']] });
+m('ie', 'markierungen', 'e', 's', 'Gelbe Randlinien', 'Mittellinie weiß, die Randlinien auf Landstraßen sind gelb, oft gestrichelt.', { mn: 'Gelber Rand = Irland.', v: mark(W, 'gestrichelt', '#f2c200', 'gestrichelt'), cf: [['gb', 'Vereinigtes Königreich: weiße Randlinien.']] });
+m('ie', 'schilder', 'e', 's', 'Gelbe Warn-Rauten', 'Warnschilder sind gelbe Rauten mit schwarzem Rand wie in Amerika.', { v: sign('raute', Y, K), cf: [['gb', 'Vereinigtes Königreich: rote Dreiecke.']] });
 m('ie', 'wegweiser', 'e', 's', 'Zweisprachig, Irisch kursiv', 'Wegweiser zeigen Irisch (kursiv) über Englisch. Geschwindigkeit in km/h.', { cf: [['gb', 'Nordirland: nur Englisch, Meilen.']] });
 m('ie', 'sprache', 'e', 's', 'Englisch und Irisch', 'Irisch mit Akzenten (á, é, í, ó, ú), z. B. „Baile Átha Cliath“. Linksverkehr.');
 
@@ -213,7 +213,7 @@ m('im', 'sprache', 'f', 'm', 'Manx-Namen auf Schildern', 'Englisch, Ortsnamen au
 // ---------- Jersey ----------
 m('je', 'kennzeichen', 'f', 'm', '„J“ plus Nummer', 'Kennzeichen beginnen mit „J“ und einer Zahl, hinten gelb.', { v: plate(W, K, null, null, 'J 12345', { rearBg: Y }) });
 m('je', 'markierungen', 'e', 'm', 'Weiß und gelb, Linksverkehr', 'Britische Markierungen, Linksverkehr.', { v: mark(W, 'gestrichelt', '#f2c200', 'durchgezogen') });
-m('je', 'sprache', 'f', 's', 'Französische Straßennamen', 'Englisch, aber viele Straßen heißen „Rue de …“ oder „La …“.', { cf: [['gb', 'Großbritannien: englische Straßennamen.']] });
+m('je', 'sprache', 'f', 's', 'Französische Straßennamen', 'Englisch, aber viele Straßen heißen „Rue de …“ oder „La …“.', { cf: [['gb', 'Vereinigtes Königreich: englische Straßennamen.']] });
 
 // ---------- Dänemark ----------
 m('dk', 'kennzeichen', 'e', 's', 'Roter Rand', 'Weiß mit rotem Rand und EU-Band „DK“, Format AB 12 345.', { mn: 'Roter Rahmen wie die Flagge.', v: EU('DK', 'AB 12 345') });

@@ -10,7 +10,7 @@
   "confusions": [
    {
     "country": "de",
-    "hint": "Deutschland: keine roten Streifen, runde Plaketten."
+    "hint": "Keine roten Streifen, runde Plaketten."
    }
   ],
   "visual": {
@@ -51,11 +51,11 @@
   "confusions": [
    {
     "country": "ch",
-    "hint": "Schweiz: kein ß."
+    "hint": "Kein ß."
    },
    {
     "country": "de",
-    "hint": "Deutschland: dieselbe Schreibweise, gelbe Wegweiser."
+    "hint": "Dieselbe Schreibweise, gelbe Wegweiser."
    }
   ]
  },
@@ -69,7 +69,7 @@
   "confusions": [
    {
     "country": "de",
-    "hint": "Deutschland: gelb, Autobahn blau."
+    "hint": "Gelb, Autobahn blau."
    }
   ]
  },
@@ -83,7 +83,7 @@
   "confusions": [
    {
     "country": "de",
-    "hint": "Deutschland: fast gleich."
+    "hint": "Fast gleich."
    }
   ]
  },

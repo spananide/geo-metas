@@ -25,11 +25,11 @@
   "confusions": [
    {
     "country": "no",
-    "hint": "Norwegen: gelbe Mitte."
+    "hint": "Gelbe Mitte."
    },
    {
     "country": "fi",
-    "hint": "Finnland: gelbe Mitte."
+    "hint": "Gelbe Mitte."
    }
   ],
   "visual": {
@@ -68,7 +68,7 @@
   "confusions": [
    {
     "country": "fi",
-    "hint": "Finnland: an der Küste auch Schwedisch, sonst Finnisch."
+    "hint": "An der Küste auch Schwedisch, sonst Finnisch."
    }
   ]
  },

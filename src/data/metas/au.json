@@ -51,11 +51,11 @@
   "confusions": [
    {
     "country": "nz",
-    "hint": "Neuseeland: ebenfalls weiß."
+    "hint": "Ebenfalls weiß."
    },
    {
     "country": "us",
-    "hint": "USA: gelbe Mitte."
+    "hint": "Gelbe Mitte."
    }
   ],
   "visual": {
@@ -117,7 +117,7 @@
   "confusions": [
    {
     "country": "nz",
-    "hint": "Neuseeland: Māori-Namen mit „Wh“ und „ng“."
+    "hint": "Māori-Namen mit „Wh“ und „ng“."
    }
   ]
  }

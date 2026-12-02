@@ -4,14 +4,15 @@
   "category": "kennzeichen",
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
-  "title": "Weiß mit „PERÚ“ oben",
+  "title": "Weiß mit Landesnamen im Band oben",
   "text": "Weiß mit schwarzer Schrift und „PERÚ“ in einem Band oben.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
    "text": "#111111",
    "sample": "ABC-123",
-   "shape": "us"
+   "shape": "us",
+   "top": "#1f4fa0"
   }
  },
  {
@@ -43,7 +44,7 @@
   "confusions": [
    {
     "country": "cl",
-    "hint": "Chile: Atacama ähnlich, aber andere Kennzeichen."
+    "hint": "Atacama ähnlich, aber andere Kennzeichen."
    }
   ]
  },

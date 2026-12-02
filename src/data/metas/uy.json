@@ -11,8 +11,8 @@
    "bg": "#ffffff",
    "text": "#111111",
    "sample": "ABC 1234",
-   "band": "#003399",
-   "code": "ROU"
+   "top": "#003399",
+   "topText": "MERCOSUR"
   }
  },
  {

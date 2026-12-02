@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 import { PageHeader } from '../components/PageHeader.tsx';
-import { countries, metas } from '../data/index.ts';
+import { ProgressBar } from '../components/ProgressBar.tsx';
+import { cardMetas as metas, countries } from '../data/index.ts';
 import { today } from '../lib/dates.ts';
 import { buildSession } from '../lib/leitner.ts';
 import { learned, streak } from '../lib/store.ts';
@@ -109,29 +110,26 @@ export default function Start() {
             Fortschritt nach Kontinent
           </h2>
           <div className="divide-y divide-zinc-200 rounded-lg border border-zinc-200 dark:divide-zinc-800 dark:border-zinc-800">
-            {continentRows.map((row) => {
-              const pct = row.total > 0 ? Math.round((row.done / row.total) * 100) : 0;
-              return (
-                <Link
-                  key={row.continent}
-                  to={`/laender?k=${row.continent}`}
-                  className="flex items-center gap-4 px-4 py-3 text-sm transition-colors duration-150 hover:bg-zinc-50 dark:hover:bg-zinc-900/60"
-                >
-                  <span className="w-24 shrink-0 font-medium text-zinc-900 dark:text-zinc-100">
-                    {row.label}
-                  </span>
-                  <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800">
-                    <div
-                      className="h-full rounded-full bg-accent transition-all duration-150"
-                      style={{ width: `${pct}%` }}
-                    />
-                  </div>
-                  <span className="w-14 shrink-0 text-right tabular-nums text-xs text-zinc-500 dark:text-zinc-400">
-                    {row.done}/{row.total}
-                  </span>
-                </Link>
-              );
-            })}
+            {continentRows.map((row) => (
+              <Link
+                key={row.continent}
+                to={`/laender?k=${row.continent}`}
+                className="flex items-center gap-4 px-4 py-3 text-sm transition-colors duration-150 hover:bg-zinc-50 dark:hover:bg-zinc-900/60"
+              >
+                <span className="w-24 shrink-0 font-medium text-zinc-900 dark:text-zinc-100">
+                  {row.label}
+                </span>
+                <ProgressBar
+                  value={row.done}
+                  max={row.total}
+                  className="flex-1"
+                  label={row.label}
+                />
+                <span className="w-14 shrink-0 text-right tabular-nums text-xs text-zinc-500 dark:text-zinc-400">
+                  {row.done}/{row.total}
+                </span>
+              </Link>
+            ))}
           </div>
         </section>
       )}

@@ -43,11 +43,11 @@
   "confusions": [
    {
     "country": "it",
-    "hint": "Italien: gleiche Farben, aber italienische Ortsnamen."
+    "hint": "Gleiche Farben, aber italienische Ortsnamen."
    },
    {
     "country": "cz",
-    "hint": "Tschechien: ebenfalls blau/grün."
+    "hint": "Ebenfalls blau/grün."
    }
   ]
  },
@@ -62,11 +62,11 @@
   "confusions": [
    {
     "country": "de",
-    "hint": "Deutschland: „Straße“."
+    "hint": "„Straße“."
    },
    {
     "country": "at",
-    "hint": "Österreich: „Straße“."
+    "hint": "„Straße“."
    }
   ]
  },

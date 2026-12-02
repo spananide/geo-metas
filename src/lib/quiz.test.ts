@@ -304,3 +304,65 @@ test('passt-nicht picks a true odd-one-out country', () => {
     }
   }
 });
+
+test('passt-nicht groups #f7c600 and #f2c200 as gelb using colorName', () => {
+  const yellowCountries = countries.slice(0, 4); // de, at, ch, gb (all N hemisphere)
+  const yellowMetas: Meta[] = [
+    {
+      id: 'de-p',
+      country: 'de',
+      category: 'kennzeichen',
+      difficulty: 'einsteiger',
+      reliability: 'sicher',
+      title: 'Schild 1',
+      text: 'Text 1',
+      visual: { type: 'plate', bg: '#f7c600', text: '#111111' },
+    },
+    {
+      id: 'at-p',
+      country: 'at',
+      category: 'kennzeichen',
+      difficulty: 'einsteiger',
+      reliability: 'sicher',
+      title: 'Schild 2',
+      text: 'Text 2',
+      visual: { type: 'plate', bg: '#f2c200', text: '#111111' },
+    },
+    {
+      id: 'ch-p',
+      country: 'ch',
+      category: 'kennzeichen',
+      difficulty: 'einsteiger',
+      reliability: 'sicher',
+      title: 'Schild 3',
+      text: 'Text 3',
+      visual: { type: 'plate', bg: '#f7c600', text: '#111111' },
+    },
+    {
+      id: 'gb-p',
+      country: 'gb',
+      category: 'kennzeichen',
+      difficulty: 'einsteiger',
+      reliability: 'sicher',
+      title: 'Schild 4',
+      text: 'Text 4',
+      visual: { type: 'plate', bg: '#ffffff', text: '#111111' },
+    },
+  ];
+
+  const questions = generateQuiz({
+    types: ['passt-nicht'],
+    count: 10,
+    metas: yellowMetas,
+    countries: yellowCountries,
+    allMetas: yellowMetas,
+    rng: mulberry32(11),
+  });
+
+  const plateQ = questions.find((q) => q.property === 'Kennzeichenfarbe');
+  assert.ok(plateQ);
+  assert.equal(plateQ.options[plateQ.answer].id, 'gb');
+  assert.ok(plateQ.explain.includes('gelb'));
+  assert.ok(plateQ.explain.includes('weiß'));
+  assert.ok(!plateQ.explain.includes('#'));
+});

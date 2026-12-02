@@ -1,4 +1,5 @@
 import type { Country, Meta } from '../types.ts';
+import { colorName } from './colors.ts';
 
 export type QuizType = 'meta-land' | 'land-meta' | 'vorwahl' | 'domain' | 'passt-nicht';
 
@@ -155,9 +156,13 @@ export function generateQuiz(opts: {
   const usedDomainCountries = new Set<string>();
   const usedPasstNichtKeys = new Set<string>();
 
+  // a title true in several countries ("Weiße Linien") has no single answer
+  const titleCountries = new Map<string, Set<string>>();
+  for (const m of allMetas) titleCountries.set(m.title, (titleCountries.get(m.title) ?? new Set()).add(m.country));
+
   const buildMetaLand = (): Question | null => {
     const candidates = shuffle(
-      metas.filter((m) => !usedMetaIds.has(m.id) && countryById.has(m.country)),
+      metas.filter((m) => !usedMetaIds.has(m.id) && countryById.has(m.country) && titleCountries.get(m.title)!.size === 1),
       rng,
     );
     for (const m of candidates) {
@@ -195,7 +200,8 @@ export function generateQuiz(opts: {
         (m) =>
           !usedMetaIds.has(m.id) &&
           !usedLandMetaCountries.has(m.country) &&
-          countryById.has(m.country),
+          countryById.has(m.country) &&
+          titleCountries.get(m.title)!.size === 1,
       ),
       rng,
     );
@@ -203,7 +209,7 @@ export function generateQuiz(opts: {
     for (const m of candidates) {
       const targetCountry = countryById.get(m.country)!;
       const catMetas = (metasByCat.get(m.category) ?? []).filter(
-        (other) => other.country !== m.country && other.id !== m.id,
+        (other) => other.country !== m.country && other.id !== m.id && titleCountries.get(other.title)!.size === 1,
       );
       if (catMetas.length < 3) continue;
 
@@ -313,10 +319,14 @@ export function generateQuiz(opts: {
         if (c.hemisphere === 'N') return 'Nord';
         if (c.hemisphere === 'S') return 'Süd';
         return null;
-      case 'plateColor':
-        return firstPlateBg.get(c.id) ?? null;
-      case 'centerLine':
-        return firstMarkingCenter.get(c.id) ?? null;
+      case 'plateColor': {
+        const hex = firstPlateBg.get(c.id);
+        return hex ? colorName(hex) : null;
+      }
+      case 'centerLine': {
+        const hex = firstMarkingCenter.get(c.id);
+        return hex ? colorName(hex) : null;
+      }
     }
   };
 

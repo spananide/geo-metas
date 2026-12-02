@@ -10,11 +10,11 @@
   "confusions": [
    {
     "country": "lu",
-    "hint": "Luxemburg: auch gelb, Band „L“, kürzere Nummer."
+    "hint": "Auch gelb, Band „L“, kürzere Nummer."
    },
    {
     "country": "gb",
-    "hint": "Großbritannien: nur hinten gelb."
+    "hint": "Nur hinten gelb."
    }
   ],
   "visual": {
@@ -80,7 +80,7 @@
   "confusions": [
    {
     "country": "be",
-    "hint": "Belgien: Betonmasten sind dagegen sichtbar."
+    "hint": "Betonmasten sind dagegen sichtbar."
    }
   ]
  },

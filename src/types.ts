@@ -40,6 +40,8 @@ export type Visual =
       sample?: string;
       rearBg?: string;
       shape?: 'lang' | 'kurz' | 'us';
+      top?: string;
+      topText?: string;
     }
   | {
       type: 'bollard';

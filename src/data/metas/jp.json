@@ -68,11 +68,11 @@
   "confusions": [
    {
     "country": "tw",
-    "hint": "Taiwan: nur chinesische Zeichen, keine Silbenzeichen."
+    "hint": "Nur chinesische Zeichen, keine Silbenzeichen."
    },
    {
     "country": "kr",
-    "hint": "Korea: Hangul mit Kreisen."
+    "hint": "Hangul mit Kreisen."
    }
   ]
  }

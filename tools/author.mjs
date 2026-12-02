@@ -8,6 +8,7 @@ import { resolve } from 'node:path';
 const D = { e: 'einsteiger', f: 'fortgeschritten', p: 'profi' };
 const R = { s: 'sicher', m: 'meistens', u: 'unsicher' };
 const byCountry = new Map();
+const NAMES = Object.fromEntries(JSON.parse(readFileSync('src/data/countries.json', 'utf8')).map((c) => [c.id, c.name]));
 
 globalThis.m = (cc, category, d, r, title, text, x = {}) => {
   const list = byCountry.get(cc) || [];
@@ -18,7 +19,8 @@ globalThis.m = (cc, category, d, r, title, text, x = {}) => {
   if (x.region) e.region = x.region;
   Object.assign(e, { difficulty: D[d], reliability: R[r], title, text });
   if (x.mn) e.mnemonic = x.mn;
-  if (x.cf) e.confusions = x.cf.map(([country, hint]) => ({ country, hint }));
+  // hints are written as "Land: …"; the UI already shows the country, so drop that prefix
+  if (x.cf) e.confusions = x.cf.map(([country, hint]) => ({ country, hint: hint.replace(/^[^:]{2,30}: /, (p) => p.slice(0, -2) === NAMES[country] ? '' : p).replace(/^./, (c) => c.toUpperCase()) }));
   if (x.v) e.visual = x.v;
   if (x.img) e.image = x.img;
   list.push(e);

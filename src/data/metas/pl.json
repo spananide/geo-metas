@@ -45,11 +45,11 @@
   "confusions": [
    {
     "country": "se",
-    "hint": "Schweden: ebenfalls gelbe Warnschilder, aber ganz andere Landschaft und Sprache."
+    "hint": "Ebenfalls gelbe Warnschilder, aber ganz andere Landschaft und Sprache."
    },
    {
     "country": "cz",
-    "hint": "Tschechien: weißer Grund."
+    "hint": "Weißer Grund."
    }
   ],
   "visual": {

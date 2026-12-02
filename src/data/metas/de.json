@@ -10,7 +10,7 @@
   "confusions": [
    {
     "country": "at",
-    "hint": "Österreich: rot-weiß-roter Rand oben und unten, Wappen in der Mitte."
+    "hint": "Rot-weiß-roter Rand oben und unten, Wappen in der Mitte."
    }
   ],
   "visual": {
@@ -32,7 +32,7 @@
   "confusions": [
    {
     "country": "at",
-    "hint": "Österreich: sehr ähnliche Leitpfosten."
+    "hint": "Sehr ähnliche Leitpfosten."
    }
   ],
   "visual": {
@@ -111,11 +111,11 @@
   "confusions": [
    {
     "country": "ch",
-    "hint": "Schweiz: „Strasse“ ohne ß."
+    "hint": "„Strasse“ ohne ß."
    },
    {
     "country": "at",
-    "hint": "Österreich: gleiche Schreibweise, eigene Wörter wie „Gasse“ sehr häufig."
+    "hint": "Gleiche Schreibweise, eigene Wörter wie „Gasse“ sehr häufig."
    }
   ]
  },

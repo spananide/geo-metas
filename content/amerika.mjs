@@ -2,7 +2,7 @@
 const YW = mark('#f2c200', 'gestrichelt', W, 'durchgezogen');
 const YDW = mark('#f2c200', 'doppelt', W, 'durchgezogen');
 const DIAMOND = sign('raute', Y, K);
-const MERCOSUR = (code, sample) => plate(W, K, null, null, sample, { band: '#003399', code });
+const MERCOSUR = (name, sample) => plate(W, K, null, null, sample, { top: '#003399', topText: name });
 
 // ---------- USA ----------
 m('us', 'kennzeichen', 'e', 's', 'Jeder Bundesstaat anders, oft nur hinten', 'Kennzeichen unterscheiden sich je Staat in Farbe und Motiv. In rund 20 Staaten gibt es vorn kein Kennzeichen. Format kurz und breit (30 × 15 cm).', { mn: 'Kein Kennzeichen vorn: Amerika, nicht Europa.', v: plate(W, '#1b2a6b', null, null, 'ABC 1234', { shape: 'us' }) });
@@ -15,8 +15,8 @@ m('us', 'sprache', 'e', 's', 'Englisch, im Süden auch Spanisch', 'Englisch, an 
 
 // ---------- Kanada ----------
 m('ca', 'kennzeichen', 'e', 's', 'Je Provinz anders', 'Ontario: weiß-blau, Québec: nur hinten mit „Je me souviens“, Alberta: nur hinten. Viele Provinzen ohne Frontkennzeichen.', { v: plate(W, '#1b2a6b', null, null, 'ABCD 123', { shape: 'us' }) });
-m('ca', 'markierungen', 'e', 's', 'Gelbe Mitte, weiße Ränder', 'Wie in den USA.', { v: YW, cf: [['us', 'USA: gleiche Farben, aber Meilen.']] });
-m('ca', 'schilder', 'e', 's', 'km/h und „MAXIMUM“', 'Tempolimits in km/h, oft mit dem Wort „MAXIMUM“. In Québec Stoppschilder „ARRÊT“.', { mn: 'Kilometer + gelbe Rauten = Kanada.', cf: [['us', 'USA: „SPEED LIMIT“ in mph.']] });
+m('ca', 'markierungen', 'e', 's', 'Gelbe Mitte, weiße Ränder', 'Wie in den USA.', { v: YW, cf: [['us', 'Vereinigte Staaten: gleiche Farben, aber Meilen.']] });
+m('ca', 'schilder', 'e', 's', 'km/h und „MAXIMUM“', 'Tempolimits in km/h, oft mit dem Wort „MAXIMUM“. In Québec Stoppschilder „ARRÊT“.', { mn: 'Kilometer + gelbe Rauten = Kanada.', cf: [['us', 'Vereinigte Staaten: „SPEED LIMIT“ in mph.']] });
 m('ca', 'sprache', 'e', 's', 'Französisch auf Schildern in Amerika', 'Québec und Teile von New Brunswick beschriften Französisch, sonst Englisch.', { cf: [['fr', 'Frankreich: ganz andere Schilder und Linien.']] });
 m('ca', 'masten', 'e', 's', 'Holzmasten', 'Holzmasten wie in den USA.');
 
@@ -90,7 +90,7 @@ m('ec', 'kennzeichen', 'f', 'u', 'Weiß mit farbigem Streifen oben', 'Kennzeiche
 m('ec', 'sprache', 'e', 's', 'Spanisch, Anden und Küste', 'Spanisch; Hochland mit Vulkanen, tropische Küste.');
 
 // ---------- Peru ----------
-m('pe', 'kennzeichen', 'f', 'm', 'Weiß mit „PERÚ“ oben', 'Weiß mit schwarzer Schrift und „PERÚ“ in einem Band oben.', { v: plate(W, K, null, null, 'ABC-123', { shape: 'us' }) });
+m('pe', 'kennzeichen', 'f', 'm', 'Weiß mit Landesnamen im Band oben', 'Weiß mit schwarzer Schrift und „PERÚ“ in einem Band oben.', { v: plate(W, K, null, null, 'ABC-123', { shape: 'us', top: '#1f4fa0' }) });
 m('pe', 'markierungen', 'e', 'm', 'Gelbe Mitte', 'Mittellinien meist gelb.', { v: YW });
 m('pe', 'landschaft', 'e', 's', 'Küstenwüste und Hochanden', 'Die Küste ist Wüste mit Sand und Lehmziegeln, das Hochland karg und hoch.', { cf: [['cl', 'Chile: Atacama ähnlich, aber andere Kennzeichen.']] });
 m('pe', 'fahrzeuge', 'e', 's', 'Mototaxis', 'Dreirädrige Mototaxis sind überall.');
@@ -109,18 +109,18 @@ m('cl', 'sprache', 'e', 's', 'Spanisch, „Ruta“', 'Spanisch.');
 m('cl', 'landschaft', 'e', 's', 'Lang und schmal', 'Wüste im Norden, Weinbau in der Mitte, Wald und Fjorde im Süden; die Anden immer im Osten.', { cf: [['ar', 'Argentinien: Anden im Westen.']] });
 
 // ---------- Argentinien ----------
-m('ar', 'kennzeichen', 'e', 's', 'Mercosur-Schild oder altes schwarzes', 'Neu: weiß mit blauem Band „ARGENTINA“ oben. Alt: schwarz mit weißer Schrift.', { mn: 'Schwarzes Schild in Südamerika = Argentinien.', v: MERCOSUR('RA', 'AB 123 CD') });
+m('ar', 'kennzeichen', 'e', 's', 'Mercosur-Schild oder altes schwarzes', 'Neu: weiß mit blauem Band „ARGENTINA“ oben. Alt: schwarz mit weißer Schrift.', { mn: 'Schwarzes Schild in Südamerika = Argentinien.', v: MERCOSUR('MERCOSUR', 'AB 123 CD') });
 m('ar', 'markierungen', 'e', 'u', 'Weiße und gelbe Linien', 'Mittellinien weiß oder gelb; nicht sicher geprüft.');
 m('ar', 'sprache', 'e', 's', 'Spanisch, „Ruta Nacional“', 'Spanisch; Fernstraßen heißen „Ruta“.');
 m('ar', 'landschaft', 'e', 'm', 'Pampa', 'Weite, flache Pampa mit Rindern und Eukalyptus-Reihen.', { cf: [['uy', 'Uruguay: ähnlich flach.']] });
 
 // ---------- Uruguay ----------
-m('uy', 'kennzeichen', 'e', 'm', 'Mercosur-Schild, drei Buchstaben', 'Weiß mit blauem Band oben.', { v: MERCOSUR('ROU', 'ABC 1234') });
+m('uy', 'kennzeichen', 'e', 'm', 'Mercosur-Schild, drei Buchstaben', 'Weiß mit blauem Band oben.', { v: MERCOSUR('MERCOSUR', 'ABC 1234') });
 m('uy', 'markierungen', 'e', 'u', 'Weiße Linien', 'Mittellinien meist weiß; nicht sicher geprüft.');
 m('uy', 'sprache', 'e', 's', 'Spanisch, flaches Grasland', 'Spanisch; flach bis hügelig, Weideland.');
 
 // ---------- Brasilien ----------
-m('br', 'kennzeichen', 'e', 's', 'Mercosur-Schild, alt grau', 'Neu: weiß mit blauem Band „BRASIL“. Alt: grau mit Stadtname.', { v: MERCOSUR('BR', 'ABC1D23') });
+m('br', 'kennzeichen', 'e', 's', 'Mercosur-Schild, alt grau', 'Neu: weiß mit blauem Band oben, dort „BRASIL“ und (auf Portugiesisch) „MERCOSUL“. Alt: grau mit Stadtname.', { v: MERCOSUR('MERCOSUL', 'ABC1D23') });
 m('br', 'markierungen', 'e', 's', 'Gelbe Mitte, weiße Ränder', 'Doppelte gelbe Mittellinien sind häufig.', { v: YDW });
 m('br', 'sprache', 'e', 's', 'Portugiesisch: „Rua“, „ã“, „ç“', 'Portugiesisch, „Rua“, „Avenida“, „-ção“.', { cf: [['pt', 'Portugal: EU-Kennzeichen.']] });
 m('br', 'telefon-domain', 'f', 's', 'Zweistellige Vorwahl in Klammern', 'Telefonnummern auf Werbung mit Ortsvorwahl in Klammern, z. B. (11) für São Paulo.');

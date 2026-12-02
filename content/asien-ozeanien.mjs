@@ -10,7 +10,7 @@ m('jp', 'kennzeichen', 'e', 's', 'Klein, weiß mit grüner Schrift oder gelb', '
 m('jp', 'markierungen', 'e', 's', 'Weiße Mitte, gelb heißt Überholverbot', 'Mittellinien weiß; gelbe Mittellinie = Überholverbot. ' + LEFT, { v: WL });
 m('jp', 'schilder', 'e', 's', 'Gelbe Warnrauten, Stopp als rotes Dreieck', 'Warnschilder sind gelbe Rauten. Stoppschilder sind auf der Spitze stehende rote Dreiecke mit „止まれ“.', { mn: 'Rotes Dreieck nach unten = Japan.', v: sign('dreieck', RED, W, '止まれ') });
 m('jp', 'masten', 'e', 's', 'Betonmasten mit gelb-schwarzen Manschetten', 'Viele Leitungen, Betonmasten mit gelb-schwarz gestreiftem Schutz unten.');
-m('jp', 'sprache', 'e', 's', 'Kanji, Hiragana, Katakana', 'Gemischte Schrift aus Kanji und runden Silbenzeichen (Hiragana), eckigen Katakana.', { cf: [['tw', 'Taiwan: nur chinesische Zeichen, keine Silbenzeichen.'], ['kr', 'Korea: Hangul mit Kreisen.']] });
+m('jp', 'sprache', 'e', 's', 'Kanji, Hiragana, Katakana', 'Gemischte Schrift aus Kanji und runden Silbenzeichen (Hiragana), eckigen Katakana.', { cf: [['tw', 'Taiwan: nur chinesische Zeichen, keine Silbenzeichen.'], ['kr', 'Südkorea: Hangul mit Kreisen.']] });
 
 // ---------- Südkorea ----------
 m('kr', 'kennzeichen', 'f', 'm', 'Weiß mit Hangul-Zeichen in der Mitte', 'Weißes, langes Kennzeichen, Ziffern mit einem Hangul-Zeichen dazwischen (z. B. 12가 3456).', { v: plate(W, K, null, null, '12가 3456') });
@@ -25,7 +25,7 @@ m('tw', 'sprache', 'e', 's', 'Traditionelle chinesische Zeichen', 'Nur chinesisc
 m('tw', 'fahrzeuge', 'e', 's', 'Sehr viele Roller', 'Roller in Massen, eigene Wartezonen an Ampeln.');
 
 // ---------- Hongkong ----------
-m('hk', 'kennzeichen', 'e', 's', 'Vorn weiß, hinten gelb', 'Wie in Großbritannien: vorn weiß, hinten gelb, kurze Nummern (AB 1234).', { v: plate(W, K, null, null, 'AB 1234', { rearBg: Y }), cf: [['gb', 'Großbritannien: andere Schrift auf Schildern.']] });
+m('hk', 'kennzeichen', 'e', 's', 'Vorn weiß, hinten gelb', 'Wie in Großbritannien: vorn weiß, hinten gelb, kurze Nummern (AB 1234).', { v: plate(W, K, null, null, 'AB 1234', { rearBg: Y }), cf: [['gb', 'Vereinigtes Königreich: andere Schrift auf Schildern.']] });
 m('hk', 'markierungen', 'e', 'm', 'Linksverkehr, gelbe Parkverbotslinien', LEFT + ' Mittellinien weiß, am Rand oft gelbe Linien.', { v: mark(W, 'gestrichelt', '#f2c200', 'doppelt') });
 m('hk', 'sprache', 'e', 's', 'Chinesisch und Englisch', 'Zweisprachige Schilder, traditionelle Zeichen. Sehr dicht, Hochhäuser.');
 
@@ -164,7 +164,7 @@ m('vn', 'sonstiges', 'p', 'u', 'Abdeckung unsicher', 'Ob und wo es offizielle Ab
 
 // ---------- Australien ----------
 m('au', 'kennzeichen', 'e', 's', 'Je Bundesstaat anders', 'Format wie in Europa lang, Farbe und Slogan je Staat (NSW gelb oder weiß, Victoria weiß mit blau).', { v: plate(W, BLU, null, null, 'ABC 123') });
-m('au', 'markierungen', 'e', 's', 'Weiße Mittellinien', LEFT + ' Alle Linien weiß.', { v: WL, cf: [['nz', 'Neuseeland: ebenfalls weiß.'], ['us', 'USA: gelbe Mitte.']] });
+m('au', 'markierungen', 'e', 's', 'Weiße Mittellinien', LEFT + ' Alle Linien weiß.', { v: WL, cf: [['nz', 'Neuseeland: ebenfalls weiß.'], ['us', 'Vereinigte Staaten: gelbe Mitte.']] });
 m('au', 'schilder', 'e', 's', 'Gelbe Warnrauten', 'Warnschilder gelbe Rauten, Tempo in km/h im roten Kreis.', { v: DIAMOND });
 m('au', 'poller', 'f', 'm', 'Weißer Pfosten mit rotem Reflektor', 'Weiße Leitpfosten mit schwarzem Kopf und rotem Reflektor auf der linken Straßenseite.', { v: bol('#f4f4f4', RED, { cap: K, shape: 'eckig' }) });
 m('au', 'landschaft', 'e', 's', 'Rote Erde und Eukalyptus', 'Rote Erde im Outback, Eukalyptusbäume, sehr weite Landschaft.');

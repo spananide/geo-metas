@@ -26,11 +26,11 @@
   "confusions": [
    {
     "country": "fi",
-    "hint": "Finnland: auch gelbe Mittellinie."
+    "hint": "Auch gelbe Mittellinie."
    },
    {
     "country": "se",
-    "hint": "Schweden: weiß."
+    "hint": "Weiß."
    }
   ],
   "visual": {

@@ -46,6 +46,11 @@ for (const [path, entries] of Object.entries(metaModules).sort(([a], [b]) =>
   metasByCountry.set(countryId, countryMetas);
 }
 
+// Global order = order of new flashcards: easy and certain first, countries mixed (stable hash, not alphabetical).
+const RANK: Record<string, number> = { einsteiger: 0, fortgeschritten: 1, profi: 2, sicher: 0, meistens: 1, unsicher: 2 };
+const hash = (s: string) => [...s].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) | 0, 7);
+metas.sort((a, b) => RANK[a.difficulty] - RANK[b.difficulty] || RANK[a.reliability] - RANK[b.reliability] || hash(a.id) - hash(b.id));
+
 let worldPromise: Promise<Record<string, string>> | undefined;
 
 export function loadWorld(): Promise<Record<string, string>> {
@@ -56,3 +61,11 @@ export function loadWorld(): Promise<Record<string, string>> {
   }
   return worldPromise;
 }
+
+// Flashcards and progress only use metas whose title is unique to one country:
+// "Weiße Linien" or "Englisch" are true in many countries and can't be answered with "Welches Land?".
+const titleCountries = new Map<string, Set<string>>();
+for (const m of metas) titleCountries.set(m.title, (titleCountries.get(m.title) ?? new Set()).add(m.country));
+export const cardMetas: Meta[] = metas.filter((m) => titleCountries.get(m.title)!.size === 1);
+export const cardMetasByCountry = new Map<string, Meta[]>();
+for (const m of cardMetas) cardMetasByCountry.set(m.country, [...(cardMetasByCountry.get(m.country) ?? []), m]);

@@ -50,6 +50,17 @@ function isColor(v) {
   return typeof v === 'string' && HEX_COLOR_RE.test(v);
 }
 
+function escapeRegExp(s) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function titleContainsTerm(title, term) {
+  const clean = term.trim();
+  if (!clean) return false;
+  const re = new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(clean)}(?![\\p{L}\\p{N}])`, 'iu');
+  return re.test(title);
+}
+
 function readJson(filePath, label) {
   try {
     return JSON.parse(readFileSync(filePath, 'utf8'));
@@ -165,6 +176,12 @@ function validateVisual(v, ctx) {
       }
       if (v.shape !== undefined && !PLATE_SHAPES.has(v.shape)) {
         errors.push(`${ctx}: visual.shape "${v.shape}" ist ungültig.`);
+      }
+      if (v.top !== undefined && !isColor(v.top)) {
+        errors.push(`${ctx}: visual.top muss eine Hex-Farbe sein.`);
+      }
+      if (v.topText !== undefined && typeof v.topText !== 'string') {
+        errors.push(`${ctx}: visual.topText muss ein String sein.`);
       }
       break;
     }
@@ -285,6 +302,22 @@ if (existsSync(metasDir)) {
       }
       if (!isNonEmptyString(m.title)) {
         errors.push(`${ctx}: "title" muss ein nicht-leerer String sein.`);
+      } else {
+        if (country) {
+          if (titleContainsTerm(m.title, country.name)) {
+            errors.push(`${ctx}: "title" darf den eigenen Ländernamen "${country.name}" nicht enthalten.`);
+          }
+          if (Array.isArray(country.aliases)) {
+            for (const alias of country.aliases) {
+              if (typeof alias === 'string' && alias.trim().length >= 4 && titleContainsTerm(m.title, alias)) {
+                errors.push(`${ctx}: "title" darf den eigenen Alias "${alias}" nicht enthalten.`);
+              }
+            }
+          }
+        }
+        if (isNonEmptyString(m.region) && titleContainsTerm(m.title, m.region)) {
+          errors.push(`${ctx}: "title" darf die eigene Region "${m.region}" nicht enthalten.`);
+        }
       }
       if (!isNonEmptyString(m.text)) {
         errors.push(`${ctx}: "text" muss ein nicht-leerer String sein.`);

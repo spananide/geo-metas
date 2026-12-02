@@ -23,7 +23,7 @@
   "region": "Prärie",
   "difficulty": "einsteiger",
   "reliability": "sicher",
-  "title": "Flache Prärie mit Getreidesilos",
+  "title": "Flach, Weizen und Getreidesilos",
   "text": "Saskatchewan, Manitoba, Alberta-Osten: völlig flach, Weizen, Getreidesilos."
  },
  {
@@ -51,7 +51,7 @@
   "confusions": [
    {
     "country": "us",
-    "hint": "USA: gleiche Farben, aber Meilen."
+    "hint": "Gleiche Farben, aber Meilen."
    }
   ],
   "visual": {
@@ -77,7 +77,7 @@
   "confusions": [
    {
     "country": "us",
-    "hint": "USA: „SPEED LIMIT“ in mph."
+    "hint": "„SPEED LIMIT“ in mph."
    }
   ]
  },
@@ -91,7 +91,7 @@
   "confusions": [
    {
     "country": "fr",
-    "hint": "Frankreich: ganz andere Schilder und Linien."
+    "hint": "Ganz andere Schilder und Linien."
    }
   ]
  },

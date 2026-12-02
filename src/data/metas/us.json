@@ -111,7 +111,7 @@
   "confusions": [
    {
     "country": "ca",
-    "hint": "Kanada: gleiche Linienfarben."
+    "hint": "Gleiche Linienfarben."
    }
   ],
   "visual": {
@@ -136,7 +136,7 @@
   "confusions": [
    {
     "country": "ca",
-    "hint": "Kanada: km/h und „MAXIMUM“."
+    "hint": "Km/h und „MAXIMUM“."
    }
   ],
   "visual": {

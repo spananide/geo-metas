@@ -28,6 +28,8 @@ function SinglePlate({
   band,
   code,
   sample,
+  top,
+  topText,
   clipId,
 }: {
   offsetX: number;
@@ -39,12 +41,30 @@ function SinglePlate({
   band?: string;
   code?: string;
   sample: string;
+  top?: string;
+  topText?: string;
   clipId: string;
 }) {
   const hasBand = Boolean(band);
   const bandW = hasBand ? (w > 400 ? 52 : 44) : 0;
+  const topH = top ? Math.round((h - 4) * 0.24) : 0;
   const textAreaCenterX = offsetX + bandW + (w - bandW) / 2;
-  const fontSize = w > 400 ? (sample.length > 9 ? 42 : 52) : sample.length > 7 ? 34 : 42;
+  const textAreaCenterY = top ? 2 + topH + (h - 4 - topH) / 2 + 1 : h / 2 + 2;
+  const fontSize = top
+    ? w > 400
+      ? sample.length > 9
+        ? 36
+        : 44
+      : sample.length > 7
+        ? 32
+        : 40
+    : w > 400
+      ? sample.length > 9
+        ? 42
+        : 52
+      : sample.length > 7
+        ? 34
+        : 42;
 
   return (
     <g>
@@ -96,9 +116,36 @@ function SinglePlate({
         </g>
       )}
 
+      {top && (
+        <g clipPath={`url(#${clipId})`}>
+          <rect
+            x={offsetX + 2}
+            y={2}
+            width={w - 4}
+            height={topH}
+            fill={top}
+          />
+          {topText && (
+            <text
+              x={offsetX + w / 2}
+              y={2 + topH / 2 + 1}
+              textAnchor="middle"
+              dominantBaseline="middle"
+              fill="#ffffff"
+              fontSize={w > 400 ? 15 : 16}
+              fontWeight="700"
+              letterSpacing="0.08em"
+              fontFamily="Inter Variable, system-ui, sans-serif"
+            >
+              {topText.toUpperCase()}
+            </text>
+          )}
+        </g>
+      )}
+
       <text
         x={textAreaCenterX}
-        y={h / 2 + 2}
+        y={textAreaCenterY}
         textAnchor="middle"
         dominantBaseline="middle"
         fill={text}
@@ -155,6 +202,8 @@ export function PlateSvg({ v, className }: { v: PlateVisual; className?: string 
         band={v.band}
         code={v.code}
         sample={sample}
+        top={v.top}
+        topText={v.topText}
         clipId={`${uid}-front`}
       />
       {hasRear && v.rearBg && (
@@ -169,6 +218,8 @@ export function PlateSvg({ v, className }: { v: PlateVisual; className?: string 
             band={v.band}
             code={v.code}
             sample={sample}
+            top={v.top}
+            topText={v.topText}
             clipId={`${uid}-rear`}
           />
           <text

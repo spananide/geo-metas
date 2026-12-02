@@ -9,7 +9,7 @@
   "confusions": [
    {
     "country": "fr",
-    "hint": "Frankreich: Bindestriche zwischen den Gruppen."
+    "hint": "Bindestriche zwischen den Gruppen."
    }
   ],
   "visual": {
@@ -50,7 +50,7 @@
   "confusions": [
    {
     "country": "ch",
-    "hint": "Schweiz: gleiche Farben."
+    "hint": "Gleiche Farben."
    }
   ]
  },
@@ -64,7 +64,7 @@
   "confusions": [
    {
     "country": "sm",
-    "hint": "San Marino: auch Italienisch."
+    "hint": "Auch Italienisch."
    },
    {
     "country": "ch",

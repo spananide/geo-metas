@@ -30,8 +30,8 @@
    "bg": "#ffffff",
    "text": "#111111",
    "sample": "AB 123 CD",
-   "band": "#003399",
-   "code": "RA"
+   "top": "#003399",
+   "topText": "MERCOSUR"
   }
  },
  {
@@ -60,7 +60,7 @@
   "confusions": [
    {
     "country": "uy",
-    "hint": "Uruguay: ähnlich flach."
+    "hint": "Ähnlich flach."
    }
   ]
  }
