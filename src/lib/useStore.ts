@@ -1,13 +1,18 @@
 import { useSyncExternalStore } from 'react';
 import { today } from './dates.ts';
-import type { Rating } from './leitner.ts';
+import type { Placement } from './lessons.ts';
 import {
   emptyProgress,
+  finishLesson as finishLessonState,
   isValidProgress,
+  isValidProgressV1,
   load,
+  migrate,
   recordAnswer,
-  recordReview,
+  recordDaily as recordDailyState,
   save,
+  setPlacement as setPlacementState,
+  startLesson as startLessonState,
   type Progress,
 } from './store.ts';
 
@@ -41,12 +46,24 @@ export function useProgress(): Progress {
   return useSyncExternalStore(subscribe, getSnapshot, getSnapshot);
 }
 
-export function review(metaId: string, rating: Rating): void {
-  commit(recordReview(currentProgress, metaId, rating, today()));
-}
-
 export function answer(key: string, correct: boolean): void {
   commit(recordAnswer(currentProgress, key, correct, today()));
+}
+
+export function startLesson(id: string): void {
+  commit(startLessonState(currentProgress, id));
+}
+
+export function finishLesson(id: string, pct: number, xp: number): void {
+  commit(finishLessonState(currentProgress, id, pct, xp, today()));
+}
+
+export function setPlacement(placement: Placement): void {
+  commit(setPlacementState(currentProgress, placement));
+}
+
+export function recordDaily(date: string, score: number, xp: number): void {
+  commit(recordDailyState(currentProgress, date, score, xp, today()));
 }
 
 export function resetProgress(): void {
@@ -64,8 +81,13 @@ export function importProgress(json: string): void {
   } catch {
     throw new Error('Die Datei enthält kein gültiges JSON.');
   }
-  if (!isValidProgress(parsed)) {
-    throw new Error('Ungültiges Sicherungsformat (erwartet Version 1).');
+  if (isValidProgress(parsed)) {
+    commit(parsed);
+    return;
   }
-  commit(parsed);
+  if (isValidProgressV1(parsed)) {
+    commit(migrate(parsed));
+    return;
+  }
+  throw new Error('Ungültiges Sicherungsformat (erwartet Version 1 oder 2).');
 }

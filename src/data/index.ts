@@ -1,4 +1,5 @@
 import type { Category, Country, Meta } from '../types.ts';
+import { uniqueTitleMetas } from '../lib/lessons.ts';
 import rawCategories from './categories.json';
 import rawCountries from './countries.json';
 
@@ -64,8 +65,6 @@ export function loadWorld(): Promise<Record<string, string>> {
 
 // Flashcards and progress only use metas whose title is unique to one country:
 // "Weiße Linien" or "Englisch" are true in many countries and can't be answered with "Welches Land?".
-const titleCountries = new Map<string, Set<string>>();
-for (const m of metas) titleCountries.set(m.title, (titleCountries.get(m.title) ?? new Set()).add(m.country));
-export const cardMetas: Meta[] = metas.filter((m) => titleCountries.get(m.title)!.size === 1);
+export const cardMetas: Meta[] = uniqueTitleMetas(metas);
 export const cardMetasByCountry = new Map<string, Meta[]>();
 for (const m of cardMetas) cardMetasByCountry.set(m.country, [...(cardMetasByCountry.get(m.country) ?? []), m]);
