@@ -26,6 +26,11 @@ if (existsSync(metasDir)) {
   }
 }
 
+const examplesFile = join(rootDir, 'src', 'data', 'examples.json');
+if (existsSync(examplesFile)) {
+  for (const [id, img] of Object.entries(JSON.parse(readFileSync(examplesFile, 'utf8')))) targets.push({ id, src: img.src });
+}
+
 async function checkOne(item) {
   try {
     let res = await fetch(item.src, { method: 'HEAD', headers: HEADERS });

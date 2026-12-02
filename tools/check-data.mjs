@@ -445,6 +445,27 @@ if (missingCore.length > 0) {
   }
 }
 
+// example photos (tools/fetch-examples.mjs) for metas without an own image
+const examplesFile = join(dataDir, 'examples.json');
+if (existsSync(examplesFile)) {
+  const examples = JSON.parse(readFileSync(examplesFile, 'utf8'));
+  const ownImage = new Map();
+  for (const f of readdirSync(metasDir).filter((x) => x.endsWith('.json'))) {
+    for (const m of JSON.parse(readFileSync(join(metasDir, f), 'utf8'))) ownImage.set(m.id, Boolean(m.image));
+  }
+  for (const [id, img] of Object.entries(examples)) {
+    const ctx = `examples.json (${id})`;
+    if (!ownImage.has(id)) errors.push(`${ctx}: unbekannte Meta-ID.`);
+    else if (ownImage.get(id)) warnings.push(`${ctx}: Meta hat schon ein eigenes Foto, Beispielfoto wird ignoriert.`);
+    if (!IMAGE_KEYS.every((k) => isNonEmptyString(img?.[k]))) errors.push(`${ctx}: braucht src, credit, license, page.`);
+    else {
+      if (!/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(img.src)) errors.push(`${ctx}: src muss auf wikimedia.org liegen.`);
+      if (!img.page.startsWith('https://commons.wikimedia.org/wiki/File:')) errors.push(`${ctx}: page muss eine Commons-Dateiseite sein.`);
+      if (!IMAGE_LICENSE_RE.test(img.license)) errors.push(`${ctx}: Lizenz "${img.license}" nicht erlaubt.`);
+    }
+  }
+}
+
 if (warnings.length > 0) {
   console.warn(`WARNUNGEN (${warnings.length}):`);
   for (const w of warnings) console.warn(`  - ${w}`);

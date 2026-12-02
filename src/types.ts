@@ -74,6 +74,7 @@ export interface MetaImage {
   credit: string;
   license: string;
   page: string;
+  example?: boolean; // typical photo of the topic in that country, not the exact detail
 }
 
 export interface Meta {

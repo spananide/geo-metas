@@ -1,7 +1,8 @@
-import type { Category, Country, Meta } from '../types.ts';
+import type { Category, Country, Meta, MetaImage } from '../types.ts';
 import { buildLessons, buildPath, uniqueTitleMetas, type Lesson } from '../lib/lessons.ts';
 import rawCategories from './categories.json';
 import rawCountries from './countries.json';
+import rawExamples from './examples.json';
 
 type RawMeta = Omit<Meta, 'country'>;
 
@@ -35,6 +36,8 @@ for (const [path, entries] of Object.entries(metaModules).sort(([a], [b]) =>
   const countryMetas: Meta[] = [];
   for (const entry of entries) {
     const meta: Meta = { ...entry, country: countryId };
+    const example = (rawExamples as Record<string, Omit<MetaImage, 'example'>>)[meta.id];
+    if (!meta.image && example) meta.image = { ...example, example: true };
     metas.push(meta);
     countryMetas.push(meta);
     const catList = metasByCategory.get(meta.category);

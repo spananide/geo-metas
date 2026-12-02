@@ -22,7 +22,7 @@ export function Photo({
         }`}
       />
       <figcaption className="mt-1.5 flex items-center gap-1 text-[11px] leading-tight text-zinc-500 dark:text-zinc-400">
-        <span className="min-w-0 truncate">Foto: {image.credit}</span>
+        <span className="min-w-0 truncate">{image.example ? 'Beispielfoto' : 'Foto'}: {image.credit}</span>
         <span className="shrink-0" aria-hidden="true">
           ·
         </span>
