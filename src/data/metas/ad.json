@@ -1,43 +1,344 @@
 [
- {
-  "id": "ad-kennzeichen",
-  "category": "kennzeichen",
-  "difficulty": "profi",
-  "reliability": "unsicher",
-  "title": "Kennzeichen mit Wappen",
-  "text": "Andorranische Kennzeichen tragen das Landeswappen; spanische und französische Autos sind häufig."
- },
- {
-  "id": "ad-markierungen",
-  "category": "markierungen",
-  "difficulty": "einsteiger",
-  "reliability": "meistens",
-  "title": "Weiße Linien",
-  "text": "Weiße Linien, Straßen in engen Tälern.",
-  "visual": {
-   "type": "marking",
-   "center": {
-    "color": "#ffffff",
-    "style": "gestrichelt"
-   },
-   "edge": {
-    "color": "#ffffff",
-    "style": "durchgezogen"
-   }
+  {
+    "id": "ad-kennzeichen-orangener-punkt",
+    "category": "kennzeichen",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Weißes Schild mit orangem Punkt links",
+    "text": "Die Kennzeichen sind weiß mit schwarzer Schrift (ein Buchstabe und vier Ziffern) sowie blauem Landesnamen darunter. In der Street-View-Verpixelung erscheint das Wappen auf der linken Seite als charakteristischer oranger Punkt, der in Europa einzigartig ist.",
+    "mnemonic": "Weißes Schild + oranger Klecks links = Pyrenäen-Kleinstaat",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/A_9723_Andorra_license_plate.jpg/960px-A_9723_Andorra_license_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Walser123",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A_9723_Andorra_license_plate.jpg"
+    },
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-google-car-antenne-gen3",
+    "category": "google-car",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Mittellange Antenne auf dem Kamerafahrzeug",
+    "text": "Bei Aufnahmen der Generation 3 ist auf dem Google-Fahrzeug stets eine mittelkurze Dachantenne sichtbar. Da Generation 3 den Großteil des Landes abdeckt, ist diese Antenne in den engen Bergtälern ein sehr verlässlicher Hinweis.",
+    "image": null,
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-kamera-gen2-gen3",
+    "category": "kamera",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Nur Kamera-Generationen 2 und 3",
+    "text": "Das Straßennetz wurde ausschließlich mit Kameras der Generationen 2 und 3 erfasst, neuere Aufnahmen der Generation 4 fehlen völlig. Generation 3 überwiegt deutlich, während die ältere Generation 2 fast nur noch auf wenigen kleineren Nebenstraßen zu finden ist.",
+    "image": null,
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-kamera-schnee-trekker-gen2",
+    "category": "kamera",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Viele Schneemobil-Aufnahmen in Skigebieten",
+    "text": "Besonders auf Skipisten und in Wintersportorten gibt es ungewöhnlich viele Trekker-Aufnahmen der Generation 2 im Schnee. Gemessen an der geringen Landesfläche ist die Dichte solcher Pistenaufnahmen hier weltweit am höchsten.",
+    "image": null,
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-vegetation-herbstlaub-oktober",
+    "category": "vegetation",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "meistens",
+    "title": "Buntes Herbstlaub an Laubbäumen",
+    "text": "Sämtliche Aufnahmen der Generation 3 entstanden im Oktober, weshalb viele Laubbäume in Gelb-, Orange- und Rottönen gefärbt sind. Zusammen mit steilen Gebirgshängen weist diese Herbststimmung rasch in das richtige Gebiet.",
+    "image": null,
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-architektur-steinhaeuser",
+    "category": "architektur",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Traditionelle graue Steinhäuser mit Schieferdach",
+    "text": "Fast überall im Land prägen Gebäude aus dunklem Bruchstein mit grauen Schieferdächern und dunklen Holzelementen das Ortsbild. Sowohl historische Dorfkerne als auch viele moderne Wohnbauten greifen diesen Baustil auf.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Kommt in den angrenzenden Pyrenäentälern ebenfalls vor, dort aber meist weniger flächendeckend."
+      },
+      {
+        "country": "fr",
+        "hint": "Tritt in den Hochpyrenäen vereinzelt auf, meist kombiniert mit französischen Schildern und Kennzeichen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Andorra-stone-2651246.jpg/960px-Andorra-stone-2651246.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Carmen Carbonell",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Andorra-stone-2651246.jpg"
+    },
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-poller-hoelzerne-schneestangen",
+    "category": "poller",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Farbige Schneestangen aus Holz am Straßenrand",
+    "text": "Entlang von Berg- und Passstraßen stehen Schneestangen aus Holz, die ganz unterschiedlich farbig gestrichen sein können. Sie markieren den Straßenverlauf im Winter bei hoher Schneedecke.",
+    "image": null,
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-poller-leitpfosten-orange",
+    "category": "poller",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Weißer Leitpfosten mit orangem Reflektor",
+    "text": "An Hauptstraßen stehen gelegentlich weiße Leitpfosten mit schwarzem Band und einem orangen Reflektor. Da genau dieser Pfostentyp auch jenseits der Südgrenze vorkommt, sollte man immer auf Sprache und Umgebung achten.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Verwendet identische Leitpfosten mit orangem Reflektor, meist jedoch in offenerer Landschaft und ohne orange Gepunkt-Kennzeichen."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-sprache-katalanisch",
+    "category": "sprache",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Katalanisch mit „i“ statt „y“ und „l·l“",
+    "text": "Alleinige Amtssprache ist Katalanisch, erkennbar am Wort „i“ für „und“ (statt spanisch „y“), vielen Wörtern mit Konsonant am Ende sowie der Schreibweise „l·l“ mit Mittelpunkt. Im Gegensatz zu Spanien taucht Spanisch auf öffentlichen Tafeln praktisch nicht auf.",
+    "mnemonic": "„i“ statt „y“ und der Punkt im „l·l“ zeigen Katalanisch",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Katalanisch findet sich nur im Osten (Katalonien, Valencia, Balearen) und oft zweisprachig neben Spanisch."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Sign_in_Catalan_in_Andorra.jpg/960px-Sign_in_Catalan_in_Andorra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Mx. Granger",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sign_in_Catalan_in_Andorra.jpg"
+    },
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-schilder-carrer-strassenschilder",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Straßenschilder mit dem Wort „Carrer“",
+    "text": "Statt „Calle“ oder „Rue“ tragen Straßennamensschilder fast immer das katalanische Wort „Carrer“ für Straße. Häufig sind die Schilder direkt an den steinernen Häuserwänden in engen Gassen befestigt.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Verwendet in Katalonien ebenfalls „Carrer“, dort jedoch mit blauen EU-Kennzeichenstreifen und meist anderer Architektur."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Carrer_Major._Ordino._Andorra_212.jpg/960px-Carrer_Major._Ordino._Andorra_212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Carrer_Major._Ordino._Andorra_212.jpg"
+    },
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-schilder-kilometersteine-cg-cs",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Kilometertafeln mit Kürzeln CG und CS",
+    "text": "Entlang der Überlandstraßen stehen Kilometertafeln mit den Kürzeln „CG“ (Carretera General, roter Balken) oder „CS“ (Carretera Secundària, grüner Balken) über der Angabe „Km.“. Auch wenn die Tafelform an Spanien erinnert, sind diese Straßenkürzel hier eindeutig.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Ähnlich gestaltete Kilometerschilder, aber mit Kürzeln wie N-, A- oder Provinz-Codes statt CG und CS."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/CS-420_Km1_Estacio_d%27esqui_de_Pal.JPG/960px-CS-420_Km1_Estacio_d%27esqui_de_Pal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Occitandu34",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:CS-420_Km1_Estacio_d%27esqui_de_Pal.JPG"
+    },
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-leitplanken-gelbe-reflektoren",
+    "category": "leitplanken",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Gelbe Reflektoren an Metallleitplanken",
+    "text": "In den Profilen der stählernen Leitplanken sitzen kleine gelbe Reflektoren. Innerhalb Europas setzen sonst nur noch Spanien und Belgien gelbe Leitplanken-Reflektoren ein.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Ebenfalls gelbe Reflektoren an Leitplanken, aber ohne orange gepunktete Kennzeichen und selten durchgängig auf Katalanisch."
+      },
+      {
+        "country": "be",
+        "hint": "Ebenfalls gelbe Reflektoren, jedoch flaches Tiefland, rote Schrift auf Kennzeichen und Niederländisch/Französisch."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-sonstiges-leitkegel-gelb-tuerkis",
+    "category": "sonstiges",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Gelbe und türkisgrüne Leitkegel",
+    "text": "An Baustellen und Straßensperrungen stehen landesweit auffällige gelbe oder türkisgrüne Leitkegel statt der in den meisten Nachbarländern üblichen orangefarbenen Kegel.",
+    "image": null,
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-schilder-fussgaenger-8-streifen",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Fußgängerschilder mit acht Zebrastreifen",
+    "text": "Dreieckige Warnschilder vor Fußgängerüberwegen zeigen genau acht weiße Streifen unter dem Fußgänger-Symbol. In Europa besitzt sonst nur noch Spanien acht Streifen auf diesem Schild.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Zeigt ebenfalls acht Streifen, steht aber meist in ganz anderem Landschafts- und Schilderumfeld."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Travessia_d%27Ordino_%282%29.jpg/960px-Travessia_d%27Ordino_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Андрей Романенко",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Travessia_d%27Ordino_(2).jpg"
+    },
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-markierungen-weisse-linien",
+    "category": "markierungen",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "meistens",
+    "title": "Weiße Fahrbahnmarkierungen in engen Tälern",
+    "text": "Die Gebirgsstraßen führen durch enge Täler und besitzen weiße Randlinien sowie weiße, gestrichelte oder durchgezogene Mittellinien. Damit lassen sich Regionen mit gelben Mittellinien direkt ausschließen.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Nutzt ebenfalls weiße Linien, meist aber außerhalb der hochalpinen Schieferdorf-Täler."
+      },
+      {
+        "country": "fr",
+        "hint": "Ebenfalls weiße Markierungen, allerdings häufig mit den typischen langen französischen Randstrichen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Road_CS-240_at_Coll_d%27Ordino_%282%29.jpg/960px-Road_CS-240_at_Coll_d%27Ordino_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Road_CS-240_at_Coll_d%27Ordino_(2).jpg"
+    },
+    "source": "https://en.wikipedia.org/wiki/Transport_in_Andorra"
+  },
+  {
+    "id": "ad-landschaft-pyrenaeen-taeler-ski",
+    "category": "landschaft",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Enge Hochgebirgstäler mit Skiorten und Einkaufszentren",
+    "text": "Die Siedlungen reihen sich tief eingeschnitten entlang der steilen Pyrenäentäler rund um die Valira-Flüsse auf. Charakteristisch sind zudem zahlreiche Skiorte, Seilbahnen sowie eine auffallend hohe Dichte an Tankstellen und zollfreien Einkaufshäusern.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Valley_of_Valira_d%27Orient_%281%29.jpg/960px-Valley_of_Valira_d%27Orient_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Valley_of_Valira_d%27Orient_(1).jpg"
+    },
+    "source": "https://en.wikipedia.org/wiki/Andorra"
+  },
+  {
+    "id": "ad-telefon-domain-vorwahl-domain",
+    "category": "telefon-domain",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Länderdomain .ad und sechsstellige Telefonnummern",
+    "text": "Auf Geschäftsschildern, Plakaten und Lieferwagen finden sich Internetadressen mit der Endung „.ad“ sowie kurze, sechsstellige Telefonnummern (Mobilnummern beginnen mit 3 oder 6, Festnetz mit 7 oder 8; Landesvorwahl +376).",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Andorra_Telecom_Booth_in_2021.02.jpg/960px-Andorra_Telecom_Booth_in_2021.02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "CAPTAIN RAJU",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Andorra_Telecom_Booth_in_2021.02.jpg"
+    },
+    "source": "https://en.wikipedia.org/wiki/Telephone_numbers_in_Andorra"
+  },
+  {
+    "id": "ad-landschaft-hauptstadt-gebirgskessel",
+    "category": "landschaft",
+    "region": "Andorra la Vella",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Dicht bebaute Talstadt auf über 1.000 Metern",
+    "text": "Die Hauptstadt ist mit 1.023 Metern die höchstgelegene Hauptstadt Europas und liegt dicht bebaut in einem engen Gebirgskessel. Aus nahezu jeder Straße blickt man unmittelbar auf steil aufragende, bewaldete Bergflanken.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Andorra_la_Vella_-_31320056377.jpg/960px-Andorra_la_Vella_-_31320056377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Fernando Prada Sanroman",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Andorra_la_Vella_-_31320056377.jpg"
+    },
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-architektur-caldea-turm-riesenrad",
+    "category": "architektur",
+    "region": "Escaldes-Engordany",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Gläserner Spitz-Turm und Riesenrad im Zentrum",
+    "text": "Im städtischen Kern rund um die Hauptstadt (Gemeinde Escaldes-Engordany) überragt der 80 Meter hohe, spitze Glasturm der Therme Caldea als höchstes Bauwerk des Landes die Dächer. In Street View fällt dort oft auch ein großes weißes Riesenrad ins Auge.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Caldea_vista_de_la_n%C3%B2ria_d%27Escaldes.JPG/960px-Caldea_vista_de_la_n%C3%B2ria_d%27Escaldes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Boigandorra",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Caldea_vista_de_la_n%C3%B2ria_d%27Escaldes.JPG"
+    },
+    "source": "https://www.plonkit.net/andorra"
+  },
+  {
+    "id": "ad-landschaft-grenzort-ohne-baeume",
+    "category": "landschaft",
+    "region": "Encamp",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Hochalpiner Grenzort voller Läden oberhalb der Baumgrenze",
+    "text": "Der östliche Ski- und Einkaufsort Pas de la Casa liegt auf rund 2.080 Metern Höhe direkt an der Grenze zu Frankreich. Man erkennt ihn sofort an den dicht aneinander gereihten Geschäften und Hotels sowie den völlig baumlosen Berghängen rundherum.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/View_of_Pas_de_la_Casa_%281%29.jpg/960px-View_of_Pas_de_la_Casa_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Pas_de_la_Casa_(1).jpg"
+    },
+    "source": "https://www.plonkit.net/andorra"
   }
- },
- {
-  "id": "ad-sprache",
-  "category": "sprache",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Katalanisch in den Pyrenäen",
-  "text": "Amtssprache Katalanisch („carrer“, „l·l“). Steile Täler, Skiorte, Duty-free-Läden.",
-  "confusions": [
-   {
-    "country": "es",
-    "hint": "Katalonien in Spanien: ebenfalls Katalanisch."
-   }
-  ]
- }
 ]

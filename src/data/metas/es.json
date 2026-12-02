@@ -1,67 +1,819 @@
 [
- {
-  "id": "es-kennzeichen",
-  "category": "kennzeichen",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Vier Ziffern, drei Buchstaben",
-  "text": "Weiß mit EU-Band „E“. Format 1234 ABC; Vokale kommen nicht vor.",
-  "visual": {
-   "type": "plate",
-   "bg": "#ffffff",
-   "text": "#111111",
-   "band": "eu",
-   "code": "E",
-   "sample": "1234 BCD"
+  {
+    "id": "es-kennzeichen-eu-e",
+    "category": "kennzeichen",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Weißes Schild mit blauem „E“-Balken, vier Ziffern und drei Konsonanten",
+    "text": "Seit 2000 tragen Pkw-Kennzeichen links ein einzelnes blaues EU-Band mit dem Länderkürzel „E“, gefolgt von vier Ziffern und drei Konsonanten (z. B. 9355 HRY). Vokale sowie Q und Ñ kommen im aktuellen System nicht vor, weshalb die Schilder keinen Rückschluss auf die Provinz erlauben.",
+    "mnemonic": "Vier Ziffern, drei Konsonanten, nur links ein blaues E-Band.",
+    "confusions": [
+      {
+        "country": "pt",
+        "hint": "Meist zusätzlich ein gelber Streifen am rechten Rand des Kennzeichens."
+      },
+      {
+        "country": "it",
+        "hint": "Zwei blaue Balken – sowohl am linken als auch am rechten Rand."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Matr%C3%ADcula_automovil%C3%ADstica_Espa%C3%B1a_2000_9355_HRY.jpg/960px-Matr%C3%ADcula_automovil%C3%ADstica_Espa%C3%B1a_2000_9355_HRY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Dickelbers",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Matr%C3%ADcula_automovil%C3%ADstica_Espa%C3%B1a_2000_9355_HRY.jpg"
+    },
+    "source": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Spain"
+  },
+  {
+    "id": "es-poller-gelb-orange",
+    "category": "poller",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Hohler weißer Leitpfosten mit gelb-orangem Reflektor",
+    "text": "Die Standard-Leitpfosten entlang der Straßen sind meist hohl, weiß und tragen vorne einen gelb-orangen Reflektor. Auf der Rückseite sitzen zwei kleine weiße Punkte oder die Fläche bleibt komplett leer; lediglich ganz in der Nähe der Grenze zu Andorra taucht manchmal ein etwas anderer Pfosten auf.",
+    "mnemonic": "Vorne gelb-orange, hinten zwei weiße Punkte oder blank.",
+    "confusions": [
+      {
+        "country": "ad",
+        "hint": "Eigenes Pfostenmodell, das nur im direkten Grenzgebiet zu finden ist."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-leitplanken-gelb",
+    "category": "leitplanken",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Abgerundete A-Leitplanken mit gelben Reflektoren",
+    "text": "Entlang von Landstraßen und Autobahnen stehen abgerundete A-Profil-Leitplanken, die regelmäßig mit gelben Reflektoren bestückt sind. Dieses Merkmal ist im ganzen Land weit verbreitet und hilft vor allem bei der Abgrenzung zu den meisten Nachbarstaaten.",
+    "confusions": [
+      {
+        "country": "be",
+        "hint": "Ebenfalls gelbe Leitplankenreflektoren, jedoch meist deutlich grünere, flachere Umgebung und gelb-orange oder belgische Beschilderung."
+      },
+      {
+        "country": "ad",
+        "hint": "Dicht gedrängte Pyrenäentäler mit anderem Kennzeichenformat und eigenständiger Beschilderung."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-schilder-zebrastreifen-8",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Fußgängerüberweg-Schild mit genau acht Zebrastreifen",
+    "text": "Auf dem blauen Hinweisschild für Fußgängerüberwege (S-13) sind acht weiße beziehungsweise schwarze Streifen nebeneinander dargestellt. Das ist die höchste Streifenanzahl in Europa und kommt außer hier praktisch nur noch in Andorra vor.",
+    "mnemonic": "Acht Streifen am Zebrastreifen-Schild.",
+    "confusions": [
+      {
+        "country": "ad",
+        "hint": "Teilt sich die acht Streifen, lässt sich aber an Gebirgslage, katalanischer Dominanz und nicht-EU-Kennzeichen erkennen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Se%C3%B1al_S-13_cerca_del_Congreso_de_los_Diputados_%28Madrid%29.jpg/960px-Se%C3%B1al_S-13_cerca_del_Congreso_de_los_Diputados_%28Madrid%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Caminetero",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Se%C3%B1al_S-13_cerca_del_Congreso_de_los_Diputados_(Madrid).jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-schilder-stopp-klein",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Stoppschild mit auffällig kleiner, schmaler Schrift",
+    "text": "Das achteckige Stoppschild fällt durch eine vergleichsweise kleine und schmale „STOP“-Schriftart mit viel rotem Freiraum um die Buchstaben auf. Gerade bei unsicherer Verortung an der Westgrenze liefert diese Typografie eine schnelle Entscheidungshilfe.",
+    "confusions": [
+      {
+        "country": "pt",
+        "hint": "Deutlich größere und breitere Buchstaben auf dem Stoppschild."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/La_Serrota-Stop.JPG/960px-La_Serrota-Stop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Xemenendura",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Serrota-Stop.JPG"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-schilder-roter-rand-flach",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Roter Schilderrand bis zur Außenkante auf flachem Metallpfosten",
+    "text": "Bei Warn- und Verbotsschildern reicht der rote Rahmen direkt bis zur äußersten Kante, ohne schmalen weißen Außenrand darum. Nahezu alle Verkehrsschilder, Kilometersteine und Kurventafeln stehen zudem auf charakteristischen flachen Metallpfosten.",
+    "confusions": [
+      {
+        "country": "pt",
+        "hint": "Schmaler weißer Rand um die rote Umrandung der Schilder."
+      },
+      {
+        "country": "fr",
+        "hint": "Dünne weiße Außenkante um den roten Rand, allerdings ebenfalls oft flache Pfosten."
+      },
+      {
+        "country": "it",
+        "hint": "Schmaler weißer Außenrand und runde statt flache Schilderpfosten."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Se%C3%B1al_P-20c_en_Calle_Costa_Verde_%28Valladolid%29.jpg/960px-Se%C3%B1al_P-20c_en_Calle_Costa_Verde_%28Valladolid%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Caminetero",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Se%C3%B1al_P-20c_en_Calle_Costa_Verde_(Valladolid).jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-chevrons-schwarz-blau",
+    "category": "chevrons",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Schwarze oder blaue Kurventafeln mit weißen Mehrfachpfeilen",
+    "text": "Kurvenwarntafeln treten überwiegend in zwei Farbvarianten auf: schwarz mit weißen Pfeilen sowie blau mit weißen Pfeilen. Tafeln mit nur einem einzelnen Pfeil sind landesweit eher selten und tauchen hauptsächlich regional auf.",
+    "confusions": [
+      {
+        "country": "pt",
+        "hint": "Schwarze Kurventafeln mit gelben statt weißen Pfeilen."
+      },
+      {
+        "country": "fr",
+        "hint": "Verwendet ebenfalls blaue Tafeln mit weißen Pfeilen, aber meist weiße statt gelb-orange Leitpfosten und weißen Schilderrand."
+      },
+      {
+        "country": "it",
+        "hint": "Schwarze Tafeln mit weißen Pfeilen sind häufig, blaue Kurventafeln fehlen jedoch."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Lanzarote_Warning_Chevron.JPG/960px-Lanzarote_Warning_Chevron.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "TeWeBs",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lanzarote_Warning_Chevron.JPG"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-wegweiser-blau-weiss",
+    "category": "wegweiser",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Blaue Autobahnschilder und weiße Wegweiser mit bunten Nummern",
+    "text": "Richtungswegweiser an Autobahnen und Schnellstraßen (Autopistas und Autovías) haben einen blauen Hintergrund. Auf dem übrigen Straßennetz sind Wegweiser weiß mit schwarzer Schrift und auffälligen bunten Straßennummern-Kästen – zum Beispiel rot für Nationalstraßen sowie orange, grün oder gelb für Regional- und Provinzstraßen.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/A-2_a_Madrid%2C_salida_227_a_Terrer.jpg/960px-A-2_a_Madrid%2C_salida_227_a_Terrer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Robot8A",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A-2_a_Madrid,_salida_227_a_Terrer.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-schilder-kilometersteine",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Kilometersteine mit buntem Rand und regionalem Straßenkürzel",
+    "text": "Kilometertafeln am Straßenrand tragen oben ein farbiges Feld mit dem Straßencode und darunter die Kilometerzahl. Nationalstraßen (E, AP, A, R, N) sind einheitlich rot; Regional- und Provinzstraßen nutzen meist orange, grün oder gelb sowie ein Kürzel der jeweiligen Region oder Provinz (z. B. SG für Segovia, CM für Kastilien-La Mancha; Vorsicht bei „A“, das auch in Andalusien und Aragonien für Regionalstraßen steht).",
+    "confusions": [
+      {
+        "country": "ad",
+        "hint": "Ähnlich aufgebaute Kilometersteine, jedoch ausschließlich mit den eigenen Kürzeln CG oder CS."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/DSC_0016_Hito_kilometrico.jpg/960px-DSC_0016_Hito_kilometrico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "SabrinaRP19",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:DSC_0016_Hito_kilometrico.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-schilder-kilometersteine-formen",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Rechteckige, quadratische und rundköpfige Kilometersteine",
+    "text": "Schon aus der Ferne grenzt die Grundform von Kilometersteinen die Region ein, denn je nach Gebiet sind sie hochrechteckig oder quadratisch. Im Süden fallen besonders hohe Steine mit zusätzlichem Verwaltungsstreifen auf, rund um die Hauptstadt sind sie quadratisch mit Regionalflagge oben, und in Bizkaia besitzen sie einen großen halbrunden Abschluss.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Valmaseda-Vitoria-HitoKilom%C3%A9trico01.jpg/960px-Valmaseda-Vitoria-HitoKilom%C3%A9trico01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Trastolillo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Valmaseda-Vitoria-HitoKilom%C3%A9trico01.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-schilder-jagd-caza",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Jagdgebiets-Schilder („Coto de Caza“ oder schwarz-weiß diagonal)",
+    "text": "In ländlichen Regionen stehen sehr häufig kleine weiße Hinweisschilder mit der Aufschrift „Coto … de Caza“ (im Nordosten „Àrea privada de Caça“) oder diagonal geteilte schwarz-weiße Tafeln. Beide Varianten sind einzigartig für das Land und tragen mitunter lesbare Provinz- oder Regionalcodes (z. B. EX).",
+    "mnemonic": "Diagonal schwarz-weiß geteilt oder „Coto de Caza“.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Boada-de-villadiego-coto-de-caza.jpg/960px-Boada-de-villadiego-coto-de-caza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "MottaW",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Boada-de-villadiego-coto-de-caza.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-schilder-vado-permanente",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Garagen-Parkverbotsschilder mit „Vado permanente“ und Ortsnamen",
+    "text": "An Garagentoren und Einfahrten hängen typische Parkverbotsschilder mit dem Wortlaut „Vado permanente“ (in katalanischsprachigen Regionen meist „Gual permanent“). Sehr oft steht darunter nach „Ayuntamiento de“ direkt der Name der Gemeinde.",
+    "confusions": [
+      {
+        "country": "it",
+        "hint": "Ähnliche Einfahrtsschilder mit der Aufschrift „Passo carrabile“."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Vado_permanente_en_Santillana_del_Mar.jpg/960px-Vado_permanente_en_Santillana_del_Mar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Robot8A",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vado_permanente_en_Santillana_del_Mar.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-markierungen-gestrichelt",
+    "category": "markierungen",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Gestrichelte weiße Außenlinien auf schmalen Landstraßen",
+    "text": "Auf kleinen ländlichen Straßen ohne oder mit Fahrbahntrennung sind häufig gestrichelte weiße Randlinien aufgebracht, während durchgezogene Außenlinien ebenfalls vorkommen. Regional gibt es Sonderformen wie lange gestrichelte Mittellinien in Araba/Álava, lange Außendashes in Gipuzkoa oder uneinheitliche Muster im Nordosten.",
+    "confusions": [
+      {
+        "country": "pt",
+        "hint": "Gestrichelte weiße Außenlinien fehlen auf Landstraßen fast vollständig."
+      },
+      {
+        "country": "it",
+        "hint": "Außenlinien sind nahezu immer durchgezogen statt gestrichelt."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-masten-leiter-franzoesisch",
+    "category": "masten",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Beton-Leitermasten, Holzmasten, Dreiecks-Köpfe und Hochspannungstürme",
+    "text": "In Dörfern und ländlichen Gebieten dominieren Betonmasten mit leiterartigen Aussparungen sowie Holzmasten. Hohe Leitermasten oder Stahlmasten tragen oft „französische“ Aufsätze in Form eines umgedrehten Dreiecks mit leicht nach oben gebogener Querstrebe; zudem sind große Gitter-Hochspannungsmasten im Vergleich zu anderen Mittelmeerländern sehr häufig.",
+    "confusions": [
+      {
+        "country": "fr",
+        "hint": "Dieselben umgedrehten Dreiecks-Mastköpfe sind verbreitet, jedoch meist an anderen Schilder- und Straßenmarkierungsdetails unterscheidbar."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Alta_tensi%C3%B3n_-_High_voltage_%285251673134%29.jpg/960px-Alta_tensi%C3%B3n_-_High_voltage_%285251673134%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Spanish Coches",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Alta_tensi%C3%B3n_-_High_voltage_(5251673134).jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-sprache-spanisch-calle",
+    "category": "sprache",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "„ñ“, „de/del“ sowie „Calle“, „Avenida“ und „Carretera“",
+    "text": "Die Hauptsprache der meisten Beschilderungen fällt durch das einzigartige „ñ“ sowie Begriffe wie „Calle“ (Straße), „Avenida“ (Allee) und „Carretera“ (Landstraße) auf. Anders als im westlichen Nachbarland stehen „de“ und „del“ unkontrahiert, und Wortendungen wie „-ão“ oder „-nh-“ fehlen.",
+    "confusions": [
+      {
+        "country": "pt",
+        "hint": "Verwendet „ç“, „lh“, „nh“ und „-ão“ statt „ñ“ sowie „da/do/das/dos“ statt „de/del“; Straßen heißen „Rua“."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/N-calle-mayor-madrid-placa-dic-2022.jpg/960px-N-calle-mayor-madrid-placa-dic-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "MottaW",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:N-calle-mayor-madrid-placa-dic-2022.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-telefon-domain-vorwahlen",
+    "category": "telefon-domain",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Neunstellige Festnetznummern mit „9“ und zweistelliger Regionalvorwahl",
+    "text": "Alle geografischen Festnetznummern beginnen mit „9“, gefolgt von einer zweistelligen Regionalvorwahl (z. B. 91 im Großraum der Hauptstadt, 93 in Barcelona), sodass bereits zwei Ziffern eine genaue Eingrenzung erlauben. Mobilnummern beginnen mit „6“ oder „7“ und geben keinen geografischen Hinweis.",
+    "image": null,
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-google-car-gen3-gen4",
+    "category": "google-car",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Gen-3-Autos (teils weiße Antennenspitze) und blaue/schwarze Gen-4",
+    "text": "In Generation 3 fahren Autos mit langer, kurzer oder ganz ohne Antenne (mit teils sichtbarem weißem oder schwarzem Heck); im Osten Andalusiens sowie in Huesca und Lleida hat die lange Antenne manchmal eine auffällige weiße Spitze. Generation 4 nutzt blaue oder seltener schwarze Fahrzeuge, unsichtbare Autos oder die tiefer montierte „Smallcam“ mit breiterem, teils transparentem Kreis-Blur.",
+    "confusions": [
+      {
+        "country": "gi",
+        "hint": "Ebenfalls eine Antenne mit weißer Spitze, jedoch britischer Links-/Straßenstil und markanter Felsen."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-kamera-ari-shitcam",
+    "category": "kamera",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "unsicher",
+    "title": "Bräunliche Niedrigauflösungs-Kamera mit großem Kreis-Blur ohne Halo",
+    "text": "Auf älteren Strecken findet sich vereinzelt eine sehr niedrig aufgelöste Kamera („Official Ari“ bzw. Shitcam) mit breitem, rundem Auto-Blur und häufig bräunlichem Farbstich. Von Generation 2 lässt sie sich daran unterscheiden, dass am Himmel kein ringförmiger Halo erscheint.",
+    "image": null,
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-mediterran-ueberblick",
+    "category": "landschaft",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "meistens",
+    "title": "Trockene Hochebenen, Olivenhaine, Gebirgszüge und grüner Norden",
+    "text": "Das Landesinnere prägt die hochgelegene, oft trockene und sanft gewellte Meseta Central mit rötlichen bis ockerfarbenen Böden, gerahmt von hohen Gebirgsketten wie den Pyrenäen oder der Sierra Nevada. Während der größte Teil mediterran und trocken mit vielen Olivenhainen wirkt, ist der atlantische Norden deutlich feuchter und saftig grün.",
+    "image": null,
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-schilder-jakobsweg",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Gelbe Jakobsmuschel auf blauem Grund an Wegweisern und Steinen",
+    "text": "Entlang der Pilgerrouten nach Santiago de Compostela stehen häufig Verkehrsschilder und Wegsteine mit einer stilisierten gelben Muschel auf blauem Hintergrund, im Sommer oft begleitet von Wanderern oder Radfahrern. Zwar taucht das Symbol europaweit auf, doch je näher man dem Nordwesten kommt, desto dichter wird die Markierung.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Auf_dem_Jakobsweg_in_Santiago_-_die_Jakobsmuschel_als_Wegweiser_02.jpg/960px-Auf_dem_Jakobsweg_in_Santiago_-_die_Jakobsmuschel_als_Wegweiser_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "JensKunstfreund",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Auf_dem_Jakobsweg_in_Santiago_-_die_Jakobsmuschel_als_Wegweiser_02.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-sonstiges-regionalflaggen",
+    "category": "sonstiges",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Autonomieflaggen an Gebäuden und rot-gelb gestreifte „Estelada“",
+    "text": "An Rathäusern, Brücken und Ortseingängen hängen häufig die offiziellen Flaggen der jeweiligen Autonomen Gemeinschaft. Im östlichen Mittelmeerraum und auf den Inseln weht zudem oft an Balkonen die inoffizielle, rot-gelb gestreifte Unabhängigkeitsfahne mit Stern („Estelada“).",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Estelada_roja_a_Gr%C3%A0cia_02.jpg/960px-Estelada_roja_a_Gr%C3%A0cia_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Brunnaiz",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Estelada_roja_a_Gr%C3%A0cia_02.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-sprache-katalanisch",
+    "category": "sprache",
+    "region": "Katalonien, Valencia und Balearen",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "„Carrer“, „Gual permanent“, „i“, „ç“ und Gravis-Akzente (à, è, ò)",
+    "text": "Auf Beschilderungen dominieren hier „Carrer“ statt „Calle“, „Gual permanent“ auf Garagenschildern, das Wort „i“ für „und“ sowie im Land exklusive Gravis-Akzente (à, è, ò) und das „ç“. Im Norden der Region und auf der Inselgruppe überwiegt die Regionalsprache klar, während das Festland weiter südlich eher zweisprachig beschildert ist.",
+    "mnemonic": "à/è/ò, ç, „i“ und „Carrer“ weisen in den Osten und auf die Inseln.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Placa_%22Carrer_de_Dei%C3%A0%22_%28Barcelona%29.jpg/960px-Placa_%22Carrer_de_Dei%C3%A0%22_%28Barcelona%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Leardeia",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Placa_%22Carrer_de_Dei%C3%A0%22_(Barcelona).jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-sprache-baskisch",
+    "category": "sprache",
+    "region": "Baskenland und Navarra",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "„Kalea“, häufig „k“ und „z“ sowie dick umrahmte Zweisprachigkeit",
+    "text": "Die nicht-romanische Regionalsprache fällt sofort durch ungewöhnliche Endungen sowie viele „k“, „z“ und „tx“ auf; Straßen heißen oft „Kalea“ neben „Calle“. Typisch sind zweisprachige Zusatzschilder mit dickem schwarzem Rahmen, auf denen im westlichen Teil meist die Regionalsprache oben steht und im östlichen Teil eher die Landessprache.",
+    "confusions": [
+      {
+        "country": "fr",
+        "hint": "Dieselbe Regionalsprache tritt auch im äußersten Südwesten auf, dort jedoch mit französischen Schildertypen, weißer Außenkante und gelben/französischen Kennzeichen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Murelu_Hautsi_-_errepideko_sarrera.jpg/960px-Murelu_Hautsi_-_errepideko_sarrera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Iñaki LL",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Murelu_Hautsi_-_errepideko_sarrera.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-sprache-galicisch",
+    "category": "sprache",
+    "region": "Galicien",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "„Rúa“, „Concello“-Schilder und Ortsnamen mit „A/O/As/Os“",
+    "text": "Die nordwestliche Regionalsprache ähnelt dem Nachbarland im Süden, nutzt aber „ñ“ statt „nh“, verzichtet auf „ç“ und schreibt Straßen meist „Rúa“ mit Akzent; daneben bleiben einsprachig zentrale Schilder häufig. Sehr verlässlich sind blaue oder grüne Gemeindeschilder mit „Concello“ sowie Ortsnamen, die mit Artikeln wie „A“, „O“, „As“ oder „Os“ beginnen.",
+    "confusions": [
+      {
+        "country": "pt",
+        "hint": "Verwendet „Rua“ ohne Akzent, „nh“ statt „ñ“ sowie häufig „ç“ und andere Kennzeichen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Concello_Oza_Cesuras_cartel.jpg/960px-Concello_Oza_Cesuras_cartel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Nemigo",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Concello_Oza_Cesuras_cartel.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-gruener-norden",
+    "category": "landschaft",
+    "region": "Nordspanien",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Sattgrüne Hügellandschaft mit Hecken, Weiden und Maisfeldern",
+    "text": "Entlang der gesamten Atlantikküste im Norden wirkt die Landschaft deutlich grüner, hügeliger und feuchter als im Landesinneren, mit vielen Wiesen, Hecken und Maisfeldern. Stellenweise erinnert das Bild eher an Westfrankreich, Großbritannien oder Irland als an das Mittelmeer.",
+    "confusions": [
+      {
+        "country": "fr",
+        "hint": "Ähnlich grüne Heckenlandschaft im Westen, aber mit weißen Schilderrändern und französischen Straßenmarkierungen."
+      },
+      {
+        "country": "ie",
+        "hint": "Linksverkehr, gelb-schwarze Rauten-Warnschilder und zweisprachige gälische Beschilderung."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/20230905_093705_Monta%C3%B1a_Central_asturiana.jpg/960px-20230905_093705_Monta%C3%B1a_Central_asturiana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "80kmh",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20230905_093705_Monta%C3%B1a_Central_asturiana.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-architektur-schiefer-horreos",
+    "category": "architektur",
+    "region": "Nordwestspanien",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Schwarze Schieferdächer, Betonblöcke und Pfahlspeicher",
+    "text": "Im Nordwesten dominieren fast schwarze Schieferdächer sowie – im äußersten Westen – Häuser, Mauern und Garagen aus großen, teils steinstrukturierten Betonblöcken. Charakteristisch sind aufgeständerte Kornspeicher: schmal-rechteckig als „Hórreo gallego“ ganz im Westen, quadratisch auf vier (oder rechteckig auf sechs bis acht) Pfeilern weiter östlich sowie große weiße Fachwerkhäuser („Caseríos“) noch weiter östlich an der Nordküste.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Camino_de_Santiago%2C_h%C3%B3rreo.jpg/960px-Camino_de_Santiago%2C_h%C3%B3rreo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Alex Chang",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Camino_de_Santiago,_h%C3%B3rreo.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-pyrenaeen",
+    "category": "landschaft",
+    "region": "Pyrenäen",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Hellgraues Hochgebirge, hohe Kiefernwälder und Steinmauern",
+    "text": "Das Hochgebirge im Nordosten erkennt man an hellgrauen Felswänden, dichten Wäldern aus hochgewachsenen Kiefern und traditionellen Natursteinmauern an Häusern und Straßen. Treten hohe Kiefern dagegen an kleineren Bergen zwischen Weideland auf, liegt der Ort meist weiter westlich in den angrenzenden Nordregionen.",
+    "confusions": [
+      {
+        "country": "fr",
+        "hint": "Nordseite desselben Gebirges mit französischer Beschilderung und gelben hinteren oder weißen Kennzeichen mit doppeltem Balken."
+      },
+      {
+        "country": "ad",
+        "hint": "Sehr ähnliche Steinarchitektur im engen Tal, jedoch eigene Kennzeichen und rein katalanische Beschriftung."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Pe%C3%B1a_Foratata_-_Lanuza_%28Huesca_-_Espa%C3%B1a%29_%289127110817%29.jpg/960px-Pe%C3%B1a_Foratata_-_Lanuza_%28Huesca_-_Espa%C3%B1a%29_%289127110817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "jacilluch",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_Foratata_-_Lanuza_(Huesca_-_Espa%C3%B1a)_(9127110817).jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-kastilien-ebenen",
+    "category": "landschaft",
+    "region": "Kastilien-León und Kastilien-La Mancha",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Sanfte Getreideebenen sowie tellerebene rote Felder mit Reben",
+    "text": "Im zentralen Norden prägen leicht gewellte Getreide- und Sonnenblumenfelder das Bild, während südlich der Hauptstadt oft völlig flache Ebenen mit roter Erde, Weinanbau und kleineren Olivenhainen (besonders Richtung Toledo und Ciudad Real) auftreten. Im nördlich-zentralen Teil der südlichen Hochebene gibt es zudem viel Gen-3-Frühlingsabdeckung auf Feldwegen zwischen grünem Gras und kahlen Reben sowie blau-weiß geteilte steinerne Grenzpfosten.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tierra_de_Campos_1_._Palencia._Castilla_y_Le%C3%B3n_._Espa%C3%B1a.JPG/960px-Tierra_de_Campos_1_._Palencia._Castilla_y_Le%C3%B3n_._Espa%C3%B1a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Epsal",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tierra_de_Campos_1_._Palencia._Castilla_y_Le%C3%B3n_._Espa%C3%B1a.JPG"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-aragon-rioja",
+    "category": "landschaft",
+    "region": "Aragonien und La Rioja",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Ebro-Halbwüste mit flachen grauen Pollern und Reben zwischen Bergen",
+    "text": "Entlang des Ebro-Beckens erstreckt sich eine karge Halbwüste mit hellem Sandboden, niedrigen Sträuchern und weiten, sehr trockenen Ebenen (im Norden oft weißlich-steinig, bei Teruel rötlich); auf Regionalstraßen stehen hier häufig flache, rechteckige weiße Poller mit grauem Reflektor auf beiden Seiten. Liegen ausgedehnte Weinberge dagegen in einem Tal zwischen Gebirgsketten im Norden und Süden, befindet man sich meist in der kleineren Weinregion westlich davon.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Desierto_de_Los_Monegros.jpg/960px-Desierto_de_Los_Monegros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chisquio",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Desierto_de_Los_Monegros.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-extremadura-dehesa",
+    "category": "landschaft",
+    "region": "Extremadura",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Lichte Steineichen-Weiden, weiße Orte und grüne Pollerkappen",
+    "text": "Offene Weidelandschaften („Dehesas“) mit locker verteilten Stein- und Korkeichen prägen diese westliche Region und sind leicht mit Olivenhainen zu verwechseln (nördlich von Cáceres grüner). Exklusiv für die Region sind Standard-Leitpfosten mit einer grünen Oberkante; außerdem überwiegen in vielen Ortschaften komplett weiß getünchte Häuser.",
+    "mnemonic": "Grüne Pollerkappe + lichte Eichen-Savanne.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Dehesa_extreme%C3%B1a_%28Saucedilla%2C_C%C3%A1ceres%29.jpg/960px-Dehesa_extreme%C3%B1a_%28Saucedilla%2C_C%C3%A1ceres%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Lito Encinas",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Dehesa_extreme%C3%B1a_(Saucedilla,_C%C3%A1ceres).jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-vegetation-oliven-orangen",
+    "category": "vegetation",
+    "region": "Andalusien und Ostküste",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Endlose Olivenhaine auf Hügeln und Orangenplantagen im Tal",
+    "text": "Rund um Córdoba und Jaén bedecken gewaltige Olivenbaum-Meere ganze Hügelketten (abseits der Hauptstraßen oft nur in Gen 2), während Olivenhaine nahe dem östlichen Mittelmeer meist kleiner, eingezäunt oder von Steinmauern und Bergen umgeben sind. Orangenhaine wachsen vor allem in flachen Becken des Südwestens (Guadalquivir) sowie in kleinen, von Bergen gerahmten Tälern entlang der Levante.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Olivares_en_Ja%C3%A9n.jpg/960px-Olivares_en_Ja%C3%A9n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Allie_Caulfield",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Olivares_en_Ja%C3%A9n.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-vegetation-eukalyptus-kiefern",
+    "category": "vegetation",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Eukalyptusforste sowie Pinien, Aleppo-, Wald- und Seekiefern",
+    "text": "Dichte Eukalyptusplantagen stehen vor allem an der feuchten Nordküste (besonders im äußersten Nordwesten), in trockener Umgebung dagegen meist um Huelva. Bei den Kiefern verraten schirmförmige Pinien flache Gebiete um Valladolid/Huelva oder Küstenhügel bei Barcelona, unordentliche Aleppokiefern den Osten und die Balearen, hochstämmige Waldkiefern mit orangeroter oberer Rinde Pyrenäen/Guadarrama/Iberisches Randgebirge und Seekiefern den Atlantik sowie zentrale/südliche Gebirge.",
+    "confusions": [
+      {
+        "country": "pt",
+        "hint": "Eukalyptus- und Seekiefernplantagen sind landesweit extrem häufig, lassen sich aber über Straßenmarkierungen, Schilder und Ortsnamen trennen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pino_pinonero_-_Bosque_DHL_-_Butarque_-_Madrid_01.jpg/960px-Pino_pinonero_-_Bosque_DHL_-_Butarque_-_Madrid_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Javier Perez Montes",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pino_pinonero_-_Bosque_DHL_-_Butarque_-_Madrid_01.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-murcia-alicante",
+    "category": "landschaft",
+    "region": "Murcia und Süd-Alicante",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Dunstige kahle Berge, rechteckige Gittermasten und rote Kurvenpfeile",
+    "text": "Im trockenen Südosten prägen sehr sandiger Boden, kleine Obst- oder Olivenhaine sowie kahle, schroffe Berge, die in der Ferne oft wie hinter leichtem Dunst erscheinen. Typisch für die Infrastruktur sind Stahlgittermasten mit rechteckigen statt dreieckigen Feldern sowie kleine quadratische Kurvenschilder mit rotem Pfeil auf weißem Grund.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sierra_Espu%C3%B1a_09%2C_Murcia%2C_Espa%C3%B1a.JPG/960px-Sierra_Espu%C3%B1a_09%2C_Murcia%2C_Espa%C3%B1a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Okenok",
+      "license": "CC BY-SA 3.0 es",
+      "page": "https://commons.wikimedia.org/wiki/File:Sierra_Espu%C3%B1a_09,_Murcia,_Espa%C3%B1a.JPG"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-andalusien-spezial",
+    "category": "landschaft",
+    "region": "Andalusien",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Weiße Gewächshäuser, weiße Bergdörfer, Schneegipfel und grüne Streifen",
+    "text": "Im Süden fallen weiß getünchte Hangdörfer um Málaga, zwischen November und Mai schneebedeckte Gipfel der Sierra Nevada sowie riesige weiße Gewächshausflächen zwischen Almería und Motril (besonders El Ejido) auf. Weitere eindeutige Hinweise sind Regionalbehörden-Schilder mit grünem Seitenstreifen, blau-gelbe Schneestangen und ein seltenes Spezialfahrzeug im Nationalpark Doñana.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Greenhouses_near_El_Ejido.jpg/960px-Greenhouses_near_El_Ejido.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Greenhouses_near_El_Ejido.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-sonstiges-asturien-spezial",
+    "category": "sonstiges",
+    "region": "Asturien",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Rote CTA-Haltestellen, COGERSA-Tonnen und schwarzes Auto ohne Antenne",
+    "text": "An Bushaltestellen stehen häufig rote Masten mit dem CTA-Logo oben (nicht mit roten EMT-Masten der Hauptstadt verwechseln), und Müll- sowie Recyclingcontainer tragen oft das markante COGERSA-Logo. Im Süden der Region kommen gelbe Schneestangen mit ein bis zwei Reflektoren vor, zudem existiert eine schwarze Gen-3-Kameraabdeckung ohne Antenne mit sichtbarem Bremslicht.",
+    "image": null,
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-katalonien-ebro-masias",
+    "category": "landschaft",
+    "region": "Katalonien",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Geriffelte Masten, Steingehöfte, Einzelpfeil-Tafeln und Reisfelder",
+    "text": "Wegweiser stehen oft auf runden, geriffelten Rohrmasten (auch im Baskenland und auf den Balearen), Kurven zeigen große quadratische Einzelpfeil-Tafeln, und auf dem Land begegnen steinerne „Masías“; in Lleida und Tarragona haben Poller zudem quadratisch-orange Reflektoren vorn und einen weißen hinten. Im Mündungsdelta des Ebro erstrecken sich topfebene Reisfelder und Kanäle mit Bergen nach Norden, Westen und Süden.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Treball_als_arrossars_%28camps_d%27arr%C3%B2s%29._Delta_del_riu_Ebre._Catalunya.jpg/960px-Treball_als_arrossars_%28camps_d%27arr%C3%B2s%29._Delta_del_riu_Ebre._Catalunya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Crespinell",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Treball_als_arrossars_(camps_d%27arr%C3%B2s)._Delta_del_riu_Ebre._Catalunya.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-fahrzeuge-taxis-barcelona",
+    "category": "fahrzeuge",
+    "region": "Barcelona",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Schwarze Taxis mit leuchtend gelben Türen und gelber Heckklappe",
+    "text": "In der katalanischen Metropole und ihrem direkten Umland tragen alle regulären Taxis eine unverwechselbare Zweifarbenlackierung: Karosserie und Dach sind schwarz, während alle Seitentüren sowie die Kofferraumklappe gelb lackiert sind.",
+    "mnemonic": "Schwarz-gelbe Taxis mit gelber Heckklappe.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/148_Casa_Mil%C3%A0%2C_pg._de_Gr%C3%A0cia_92_-_c._Proven%C3%A7a_%28Barcelona%29%2C_amb_taxi_en_primer_terme.jpg/960px-148_Casa_Mil%C3%A0%2C_pg._de_Gr%C3%A0cia_92_-_c._Proven%C3%A7a_%28Barcelona%29%2C_amb_taxi_en_primer_terme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Enric",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:148_Casa_Mil%C3%A0,_pg._de_Gr%C3%A0cia_92_-_c._Proven%C3%A7a_(Barcelona),_amb_taxi_en_primer_terme.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-fahrzeuge-busse-madrid",
+    "category": "fahrzeuge",
+    "region": "Madrid",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Grüne Überlandbusse, blaue Stadtbusse und rote runde Haltestellen",
+    "text": "Im Umland der Hauptstadt verkehren grüne Regionalbusse an oben abgerundeten roten Bushaltestellen oder roten Einzelmasten. Im Stadtzentrum selbst fahren dagegen blaue Stadtbusse des Verkehrsbetriebs EMT.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Autobus_linea_140_EMT_Madrid.JPG/960px-Autobus_linea_140_EMT_Madrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "WikimediaNameXD",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Autobus_linea_140_EMT_Madrid.JPG"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-schilder-strassenschild-bilbao",
+    "category": "schilder",
+    "region": "Bilbao",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Aufwendig verzierte und gerahmte Straßennamenschilder",
+    "text": "Die nordbaskische Hafenstadt verwendet einzigartige Straßenschilder mit einem markanten, reich verzierten Schmuckrahmen. Dieser Schildertyp kommt sonst nirgendwo im Land vor.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Placa_calle_Bilbao.jpg/960px-Placa_calle_Bilbao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Fernando Pascullo",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Placa_calle_Bilbao.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-poller-ap15-navarra",
+    "category": "poller",
+    "region": "Navarra",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Flache Poller mit rotem Quadrat und rote Leitplankenreflektoren",
+    "text": "Auf der Autobahn AP-15 stehen einzigartige, flach geformte Leitpfosten mit einem quadratischen roten Reflektor. Im Gegensatz zum übrigen Land sind hier auch die Leitplanken mit roten statt gelben Reflektoren ausgestattet.",
+    "image": null,
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-balearen",
+    "category": "landschaft",
+    "region": "Balearen",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Niedrige Trockenmauern, Aleppokiefern und weiße Häuser mit Flachdach",
+    "text": "Auf dem Mittelmeer-Archipel prägen niedrige Trockensteinmauern, lichte Aleppokiefern auf Hügeln sowie weiß verputzte Häuser mit flachen oder flach geneigten Ziegeldächern das Bild. Zur Unterscheidung der Inseln dienen die hohe Gebirgskette im Nordwesten Mallorcas, grüne Weideflächen auf Menorca und niedrige Küstensträucher mit Blick auf Ibizas Berge auf Formentera.",
+    "confusions": [
+      {
+        "country": "it",
+        "hint": "Ähnlich viele Trockensteinmauern rund um Bari in Apulien, dort aber italienische Schilder, runde Masten und italienische Sprache."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Olive_terraces_with_dry-stone_retaining_walls_near_Fornalutx.jpg/960px-Olive_terraces_with_dry-stone_retaining_walls_near_Fornalutx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kai Schreiber",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Olive_terraces_with_dry-stone_retaining_walls_near_Fornalutx.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-landschaft-kanaren-vulkan",
+    "category": "landschaft",
+    "region": "Kanarische Inseln",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Dunkle Vulkanerde, rote Wüste und halbrunde Weinbau-Steinmauern",
+    "text": "Der atlantische Archipel vor der Küste Afrikas kombiniert europäische Straßeninfrastruktur mit deutlich un-europäischen Vulkan-, Kiefern- und Wüstenlandschaften. Lanzarote besitzt dunkle, mondähnliche Lavafelder und halbrunde Steinmauern um Weinstöcke, Fuerteventura einzigartigen orangefarbenen Wüstenboden und La Graciosa karges Terrain unter durchgehend bewölktem Himmel.",
+    "confusions": [
+      {
+        "country": "pt",
+        "hint": "Azoren und Madeira liegen ebenfalls im Atlantik, zeigen aber portugiesische Sprache, Schilder und Kennzeichen statt spanischer."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/La_Geria_-_vineyard_region_of_Lanzarote%2C_Canary_Islands.jpg/960px-La_Geria_-_vineyard_region_of_Lanzarote%2C_Canary_Islands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tamara Kulikova",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Geria_-_vineyard_region_of_Lanzarote,_Canary_Islands.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-poller-kanaren-las-palmas",
+    "category": "poller",
+    "region": "Kanarische Inseln",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Leitpfosten mit quadratischem orangem Reflektor und einem weißen Punkt",
+    "text": "Auf den östlichen Inseln der Provinz Las Palmas (Gran Canaria, Fuerteventura, Lanzarote) sind Poller weit verbreitet, die vorn einen quadratischeren orangen Reflektor und hinten einen einzelnen weißen Reflektor statt zweier Punkte besitzen. Auf den westlichen Inseln (Teneriffa, La Palma, La Gomera, El Hierro) stehen dagegen nur an Autobahnen die normalen Standard-Leitpfosten.",
+    "image": null,
+    "source": "https://www.plonkit.net/spain"
+  },
+  {
+    "id": "es-architektur-ceuta-melilla",
+    "category": "architektur",
+    "region": "Ceuta und Melilla",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Nordafrikanische Flachdachhäuser und schwarz-weiße Leitplanken",
+    "text": "Die beiden an Marokko grenzenden Exklaven in Nordafrika kombinieren europäische Verkehrszeichen mit warm getönten (blassgelben bis roten) Flachdachhäusern. Die westlichere Exklave zeigt Gen-4-Aufnahmen unter tiefblauem Himmel, bergiges Eukalyptus-Kiefern-Gelände sowie landesweit einzigartige schwarz-weiße Leitplanken, während die östlichere fast immer diesig-bewölkt wirkt.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Melilla%2C_Spain.jpg/960px-Melilla%2C_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Sharon Hahn Darlin",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Melilla,_Spain.jpg"
+    },
+    "source": "https://www.plonkit.net/spain"
   }
- },
- {
-  "id": "es-markierungen",
-  "category": "markierungen",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Weiße Linien",
-  "text": "Weiße Mittel- und Randlinien. Gelbe Linien nur am Bordstein für Parkverbote.",
-  "visual": {
-   "type": "marking",
-   "center": {
-    "color": "#ffffff",
-    "style": "gestrichelt"
-   },
-   "edge": {
-    "color": "#ffffff",
-    "style": "durchgezogen"
-   }
-  }
- },
- {
-  "id": "es-sprache",
-  "category": "sprache",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "„ñ“ und „Calle“",
-  "text": "Spanisch mit ñ, „Calle“, „Avenida“, „Carretera“. In Katalonien, Galicien und im Baskenland zweisprachige Schilder.",
-  "confusions": [
-   {
-    "country": "pt",
-    "hint": "„Rua“, ã und õ."
-   }
-  ]
- },
- {
-  "id": "es-landschaft",
-  "category": "landschaft",
-  "difficulty": "einsteiger",
-  "reliability": "meistens",
-  "title": "Trocken, Olivenhaine, rötlicher Boden",
-  "text": "Im Inneren trockene Hochebenen, Olivenhaine im Süden, grüner Norden (Galicien, Asturien)."
- },
- {
-  "id": "es-wegweiser",
-  "category": "wegweiser",
-  "difficulty": "fortgeschritten",
-  "reliability": "meistens",
-  "title": "Blaue Autovía, weiße Nebenstraßen",
-  "text": "Autobahnen und Autovías blau, Nationalstraßen oft weiß mit schwarzer Schrift."
- }
 ]

@@ -1,83 +1,801 @@
 [
- {
-  "id": "it-kennzeichen",
-  "category": "kennzeichen",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Blaue Bänder links und rechts",
-  "text": "Weiß, links EU-Band „I“, rechts blaues Band mit Jahreszahl und Provinzkürzel. Format AB 123CD.",
-  "confusions": [
-   {
-    "country": "fr",
-    "hint": "Bindestriche zwischen den Gruppen."
-   }
-  ],
-  "visual": {
-   "type": "plate",
-   "bg": "#ffffff",
-   "text": "#111111",
-   "band": "eu",
-   "code": "I",
-   "sample": "AB 123CD"
+  {
+    "id": "it-kennzeichen",
+    "category": "kennzeichen",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Blaue Bänder links und rechts, kurzes Frontschild",
+    "text": "Weiße Schilder tragen links ein blaues EU-Band mit „I“ und rechts ein zweites blaues Band (optional mit Jahreszahl und Provinzkürzel) im Format AB 123CD. Besonders das vordere Kennzeichen ist deutlich kürzer als normale europäische Platten.",
+    "mnemonic": "Doppelt blau + kurz vorne.",
+    "confusions": [
+      {
+        "country": "al",
+        "hint": "Beide Seiten sind ebenfalls blau, doch ist das vordere Schild genauso breit wie das hintere."
+      },
+      {
+        "country": "fr",
+        "hint": "Rechts sitzt zwar oft ein schmaleres blaues Band, das vordere Kennzeichen hat aber normale Länge."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Targa_automobilistica_Italia_1999_ER%E2%80%A2929NG_anteriore.jpg/960px-Targa_automobilistica_Italia_1999_ER%E2%80%A2929NG_anteriore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Lalpino",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Targa_automobilistica_Italia_1999_ER%E2%80%A2929NG_anteriore.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-poller-dreieck-schwarz",
+    "category": "poller",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Dreieckiger weißer Poller mit schwarzer Kappe",
+    "text": "Leitpfosten haben einen dreieckigen Querschnitt, sind weiß und tragen oben eine schwarze Kappe. Vorne sitzt ein roter Reflektor, auf der Rückseite ein weißer.",
+    "mnemonic": "Dreieck, schwarzer Hut, roter Blick nach vorn.",
+    "confusions": [
+      {
+        "country": "al",
+        "hint": "Verwendet exakt denselben dreieckigen Pfosten; zur Trennung auf Kennzeichen, Sprache und Schilder achten."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-markierungen",
+    "category": "markierungen",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Durchgezogene weiße Randlinien oft ohne Mittellinie",
+    "text": "Fahrbahnmarkierungen sind weiß, mit durchgezogenen Außenlinien. Auf vielen Landstraßen fehlt eine Mittellinie komplett, was im Mittelmeerraum sonst seltener vorkommt.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-sprache",
+    "category": "sprache",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "„Via“ und „Piazza“, viele Doppelkonsonanten",
+    "text": "Straßen heißen fast immer „Via“, Plätze „Piazza“. Typisch für Texte und Ortsnamen sind viele Doppelkonsonanten, häufiges „i“, Akzente wie ì, é und à sowie Wörter, die fast immer auf einen Vokal enden.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Via_di_Monserrato_Rome.jpg/960px-Via_di_Monserrato_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "antmoose",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Via_di_Monserrato_Rome.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-huegel-taeler",
+    "category": "landschaft",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "meistens",
+    "title": "Mediterrane Hügel mit Feldern und bewaldeten Tälern",
+    "text": "Typisch ist eine mediterrane Kulturlandschaft aus sanften Hügeln mit landwirtschaftlichen Feldern und Olivenhainen sowie bewaldeten Bergtälern.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Olives_Fields_Perugia_View_Umbria_Italy_Sep23_A7C_07909.jpg/960px-Olives_Fields_Perugia_View_Umbria_Italy_Sep23_A7C_07909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Timothy A. Gonsalves",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Olives_Fields_Perugia_View_Umbria_Italy_Sep23_A7C_07909.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-architektur",
+    "category": "architektur",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "meistens",
+    "title": "Pastellfarbene Steinhäuser mit Ziegeldach und Klappläden",
+    "text": "Viele Wohnhäuser sind in Pastelltönen wie Ocker, Gelb oder Rosa verputzt und mit Terrakotta-Ziegeln gedeckt. Häufig fallen zweigeteilte Holzfensterläden auf, die seitlich aufgeklappt werden.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-masten-rundbeton",
+    "category": "masten",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Runde Betonmasten am Straßenrand",
+    "text": "Anders als in den meisten anderen Mittelmeerländern stehen entlang der Straßen sehr häufig glatte, runde Strom- und Leitungsmasten aus Beton.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-masten-holz-aufkleber",
+    "category": "masten",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Kleiner weißer Aufkleber am Holzmast",
+    "text": "Wo Holzmasten stehen, tragen sie sehr häufig einen kleinen weißen Kennzeichnungsaufkleber in Augenhöhe.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-masten-dreizack-beton",
+    "category": "masten",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Betonmasten mit Dreizack-Aufsatz",
+    "text": "Die häufigste Mastspitze im Land ist ein gegabelter Dreizack-Aufsatz aus Beton, der je nach Leitung unterschiedliche Isolator-Anordnungen trägt.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-leitplanken-doppelt",
+    "category": "leitplanken",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Doppelte Metall-Leitplanken übereinander",
+    "text": "Besonders an Gebirgs- und Schnellstraßen sind doppelte Leitplanken mit zwei übereinander montierten Metallprofilen ausgesprochen weit verbreitet.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-leitplanken-roter-reflektor",
+    "category": "leitplanken",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Rote Frontreflektoren an der Leitplanke",
+    "text": "In den Vertiefungen der Leitplanken sitzen nach vorne gerichtete rote Reflektoren. Das hilft besonders zur Abgrenzung von südwesteuropäischen Nachbarn.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Dort sind die Reflektoren an der Vorderseite der Leitplanken gelb statt rot."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-leitplanken-flaches-ende",
+    "category": "leitplanken",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Flach auslaufendes, von der Straße gebogenes Leitplanken-Ende",
+    "text": "Leitplanken enden oft in einer charakteristischen Form: Das Profil flacht ab, wird breiter und biegt schräg von der Fahrbahn weg.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-schilder-rueckseite-schwarz",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Schwarze oder dunkelgraue Schilder-Rückseite",
+    "text": "Die Rückseiten von Verkehrsschildern sind sehr häufig schwarz oder dunkelgrau lackiert statt metallisch-silbern.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-wegweiser",
+    "category": "wegweiser",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Blaue Wegweiser in Großbuchstaben, Autobahn grün",
+    "text": "Überlandwegweiser sind blau mit weißem Pfeil und durchgehend in Großbuchstaben beschriftet; Staatsstraßen-Tafeln tragen einen weiß-blauen Rand. Autobahnen (Autostrada) nutzen grüne Schilder mit weiß-grünem Rand, innerorts sind Wegweiser weiß.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Logna_Cascia.jpg/960px-Logna_Cascia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Logan Cascia",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Logna_Cascia.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-schilder-kilometerstein",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Quadratisches weißes Kilometerschild mit römischer Zahl",
+    "text": "Kleine quadratische Kilometermarken zeigen oben eine römische Zahl (Hunderter-Meter) und darunter eine arabische Zahl (Kilometer ab Straßenbeginn).",
+    "mnemonic": "Oben römisch = 100-m-Takt, unten arabisch = km.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Italian_traffic_signs_-_segnale_di_progressiva_chilometrica_%28figura_II_261%29.svg/960px-Italian_traffic_signs_-_segnale_di_progressiva_chilometrica_%28figura_II_261%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Ministero dei Lavori Pubblici / Arbalete",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_traffic_signs_-_segnale_di_progressiva_chilometrica_(figura_II_261).svg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-schilder-strassennummern",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Straßenkürzel „SS“, „SR“ und „SP“ auf blauen Tafeln",
+    "text": "Straßennummern beginnen meist mit SS (Strada Statale, landesweit eindeutig), SR (Strada Regionale, eindeutig pro Region) oder SP (Strada Provinciale, eindeutig pro Provinz). Das hilft enorm beim Eingrenzen auf der Karte.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/SS12_523.JPG/960px-SS12_523.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Piergiuliano Chesi",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:SS12_523.JPG"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-chevrons-weiss-schwarz",
+    "category": "chevrons",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Weiße Kurvenpfeile auf schwarzem Hintergrund",
+    "text": "Kurventafeln bestehen aus weißen Pfeilen auf tiefschwarzem Grund, oft als Einzelmodul oder durchgehendes Band in engen Kurven.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Nutzt ebenfalls weiße Pfeile auf schwarzem Grund, jedoch gelbe Leitplanken-Reflektoren und normale Frontkennzeichen."
+      },
+      {
+        "country": "gr",
+        "hint": "Weiße Pfeile auf Schwarz kommen auch dort vor, begleitet aber von griechischer Schrift und gelben Ortstafeln."
+      },
+      {
+        "country": "al",
+        "hint": "Oft identische Kurvenpfeile, aber albanische Sprache auf Schildern und Standardbreite beim Frontkennzeichen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Italian_traffic_signs_-_delineatore_di_curva.svg/960px-Italian_traffic_signs_-_delineatore_di_curva.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "F l a n k e r",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Italian_traffic_signs_-_delineatore_di_curva.svg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-schilder-strassennamen-blauer-rand",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Weißes Straßennamen-Schild mit dünnem blauem Rand",
+    "text": "Straßennamensschilder sind typischerweise weiß mit schwarzer Schrift und einem dünnen blauen Rahmen am Rand.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-schilder-fussgaenger-fuenf-streifen",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Fußgängerschild mit fünf Zebrastreifen ohne Gürtel",
+    "text": "Auf dem blauen Dreieck-Fußgängerschild überquert eine schlicht gezeichnete Figur ohne Gürtel genau fünf weiße Zebrastreifen.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Italia_-_segnale_di_attraversamento_pedonale.jpg/960px-Italia_-_segnale_di_attraversamento_pedonale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Luca Biada",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Italia_-_segnale_di_attraversamento_pedonale.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-schilder-passo-carrabile",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Parkverbotsschild „passo carrabile“ mit Gemeindenamen",
+    "text": "An Hauseinfahrten in Städten hängt fast überall ein weißes Schild mit Parkverbotssymbol und der Aufschrift „passo carrabile“. Ganz oben steht in der Regel der Name der Gemeinde (Comune).",
+    "mnemonic": "Einfahrt-Schild verrät direkt die Gemeinde.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Lovere_%28BG%29_-_vecchio_cartello_passo_carrabile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Arbalete",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lovere_(BG)_-_vecchio_cartello_passo_carrabile.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-kamera-gen4-smallcam",
+    "category": "kamera",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Tiefe Gen-4-Kamera mit großem rundem Blur („Smallcam“)",
+    "text": "In manchen Aufnahmen sitzt die Gen-4-Kamera tiefer als normal und erzeugt einen recht großen, runden Unschärfekreis mit kleinem Fortsatz nach vorn. Mitunter ist dieser Blur nahezu transparent und schwer zu erkennen.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-telefon-vorwahlen",
+    "category": "telefon-domain",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Festnetzvorwahlen mit „0“ steigen von Nordwest nach Süd",
+    "text": "Festnetznummern beginnen immer mit 0; die folgende Ziffer steigt geografisch erst vom Nordwesten (01x, 02, 03x) nach Osten (04x) und dann nach Süden (05x bis 09x, 06 für Rom). Die führende 0 wird auch in internationalen Angaben mitgeschrieben.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Mappa_Prefissi_telefonici_italiani_A.png/960px-Mappa_Prefissi_telefonici_italiani_A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Maximilian Dörrbecker (Chumwa)",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Mappa_Prefissi_telefonici_italiani_A.png"
+    },
+    "source": "https://en.wikipedia.org/wiki/Telephone_numbers_in_Italy"
+  },
+  {
+    "id": "it-sonstiges-regionalflaggen",
+    "category": "sonstiges",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Eigene Regionalflaggen an öffentlichen Gebäuden",
+    "text": "Jede der 20 Regionen führt eine unverwechselbare eigene Flagge, die häufig neben der National- und EU-Fahne an Rathäusern oder Schulen weht.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_map_of_Italy_with_regions.svg/960px-Flag_map_of_Italy_with_regions.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Lasunncty",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Flag_map_of_Italy_with_regions.svg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-sprache-zweisprachig-deutsch",
+    "category": "sprache",
+    "region": "Südtirol",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Zweisprachige Schilder auf Deutsch und in der Landessprache",
+    "text": "Ortstafeln, Wegweiser und Hinweisschilder sind hier zweisprachig mit deutscher Beschriftung, meist steht der deutsche Name oben.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Wangen-Vanga_Ortsschild.jpg/960px-Wangen-Vanga_Ortsschild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Bartleby08",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Wangen-Vanga_Ortsschild.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-sprache-zweisprachig-franzoesisch",
+    "category": "sprache",
+    "region": "Aostatal",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Zweisprachige Schilder mit „Via“ und „Rue“",
+    "text": "In diesem nordwestlichen Alpental erscheinen Wegweiser und Straßenschilder zweisprachig auf Französisch. Straßennamen tragen oft sowohl „Via“ als auch „Rue“.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Plaque_rue_de_Paris_-_Aoste.JPG/960px-Plaque_rue_de_Paris_-_Aoste.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tenam2",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Plaque_rue_de_Paris_-_Aoste.JPG"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-flache-ebene-dunst",
+    "category": "landschaft",
+    "region": "Poebene",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Völlig flache Agrarebene mit häufigem Dunst",
+    "text": "Die weite Ebene im Norden fällt durch völlige Topografie-Losigkeit mit großen Äckern auf. Wegen der hohen Luftverschmutzung wirkt der Horizont auf vielen Aufnahmen diesig oder leicht neblig.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Campagna_di_Soresina.jpg/960px-Campagna_di_Soresina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Grasso83",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Campagna_di_Soresina.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-oliven-rote-erde",
+    "category": "landschaft",
+    "region": "Apulien",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Olivenhaine, helle Trockenmauern und rote Erde",
+    "text": "Auf der südöstlichen Halbinsel prägen endlose Olivenplantagen zusammen mit hellen Naturstein-Trockenmauern und auffallend rötlichem Boden das Bild. Eine ähnliche Kombination gibt es auch im Südosten der größten Mittelmeerinsel.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Valle_d%27Itria_Locorotondo.jpg/960px-Valle_d%27Itria_Locorotondo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Adbar",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Valle_d%27Itria_Locorotondo.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-hohes-gebirge-taeler",
+    "category": "landschaft",
+    "region": "Alpen",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Hohe, breite Bergketten und tiefe Täler im Norden",
+    "text": "Ganz im Norden bestimmen mächtige, schroffe Hochgebirgsmassive mit tief eingeschnittenen Tälern und Nadelwäldern die Landschaft.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/D%C3%BCrrenstein_%E2%80%93_summit_view_north_into_the_Puster_valley.jpg/960px-D%C3%BCrrenstein_%E2%80%93_summit_view_north_into_the_Puster_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Punteador",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:D%C3%BCrrenstein_%E2%80%93_summit_view_north_into_the_Puster_valley.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-trocken-huegelig-felsen",
+    "category": "landschaft",
+    "region": "Sizilien",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Trockene Agrarhügel kombiniert mit felsigen Bergen",
+    "text": "Die große Insel im Süden wirkt deutlich trockener und karger als das Festland, mit weiten, hügeligen Feldern und schroffen Felsbergen im Hintergrund.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bisacquino.jpg/960px-Bisacquino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Dedda 71",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bisacquino.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-graue-granitfelsen",
+    "category": "landschaft",
+    "region": "Sardinien",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Graue Felsblöcke ragen aus der Macchia",
+    "text": "Besonders im Nordosten der Insel stechen häufig verwitterte graue Granitfelsen aus dem Boden hervor. Im Vergleich zur anderen großen Insel bleibt die Vegetation meist etwas grüner.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rosa_Sardo.JPG/960px-Rosa_Sardo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Ökologix",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rosa_Sardo.JPG"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-vegetation-kakteen-sueden",
+    "category": "vegetation",
+    "region": "Süditalien",
+    "difficulty": "einsteiger",
+    "reliability": "meistens",
+    "title": "Feigenkakteen am Straßenrand und an Mauern",
+    "text": "Große Opuntien-Kakteen wachsen vor allem im tiefen Süden des Landes – besonders häufig auf Sizilien, im Süden Sardiniens und in Südapulien.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Opuntia_stricta-Sicily-bjs-4.jpg/960px-Opuntia_stricta-Sicily-bjs-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Bjs",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Opuntia_stricta-Sicily-bjs-4.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-vegetation-zitrusplantagen",
+    "category": "vegetation",
+    "region": "Ost-Sizilien & Südkalabrien",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Dichte Zitrus- und Orangenplantagen",
+    "text": "Ausgedehnte Zitrushaine wachsen in erster Linie im Osten Siziliens rund um den großen Vulkan sowie an der Südspitze des Stiefels.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Arance_e_Agrumi_di_Sicilia.jpg/960px-Arance_e_Agrumi_di_Sicilia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Leandro's World Tour",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Arance_e_Agrumi_di_Sicilia.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-vegetation-reisfelder",
+    "category": "vegetation",
+    "region": "Poebene",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Geflutete Reisfelder in flacher Landschaft",
+    "text": "Reisanbau mit überfluteten Parzellen konzentriert sich auf den westlichen und mittleren Teil der nördlichen Tiefebene (seltener auch auf Sardinien).",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2012-04-28_Olevano_Lomellina_risaia.jpg/960px-2012-04-28_Olevano_Lomellina_risaia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Blackcat",
+      "license": "CC BY-SA 3.0 it",
+      "page": "https://commons.wikimedia.org/wiki/File:2012-04-28_Olevano_Lomellina_risaia.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-architektur-unverputzter-backstein",
+    "category": "architektur",
+    "region": "Toskana",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Unverputzte Gebäude aus braun-grauem Natur- und Backstein",
+    "text": "Viele Landhäuser und Dörfer dieser mittelwestlichen Hügellandschaft sind aus unregelmäßigen, unverputzten braun-grauen Ziegeln oder Bruchsteinen gebaut; daneben gibt es bekannte Zypressenalleen.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Ähnliche unverputzte Bruchsteinbauten im Nordosten sind an spanischer oder katalanischer Sprache erkennbar."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Casa_Alberto.JPG/960px-Casa_Alberto.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Lucarelli",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Casa_Alberto.JPG"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-architektur-weiss-holz-gebirge",
+    "category": "architektur",
+    "region": "Alpen",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Große weiße Berghäuser mit Holzbalkonen",
+    "text": "Im nördlichen Hochgebirge dominieren große Bauern- und Wohnhäuser mit weiß verputzten Steinwänden und ausgeprägten Holzdetails wie Balkonen und Giebeln.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Klausen_Bauernhaus.JPG/960px-Klausen_Bauernhaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Oliver Abels (SBT)",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Klausen_Bauernhaus.JPG"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-architektur-grauer-bruchstein",
+    "category": "architektur",
+    "region": "Aostatal",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Gebirgshäuser aus unregelmäßigem grauem Bruchstein",
+    "text": "In diesem nordwestlichen Gebirgstal bestehen viele Häuser aus grobem, grauem Naturstein im alpinen Stil mit Stein- oder Schieferdächern.",
+    "confusions": [
+      {
+        "country": "ad",
+        "hint": "Ähnliche graue Steinfassaden im Gebirge, dort aber katalanische Schilder und andere Kennzeichen."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-architektur-geschlossene-holzlaeden",
+    "category": "architektur",
+    "region": "Venetien",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Massive Holzfensterläden mit schwarzen Metallbeschlägen",
+    "text": "Geschlossene oder flächige Holzläden ohne Lamellen, befestigt mit auffälligen schwarzen Metallscharnieren, treten besonders im Nordosten auf.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Window_shutter%27s_-_Verona.jpg/960px-Window_shutter%27s_-_Verona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "DeCru.pl",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Window_shutter%27s_-_Verona.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-architektur-helle-flachdachhaeuser",
+    "category": "architektur",
+    "region": "Apulien",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Sehr helle, zwei- bis dreistöckige Häuser mit Flachdach",
+    "text": "Städte und Dörfer im Südosten besitzen oft strahlend helle, meist zwei- bis dreigeschossige Häuser mit flachen Dächern, die leicht nahöstlich wirken.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Martina_Franca_-_La_Lama_-_1.jpg/960px-Martina_Franca_-_La_Lama_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Benjamin Smith",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Martina_Franca_-_La_Lama_-_1.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-architektur-kegeldaecher-stein",
+    "category": "architektur",
+    "region": "Apulien",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Weiße Rundhäuser mit grauen Steinkegeldächern",
+    "text": "Diese sogenannten Trulli mit spitzen, trocken geschichteten Steinkegeldächern kommen einzig im Valle d'Itria im Südosten vor, besonders rund um Alberobello.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Street_with_trulli_Alberobello.jpg/960px-Street_with_trulli_Alberobello.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "MPhernambucq",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Street_with_trulli_Alberobello.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-sprache-zweisprachig-slowenisch",
+    "category": "sprache",
+    "region": "Friaul-Julisch Venetien",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Zweisprachige Orts- und Wegweiser mit Slowenisch",
+    "text": "Nahe der slowenischen Grenze im äußersten Nordosten stehen häufig zweisprachige Ortstafeln und Wegweiser mit slowenischen Ortsnamen unter den Hauptnamen.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Duino-Aurisina_%28TS%29_-_frazione_Aurisina_-_segnale_di_inizio_centro_abitato.jpg/960px-Duino-Aurisina_%28TS%29_-_frazione_Aurisina_-_segnale_di_inizio_centro_abitato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Doremo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Duino-Aurisina_(TS)_-_frazione_Aurisina_-_segnale_di_inizio_centro_abitato.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-google-car-tiefe-kamera-antenne",
+    "category": "google-car",
+    "region": "Campione d'Italia",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Tiefe Kamera mit langer Antenne, Fahne und See im Westen",
+    "text": "Die kleine Exklave in der Schweiz erkennt man an einer niedrig montierten Kamera mit langer Antenne und kleiner Fahne am Fahrzeug sowie einem See direkt im Westen.",
+    "confusions": [
+      {
+        "country": "ch",
+        "hint": "Dieselbe lange Antenne kommt auch dort in manchen Gegenden vor; die Exklave unterscheidet sich durch eigene Kennzeichen und Straßenschilder."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-grosser-vulkan-osten",
+    "category": "landschaft",
+    "region": "Sizilien",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Mächtiger, weit sichtbarer Großvulkan im Inselosten",
+    "text": "Der höchste Vulkan Europas überragt weite Teile im Osten der größten Mittelmeerinsel und ist schon aus großer Entfernung am Horizont zu sehen.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Landscape_of_Catania%2C_Sicily%2C_with_Mt._Etna.jpg/960px-Landscape_of_Catania%2C_Sicily%2C_with_Mt._Etna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "PotatoCow25",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Landscape_of_Catania,_Sicily,_with_Mt._Etna.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-vulkan-kuestenebene",
+    "category": "landschaft",
+    "region": "Kampanien",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Markanter Vulkankegel südöstlich der Küstenebene",
+    "text": "Von den dicht besiedelten Ebenen rund um den Golf im Südwesten blickt man häufig nach Süden oder Osten direkt auf diesen markanten Vulkankegel.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mount_Vesuvius_from_Torre_del_Greco.jpg/960px-Mount_Vesuvius_from_Torre_del_Greco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Jebulon",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Vesuvius_from_Torre_del_Greco.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-architektur-kanaele-statt-strassen",
+    "category": "architektur",
+    "region": "Venedig",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Dichte Altstadt mit Kanälen statt Autostraßen",
+    "text": "Die historische Lagunenstadt im Nordosten ist an den zahlreichen Wasserkanälen zu erkennen, die statt Straßen durch fast alle Viertel führen (Trekker-Aufnahmen).",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Venice%2C_Canal_Grande%2C_casa%2C_San_Marco.jpg/960px-Venice%2C_Canal_Grande%2C_casa%2C_San_Marco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Armin Kleiner",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Venice,_Canal_Grande,_casa,_San_Marco.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-bergumrahmte-ebene-raster",
+    "category": "landschaft",
+    "region": "Abruzzen",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Kleine, bergumrahmte Ebene mit exaktem Nord-Süd-Straßenraster",
+    "text": "Die Piana del Fùcino ist ein ehemaliges Seebecken mitten in Mittelgebirgszügen: völlig flach, rundum von Bergen eingerahmt und von schnurgeraden Nord-Süd- sowie Ost-West-Wegen durchzogen.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Piana_del_Fucino_il_bacinetto.jpg/960px-Piana_del_Fucino_il_bacinetto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marica Massaro",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Piana_del_Fucino_il_bacinetto.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-schwarze-vulkanmauern-flechten",
+    "category": "landschaft",
+    "region": "Pantelleria",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Schwarze Vulkansteinmauern, gelbe Flechten und viele Kakteen",
+    "text": "Auf dieser Vulkaninsel südwestlich der großen Südinsel bestehen Trockenmauern und manche Häuser (Dammusi) aus dunklem Vulkangestein, oft mit gelben Flechten überzogen und von zahlreichen Kakteen umgeben.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/PANTELLERIA-dammuso.jpg/960px-PANTELLERIA-dammuso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "mauro from PAVIA, ITALIA",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:PANTELLERIA-dammuso.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-vulkaninseln-weisse-villen",
+    "category": "landschaft",
+    "region": "Liparische Inseln",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Vulkanischer Boden, Pinien, Kakteen und weiße Hangvillen",
+    "text": "Die Inselgruppe nördlich der großen Südinsel verbindet dunkles Vulkangestein mit Pinien, Olivenbäumen und Kakteen. An den Berghängen fallen häufig weiße Ferienvillen auf.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Lipari_Landschaft_West.JPG/960px-Lipari_Landschaft_West.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "GerritR",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lipari_Landschaft_West.JPG"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-zwillingsvulkane-tal",
+    "category": "landschaft",
+    "region": "Salina",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Zwillingsvulkane mit tiefem Tal dazwischen",
+    "text": "Innerhalb des vulkanischen Archipels fällt diese Insel durch zwei markante Vulkankegel auf, die durch ein deutliches Tal über die Insel hinweg getrennt sind.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/X2.27_Salina.jpg/960px-X2.27_Salina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Falk2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:X2.27_Salina.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-weisser-streifen-vulkanhang",
+    "category": "landschaft",
+    "region": "Vulcano",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Heller, fast weißer Streifen am oberen Vulkanhang",
+    "text": "Der Vulkankegel dieser Insel trägt oben am Hang einen auffällig hellen, fast weißen Erd- und Aschestreifen, der oft schon von weitem sichtbar ist.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Volcanic_Crater_on_Vulcano_Island_in_Italy_-_October_2016.jpg/960px-Volcanic_Crater_on_Vulcano_Island_in_Italy_-_October_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Vicky Brock",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Volcanic_Crater_on_Vulcano_Island_in_Italy_-_October_2016.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-landschaft-nichtvulkanische-insel-felskamm",
+    "category": "landschaft",
+    "region": "Favignana",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Nord-Süd-Bergkamm teilt flache Insel mit hellen Steinmauern",
+    "text": "Im Gegensatz zu den Vulkaninseln ist dieses Eiland nicht vulkanisch: Ein Nord-Süd-Bergrücken teilt es in zwei flache Hälften voller heller Natursteinmauern.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Monte_Santa_Caterina_a_Favignana.jpg/960px-Monte_Santa_Caterina_a_Favignana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Otrebla86",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Monte_Santa_Caterina_a_Favignana.jpg"
+    },
+    "source": "https://www.plonkit.net/italy"
+  },
+  {
+    "id": "it-kamera-gen2-bewoelkt-duester",
+    "category": "kamera",
+    "region": "San Domino",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Ausschließlich düstere, bewölkte Gen-2-Aufnahmen",
+    "text": "Diese kleine Adria-Insel besitzt ausschließlich ältere Generation-2-Coverage unter dicht bewölktem Himmel, wodurch alles auffallend grau und düster wirkt.",
+    "image": null,
+    "source": "https://www.plonkit.net/italy"
   }
- },
- {
-  "id": "it-markierungen",
-  "category": "markierungen",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Weiße Linien",
-  "text": "Mittel- und Randlinien weiß, Ränder durchgezogen.",
-  "visual": {
-   "type": "marking",
-   "center": {
-    "color": "#ffffff",
-    "style": "gestrichelt"
-   },
-   "edge": {
-    "color": "#ffffff",
-    "style": "durchgezogen"
-   }
-  }
- },
- {
-  "id": "it-wegweiser",
-  "category": "wegweiser",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Blaue Wegweiser, Autobahn grün",
-  "text": "Normale Straßen blau, Autostrada grün, innerorts weiß.",
-  "confusions": [
-   {
-    "country": "ch",
-    "hint": "Gleiche Farben."
-   }
-  ]
- },
- {
-  "id": "it-sprache",
-  "category": "sprache",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "„Via“ und „Piazza“",
-  "text": "Straßen heißen „Via“, Plätze „Piazza“. Wörter enden oft auf Vokal.",
-  "confusions": [
-   {
-    "country": "sm",
-    "hint": "Auch Italienisch."
-   },
-   {
-    "country": "ch",
-    "hint": "Tessin (Schweiz): Italienisch, aber Schweizer Kennzeichen."
-   }
-  ]
- },
- {
-  "id": "it-architektur",
-  "category": "architektur",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Ziegeldächer und Putz in Ocker",
-  "text": "Terrakotta-Dächer, Häuser in Ocker, Gelb und Rosa, Fensterläden. In der Toskana Zypressenalleen."
- }
 ]

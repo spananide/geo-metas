@@ -1,74 +1,1319 @@
 [
- {
-  "id": "fr-kennzeichen",
-  "category": "kennzeichen",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Blaue Bänder links und rechts",
-  "text": "Weiß, links EU-Band „F“, rechts ein blaues Band mit Regionslogo und Département-Nummer. Format AB-123-CD.",
-  "mnemonic": "Zwei blaue Ränder: Frankreich oder Italien.",
-  "confusions": [
-   {
-    "country": "it",
-    "hint": "Rechts auch blau, aber Format AB 123CD ohne Bindestriche."
-   }
-  ],
-  "visual": {
-   "type": "plate",
-   "bg": "#ffffff",
-   "text": "#111111",
-   "band": "eu",
-   "code": "F",
-   "sample": "AB-123-CD"
+  {
+    "id": "fr-kennzeichen-blaue-baender",
+    "category": "kennzeichen",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Weiße Schilder mit zwei blauen Seitenbändern",
+    "text": "Aktuelle Kennzeichen im Format AB-123-CD sind lang und weiß mit je einem blauen Streifen links („F“ unter EU-Sternen) und rechts (Regionslogo und Département-Nummer), wobei das linke Band meist deutlicher wirkt. Ältere Schilder ohne rechten Streifen und mit gelbem Heckkennzeichen sind selten geworden.",
+    "mnemonic": "Zwei blaue Ränder, links meist kräftiger als rechts.",
+    "confusions": [
+      {
+        "country": "it",
+        "hint": "Beide blauen Seitenstreifen sind gleich stark sichtbar und das vordere Kennzeichen ist deutlich kürzer."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/French_license_plate_of_Moselle_%2857%29.jpg/960px-French_license_plate_of_Moselle_%2857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "2538O",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:French_license_plate_of_Moselle_(57).jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sprache-akzente-rue",
+    "category": "sprache",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "„rue“, viele Akzente und Endung „-ux“",
+    "text": "Auf Schildern und Läden häufen sich Akzente und Sonderzeichen (é, à, è, ù, â, ê, î, ô, û, ë, ï, ü, ÿ, œ, ç) sowie Orts- und Wortendungen auf „-ux“. Typische Alltagsbegriffe sind „rue“, „route“, „place“, „boulangerie“ und „tabac“.",
+    "confusions": [
+      {
+        "country": "be",
+        "hint": "Im Süden wird dieselbe Sprache gesprochen, jedoch unterscheiden sich Straßenschilder, Kennzeichen und Poller."
+      },
+      {
+        "country": "ch",
+        "hint": "Im Westen liegen ebenfalls französischsprachige Kantone mit kleineren Kennzeichen und anderen Verkehrsschildern."
+      },
+      {
+        "country": "lu",
+        "hint": "Schilder sind oft zweisprachig mit Luxemburgisch und zeigen gelbe Kennzeichen."
+      },
+      {
+        "country": "mc",
+        "hint": "Sehr dichtes, steiles Stadtbild an der Küste mit eigenen weißen und hellblauen Schildern sowie kurzen weißen Kennzeichen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Roppenheim_boulangerie_rieger_rue_principale18.jpg/960px-Roppenheim_boulangerie_rieger_rue_principale18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Didivo67",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Roppenheim_boulangerie_rieger_rue_principale18.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-poller-spitz-weiss",
+    "category": "poller",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Runder weißer Poller mit spitzer Kappe",
+    "text": "Der weit verbreitete Standard-Leitpfosten ist rund, weiß, läuft oben spitz zu und trägt ein umlaufendes graues oder rotes Reflektorband. Seltener hat die gesamte Spitze eine rote Kappe.",
+    "mnemonic": "Weißer Zylinder mit Zipfelmütze.",
+    "confusions": [
+      {
+        "country": "gb",
+        "hint": "Ähnliche runde weiße Poller enden dort (vor allem in Schottland) oben flach und stumpf statt spitz."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Virage_avec_balises_J1_en_Camargue.jpg/960px-Virage_avec_balises_J1_en_Camargue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marc Mongenet",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Virage_avec_balises_J1_en_Camargue.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-poller-zwei-ringe",
+    "category": "poller",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Runder Poller mit zwei vertieften Reflektorringen",
+    "text": "Ein schlanker, runder Kunststoffpoller mit zwei eingelassenen Reflektorbändern kommt ausschließlich hier vor. Neben der weißen Standardausführung gibt es die gleiche Form auch in Grün oder Gelb.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Balises_J11_-_2017.jpg/960px-Balises_J11_-_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Mathis73 B.",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Balises_J11_-_2017.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-poller-keilform",
+    "category": "poller",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Keilförmiger Poller mit breiten weißen Reflektoren",
+    "text": "Seltener stehen am Fahrbahnrand trapez- bzw. keilförmige Leitpfosten mit je einem breiten, rechteckigen weißen Reflektor auf Vorder- und Rückseite. Diese Bauform ist landesspezifisch.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/N5_Balises_J6.jpg/960px-N5_Balises_J6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marc Mongenet",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:N5_Balises_J6.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-poller-rot-weiss-rot",
+    "category": "poller",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Hohe rot-weiß-rote Rechtecktafeln am Straßenrand",
+    "text": "Manche Straßenränder werden von hohen, schmalen Rechtecken auf Pfosten gesäumt, die waagerecht rot-weiß-rot gestreift sind. Diese Markierungstafeln gibt es sonst in keinem anderen Land.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-masten-leitermast",
+    "category": "masten",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Betonmasten mit leiterartigen Aussparungen",
+    "text": "Überlandleitungen verlaufen sehr häufig auf grauen Betonmasten mit übereinanderliegenden rechteckigen Öffnungen, die wie Leitersprossen oder Waffeln wirken.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Ähnliche Beton-Leitermasten stehen auch dort häufig an Landstraßen."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-masten-holz-metall",
+    "category": "masten",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Holzmasten und dünne achteckige Metallmasten",
+    "text": "In ländlichen Regionen und kleineren Ortschaften dominieren einfache Holzmasten sowie schlanke, achteckige Metallmasten für Strom- und Telefonleitungen.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Poto_%C3%A9lec_cr%C3%A9oz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "K7J714 - JH1053",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Poto_%C3%A9lec_cr%C3%A9oz.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-masten-blaue-plakette",
+    "category": "masten",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Kleine blaue Rechteckplättchen an Strommasten",
+    "text": "Fast jeder Holz- und Metallmast trägt in Augenhöhe eine kleine, rechteckige blaue Metallplakette (an Beton-Leitermasten seltener). Dieses kleine Detail schließt andere Länder sofort aus.",
+    "mnemonic": "Kleiner blauer „Sticker“ am Mast = Volltreffer.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-masten-rautenaufsatz",
+    "category": "masten",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Rautenförmiger Mastaufsatz mit drei Leitungen",
+    "text": "Auf Beton-Leitermasten sitzen häufig rautenförmige Metallaufsätze für drei Stromkabel. Bei einer landesspezifischen Variante stehen die Isolatoren oben auf dem Gestell, sodass es einer Pfeilspitze ähnelt.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Normale rautenförmige Aufsätze auf Leitermasten sind auch dort üblich, die pfeilspitzenartige Variante mit oberen Isolatoren jedoch nicht."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-kamera-smallcam",
+    "category": "kamera",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Niedrige Gen-4-Kamera mit rundem Blur und Nase",
+    "text": "Neuere Aufnahmen stammen oft von der tiefer montierten Generation-4-„Smallcam“. Typisch ist ein relativ großer runder Unschärfefleck mit kleinem Vorsprung nach vorn, der mitunter ganz transparent bleibt.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Dieselbe niedrige Gen-4-Kamera ist in großen Teilen Westeuropas im Einsatz."
+      },
+      {
+        "country": "be",
+        "hint": "Auch hier wird häufig mit der gleichen Smallcam aufgenommen."
+      },
+      {
+        "country": "it",
+        "hint": "Ebenfalls viel Smallcam-Abdeckung, daher immer Schilder und Sprache abgleichen."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-wegweiser-d-nummer",
+    "category": "wegweiser",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Kleine gelbe Schilder mit „D“-Straßennummer",
+    "text": "Kleine gelbe Rechteckschildchen mit Straßennummern – meist mit dem Buchstaben „D“ – sitzen charakteristisch oben auf Wegweisern oder Ortseingangsschildern. Diese Kombination ist einzigartig.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Rosis%2C_panneau_d%27entr%C3%A9e_EB10_sur_D180.jpg/960px-Rosis%2C_panneau_d%27entr%C3%A9e_EB10_sur_D180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marc Mongenet",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rosis,_panneau_d%27entr%C3%A9e_EB10_sur_D180.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-wegweiser-farben-pfeile",
+    "category": "wegweiser",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Grüne, weiße und blaue Pfeil-Wegweiser",
+    "text": "Lokale Wegweiser sind weiß mit pfeilförmigem Ende und leicht eingerücktem schwarzem Rand, der zur Spitze hin dicker wird (kleinere Ziele oft kursiv). Fernziele stehen auf grünem Grund, Autobahnen auf blauem; N- und A-Straßennummern sind rot, D-Straßen gelb.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/D21_a_D605.JPG/960px-D21_a_D605.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Roulex_45",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:D21_a_D605.JPG"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-ortseingang",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Weißes Ortsschild mit rotem Rahmen",
+    "text": "Ortseingangsschilder haben einen weißen Grund mit schwarzer Großschrift, umgeben von einem roten Rahmen und einer schmalen weißen Außenkante.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Sigottier_-_Route_de_Sigottier_-_Panneau_d%27entr%C3%A9e.jpg/960px-Sigottier_-_Route_de_Sigottier_-_Panneau_d%27entr%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Romainbehar",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sigottier_-_Route_de_Sigottier_-_Panneau_d%27entr%C3%A9e.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-roter-rand",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Roter Schilder-Rand mit schmaler weißer Außenkante",
+    "text": "Gefahr- und Verbotsschilder besitzen einen roten Rand mit feinem weißem Außensaum. Darunter hängen häufig rechteckige weiße Zusatztafeln mit schwarzer Schrift.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Der dicke rote Rand reicht dort direkt bis an die äußerste Blechkante ohne weißen Saum."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Panneau_B14_15kmh.jpg/960px-Panneau_B14_15kmh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marc Mongenet",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panneau_B14_15kmh.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-flache-pfosten",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Flache rechteckige und oft sehr niedrige Pfosten",
+    "text": "Viele Verkehrsschilder stehen auf flachen, rechteckigen Metallpfosten, die auffallend oft kurz gehalten sind und tief sitzen. Sowohl Pfosten als auch Rückseiten können zudem auffällig bunt lackiert sein.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Flache rechteckige Pfosten gibt es in Europa sonst nur dort sowie in Portugal und Andorra."
+      },
+      {
+        "country": "pt",
+        "hint": "Flache Pfosten existieren zwar ebenfalls, jedoch mit anders gestalteten Schildern und häufig blauem Rand an Kennzeichen."
+      },
+      {
+        "country": "ad",
+        "hint": "Flache Pfosten stehen auch in diesem Pyrenäenstaat, meist in steiler Hochgebirgslage mit katalanischer Beschilderung."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-chevrons-blau",
+    "category": "chevrons",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Weiße Kurvenpfeile auf blauem Grund",
+    "text": "Kurventafeln zeigen ein bis fünf weiße Winkelpfeile auf blauem Hintergrund und markieren scharfe Straßenbiegungen sehr zuverlässig.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Ebenfalls weiße Pfeile auf blauem Hintergrund, dort treten jedoch ausschließlich Tafeln mit zwei oder vier Pfeilen auf."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/J4_multiples.JPG/960px-J4_multiples.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Roulex 45",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:J4_multiples.JPG"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-fussgaenger",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Fußgängerschild mit fünf Streifen und losem Kopf",
+    "text": "Auf dem Hinweisschild für Zebrastreifen stehen fünf weiße Streifen (seltener zwei gestrichelte Linien), während die Person einen deutlich abgesetzten Kopf hat.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Bonne_panneaux_A13b_C20a.jpg/960px-Bonne_panneaux_A13b_C20a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marc Mongenet",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bonne_panneaux_A13b_C20a.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sonstiges-kilometerstein",
+    "category": "sonstiges",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Kilometersteine mit gelbem oder rotem Halbkreis",
+    "text": "Am Straßenrand stehen Kilometersteine oder flache Tafeln mit einem gelben (D-Straße) oder roten (N-Straße) Halbkreis auf weißem Rechteck, längs oder quer zur Fahrbahn. Auf Schnellstraßen gibt es auch quadratische Tafeln mit rotem Oberteil.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Le_Rigaudel_%28Asperjoc%29-FR-07-borne_kilometrique-a3.jpg/960px-Le_Rigaudel_%28Asperjoc%29-FR-07-borne_kilometrique-a3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "François GOGLINS",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Le_Rigaudel_(Asperjoc)-FR-07-borne_kilometrique-a3.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-markierungen-randlinien",
+    "category": "markierungen",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Weiße Fahrbahnlinien mit lang gestricheltem Rand",
+    "text": "Reguläre Fahrbahnmarkierungen sind weiß (gelb nur bei Baustellen, Bushaltestellen oder Parkverboten). Auf Landstraßen fallen besonders die langen Randstriche mit weiten Lücken dazwischen auf.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-markierungen-doppelblock",
+    "category": "markierungen",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Mittellinie aus zwei versetzten Rechteckblöcken",
+    "text": "Auf manchen Straßen besteht jeder Strich der gestrichelten Mittellinie aus zwei seitlich leicht gegeneinander versetzten weißen Blöcken. Diese seltene Markierung ist absolut eindeutig.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-markierungen-lange-striche",
+    "category": "markierungen",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Ungewöhnlich lange Striche in der Fahrbahnmitte",
+    "text": "Viele Landstraßen tragen eine weiße Mittellinie mit spürbar längeren Einzelstrichen als in den meisten europäischen Nachbarländern.",
+    "confusions": [
+      {
+        "country": "gb",
+        "hint": "Ebenfalls sehr lange Mittelstreifen kommen dort oft vor, allerdings gilt Linksverkehr."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-markierungen-pfeile",
+    "category": "markierungen",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Geschwungene Zurücklenkpfeile vor Überholverbot",
+    "text": "Gebogene Pfeile auf dem Asphalt kündigen das Ende einer Überholzone an; die weißen Mittelstriche liegen in diesem Bereich auffallend eng beieinander.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Ähnliche Pfeile existieren auch dort, jedoch meist mit größerem Strichabstand und anderen Schilderrändern."
+      },
+      {
+        "country": "pt",
+        "hint": "Ebenfalls solche Fahrbahnpfeile, aber mit gelbem oder doppeltem Kennzeichenband und teils gelben Randlinien."
+      },
+      {
+        "country": "ro",
+        "hint": "Kommt dort vor, lässt sich aber leicht über Sprache, Betonmasten und osteuropäische Bebauung abgrenzen."
+      },
+      {
+        "country": "gb",
+        "hint": "Die Pfeile zeigen wegen des Linksverkehrs nach links statt nach rechts."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Fl%C3%A8che_2.JPG/960px-Fl%C3%A8che_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Roulex 45",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fl%C3%A8che_2.JPG"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-leitplanken-a-typ",
+    "category": "leitplanken",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "A-Profil-Leitplanken meist ohne Reflektoren",
+    "text": "Die gängige Leitplanke besitzt ein A-Profil und trägt in der Regel keine Reflektoren. Nur vereinzelt tritt im Norden auch ein dünnes B-Profil auf.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Leitplanken sind häufig mit gelben Reflektoren bestückt."
+      },
+      {
+        "country": "ad",
+        "hint": "Leitplanken tragen dort typischerweise gelbe Reflektoren."
+      },
+      {
+        "country": "be",
+        "hint": "Auf Leitplanken finden sich regelmäßig gelbe oder orange Reflektoren."
+      }
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Glissi%C3%A8re_de_s%C3%A9curit%C3%A9_sur_autoroute.Vue_lat%C3%A9rale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Rc1959",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Glissi%C3%A8re_de_s%C3%A9curit%C3%A9_sur_autoroute.Vue_lat%C3%A9rale.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-steinhaeuser",
+    "category": "architektur",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "meistens",
+    "title": "Steinhäuser mit Satteldach in geschlossener Zeile",
+    "text": "Weit verbreitet sind unverputzte oder grau bzw. pastellgelb gestrichene Steinhäuser mit schlichtem Satteldach aus orangen Ziegeln oder schwarzem Schiefer, die im Ort oft Wand an Wand direkt an der Straße stehen. Regional weicht der Baustil allerdings stark ab.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sonstiges-hausnummern",
+    "category": "sonstiges",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Blaue Hausnummernschilder mit Serifenschrift",
+    "text": "Hausnummern hängen meistens als kleine blaue Emaille- oder Blechschildchen mit weißen Ziffern in leicht verschnörkelter Serifenschrift an der Fassade.",
+    "confusions": [
+      {
+        "country": "it",
+        "hint": "Blaue Hausnummernschilder sind dort so gut wie unbekannt; meist dominieren weiße oder beige Täfelchen."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-fahrzeuge-automarken",
+    "category": "fahrzeuge",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "meistens",
+    "title": "Auffallend viele Peugeot, Renault und Citroën",
+    "text": "Die drei einheimischen Automarken Peugeot, Renault und Citroën stellen zusammen nahezu die Hälfte aller Fahrzeuge auf den Straßen.",
+    "confusions": [
+      {
+        "country": "be",
+        "hint": "In französischsprachigen Nachbarregionen fahren ebenfalls sehr viele dieser Marken."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Peugeot_405_and_Renault_Safrane%2C_France_%2819244365371%29.jpg/960px-Peugeot_405_and_Renault_Safrane%2C_France_%2819244365371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Mic from Reading - Berkshire, United Kingdom",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Peugeot_405_and_Renault_Safrane,_France_(19244365371).jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-telefon-domain-postleitzahl",
+    "category": "telefon-domain",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Zweistelliger Département-Code in PLZ und Kennzeichen",
+    "text": "Die 96 europäischen Départements tragen meist alphabetisch vergebene Nummern (01–95 sowie 2A und 2B auf Korsika). Diese zwei Stellen bilden den Anfang jeder fünfstelligen Postleitzahl und stehen auch im rechten blauen Band der Autokennzeichen.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/FRANCE%2C_CORSICA_ISLAND%2C_Departmental_code_2A_-LICENSE_PLATE_%5EAT-969-BD%2C_pic_1_-_Flickr_-_woody1778a.jpg/960px-FRANCE%2C_CORSICA_ISLAND%2C_Departmental_code_2A_-LICENSE_PLATE_%5EAT-969-BD%2C_pic_1_-_Flickr_-_woody1778a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Jerry \"Woody\" from Edmonton, Canada",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:FRANCE,_CORSICA_ISLAND,_Departmental_code_2A_-LICENSE_PLATE_%5EAT-969-BD,_pic_1_-_Flickr_-_woody1778a.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-telefon-domain-vorwahl",
+    "category": "telefon-domain",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Festnetzvorwahlen 01 bis 05 im Uhrzeigersinn",
+    "text": "Zehnstellige Festnetznummern beginnen mit 01 im Großraum Paris und verteilen 02 (Nordwest), 03 (Nordost), 04 (Südost) sowie 05 (Südwest) im Uhrzeigersinn (06–09 sind nicht regional). Die nächsten zwei Ziffern grenzen weiter ein, etwa 2X im äußersten Norden.",
+    "mnemonic": "01 Paris, dann 02–05 von Nordwest im Uhrzeigersinn.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sonstiges-logos",
+    "category": "sonstiges",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Stilisierte Département- und Regionslogos im Straßenraum",
+    "text": "Fast jedes Département führt ein eigenes Logo mit stilisierten Initialen oder Namen auf Bushaltestellen, Kilometersteinen, Wegweisern und Schilderrückseiten. Im Süden prangt häufig zusätzlich das rot-gelbe Okzitanien-Kreuz auf Flaggen und Schildern.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sonstiges-senyera",
+    "category": "sonstiges",
+    "region": "Okzitanien",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Waagerechte rot-gelbe Streifen auf Wappen und Flaggen",
+    "text": "Im Département Pyrénées-Orientales dient die rot-gelb waagerecht gestreifte Senyera als offizielles Symbol und erscheint häufig auf Straßenschild-Wappen. Ähnliche Wappen in der Provence tragen dagegen senkrechte Streifen.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-strassen-burgunderrot",
+    "category": "strassen",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "unsicher",
+    "title": "Rötlich-violetter Asphalt zwischen Hauptstadt und Dijon",
+    "text": "Straßenbeläge mit deutlichem Rot-, Violett- oder Burgundertouch treten gehäuft zwischen Paris und Dijon (historisches Burgund) sowie in der Normandie auf. Da Lichtstimmungen normalen Asphalt rötlich wirken lassen können, nur vorsichtig deuten.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-dunkelgruen",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Dunkelgrün lackierte Schilderpfosten und -rückseiten",
+    "text": "Dunkelgrüne Pfosten und Schilderrückseiten finden sich besonders häufig in der Bretagne, rund um Paris und in mehreren südlichen Gebieten, vereinzelt jedoch auch im Rest des Landes.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-eure-et-loir",
+    "category": "schilder",
+    "region": "Centre-Val de Loire",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Grüner Aufkleber hinten und Dezimal-D-Straßen",
+    "text": "Im Département Eure-et-Loir klebt auf dunkelgrünen Schilderrückseiten oft das grüne Département-Logo bei unlackiertem Pfosten. Außerdem besitzen D-Straßen dort besonders häufig hochgestellte bzw. Dezimalnummern wie D134.10.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-graugruen",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Graugrüne Schilderrückseite auf dunkelgrünem Pfosten",
+    "text": "Die Kombination aus graugrüner Schilderrückseite und dunkelgrünem Pfosten konzentriert sich auf drei Regionen: Teile der Bretagne (Côtes-d’Armor und östliches Ille-et-Vilaine), Pyrénées-Atlantiques sowie vereinzelt den Alpenraum.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-tuerkisgruen",
+    "category": "schilder",
+    "region": "Hauts-de-France",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Hellgrüne bis türkise Rückseite auf dunkelgrünem Pfosten",
+    "text": "Im Département Pas-de-Calais sitzen matcha- bis türkisgrüne Schilderrückseiten auf dunkelgrünen Pfosten, teils ergänzt um das grün-blaue Dreieckslogo des Départements.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-braun",
+    "category": "schilder",
+    "region": "Île-de-France",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Braun lackierte Schilderpfosten und -rückseiten",
+    "text": "Schilder, bei denen sowohl Pfosten als auch Rückseite braun gestrichen sind, stammen überwiegend aus Seine-et-Marne (selten auch Ille-et-Vilaine). Besonders verlässlich ist der Hinweis bei viereckigen Pfosten.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-wegweiser-weinrot-halterung",
+    "category": "wegweiser",
+    "region": "Okzitanien",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Weinrote Halterungen an Wegweisern, teils gelbe Pfosten",
+    "text": "Wegweiser im Département Haute-Garonne nutzen häufig burgunderrote Befestigungsschellen und Verzierungen, mitunter kombiniert mit gelb lackierten Schilderpfosten.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-ortsschild-block",
+    "category": "schilder",
+    "region": "Grand Est",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Kombinierte, auffallend dicke Ortsschild-Blöcke",
+    "text": "Im Département Marne sind Orts- und Ortsausgangsschilder meist nicht getrennt angebracht, sondern Rücken an Rücken zu einem einzelnen, sichtbar dicken Block verbunden.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-wegweiser-vorortnamen",
+    "category": "wegweiser",
+    "region": "Île-de-France",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Moderne Straßenschilder mit Stadt- und Flussnamen",
+    "text": "In den Vororten rund um Paris nennen modern gestaltete Straßenschilder oft ausdrücklich die Gemeinde, was landesweit sonst unüblich ist. Häufig enthalten die Ortsnamen Flussbezüge wie „-sur-Seine“ oder „-sur-Marne“.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-leitplanken-naturstein-quader",
+    "category": "leitplanken",
+    "region": "Korsika",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Quaderförmige Leitplanken aus Naturstein und Mörtel",
+    "text": "Gemauerte, kantige Steinbarrieren entlang mediterraner Straßen sind ein typisches Indiz für die Insel. Steinbrüstungen mit abgerundeter Oberkante kommen dort hingegen nicht vor.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-landschaft-topografie",
+    "category": "landschaft",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Flacher Norden und Westen, Gebirge im Süden und Osten",
+    "text": "Der Norden und die Westküste bleiben weitgehend flach bis sanft wellig, während der Süden deutlich hügeliger ist. Hochgebirge liegen im Südosten (Alpen) sowie an der spanischen Grenze (Pyrenäen).",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/D769_63_-_O_Vers_Lempdes_6.JPG/960px-D769_63_-_O_Vers_Lempdes_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tabl-trai",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:D769_63_-_O_Vers_Lempdes_6.JPG"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-vegetation-hecken-hohlwege",
+    "category": "vegetation",
+    "region": "Normandie",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Schmale Landstraßen zwischen hohen, dichten Hecken",
+    "text": "Enge Nebenstraßen, die von blickdichten Hecken (Bocage) wie auf den Britischen Inseln gesäumt werden, prägen vor allem den Nordwesten und besonders diese Region. Hecken allein sind allerdings nicht eindeutig.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bocage_country_at_Cotentin_Peninsula.jpg/960px-Bocage_country_at_Cotentin_Peninsula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Wikimedia Commons (Public domain)",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Bocage_country_at_Cotentin_Peninsula.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-vegetation-schirmpinien",
+    "category": "vegetation",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Schirmpinien an südlichen Küsten- und Stadtstraßen",
+    "text": "Pinien mit charakteristischer breiter Schirmkrone wachsen vor allem entlang der Südküste und begleiten dort oft innerörtliche Straßen, reichen vereinzelt aber bis nach Nantes hinauf.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Plage_du_Pansard_-_Pin_parasol.jpg/960px-Plage_du_Pansard_-_Pin_parasol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tangopaso",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Plage_du_Pansard_-_Pin_parasol.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-vegetation-strandkiefern-flachland",
+    "category": "vegetation",
+    "region": "Nouvelle-Aquitaine",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Ausgedehnte, völlig flache Strandkiefern-Wälder",
+    "text": "Reine Kiefernforste aus See-Kiefern (Pinus pinaster) auf komplett ebenem Boden prägen die Départements Gironde und Landes im Südwesten. Andere Gebiete mit diesen Bäumen sind deutlich hügeliger.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/For%C3%AAt_des_Landes%2C_le_bleu_des_pins.jpg/960px-For%C3%AAt_des_Landes%2C_le_bleu_des_pins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie Anne ROBERT",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:For%C3%AAt_des_Landes,_le_bleu_des_pins.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-vegetation-weinberge",
+    "category": "vegetation",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Weinberge in klassischen Anbaugebieten",
+    "text": "Große Rebflächen dominieren vor allem rund um Bordeaux, entlang der Mittelmeerküste und in der Champagne östlich von Paris, außerdem im Loiretal, im Elsass und auf Korsika.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Champagne-Vigny_16_Vignoble_2013.jpg/960px-Champagne-Vigny_16_Vignoble_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "JLPC",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Champagne-Vigny_16_Vignoble_2013.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-vegetation-sonnenblumen",
+    "category": "vegetation",
+    "region": "Okzitanien",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Sonnenblumenfelder gehäuft im Südwesten",
+    "text": "Sonnenblumenfelder konzentrieren sich stark im Südwesten des Landes, insbesondere im Umland von Toulouse.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Sunflowers_cultivated_in_Southern_France_06.jpg/960px-Sunflowers_cultivated_in_Southern_France_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunflowers_cultivated_in_Southern_France_06.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-landschaft-windraeder",
+    "category": "landschaft",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Deutlich mehr Windkraftanlagen in der Nordhälfte",
+    "text": "Offene Agrarlandschaften mit vielen Windrädern und großen Windparks begegnen einem im Norden merklich häufiger als im Süden.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Wind_turbine_in_France.jpg/960px-Wind_turbine_in_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Danny William Wilson",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Wind_turbine_in_France.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-schieferdaecher",
+    "category": "architektur",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Schwarze Schieferdächer vor allem nördlich der Loire",
+    "text": "Dunkle bis schwarze Schiefer- und Schindeldächer dominieren im Nordwesten nördlich der Loire sowie nahe Belgien, im südlichen Zentralmassiv und in den Pyrenäen – ein starker Hinweis gegen die Alpen.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Ardoise_d%27_Angers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Arlette1",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ardoise_d%27_Angers.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-kamine-steinrahmen",
+    "category": "architektur",
+    "region": "Bretagne",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Helle Steinhäuser mit Giebelkaminen und Schieferwänden",
+    "text": "Neben schwarzen Dächern prägen hier bündige Schornsteine an den Giebelkanten, teils schieferverkleidete Giebelwände sowie markante Steinrahmungen um Fenster und Türen auf hellen oder steinernen Fassaden.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Bretagne_Finistere_BauernhausaufCrozon_19064.jpg/960px-Bretagne_Finistere_BauernhausaufCrozon_19064.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "S.Möller",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Bretagne_Finistere_BauernhausaufCrozon_19064.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-sued-ziegel",
+    "category": "architektur",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Halbrunde, überlappende Tonziegel im Süden",
+    "text": "Südliche Hausdächer bestehen typischerweise aus geschwungenen, ineinander greifenden Mönch-Nonne-Dachziegeln in unterschiedlichen Terrakotta- und Ockertönen.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/G%C3%A9noises.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Papypierre1",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:G%C3%A9noises.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-nord-backstein",
+    "category": "architektur",
+    "region": "Hauts-de-France",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Dunkelrote Backsteinzeilen mit hellem Mörtel",
+    "text": "Nahe der belgischen Grenze stehen lange Reihen dunkelroter Backsteinhäuser, deren einzelne Ziegel häufig durch weißen Fugenmörtel scharf abgezeichnet sind und stark an flämische Bauweise erinnern.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ronchin_rue_du_commerce.jpg/960px-Ronchin_rue_du_commerce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Velvet",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ronchin_rue_du_commerce.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-orange-backstein",
+    "category": "architektur",
+    "region": "Okzitanien",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Leuchtend orange Backsteinbauten mit Holzläden",
+    "text": "In und um Toulouse bestehen viele Altstadtgebäude aus hell-orange leuchtendem Backstein – deutlich heller als im Norden und kombiniert mit mediterranen Details wie hölzernen Fensterläden.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Maison_de_la_Belle-Paule_16_rue_du_Languedoc.JPG/960px-Maison_de_la_Belle-Paule_16_rue_du_Languedoc.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "FredTLS",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Maison_de_la_Belle-Paule_16_rue_du_Languedoc.JPG"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-meuliere-stein",
+    "category": "architektur",
+    "region": "Île-de-France",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Unregelmäßige ockerfarbene Bruchsteinmauern mit Ziegelbesatz",
+    "text": "In den Vororten rund um Paris – kaum jedoch im Stadtzentrum selbst – finden sich Mauern und Häuser aus unregelmäßigem creme- bis orangefarbenem Mühlstein (Meulière), verfugt in Mörtel und oft mit roten Ziegelbändern.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Chevreuse_Meuliere_House.jpg/960px-Chevreuse_Meuliere_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chevreuse_Meuliere_House.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-riviera-balkone",
+    "category": "architektur",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Palmen und helle Mehrgeschosser mit breiten Balkonen",
+    "text": "Entlang der Côte d’Azur – ähnlich auch an der übrigen Südküste und in Bastia – prägen gepflanzte Palmen und helle Mehrfamilienhäuser mit breiten Balkonen das Bild, ergänzt um einzelne Boots-Treks in Häfen.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Promenade_des_Anglais_%28Nice%29%2C_France.jpg/960px-Promenade_des_Anglais_%28Nice%29%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Uhooep",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_(Nice),_France.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-baskisch-fachwerk",
+    "category": "architektur",
+    "region": "Nouvelle-Aquitaine",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Weiße Häuser mit durchgehend farbigem Fachwerk",
+    "text": "Im Département Pyrénées-Atlantiques stehen weiße Häuser mit kräftig gestrichenem Fachwerk (häufig rot oder grün), dessen Farbe einheitlich zu Fensterläden und Toren passt.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Im nördlichen Nachbargebiet bleibt das Fachwerk meist naturbelassen ungestrichen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Sare_64_Habitat_traditionnel_2012.jpg/960px-Sare_64_Habitat_traditionnel_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "JLPC",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sare_64_Habitat_traditionnel_2012.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-alpen-holz",
+    "category": "architektur",
+    "region": "Auvergne-Rhône-Alpes",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Heller Sockel mit viel Holzverkleidung im Hochgebirge",
+    "text": "Alpine Wohnhäuser und Chalets verbinden ein hell verputztes Erdgeschoss mit großflächigen Holzfassaden und -balkonen. Ähnliche Häuser kommen auch in touristischen Orten der Pyrenäen vor.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chalet_de_Rosairy_%40_Col_de_Plan_Bois.jpg/960px-Chalet_de_Rosairy_%40_Col_de_Plan_Bois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Rémih",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chalet_de_Rosairy_@_Col_de_Plan_Bois.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-fachwerk-walmdach",
+    "category": "architektur",
+    "region": "Grand Est",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Fachwerk, Krüppelwalmdächer und Biberschwanzziegel",
+    "text": "Im Elsass häufen sich mitteleuropäische Baumerkmale wie reiches Fachwerk, Krüppelwalmdächer und schuppenförmige Biberschwanzziegel. Einzelne Elemente treten anderswo auch auf, gemeinsam sind sie jedoch ein starker Hinweis.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Maison_Alsacienne_de_1680.jpg/960px-Maison_Alsacienne_de_1680.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Cyrille VOGEL",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Maison_Alsacienne_de_1680.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sprache-keltisch-straed",
+    "category": "sprache",
+    "region": "Bretagne",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Zweisprachige keltische Schilder mit „straed“ und „ñ“",
+    "text": "Auf der Halbinsel (östlich bis Rennes, selten bis Nantes) tragen zweisprachige Schilder oft k, w, das im Standardtext fehlende „ñ“ und „straed“ für Straße. Ortsnamen mit der Vorsilbe „Plou-“ ballen sich im Nordwesten.",
+    "confusions": [
+      {
+        "country": "gb",
+        "hint": "Optisch ähnelt die Sprache dem Walisischen, doch stehen hier Rechtsverkehr, kontinentale Schilder und meist eine zweite Zeile darunter."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Panneau_bilingue_%28Poulgroix%29.jpg/960px-Panneau_bilingue_%28Poulgroix%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Florian Psc",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panneau_bilingue_(Poulgroix).jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sprache-gasse-strasse",
+    "category": "sprache",
+    "region": "Grand Est",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Zweisprachige Straßenschilder auf „-gasse“ oder „-strasse“",
+    "text": "Im Elsass ergänzen gelegentlich alemannisch-dialektale Straßenschilder mit Endungen auf „-gasse“ oder „-strasse“ die reguläre Beschriftung; auch deutschstämmige Straßennamen häufen sich dort.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Bergheim_-_Petite_Rue_de_l%27Eglise.jpg/960px-Bergheim_-_Petite_Rue_de_l%27Eglise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "MlibFR",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bergheim_-_Petite_Rue_de_l%27Eglise.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sprache-carriera-carriero",
+    "category": "sprache",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Zweisprachige Straßenschilder mit „carrièra“ oder „carriero“",
+    "text": "Im Süden erscheinen vor allem in größeren Städten zweisprachige okzitanische Straßenschilder (selten Ortseingangsschilder). Je nach Dialekt heißt Straße etwa „carrièra“ in Toulouse oder „carriero“ in Avignon.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Rue_du_Lieutenant-Colonel_P%C3%A9lissier_-_Plaque.jpg/960px-Rue_du_Lieutenant-Colonel_P%C3%A9lissier_-_Plaque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Didier Descouens",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rue_du_Lieutenant-Colonel_P%C3%A9lissier_-_Plaque.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sprache-karrika-duenn",
+    "category": "sprache",
+    "region": "Nouvelle-Aquitaine",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Zweisprachige Schilder mit K/X/Z in schmaler Schrift",
+    "text": "Im Westen des Départements Pyrénées-Atlantiques tragen zweisprachige Schilder baskische Wörter voller K, X und Z sowie „karrika“ für Straße. Auf Wegweisern steht die Zweitsprache auffällig schmaler gesetzt.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Jenseits der Grenze wird auf zweisprachigen Schildern meist „kalea“ statt „karrika“ für Straße genutzt."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Arhansus_panneau.jpg/960px-Arhansus_panneau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Harrieta171",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Arhansus_panneau.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sprache-endung-u-iu",
+    "category": "sprache",
+    "region": "Korsika",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Zweisprachige Schilder mit Endungen auf „-u“ und „-iu“",
+    "text": "Zweisprachige Schilder und Ortsnamen auf der Mittelmeerinsel zeigen meist vokalische Endungen, besonders charakteristisch sind „-u“, „-iu“ und „-ju“ sowie italienisch geprägte Ortsnamen.",
+    "confusions": [
+      {
+        "country": "it",
+        "hint": "Orts- und Straßennamen enden dort meist auf „-o“ oder „-io“ statt auf „-u“ bzw. „-iu“."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Panneau_de_rue_bilingue_%C3%A0_Ajaccio.jpg/960px-Panneau_de_rue_bilingue_%C3%A0_Ajaccio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Andria Ferrari",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panneau_de_rue_bilingue_%C3%A0_Ajaccio.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sprache-carrer-cedille",
+    "category": "sprache",
+    "region": "Okzitanien",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Zweisprachige Schilder mit „carrer“ und häufigem „ç“",
+    "text": "Im Département Pyrénées-Orientales erscheint Katalanisch auf Straßen- und Ortsschildern, erkennbar an „carrer“ für Straße und einem auffällig häufigeren „ç“ als im restlichen Land.",
+    "confusions": [
+      {
+        "country": "es",
+        "hint": "Katalanisch wird dort zwar auch genutzt, jedoch mit anderer Beschilderung und gelb-rotem Umfeld."
+      },
+      {
+        "country": "ad",
+        "hint": "Katalanisch ist dort alleinige Amtssprache in engem Hochgebirgstal mit eigenen Schildern."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Plaque_rue_bilingue_Perpignan.jpg/960px-Plaque_rue_bilingue_Perpignan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "LucasD",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Plaque_rue_bilingue_Perpignan.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sprache-toponymie-fluesse",
+    "category": "sprache",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Regionale Ortsendungen und „-sur-[Fluss]“-Zusätze",
+    "text": "Typische Ortsnamen-Suffixe grenzen Regionen ein (etwa -heim im Elsass, -ac im Südwesten, -ville in der Normandie), ebenso wie Flusszusätze nach dem Muster „-sur-[Fluss]“ (oft abgekürzt „ˢ/“). Endungen auf „-sur-mer“ oder „-plage“ liegen stets an der Küste.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-sonstiges-uebersee",
+    "category": "sonstiges",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Tropische und nordatlantische Überseegebiete mit Street View",
+    "text": "Réunion im Indischen Ozean, Martinique in der Karibik und Saint-Pierre-et-Miquelon südlich von Neufundland besitzen eigene Street-View-Abdeckung und zählen bei Länderserien offiziell zum selben Staat.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/La_R%C3%A9union_-_Route_nationale_5_-22.JPG/960px-La_R%C3%A9union_-_Route_nationale_5_-22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "MOSSOT",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:La_R%C3%A9union_-_Route_nationale_5_-22.JPG"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-mansarddaecher",
+    "category": "architektur",
+    "region": "Île-de-France",
+    "difficulty": "einsteiger",
+    "reliability": "meistens",
+    "title": "Steile schwarze Mansarddächer mit Dachgauben",
+    "text": "Steile schwarze Schiefer-Mansarddächer mit eingesetzten Gaubenfenstern prägen besonders die breiten Boulevards von Paris. Sie sind zwar nicht exklusiv, treten dort aber in unvergleichlicher Dichte auf.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Paris_Roofs.jpg/960px-Paris_Roofs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "AlfvanBeem",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paris_Roofs.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-architektur-bunte-gen2-insel",
+    "category": "architektur",
+    "region": "Bretagne",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Bunte Küstenhäuser mit übersättigter Gen-2-Kamera",
+    "text": "Auf der Insel Belle-Île-en-Mer verbinden Häuser lokale Bauformen mit ungewöhnlich bunten Fassaden und Umrandungen (oberflächlich an Portugal erinnernd). Die gesamte Insel ist ausschließlich mit meist stark gesättigter Gen-2-Kamera erfasst.",
+    "confusions": [
+      {
+        "country": "pt",
+        "hint": "Farbenfrohe Küstenfassaden ähneln manchen Orten dort, doch verraten Schilder und Architektur die Atlantikinsel."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Belle-Ile-en-Mer-56-Sauzon-eglise-Saint-Nicolas-Maisons-quai-Joseph-Naudin-Port-Phare-byRundvald.jpg/960px-Belle-Ile-en-Mer-56-Sauzon-eglise-Saint-Nicolas-Maisons-quai-Joseph-Naudin-Port-Phare-byRundvald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Rundvald",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Belle-Ile-en-Mer-56-Sauzon-eglise-Saint-Nicolas-Maisons-quai-Joseph-Naudin-Port-Phare-byRundvald.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-vegetation-lavendel",
+    "category": "vegetation",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Lavendelfelder oder Reihen kleiner grauer Büsche",
+    "text": "Ausgedehnte Lavendelfelder liegen im Südosten des Landes. Außerhalb der lila Blütezeit erscheinen sie als ordentliche Reihen kleiner grauer Sträucher.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Champ_de_lavande_%28Sault%29.jpg/960px-Champ_de_lavande_%28Sault%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Champ_de_lavande_(Sault).jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-landschaft-salzgaerten",
+    "category": "landschaft",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Geflutete Rechteckbecken mit Grasstegen an der Küste",
+    "text": "Salzgärten wirken wie geometrische, geflutete Gräben mit schmalen Grasstreifen dazwischen und finden sich entlang der Atlantikküste, besonders um Guérande, Noirmoutier, Île de Ré und Île d’Oléron.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Gu%C3%A9rande_Marais_Salants_04.jpg/960px-Gu%C3%A9rande_Marais_Salants_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Ruyblas13",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gu%C3%A9rande_Marais_Salants_04.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-wegweiser-gruen-blau-bogen",
+    "category": "wegweiser",
+    "region": "Île-de-France",
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Grün-blaue Straßenschilder mit Rundbogen und „Arrᵗ“",
+    "text": "Nur Paris, Lyon und Marseille sind in städtische Arrondissements („Arrᵗ“) gegliedert. Die Hauptstadt nutzt ikonische grüne und preußischblaue Straßenschilder mit oberem Bogen, während Nachbarorte meist schlichte Rechtecktafeln tragen.",
+    "confusions": [
+      {
+        "country": "ro",
+        "hint": "Dasselbe grün-blaue Bogen-Design wurde in der Hauptstadt kopiert, jedoch verraten Sprache und Stadtbild den Unterschied sofort."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Plaque_rue_Morante_Paris_1.jpg/960px-Plaque_rue_Morante_Paris_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Plaque_rue_Morante_Paris_1.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-wegweiser-kerben-eckbolzen",
+    "category": "wegweiser",
+    "region": "Auvergne-Rhône-Alpes",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Vier Eckbolzen und gekerbter weißer Innenrahmen",
+    "text": "Straßenschilder in Lyon besitzen vier Eckschrauben und eine durchgehende weiße Innenlinie, die für die Arrondissement-Angabe sowie jede Schraube eingekerbt ist. Außerhalb der Kernstadt steht dort stattdessen der Vorortname.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Rue_Clos-Suiphon_%28Lyon%29_-_plaque_de_rue.jpg/960px-Rue_Clos-Suiphon_%28Lyon%29_-_plaque_de_rue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Benoît Prieur",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rue_Clos-Suiphon_(Lyon)_-_plaque_de_rue.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-wegweiser-kreuz-unterbrochen",
+    "category": "wegweiser",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Weißer Innenrand oben unterbrochen, oft mit Kreuz",
+    "text": "In Marseille tragen Straßenschilder meist das Stadtemblem (ein abgewandeltes griechisches Kreuz), und der weiße Innenrahmen ist oben unterbrochen – selbst auf Schildern ohne Kreuz.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Corner_of_Rue_du_Docteur_Fr%C3%A9d%C3%A9ric_Granier_et_Impasse_Fouque%2C_Marseille.jpg/960px-Corner_of_Rue_du_Docteur_Fr%C3%A9d%C3%A9ric_Granier_et_Impasse_Fouque%2C_Marseille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Андрей Романенко",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Corner_of_Rue_du_Docteur_Fr%C3%A9d%C3%A9ric_Granier_et_Impasse_Fouque,_Marseille.jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-wegweiser-zusatz-arrt",
+    "category": "wegweiser",
+    "region": "Nouvelle-Aquitaine",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Separates Zusatzschildchen mit „Arrᵗ“ über Straßennamen",
+    "text": "Kleine separate Täfelchen mit der Aufschrift „Arrᵗ“ an Straßenschildern sind typisch für Bordeaux, obwohl diese Stadt gar keine städtischen Arrondissements besitzt.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-wegweiser-blaues-m",
+    "category": "wegweiser",
+    "region": "Okzitanien",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Blaues „M“ auf weißem Feld links oben am Schild",
+    "text": "In Montpellier befindet sich auf Straßenschildern typischerweise ein blaues „M“ auf weißem Quadrat in der oberen linken Ecke.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Avenue_du_Docteur_Pezet_%28Montpellier%29_en_juin_2019_%28panneaux_de_rue%29.jpg/960px-Avenue_du_Docteur_Pezet_%28Montpellier%29_en_juin_2019_%28panneaux_de_rue%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Benoît Prieur",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Avenue_du_Docteur_Pezet_(Montpellier)_en_juin_2019_(panneaux_de_rue).jpg"
+    },
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-wegweiser-rote-lilie",
+    "category": "wegweiser",
+    "region": "Hauts-de-France",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Schräge rote Lilie auf dem Straßenschild",
+    "text": "Straßenschilder mit einer schräg gestellten roten Heraldik-Lilie (Fleur-de-lis) kommen ausschließlich in Lille vor.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-weinrote-pfosten",
+    "category": "schilder",
+    "region": "Nouvelle-Aquitaine",
+    "difficulty": "profi",
+    "reliability": "unsicher",
+    "title": "Viereckige weinrote Schilderpfosten am Stadtrand",
+    "text": "In den Außenbezirken von Bordeaux stehen mitunter eckige Schilderpfosten im namensgebenden Bordeaux-Weinrot. Da rote Pfosten vereinzelt auch anderswo vorkommen, ist das Merkmal mit Vorsicht einzusetzen.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-schilder-azurblau-pfosten",
+    "category": "schilder",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Azur- und hellblaue Schilderpfosten an der Küste",
+    "text": "An der Côte d’Azur sind Schilderpfosten häufig azurblau gestrichen; westlich von Nizza in Cagnes-sur-Mer findet sich sogar helles Puderblau. Da blaue Pfosten vereinzelt auch in der Bretagne vorkommen, stets die Landschaft prüfen.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-leitplanken-duenn-b",
+    "category": "leitplanken",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Dünne B-Profil-Leitplanken auf nördlichen Autobahnen",
+    "text": "Auf Autobahnen der nördlichen Landeshälfte – besonders ausgehend von Le Mans, Tours, Paris, Reims und Metz – sowie auf kleineren Nordstraßen kommen abschnittsweise dünne B-Profil-Leitplanken vor, teils allerdings nur als Minderheit.",
+    "confusions": [
+      {
+        "country": "cz",
+        "hint": "Dort bildet das dünne B-Profil den landesweiten Standard."
+      },
+      {
+        "country": "sk",
+        "hint": "Ebenfalls landesweiter Standard, erkennbar an slawischer Beschilderung und Markierungen."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/france"
+  },
+  {
+    "id": "fr-google-car-antennenfaehnchen",
+    "category": "google-car",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Farbige Fähnchen an der Dachantenne in Gen 3",
+    "text": "In seltenen Resten älterer Generation-3-Abdeckung flattert an der Dachantenne ein kleines buntes Fähnchen oder Band. Die jeweiligen Farbmuster sind einzigartig und lassen sich bestimmten Verbreitungsgebieten zuordnen.",
+    "image": null,
+    "source": "https://www.plonkit.net/france"
   }
- },
- {
-  "id": "fr-markierungen",
-  "category": "markierungen",
-  "difficulty": "fortgeschritten",
-  "reliability": "meistens",
-  "title": "Weiß, Randlinien gestrichelt",
-  "text": "Alle Linien weiß. Auf Landstraßen sind die Randlinien oft lang gestrichelt.",
-  "visual": {
-   "type": "marking",
-   "center": {
-    "color": "#ffffff",
-    "style": "gestrichelt"
-   },
-   "edge": {
-    "color": "#ffffff",
-    "style": "gestrichelt"
-   }
-  }
- },
- {
-  "id": "fr-wegweiser",
-  "category": "wegweiser",
-  "difficulty": "fortgeschritten",
-  "reliability": "sicher",
-  "title": "Grüne und weiße Wegweiser",
-  "text": "Fernziele grün mit weißer Schrift, lokale Ziele weiß mit schwarzer Schrift, Autobahn blau. Straßennummern: N = rot, D = gelb."
- },
- {
-  "id": "fr-sprache",
-  "category": "sprache",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "„rue“, „route“, viele Akzente",
-  "text": "Viele Akzente, „rue“, „route“, „place“, „boulangerie“, „tabac“.",
-  "confusions": [
-   {
-    "country": "be",
-    "hint": "Belgien (Wallonien): auch Französisch."
-   }
-  ]
- },
- {
-  "id": "fr-schilder",
-  "category": "schilder",
-  "difficulty": "fortgeschritten",
-  "reliability": "meistens",
-  "title": "Ortsschild weiß mit rotem Rand",
-  "text": "Ortseingangsschilder sind weiß mit rotem Rand und schwarzer Schrift."
- }
 ]

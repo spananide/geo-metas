@@ -112,8 +112,6 @@ m('au', 'masten', 'f', 's', 'Stobie-Masten', 'Masten aus zwei Stahlträgern mit 
 m('au', 'landschaft', 'e', 's', 'Sehr rote Erde', 'Sehr rote Erde, weite Busch- und Wüstenlandschaft.', { region: 'Western Australia' });
 m('au', 'landschaft', 'e', 'm', 'Grün und kühl im Süden', 'Grün, hügelig, kühles Klima, Wald.', { region: 'Tasmanien' });
 // Russland
-m('ru', 'fahrzeuge', 'f', 's', 'Rechtslenker trotz Rechtsverkehr', 'Viele importierte japanische Autos mit Lenkrad rechts, obwohl rechts gefahren wird.', { region: 'Ferner Osten' });
-m('ru', 'landschaft', 'e', 'm', 'Taiga', 'Endlose Nadel- und Birkenwälder, Holzhäuser.', { region: 'Sibirien' });
 // Argentinien
 m('ar', 'landschaft', 'e', 's', 'Windige Steppe', 'Flach, trocken, Gras und Büsche, sehr wenig Bäume.', { region: 'Patagonien' });
 m('ar', 'landschaft', 'f', 'm', 'Bunte Berge und Kakteen', 'Jujuy und Salta: Anden, bunte Felsen, Kakteen.', { region: 'Nordwesten' });

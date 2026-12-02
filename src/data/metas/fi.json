@@ -1,80 +1,924 @@
 [
- {
-  "id": "fi-kennzeichen",
-  "category": "kennzeichen",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "EU-Kennzeichen „FIN“",
-  "text": "Weiß mit EU-Band „FIN“, Format ABC-123.",
-  "visual": {
-   "type": "plate",
-   "bg": "#ffffff",
-   "text": "#111111",
-   "band": "eu",
-   "code": "FIN",
-   "sample": "ABC-123"
+  {
+    "id": "fi-kennzeichen-eu-band-fin",
+    "category": "kennzeichen",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Kürzeres weißes Kennzeichen mit blauem EU-Band",
+    "text": "Fahrzeugkennzeichen sind weiß, sichtbar kürzer als der EU-Standard (442 mm) und tragen links ein blaues EU-Band mit dem Code „FIN“. Die Kombination besteht meist aus zwei bis drei Buchstaben, einem Bindestrich und bis zu drei Ziffern (typisch ABC-123).",
+    "mnemonic": "Kurzes weißes Schild mit blauem Streifen links und „FIN“.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Standardbreite von 520 mm und meist drei Buchstaben direkt vor drei Ziffern ohne Bindestrich."
+      },
+      {
+        "country": "no",
+        "hint": "Standardbreite und links statt des EU-Kreises eine Landesflagge über dem Kürzel „N“."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Finland_EU_international_vehicle_registration_license_plate_code.jpg/960px-Finland_EU_international_vehicle_registration_license_plate_code.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Santeri Viinamäki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Finland_EU_international_vehicle_registration_license_plate_code.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-markierungen-durchgezogene-randlinie",
+    "category": "markierungen",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Durchgezogene weiße Außenlinien am Fahrbahnrand",
+    "text": "Wenn Außenlinien auf Landstraßen aufgemalt sind, verlaufen sie auf dem Festland immer durchgehend weiß und niemals gestrichelt. Nur auf einer südwestlichen Inselgruppe gibt es gestrichelte Randlinien.",
+    "mnemonic": "Durchgezogener weißer Rand = Festland im Nordosten, nicht die Nachbarn.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Verwendet am Straßenrand überwiegend gestrichelte statt durchgezogene weiße Linien."
+      },
+      {
+        "country": "no",
+        "hint": "Zeigt außerhalb von Autobahnen meist gestrichelte weiße Randmarkierungen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Seututie_270_Merikarvia.jpg/960px-Seututie_270_Merikarvia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Santtu37",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seututie_270_Merikarvia.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-markierungen-mittellinien-weiss-gelb",
+    "category": "markierungen",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Weiße oder auslaufende gelbe Mittellinien",
+    "text": "Mittellinien treten in mehreren Varianten auf: als weiße Strichlinie (allein oder neben einer durchgehenden weißen Linie), als Kombination aus durchgehend gelb und weiß gestrichelt oder als doppelte gelbe Linie. Gelbe Markierungen werden schrittweise abgeschafft und sind in neueren Aufnahmen selten.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Hat niemals gelbe Mittellinien, sondern ausschließlich weiße Fahrbahnmarkierungen."
+      },
+      {
+        "country": "no",
+        "hint": "Verwendet gelbe Mittellinien mit deutlich orangestichigem Farbton."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nuijamaantien_kaksoiskeskiviiva_1.JPG/960px-Nuijamaantien_kaksoiskeskiviiva_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "MKFI",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Nuijamaantien_kaksoiskeskiviiva_1.JPG"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-poller-schwarz-weiss-reflektor",
+    "category": "poller",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Langer weiß-schwarzer Leitpfosten mit Rechteckreflektor",
+    "text": "Die langen Leitpfosten sind entweder rund oder schmal gebogen, weiß mit einem meist schrägen schwarzen Band. Auf der Vorderseite sitzt ein rechteckiger weißer Reflektor, auf der Rückseite befinden sich zwei kleine runde Punkte.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Die Pfosten sind meist flacher mit weißem Hochkant-Reflektor und ohne schrägen schwarzen Balken."
+      },
+      {
+        "country": "ee",
+        "hint": "Die Pfosten tragen ein breites schwarzes Band und längliche orange oder weiße Reflektoren."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-poller-orange-schneestange",
+    "category": "poller",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Orangefarbene Schneestange mit dünnem weißem Band oben",
+    "text": "Entlang vieler Landstraßen stehen orangefarbene Schneestangen mit nur einem einzelnen, sehr schmalen weißen Reflexstreifen dicht unter der Spitze. Man sieht sie besonders häufig abseits der Großstädte.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Die Schneestangen haben ein deutlich breiteres, weiter unten sitzendes weißes Band oder mehrere Streifen."
+      },
+      {
+        "country": "no",
+        "hint": "Der weiße Reflexbereich ist meist viel breiter und liegt tiefer am Pfosten."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-sprache-doppelbuchstaben-ae-oe",
+    "category": "sprache",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Lange Wörter mit Doppelvokalen, „ä“ und „ö“",
+    "text": "Die Sprache fällt durch lange Komposita, häufige Doppelvokale und Doppelkonsonanten wie „aa“, „ää“, „uu“ oder „kk“ auf. Neben „ä“ und „ö“ fehlen die Buchstaben „õ“, „ü“, „ø“ und „æ“.",
+    "mnemonic": "Viele Doppelbuchstaben plus „ä“ und „ö“, aber niemals „õ“ oder „ü“.",
+    "confusions": [
+      {
+        "country": "ee",
+        "hint": "Klingt und wirkt verwandt, nutzt aber zusätzlich die Buchstaben „õ“ und „ü“."
+      },
+      {
+        "country": "se",
+        "hint": "Verwendet „ä“ und „ö“, bildet aber germanische Wörter ohne gehäufte Doppelvokale wie „aa“ oder „uu“."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kuopio_-_Simpukankatu.jpg/960px-Kuopio_-_Simpukankatu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tiia Monto",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kuopio_-_Simpukankatu.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-strassenschilder-tie-katu",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Weiße Straßenschilder mit Endungen „-tie“ oder „-katu“",
+    "text": "Straßennamensschilder haben meist einen weißen Hintergrund mit schwarzer Schrift. Typische Wortendungen für Straßen und Wege sind „-tie“ und „-katu“, seltener auch „-polku“ oder „-kuja“.",
+    "mnemonic": "„-tie“ (Weg) und „-katu“ (Straße) auf weißem Schild.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Albertinkatu_kyltti_080708.jpg/960px-Albertinkatu_kyltti_080708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "DreferComm",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Albertinkatu_kyltti_080708.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-gelber-hintergrund",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Warn- und Verbotsschilder mit gelbem Grund",
+    "text": "Gefahren-, Vorfahrts- und Verbotsschilder tragen einen kräftig gelben Hintergrund innerhalb des roten Rahmens. In der Kombination mit Doppelvokalen oder durchgehenden weißen Randlinien ist das ein sofortiger Treffer.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Ebenfalls gelb grundiert, jedoch ohne die dünne gelbe Außenkontur um den roten Rand."
+      },
+      {
+        "country": "no",
+        "hint": "Warn- und Verbotsschilder besitzen dort einen weißen statt gelben Hintergrund."
+      },
+      {
+        "country": "is",
+        "hint": "Ebenfalls gelb, unterscheidet sich aber durch karge Vulkanlandschaft und das Fehlen durchgezogener weißer Ränder."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Hirvivaara_liikennemerkki_20170619.jpg/960px-Hirvivaara_liikennemerkki_20170619.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Santeri Viinamäki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hirvivaara_liikennemerkki_20170619.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-gelber-aussenrand",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Dünne gelbe Außenlinie um rote Schilderrahmen",
+    "text": "Verkehrszeichen mit rotem Rand – etwa Tempolimits, Verbotsschilder oder Warndreiecke – besitzen ganz außen noch eine feine gelbe Kontur. Dieses Detail kommt in keinem anderen nordischen Land vor.",
+    "mnemonic": "Gelber Dünnstrich ganz außen um den roten Rand ist einmalig im Norden.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Der rote Schilderrahmen schließt direkt mit der Kante ab, ohne äußere gelbe Linie."
+      },
+      {
+        "country": "is",
+        "hint": "Keine zusätzliche dünne gelbe Kontur außen am roten Rahmen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/80_kmh_yleisrajoitus_20190311.jpg/960px-80_kmh_yleisrajoitus_20190311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Santeri Viinamäki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:80_kmh_yleisrajoitus_20190311.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-fussgaenger-fuenf-streifen",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Fußgängerüberweg-Schild mit fünf Zebrastreifen",
+    "text": "Auf blauen Fußgängerüberweg-Schildern sind unter der Figur fast immer fünf weiße Zebrastreifen abgebildet. Zählen lohnt sich vor allem bei knappen Entscheidungen im Norden.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Zeigt auf dem blauen Überweg-Schild standardmäßig vier Zebrastreifen."
+      },
+      {
+        "country": "no",
+        "hint": "Verwendet meist vier Streifen; fünf Streifen treten dort nur sehr selten auf."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Finnish_Pedestrian_crossing_road_sign.jpg/960px-Finnish_Pedestrian_crossing_road_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Santeri Viinamäki",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Finnish_Pedestrian_crossing_road_sign.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-wegweiser-blaue-richtungsschilder",
+    "category": "wegweiser",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Durchgehend blaue Wegweiser mit weißer Schrift und Pfeilen",
+    "text": "Wegweiser auf Land- und Hauptstraßen haben einen satten blauen Hintergrund, weiße Schrift sowie einen weißen Rand mit abknickenden oder geraden Richtungspfeilen.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/C01_110_Wegweiser_Padasjoki%E2%80%93Virmaila.jpg/960px-C01_110_Wegweiser_Padasjoki%E2%80%93Virmaila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Falk2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:C01_110_Wegweiser_Padasjoki%E2%80%93Virmaila.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-chevrons-schwarz-gelb",
+    "category": "chevrons",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Schwarze Kurven-Chevrons mit gelben Pfeilen",
+    "text": "Richtungstafeln in scharfen Kurven sind schwarz mit leuchtend gelben Pfeilen. Besonders entlang bewaldeter Landstraßen helfen sie bei der schnellen Abgrenzung zu Nachbarländern.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Verwendet blaue Chevrons mit gelben Pfeilen statt schwarzem Grund."
+      },
+      {
+        "country": "no",
+        "hint": "Besitzt ebenfalls schwarz-gelbe Chevrons, aber weiße statt gelber Warnschilder."
+      },
+      {
+        "country": "is",
+        "hint": "Nutzt ähnliche schwarz-gelbe Chevrons in baumloser Vulkanlandschaft."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Finnish_left_curve_sign.jpg/960px-Finnish_left_curve_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Santeri Viinamäki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Finnish_left_curve_sign.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-masten-holzmasten",
+    "category": "masten",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Schlichte Holzmasten entlang von Straßen",
+    "text": "Freileitungen und Straßenbeleuchtung stehen überwiegend auf einfachen runden Holzmasten mit unterschiedlich geformten Querträgern an der Spitze. Häufig ist direkt am Mast eine Straßenlaterne montiert.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Holzmasten sind ebenfalls weit verbreitet, doch Leuchten sitzen dort tiefer mit geschwungenen Armen."
+      },
+      {
+        "country": "ee",
+        "hint": "Neben Holzmasten kommen dort häufig achteckige oder eckige Betonmasten vor."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Utility_poles_in_Finland_01.jpg/960px-Utility_poles_in_Finland_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Paasikivi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Utility_poles_in_Finland_01.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-masten-lampe-mastspitze",
+    "category": "masten",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Straßenlampe an der Mastspitze mit Doppelverschraubung",
+    "text": "Straßenleuchten an Holzmasten sind meist ganz oben an der Mastspitze befestigt. Der gerade Ausleger wird mit einer charakteristischen Doppelverschraubung am Holz verankert.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Nutzt zwar ebenfalls Doppelverschraubungen, montiert die Leuchten aber weiter unterhalb der Spitze mit meist gebogenen Armen."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-blau-weisse-pfosten",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Blau-weiß gestreifte Markierungen an Schilderpfosten",
+    "text": "Viele Schilderpfosten tragen eine eng anliegende, blau-weiß gestreifte Warnmanschette am Schaft. Dieses Detail tritt häufig an Kreuzungen und in Ortschaften auf.",
+    "confusions": [
+      {
+        "country": "ee",
+        "hint": "Die blau-weißen Manschetten sind meist breiter geformt und sitzen lockerer um den Pfosten."
+      },
+      {
+        "country": "se",
+        "hint": "Kommt dort ebenfalls vor, lässt sich aber über die gelben Schilder ohne Außenkontur abgrenzen."
+      }
+    ],
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-vegetation-birken-kiefern",
+    "category": "vegetation",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Dichte boreale Wälder aus Kiefern und Birken",
+    "text": "Große Teile des Landes werden von dichten Nadel- und Mischwäldern bedeckt. Besonders auffällig sind die hochgewachsenen Kiefern sowie unzählige Birken mit strahlend weißer Rinde direkt am Straßenrand.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Pine_forest_in_Finland.jpg/960px-Pine_forest_in_Finland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pine_forest_in_Finland.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-landschaft-viele-seen",
+    "category": "landschaft",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Flache bis leicht wellige Waldlandschaft voller Seen",
+    "text": "Auf kaum einer Fahrt dauert es lange, bis zwischen den Wäldern ein See, ein Fluss oder eine Schärenbucht auftaucht. Das Relief bleibt abseits des hohen Nordens meist flach bis sanft hügelig.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hietasaari%2C_Lake_Saimaa.JPG/960px-Hietasaari%2C_Lake_Saimaa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Timo Saarinen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hietasaari,_Lake_Saimaa.JPG"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-kamera-gen3-herbst",
+    "category": "kamera",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Herbstlaub in vielen Aufnahmen der 3. Kamerageneration",
+    "text": "Ein großer Teil der älteren Generation-3-Aufnahmen wurde im Herbst aufgenommen, sodass Birken und Büsche oft gelb und orange verfärbt sind. In den anderen nordischen Ländern ist dieser Herbsteindruck in Generation 3 deutlich seltener; in Generation 2 und 4 gilt das Merkmal nicht.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-architektur-modern-falunrot",
+    "category": "architektur",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Nüchterne Betonbauten in Städten und rote Holzhäuser auf dem Land",
+    "text": "Innenstädte wirken oft modern und funktional mit vielen schlichten Beton-Wohnblocks, während Vororte aus freistehenden Einfamilienhäusern mit Holzverkleidung bestehen. Auf dem Land tragen Holzscheunen und Häuser häufig den typischen dunkelroten Falunrot-Anstrich.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Liinamaa-house-at-T%C3%B6rn%C3%A4v%C3%A4-outdoor-museum.jpg/960px-Liinamaa-house-at-T%C3%B6rn%C3%A4v%C3%A4-outdoor-museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kotivalo",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Liinamaa-house-at-T%C3%B6rn%C3%A4v%C3%A4-outdoor-museum.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-bushaltestellen",
+    "category": "schilder",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Einheitliche Bushaltestellen in Blau-Weiß oder Gelb-Schwarz",
+    "text": "Es gibt landesweit zwei standardisierte Haltestellenschilder mit Bus-Piktogramm: eines mit blau-weißem und eines mit gelb-schwarzem Grund, beide ohne aufgedruckten Haltestellennamen.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Haltestellenschilder erscheinen dort in vielen lokalen Designs und tragen fast immer den Haltestellennamen."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bus_stop_in_Vilniemi%2C_Hamina.jpg/960px-Bus_stop_in_Vilniemi%2C_Hamina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Niera",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bus_stop_in_Vilniemi,_Hamina.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-sonstiges-supermaerkte-k-s",
+    "category": "sonstiges",
+    "region": null,
+    "difficulty": "einsteiger",
+    "reliability": "sicher",
+    "title": "Supermarktketten „K-Market“ und „S-Market“",
+    "text": "Die Ketten K-Market (auch K-Supermarket oder K-Citymarket mit orangem K-Logo) und S-Market (grün-gelbes Logo) betreiben Filialen in fast jedem größeren Ort und kommen ausschließlich in diesem Land vor.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/K-Market_V%C3%A4%C3%A4ksy.jpg/960px-K-Market_V%C3%A4%C3%A4ksy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unnerving duck",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:K-Market_V%C3%A4%C3%A4ksy.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-kamera-ari-niedrige-qualitaet",
+    "category": "kamera",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Bräunliche Niedrigqualitäts-Kamera („Official Ari“)",
+    "text": "Manche Strecken nutzen eine offizielle Kamera mit niedriger Auflösung, leicht bräunlichem Farbstich und breitem, rundem Auto-Blur, aber ohne den typischen Himmels-Halo der Generation 2. Innerhalb Europas tritt diese Kamera am häufigsten hier und in Spanien auf; sie sollte nicht mit inoffizieller Abdeckung verwechselt werden.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-kamera-gen4-smallcam",
+    "category": "kamera",
+    "region": null,
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Niedrig montierte Gen-4-Kamera („Smallcam“)",
+    "text": "In neueren Aufnahmen kommt eine tiefer montierte Gen-4-Kamera zum Einsatz, die einen relativ großen kreisförmigen Blur (manchmal fast transparent) mit kleinem Fortsatz nach vorn erzeugt. Dieses Kamerasystem teilt sich die Region mit dem gesamten nördlichen Europa.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-wegweiser-strassennummern-regionen",
+    "category": "wegweiser",
+    "region": null,
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Drei- und vierstellige Straßennummern steigen von Süd nach Nord",
+    "text": "Bei drei- und vierstelligen Regional- und Verbindungsstraßen verrät die erste Ziffer die grobe Lage von Süden (1) bis ganz in den Norden (9). Zweistellige Hauptstraßen folgen diesem geografischen System jedoch nicht.",
+    "mnemonic": "1xxx ganz im Süden bis 9xxx ganz im Norden (gilt ab 3 Ziffern).",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Connecting_road_9671.JPG/960px-Connecting_road_9671.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "SeppVei",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Connecting_road_9671.JPG"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-poller-schneestangen-zwei-reflektoren",
+    "category": "poller",
+    "region": "Lappland",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Schneestangen mit zwei langen Reflektoren an Hauptstraßen",
+    "text": "In Aufnahmen ab 2023 stehen an größeren Straßen im hohen Norden Schneestangen, die jeweils zwei lange Reflektoren übereinander tragen statt nur eines schmalen weißen Bands.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-landschaft-ackerland-kueste",
+    "category": "landschaft",
+    "region": "West- und Südfinnland",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Ausgedehnte flache Felder und offenes Ackerland",
+    "text": "Während das Landesinnere und der Osten stark bewaldet sind, konzentrieren sich große zusammenhängende Ackerflächen und offene Wiesen vor allem in den Ebenen nahe der West- und Südküste.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Harjunm%C3%A4ki-Yliniemi_fields_in_Kortesj%C3%A4rvi_20170523.jpg/960px-Harjunm%C3%A4ki-Yliniemi_fields_in_Kortesj%C3%A4rvi_20170523.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Santeri Viinamäki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Harjunm%C3%A4ki-Yliniemi_fields_in_Kortesj%C3%A4rvi_20170523.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-landschaft-windraeder-kueste",
+    "category": "landschaft",
+    "region": "Westfinnland",
+    "difficulty": "fortgeschritten",
+    "reliability": "meistens",
+    "title": "Häufung von Windkraftanlagen im Flachland",
+    "text": "Moderne Windräder und Windparks stehen überwiegend entlang der westlichen Küstenebene am Bottnischen Meerbusen, während sie im Binnenland deutlich seltener vorkommen.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ykspihlaja_wind_turbine_20190606.jpg/960px-Ykspihlaja_wind_turbine_20190606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Santeri Viinamäki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ykspihlaja_wind_turbine_20190606.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-vegetation-verkruemmte-birken",
+    "category": "vegetation",
+    "region": "Nordfinnland",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Kleine, krüppelig gewachsene Birken mit dünnen Stämmen",
+    "text": "Im subarktischen Norden werden die Wälder deutlich lichter und niedriger. Typisch sind niedrige, oft mehrstämmige Birken mit dünnen, verdrehten Stämmen.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Fell_birch_forest_in_malla_strict_nature_reserve.jpg/960px-Fell_birch_forest_in_malla_strict_nature_reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Xepheid",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fell_birch_forest_in_malla_strict_nature_reserve.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-kamera-gen3-schnee",
+    "category": "kamera",
+    "region": "Nordwestlappland",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Schneebedeckte Landschaft in regulärer Generation 3",
+    "text": "Reguläre Street-View-Aufnahmen der 3. Generation mit geschlossener Schneedecke gibt es ausschließlich im äußersten Nordwesten des Landes. Schnee in Generation 2, Generation 4 oder auf Trekker-Pfaden kann dagegen auch in anderen Landesteilen vorkommen.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-sprache-zweisprachig-schwedisch",
+    "category": "sprache",
+    "region": "Süd- und Westküste",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Zweisprachige Schilder mit zusätzlichen schwedischen Namen",
+    "text": "In vielen Küstenstädten und Gemeinden im Süden und Westen stehen Straßen-, Orts- und Hinweisschilder zweisprachig auf Finnisch und Schwedisch. Tauchen solche Doppelbeschriftungen auf, sollte man niemals tief im Landesinneren raten.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bilingual_street_sign_of_Hietalahdenkatu_in_Helsinki%2C_Finland%2C_2020.jpg/960px-Bilingual_street_sign_of_Hietalahdenkatu_in_Helsinki%2C_Finland%2C_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Henry Söderlund",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bilingual_street_sign_of_Hietalahdenkatu_in_Helsinki,_Finland,_2020.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-sprache-samisch-zweisprachig",
+    "category": "sprache",
+    "region": "Lappland",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Zweisprachige Ortsschilder mit dem Buchstaben „c“ im Norden",
+    "text": "Ganz im Norden zeigen Ortseingangs- und Wegweiserschilder neben der Mehrheitssprache oft auch samische Ortsnamen. Im Gegensatz zu den südlichen Landessprachen verwendet die samische Rechtschreibung regelmäßig den Buchstaben „c“ (sowie Zeichen wie „á“, „č“ oder „š“).",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Utsjoki_road_sign.jpg/960px-Utsjoki_road_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Argus fin",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Utsjoki_road_sign.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-google-car-geneigte-antenne",
+    "category": "google-car",
+    "region": "Südwestfinnland",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Leicht geneigte lange Antenne auf dem Kamerafahrzeug",
+    "text": "Im Südwesten des Landes taucht auf älteren Aufnahmen eine lange Autoantenne auf, die sichtbar schräg nach hinten oder zur Seite geneigt ist. Sie darf nicht mit völlig geraden langen Antennen verwechselt werden.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-google-car-keine-antenne",
+    "category": "google-car",
+    "region": "Südmittelfinnland",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Generation-3-Kamera komplett ohne sichtbare Antenne",
+    "text": "Im südlichen Zentralteil des Landes gibt es Generation-3-Strecken, bei denen am Kamerafahrzeug überhaupt keine Antenne zu sehen ist.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-kamera-keine-gen4",
+    "category": "kamera",
+    "region": "Åland",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Autonome Inselgruppe ohne Gen-4-Aufnahmen",
+    "text": "Die autonome Schärenprovinz vor der Südwestküste besitzt eigene Flaggen und Sonderregeln, zählt im Spiel aber als Teil des Landes. Es gibt dort ausschließlich ältere Generationen und keinerlei Gen-4-Abdeckung.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-sprache-einsprachig-schwedisch",
+    "category": "sprache",
+    "region": "Åland",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Rein schwedische Beschriftung ohne zweite Landessprache",
+    "text": "Auf der autonomen Inselgruppe ist Schwedisch die einzige Amtssprache; sämtliche Straßen-, Orts- und Ladenschilder sind einsprachig schwedisch. Sehen die Schilder trotzdem gelb-rot mit feiner Außenkontur aus, ist das ein klarer Hinweis auf diese Inseln.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Dort fehlt die dünne gelbe Außenkontur an rot umrandeten Schildern und die Kennzeichen tragen meist ein EU-Band."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mariehamnskilt.jpg/960px-Mariehamnskilt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Silje Bergum Kinsten/ norden.org",
+      "license": "CC BY 2.5 dk",
+      "page": "https://commons.wikimedia.org/wiki/File:Mariehamnskilt.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-strassen-roter-asphalt-randlinien",
+    "category": "strassen",
+    "region": "Åland",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Rötlicher Asphalt und gestrichelte weiße Randlinien",
+    "text": "Zwei Straßenmerkmale trennen diese Inselgruppe sofort vom Festland: Der Asphalt schimmert aufgrund des verwendeten Gesteins deutlich rötlich, und die äußeren Fahrbahnmarkierungen sind gestrichelt statt durchgezogen.",
+    "confusions": [
+      {
+        "country": "se",
+        "hint": "Besitzt ebenfalls gestrichelte Außenlinien, aber meist grauen Asphalt und keine feine gelbe Kontur außen an roten Schildern."
+      }
+    ],
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Valtatie_1_%28%C3%85land%29.JPG/960px-Valtatie_1_%28%C3%85land%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Erik Wannee",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Valtatie_1_(%C3%85land).JPG"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-kennzeichen-weisse-schilder-blaue-schrift",
+    "category": "kennzeichen",
+    "region": "Åland",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Kurzes weißes Kennzeichen mit blauer Schrift ohne EU-Band",
+    "text": "Die autonomen Inseln geben kurze, komplett weiße Nummernschilder ohne blaues EU-Band links und mit blauer Schrift aus (beginnend mit „ÅL“). Auf Street-View-Bildern wirken sie oft nahezu reinweiß.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Aland_Islands_License_Plate.jpg/960px-Aland_Islands_License_Plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pjt56",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aland_Islands_License_Plate.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-fussgaenger-vier-streifen",
+    "category": "schilder",
+    "region": "Åland",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Fußgängerüberweg-Schild mit vier Streifen im Schweden-Design",
+    "text": "Auf der Schärenprovinz tragen einige Fußgängerschilder genau wie beim westlichen Nachbarn nur vier Zebrastreifen im identischen Design. Viele Schilder vor Ort verwenden jedoch weiterhin das fünfstreifige Festland-Symbol.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-bushaltestellen-vierstellig",
+    "category": "schilder",
+    "region": "Åland",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Bushaltestellenschild mit weißem vierstelligem Nummernschild",
+    "text": "Haltestellen auf den Inseln haben ein weißes Zusatzschild mit vier Ziffern und tragen teils einen halbrunden Aufsatz oben auf dem Mast. In der Hauptstadt Mariehamn gibt es allerdings Ausnahmen von dieser Regel.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bussh%C3%A5llplats_i_hamnen_2018-08-25_%C3%85land_Kosinsky-2697.jpg/960px-Bussh%C3%A5llplats_i_hamnen_2018-08-25_%C3%85land_Kosinsky-2697.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Olaf Kosinsky",
+      "license": "CC BY-SA 3.0 de",
+      "page": "https://commons.wikimedia.org/wiki/File:Bussh%C3%A5llplats_i_hamnen_2018-08-25_%C3%85land_Kosinsky-2697.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-landschaft-flusstal-grenzstrasse",
+    "category": "landschaft",
+    "region": "Lappland",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Flusstal der Grenzstraße 970 mit kahlen Herbstbirken",
+    "text": "Die Straße 970 entlang der Nordgrenze zu Norwegen verläuft durch ein von Hügeln eingerahmtes Flusstal, wobei der breite Grenzfluss meist im Nordwesten zu sehen ist. Die verkümmerten Birken stehen in den Gen-3-Aufnahmen weitgehend kahl im Spätherbst.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tenontie%2C_Utsjoki%2C_Lapland.jpg/960px-Tenontie%2C_Utsjoki%2C_Lapland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Ninara",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tenontie,_Utsjoki,_Lapland.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-landschaft-gebirge-tundra",
+    "category": "landschaft",
+    "region": "Lappland",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Markante Fjellberge und niedrige Tundra bei Kilpisjärvi",
+    "text": "Ganz im Nordwestzipfel am Dreiländereck prägen Ausläufer des Skandinavischen Gebirges eine hügelig-bergige Landschaft mit sehr niedriger Tundravegetation. Auf den Gen-2-Aufnahmen dieser Strecke wirkt das Gras wegen der Frühjahrsaufnahme bräunlich und dürr.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Saana_at_Kilpisj%C3%A4rvi%2C_2012_March.jpg/960px-Saana_at_Kilpisj%C3%A4rvi%2C_2012_March.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Saana_at_Kilpisj%C3%A4rvi,_2012_March.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-kamera-gen4-gehweg-trekker",
+    "category": "kamera",
+    "region": "Helsinki",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Gen-4-Gehwegaufnahmen mit Trekker-Kamera im Zentrum",
+    "text": "Die Hauptstadt verfügt im Zentrum über auffallend viele hochauflösende Gen-4-Aufnahmen, die zu Fuß auf Gehwegen mit dem Trekker entstanden sind. Trekker-Aufnahmen in anderen Städten stammen dagegen meist aus Generation 3.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-fahrzeuge-strassenbahnen-gruen-gelb",
+    "category": "fahrzeuge",
+    "region": "Helsinki",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Grün-gelbe Straßenbahnen im Stadtverkehr",
+    "text": "Die markanten grün-gelben Straßenbahnen fahren landesweit ausschließlich in der Hauptstadt. Die einzige andere Stadt mit Straßenbahnnetz nutzt leuchtend rote Züge.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Helsinki%2C_Tram%2C_20240630_-_15.jpg/960px-Helsinki%2C_Tram%2C_20240630_-_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "AleWi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Helsinki,_Tram,_20240630_-_15.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-fahrzeuge-strassenbahnen-rot",
+    "category": "fahrzeuge",
+    "region": "Tampere",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Moderne rote Straßenbahnen im Stadtzentrum",
+    "text": "Neben der Hauptstadt besitzt nur eine weitere Stadt im Land eine Straßenbahn, und deren moderne Niederflurzüge sind auffällig rot lackiert statt grün-gelb.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Raitiovaunu_H%C3%A4meenkadulla.jpg/960px-Raitiovaunu_H%C3%A4meenkadulla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Raitiovaunu_H%C3%A4meenkadulla.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-fahrzeuge-busse-blau-weiss-vertikal",
+    "category": "fahrzeuge",
+    "region": "Helsinki",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Vertikal blau-weiß geteilte Linienbusse (HSL)",
+    "text": "Die Stadt- und Regionalbusse der Hauptstadtregion tragen eine senkrechte Teilung aus Dunkelblau und Weiß sowie das HSL/HRT-Logo. Da blau-weiße Farbschemata auch anderswo vorkommen, lohnt sich der Blick auf das Betreiberlogo.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/HSL_bus_738_in_Kerava_%28road_148%29.jpg/960px-HSL_bus_738_in_Kerava_%28road_148%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kotivalo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HSL_bus_738_in_Kerava_(road_148).jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-fahrzeuge-busse-blau-weiss-nysse",
+    "category": "fahrzeuge",
+    "region": "Tampere",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Unten blaue, oben weiße Busse mit Aufschrift „NYSSE“",
+    "text": "Die Linienbusse im Großraum dieser Binnenstadt sind horizontal geteilt – unten blau, oben weiß – und tragen an den Seiten gut sichtbar den Schriftzug „NYSSE“.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Nysse_bus_in_Tampere_2025.jpg/960px-Nysse_bus_in_Tampere_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Osmo Lundell",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nysse_bus_in_Tampere_2025.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-fahrzeuge-busse-gelb-weisses-heck",
+    "category": "fahrzeuge",
+    "region": "Turku",
+    "difficulty": "fortgeschritten",
+    "reliability": "sicher",
+    "title": "Gelbe Linienbusse mit weißem Heck",
+    "text": "Im Südwesten prägen leuchtend gelbe Stadtbusse (Föli) mit auffällig weiß abgesetztem Heckbereich das Straßenbild.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/F%C3%B6li_bus_-1_in_front_of_Turku_Castle.jpg/960px-F%C3%B6li_bus_-1_in_front_of_Turku_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kotivalo",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:F%C3%B6li_bus_-1_in_front_of_Turku_Castle.jpg"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-fahrzeuge-busse-gruen",
+    "category": "fahrzeuge",
+    "region": "Jyväskylä",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Nahezu vollständig grün lackierte Stadtbusse",
+    "text": "Die örtlichen Linienbusse dieser mittelfinnischen Universitätsstadt sind fast komplett in sattem Grün lackiert und dadurch im Stadtverkehr leicht erkennbar.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Jyv%C3%A4skyl%C3%A4n_Liikenne_Scania_Omnilink_2.JPG/960px-Jyv%C3%A4skyl%C3%A4n_Liikenne_Scania_Omnilink_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Antti Leppänen",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jyv%C3%A4skyl%C3%A4n_Liikenne_Scania_Omnilink_2.JPG"
+    },
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-fahrzeuge-busse-rosa-front",
+    "category": "fahrzeuge",
+    "region": "Oulu",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Linienbusse mit auffällig rosa Front",
+    "text": "In der größten Stadt Nordfinnlands tragen die regulären Linienbusse eine charakteristische leuchtend rosa Fahrzeugfront.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-sonstiges-rote-metallplaketten",
+    "category": "sonstiges",
+    "region": "Tampere",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Rote Metallplakette mit sieben Noppen im Sechseck",
+    "text": "An Hauswänden, Laternen- und Schilderpfosten hängen kleine rote rechteckige Metallplaketten, auf denen sieben goldene oder dunkelrote Noppen wie ein abgerundetes Sechseck angeordnet sind.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-blaue-strassenschilder",
+    "category": "schilder",
+    "region": "Seinäjoki",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Blaue Straßennamensschilder mit weißer Schrift",
+    "text": "Statt der landesweit üblichen weißen Schilder tragen Straßenschilder hier sowie in der Nachbargemeinde Isokyrö südöstlich von Vaasa weiße Schrift auf blauem Grund.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-schwarzer-rahmen-grossbuchstaben",
+    "category": "schilder",
+    "region": "Lahti",
+    "difficulty": "profi",
+    "reliability": "meistens",
+    "title": "Weiße Straßenschilder mit schwarzem Rand in Großbuchstaben",
+    "text": "Straßenschilder in dieser Stadt besitzen nahezu immer einen dünnen schwarzen Rahmen und ausschließlich Großbuchstaben. Ähnliche Schilder mit deutlich fetterer, gedrängterer Schrift tauchen vereinzelt in Kuopio auf.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-wappen-blau-gelb",
+    "category": "schilder",
+    "region": "Kerava",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Straßenschild mit blau-gelbem Wappen oben links",
+    "text": "Auf den weißen Straßenschildern prangt in der oberen linken Ecke ein kleines blau-gelbes Stadtwappen mit gezackter Kante. Schilder mit unbekannten Wappen weisen meist auf das Umland nördlich der Hauptstadt hin.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
+  },
+  {
+    "id": "fi-schilder-wappen-blau-grau-stadtteil",
+    "category": "schilder",
+    "region": "Järvenpää",
+    "difficulty": "profi",
+    "reliability": "sicher",
+    "title": "Straßenschild mit blau-grauem Wappen und Stadtteilname",
+    "text": "Die Straßenschilder zeigen oben links ein blau-graues Wappen (Schwan/Lyra-Motiv) und führen direkt über dem eigentlichen Straßennamen zusätzlich den Namen des Stadtteils auf.",
+    "image": null,
+    "source": "https://www.plonkit.net/finland"
   }
- },
- {
-  "id": "fi-markierungen",
-  "category": "markierungen",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Gelbe Mittellinie",
-  "text": "Mittellinie gelb, Ränder weiß.",
-  "confusions": [
-   {
-    "country": "no",
-    "hint": "Auch gelbe Mitte."
-   }
-  ],
-  "visual": {
-   "type": "marking",
-   "center": {
-    "color": "#f2c200",
-    "style": "gestrichelt"
-   },
-   "edge": {
-    "color": "#ffffff",
-    "style": "durchgezogen"
-   }
-  }
- },
- {
-  "id": "fi-schilder",
-  "category": "schilder",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Gelbe Warnschilder",
-  "text": "Warndreiecke gelb mit rotem Rand.",
-  "visual": {
-   "type": "sign",
-   "shape": "dreieck",
-   "bg": "#f7c600",
-   "border": "#d0021b"
-  }
- },
- {
-  "id": "fi-sprache",
-  "category": "sprache",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Doppelbuchstaben: „aa“, „ää“, „kk“",
-  "text": "Finnisch hat viele Doppelvokale und -konsonanten, „katu“ (Straße), „tie“ (Weg).",
-  "mnemonic": "Viele ä und Doppelbuchstaben = Finnland.",
-  "confusions": [
-   {
-    "country": "ee",
-    "hint": "Estnisch: ähnlich, aber mit õ."
-   }
-  ]
- },
- {
-  "id": "fi-landschaft",
-  "category": "landschaft",
-  "difficulty": "einsteiger",
-  "reliability": "sicher",
-  "title": "Birken, Kiefern, Seen",
-  "text": "Flach, Wälder aus Birken und Kiefern, viele Seen."
- }
 ]

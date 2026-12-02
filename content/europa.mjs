@@ -71,11 +71,6 @@ m('lu', 'markierungen', 'e', 's', 'Weiße Linien', 'Weiße Mittel- und Randlinie
 m('lu', 'sprache', 'e', 's', 'Französische Schilder, eigene Ortsnamen', 'Straßenschilder meist Französisch („rue“, „route“), Ortsschilder zusätzlich auf Luxemburgisch.');
 
 // ---------- Frankreich ----------
-m('fr', 'kennzeichen', 'e', 's', 'Blaue Bänder links und rechts', 'Weiß, links EU-Band „F“, rechts ein blaues Band mit Regionslogo und Département-Nummer. Format AB-123-CD.', { mn: 'Zwei blaue Ränder: Frankreich oder Italien.', v: EU('F', 'AB-123-CD'), cf: [['it', 'Italien: rechts auch blau, aber Format AB 123CD ohne Bindestriche.']] });
-m('fr', 'markierungen', 'f', 'm', 'Weiß, Randlinien gestrichelt', 'Alle Linien weiß. Auf Landstraßen sind die Randlinien oft lang gestrichelt.', { v: mark(W, 'gestrichelt', W, 'gestrichelt') });
-m('fr', 'wegweiser', 'f', 's', 'Grüne und weiße Wegweiser', 'Fernziele grün mit weißer Schrift, lokale Ziele weiß mit schwarzer Schrift, Autobahn blau. Straßennummern: N = rot, D = gelb.');
-m('fr', 'sprache', 'e', 's', '„rue“, „route“, viele Akzente', 'Viele Akzente, „rue“, „route“, „place“, „boulangerie“, „tabac“.', { cf: [['be', 'Belgien (Wallonien): auch Französisch.']] });
-m('fr', 'schilder', 'f', 'm', 'Ortsschild weiß mit rotem Rand', 'Ortseingangsschilder sind weiß mit rotem Rand und schwarzer Schrift.');
 
 // ---------- Monaco ----------
 m('mc', 'kennzeichen', 'f', 'm', 'Kurzes weißes Kennzeichen mit Wappen', 'Monegassische Kennzeichen sind weiß mit blauer Schrift und kurzer Nummer. Viele Autos tragen aber französische Kennzeichen.', { v: plate(W, BLU, null, null, 'A123') });
@@ -83,11 +78,6 @@ m('mc', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien, sehr städtis
 m('mc', 'sprache', 'e', 's', 'Französisch, Stadtstaat am Meer', 'Alles Französisch. Hochhäuser direkt an steilen Hängen über dem Mittelmeer.', { cf: [['fr', 'Frankreich: Côte d’Azur sieht fast gleich aus.']] });
 
 // ---------- Italien ----------
-m('it', 'kennzeichen', 'e', 's', 'Blaue Bänder links und rechts', 'Weiß, links EU-Band „I“, rechts blaues Band mit Jahreszahl und Provinzkürzel. Format AB 123CD.', { v: EU('I', 'AB 123CD'), cf: [['fr', 'Frankreich: Bindestriche zwischen den Gruppen.']] });
-m('it', 'markierungen', 'e', 's', 'Weiße Linien', 'Mittel- und Randlinien weiß, Ränder durchgezogen.', { v: WHITE_LINES });
-m('it', 'wegweiser', 'e', 's', 'Blaue Wegweiser, Autobahn grün', 'Normale Straßen blau, Autostrada grün, innerorts weiß.', { cf: [['ch', 'Schweiz: gleiche Farben.']] });
-m('it', 'sprache', 'e', 's', '„Via“ und „Piazza“', 'Straßen heißen „Via“, Plätze „Piazza“. Wörter enden oft auf Vokal.', { cf: [['sm', 'San Marino: auch Italienisch.'], ['ch', 'Tessin (Schweiz): Italienisch, aber Schweizer Kennzeichen.']] });
-m('it', 'architektur', 'e', 's', 'Ziegeldächer und Putz in Ocker', 'Terrakotta-Dächer, Häuser in Ocker, Gelb und Rosa, Fensterläden. In der Toskana Zypressenalleen.');
 
 // ---------- San Marino ----------
 m('sm', 'kennzeichen', 'f', 'm', 'Kennzeichen mit Wappen, „RSM“', 'Weiß mit blauer Schrift und dem Wappen San Marinos.', { v: plate(W, BLU, null, null, 'A1234') });
@@ -99,16 +89,8 @@ m('va', 'sonstiges', 'e', 's', 'Nur Fußaufnahmen', 'Street View gibt es nur zu 
 m('va', 'kennzeichen', 'p', 'm', 'Kennzeichen „SCV“', 'Vatikanische Autos tragen „SCV“ in roter Schrift.', { v: plate(W, RED, null, null, 'SCV 123') });
 
 // ---------- Spanien ----------
-m('es', 'kennzeichen', 'e', 's', 'Vier Ziffern, drei Buchstaben', 'Weiß mit EU-Band „E“. Format 1234 ABC; Vokale kommen nicht vor.', { v: EU('E', '1234 BCD') });
-m('es', 'markierungen', 'e', 's', 'Weiße Linien', 'Weiße Mittel- und Randlinien. Gelbe Linien nur am Bordstein für Parkverbote.', { v: WHITE_LINES });
-m('es', 'sprache', 'e', 's', '„ñ“ und „Calle“', 'Spanisch mit ñ, „Calle“, „Avenida“, „Carretera“. In Katalonien, Galicien und im Baskenland zweisprachige Schilder.', { cf: [['pt', 'Portugal: „Rua“, ã und õ.']] });
-m('es', 'landschaft', 'e', 'm', 'Trocken, Olivenhaine, rötlicher Boden', 'Im Inneren trockene Hochebenen, Olivenhaine im Süden, grüner Norden (Galicien, Asturien).');
-m('es', 'wegweiser', 'f', 'm', 'Blaue Autovía, weiße Nebenstraßen', 'Autobahnen und Autovías blau, Nationalstraßen oft weiß mit schwarzer Schrift.');
 
 // ---------- Andorra ----------
-m('ad', 'kennzeichen', 'p', 'u', 'Kennzeichen mit Wappen', 'Andorranische Kennzeichen tragen das Landeswappen; spanische und französische Autos sind häufig.');
-m('ad', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien, Straßen in engen Tälern.', { v: WHITE_LINES });
-m('ad', 'sprache', 'e', 's', 'Katalanisch in den Pyrenäen', 'Amtssprache Katalanisch („carrer“, „l·l“). Steile Täler, Skiorte, Duty-free-Läden.', { cf: [['es', 'Katalonien in Spanien: ebenfalls Katalanisch.']] });
 
 // ---------- Portugal ----------
 m('pt', 'kennzeichen', 'e', 's', 'Gelbes Band rechts', 'Weiß mit EU-Band „P“ links und einem gelben Band rechts (Jahr und Monat). Format AA-12-BB.', { mn: 'Gelber Streifen rechts = Portugal.', v: EU('P', 'AA-12-BB') });
@@ -137,10 +119,6 @@ m('gr', 'wegweiser', 'f', 'm', 'Blaue Wegweiser zweizeilig', 'Blaue Wegweiser, g
 m('gr', 'vegetation', 'e', 's', 'Olivenbäume und Macchia', 'Trocken, Olivenhaine, Zypressen, karge Hügel; kleine Kapellen am Straßenrand.');
 
 // ---------- Albanien ----------
-m('al', 'kennzeichen', 'e', 'm', 'EU-ähnliches Kennzeichen „AL“', 'Weiß mit blauem Band „AL“ links, Format AA 123 BB.', { v: EU('AL', 'AA 123 BB') });
-m('al', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien, oft verblasst.', { v: WHITE_LINES });
-m('al', 'sprache', 'e', 's', '„ë“, „ç“ und „Rruga“', 'Albanisch nutzt viel ë und ç. Häufig: „Rruga“ (Straße), „Bashkia“ (Gemeinde).', { mn: 'Rruga mit Doppel-R = Albanien.' });
-m('al', 'sonstiges', 'f', 's', 'Bunker und alte Mercedes', 'Kleine Betonbunker in der Landschaft und auffallend viele ältere Mercedes-Benz.');
 
 // ---------- Nordmazedonien ----------
 m('mk', 'kennzeichen', 'f', 'm', 'Blaues Band „NMK“', 'Weiß mit blauem Band „NMK“, beginnt mit dem Städtekürzel (z. B. SK für Skopje).', { v: EU('NMK', 'SK 1234 AB') });
@@ -184,12 +162,6 @@ m('si', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien.', { v: WHITE_
 m('si', 'sprache', 'f', 's', 'Nur „č“, „š“, „ž“, kein „ć“', 'Slowenisch hat č, š und ž, aber kein ć und đ. „ulica“, „cesta“.', { cf: [['hr', 'Kroatisch: auch ć und đ.']] });
 
 // ---------- Großbritannien ----------
-m('gb', 'kennzeichen', 'e', 's', 'Vorn weiß, hinten gelb', 'Vorn weiß, hinten gelb, Format AB12 CDE. Das Länderband ist freiwillig.', { mn: 'Gelber Rücken = Großbritannien (und Kanalinseln/Isle of Man).', v: plate(W, K, null, null, 'AB12 CDE', { rearBg: Y }), cf: [['nl', 'Niederlande: vorn und hinten gelb.'], ['ie', 'Irland: weiß, Format mit Jahreszahl.']] });
-m('gb', 'markierungen', 'e', 's', 'Weiße Mitte, gelbe Parkverbotslinien', 'Mittellinien weiß, am Rand oft eine oder zwei gelbe Linien (Parkverbot). Linksverkehr.', { v: mark(W, 'gestrichelt', '#f2c200', 'doppelt') });
-m('gb', 'chevrons', 'e', 's', 'Schwarz-weiße Chevrons', 'Kurventafeln mit weißen Pfeilen auf Schwarz oder schwarzen auf Weiß.', { v: chev(K, W) });
-m('gb', 'wegweiser', 'f', 's', 'Grün mit gelben Nummern', 'Hauptrouten grün mit gelben Straßennummern, Nebenstraßen weiß mit schwarzem Rand, Autobahn blau.');
-m('gb', 'sprache', 'e', 's', 'Englisch, in Wales zweisprachig', 'Englisch. In Wales stehen walisische Namen mit vielen „ll“ und „w“, in Schottland teils Gälisch.');
-m('gb', 'strassen', 'e', 's', 'Hecken und Steinmauern', 'Schmale Landstraßen zwischen hohen Hecken oder Trockenmauern.');
 
 // ---------- Irland ----------
 m('ie', 'kennzeichen', 'e', 's', 'Jahr, Grafschaft, Nummer', 'Weiß mit EU-Band „IRL“. Format Jahr – Grafschaft – Nummer (z. B. 191-D-12345). Darüber steht der Grafschaftsname auf Irisch.', { v: EU('IRL', '191-D-1234') });
@@ -215,12 +187,6 @@ m('dk', 'sprache', 'e', 's', '„vej“, æ, ø, å', 'Straßen heißen „vej�
 m('dk', 'landschaft', 'e', 's', 'Flach, Felder, Backstein', 'Flaches Ackerland, Backsteinhöfe in Rot und Gelb, Windräder.');
 
 // ---------- Norwegen ----------
-m('no', 'kennzeichen', 'e', 'm', 'Weiß, zwei Buchstaben, fünf Ziffern', 'Weiß mit Flagge und „N“ links (kein EU-Band), Format AB 12345.', { v: plate(W, K, '#ba0c2f', 'N', 'AB 12345') });
-m('no', 'markierungen', 'e', 's', 'Gelbe Mittellinie', 'Mittellinie gelb, Ränder weiß.', { mn: 'Gelb in der Mitte: Norwegen oder Finnland.', v: mark('#f2c200', 'gestrichelt', W, 'durchgezogen'), cf: [['fi', 'Finnland: auch gelbe Mittellinie.'], ['se', 'Schweden: weiß.']] });
-m('no', 'poller', 'f', 'm', 'Schwarzer Poller mit gelbem Reflektor', 'Schwarze Leitpfosten mit gelbem Reflektor.', { v: bol('#1c1c1c', '#f2c200', { shape: 'eckig' }) });
-m('no', 'schilder', 'e', 's', 'Gelbe Warnschilder', 'Warndreiecke gelb mit rotem Rand.', { v: sign('dreieck', Y, RED) });
-m('no', 'sprache', 'e', 's', '„vei“/„veg“, æ, ø', 'Straßen heißen „vei“, „veg“ oder „gate“.', { cf: [['dk', 'Dänisch: „vej“.']] });
-m('no', 'landschaft', 'e', 's', 'Fjorde und Holzhäuser', 'Steile Fjorde, Holzhäuser in Rot, Weiß und Gelb.');
 
 // ---------- Schweden ----------
 m('se', 'kennzeichen', 'e', 's', 'EU-Kennzeichen „S“', 'Weiß mit EU-Band „S“, drei Buchstaben und drei Zeichen (ABC 123 oder ABC 12D).', { v: EU('S', 'ABC 12D') });
@@ -231,11 +197,6 @@ m('se', 'architektur', 'e', 's', 'Falunrote Holzhäuser', 'Rote Holzhäuser mit 
 m('se', 'poller', 'f', 'u', 'Schwarzer Poller', 'Schwarze Leitpfosten mit weißem Reflektor; Details hier nicht sicher geprüft.');
 
 // ---------- Finnland ----------
-m('fi', 'kennzeichen', 'e', 's', 'EU-Kennzeichen „FIN“', 'Weiß mit EU-Band „FIN“, Format ABC-123.', { v: EU('FIN', 'ABC-123') });
-m('fi', 'markierungen', 'e', 's', 'Gelbe Mittellinie', 'Mittellinie gelb, Ränder weiß.', { v: mark('#f2c200', 'gestrichelt', W, 'durchgezogen'), cf: [['no', 'Norwegen: auch gelbe Mitte.']] });
-m('fi', 'schilder', 'e', 's', 'Gelbe Warnschilder', 'Warndreiecke gelb mit rotem Rand.', { v: sign('dreieck', Y, RED) });
-m('fi', 'sprache', 'e', 's', 'Doppelbuchstaben: „aa“, „ää“, „kk“', 'Finnisch hat viele Doppelvokale und -konsonanten, „katu“ (Straße), „tie“ (Weg).', { mn: 'Viele ä und Doppelbuchstaben = Finnland.', cf: [['ee', 'Estnisch: ähnlich, aber mit õ.']] });
-m('fi', 'landschaft', 'e', 's', 'Birken, Kiefern, Seen', 'Flach, Wälder aus Birken und Kiefern, viele Seen.');
 
 // ---------- Island ----------
 m('is', 'sprache', 'e', 's', '„þ“ und „ð“', 'Isländisch nutzt þ und ð.', { cf: [['fo', 'Färöisch: ð, aber kein þ.']] });
@@ -267,10 +228,6 @@ m('lt', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien.', { v: WHITE_
 m('lt', 'sprache', 'e', 's', '„ė“, „į“, „ų“', 'Litauisch hat ė, į, ų, ą, ę. „gatvė“ (Straße).', { cf: [['lv', 'Lettisch: „iela“.'], ['pl', 'Polnisch: ł.']] });
 
 // ---------- Russland ----------
-m('ru', 'kennzeichen', 'e', 's', 'Region in Kasten rechts', 'Weiß, ohne Band links. Rechts ein Kasten mit Regionsnummer und kleiner Flagge „RUS“.', { mn: 'Die Region steht rechts.', v: plate(W, K, null, null, 'A123BC 77') });
-m('ru', 'markierungen', 'e', 'm', 'Weiße Linien', 'Weiße Linien, oft verblasst.', { v: WHITE_LINES });
-m('ru', 'sprache', 'e', 's', 'Kyrillisch mit „ы“ und „э“', 'Russisch nutzt ы und э, die im Ukrainischen und Bulgarischen fehlen.', { cf: [['ua', 'Ukrainisch: і, ї, є.'], ['bg', 'Bulgarisch: viele ъ.']] });
-m('ru', 'landschaft', 'e', 'm', 'Endlos flach, Birken', 'Weite flache Landschaft mit Birkenwäldern, Holzhäuser mit bunten Fensterrahmen.');
 
 // ---------- Ukraine ----------
 m('ua', 'kennzeichen', 'e', 's', 'Blau-gelbes Band „UA“', 'Weiß mit blau-gelbem Flaggenband und „UA“ links.', { v: plate(W, K, '#0057b7', 'UA', 'AA 1234 BB') });
