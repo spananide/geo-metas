@@ -4,13 +4,6 @@ const EU = (code, sample, more) => plate(W, K, 'eu', code, sample, more);
 const WHITE_LINES = mark(W, 'gestrichelt', W, 'durchgezogen');
 
 // ---------- Polen ----------
-m('pl', 'kennzeichen', 'e', 's', 'Weißes EU-Kennzeichen „PL“', 'Weiß mit schwarzer Schrift und EU-Band „PL“. Der erste Buchstabe steht für die Woiwodschaft, z. B. W = Masowien (Warschau), K = Kleinpolen (Krakau), D = Niederschlesien.', { v: EU('PL', 'WA 12345') });
-m('pl', 'markierungen', 'e', 's', 'Weiße Linien', 'Mittel- und Randlinien sind weiß, die Mittellinie meist gestrichelt.', { v: WHITE_LINES });
-m('pl', 'schilder', 'e', 's', 'Gelbe Warnschilder', 'Warndreiecke haben einen gelben Grund und roten Rand. In Mitteleuropa fast ein Alleinstellungsmerkmal; die Nachbarn Deutschland, Tschechien und die Slowakei haben weiße.', { mn: 'Polen warnt in Gelb.', v: sign('dreieck', Y, RED), cf: [['se', 'Schweden: ebenfalls gelbe Warnschilder, aber ganz andere Landschaft und Sprache.'], ['cz', 'Tschechien: weißer Grund.']] });
-m('pl', 'wegweiser', 'f', 's', 'Rote Nummernschilder der Landesstraßen', 'Nummern der Landesstraßen (drogi krajowe) stehen weiß auf rotem Rechteck, Woiwodschaftsstraßen schwarz auf gelbem.', { mn: 'Rot-weiß wie die Flagge: die wichtigen Straßen.' });
-m('pl', 'sprache', 'e', 's', 'Durchgestrichenes „ł“', 'Polnisch nutzt ą ć ę ł ń ó ś ź ż. Das durchgestrichene ł gibt es in keinem anderen Street-View-Land. Häufig: „ul.“ (ulica, Straße), „sklep“ (Laden), „wieś“ (Dorf).', { mn: 'Strich durchs l = Polen.', cf: [['lt', 'Litauen hat auch ą und ę, aber kein ł und dafür ė, į, ų.']] });
-m('pl', 'masten', 'f', 'm', 'Betonmasten mit Löchern', 'Schmale Betonmasten mit einer Reihe von Löchern sind in Polen häufig, ebenso in Tschechien, der Slowakei und Ungarn.');
-m('pl', 'architektur', 'f', 'm', 'Zeltdächer und Putzhäuser', 'Viele Einfamilienhäuser mit flachem Walm- oder Zeltdach, verputzt in Pastelltönen, oft mit Metallzaun auf gemauertem Sockel.');
 
 // ---------- Tschechien ----------
 m('cz', 'kennzeichen', 'e', 's', 'EU-Kennzeichen „CZ“, beginnt mit einer Ziffer', 'Weiß mit EU-Band „CZ“. Das Muster ist Ziffer, Buchstabe, Ziffer, Leerzeichen, vier Ziffern (z. B. 1A2 3456). Der Buchstabe steht für die Region.', { v: EU('CZ', '1A2 3456'), cf: [['sk', 'Slowakei: beginnt mit zwei Buchstaben und hat ein Wappen auf dem Schild.']] });

@@ -373,9 +373,9 @@ if (existsSync(metasDir)) {
             }
             if (
               typeof m.image.src === 'string' &&
-              !m.image.src.startsWith('https://upload.wikimedia.org/')
+              !/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(m.image.src)
             ) {
-              errors.push(`${ctx}: image.src muss mit "https://upload.wikimedia.org/" beginnen.`);
+              errors.push(`${ctx}: image.src muss auf upload.wikimedia.org oder thumb.wikimedia.org liegen.`);
             }
             if (
               typeof m.image.page === 'string' &&
