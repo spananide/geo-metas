@@ -3,6 +3,7 @@
 // Writes src/data/examples.json (meta id -> image). Files listed in tools/examples-reject.txt are skipped.
 // Usage: node tools/fetch-examples.mjs            (keeps existing picks, fills gaps)
 //        node tools/fetch-examples.mjs --redo     (picks everything again)
+//        node tools/fetch-examples.mjs --search   (plates and road markings: pick again via Commons search first)
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const OUT = 'src/data/examples.json';
@@ -55,25 +56,36 @@ const TOPICS = {
   sonstiges: [],
 };
 
+// Commons full-text search finds the actual object better than broad categories
+const SEARCH = {
+  kennzeichen: ['X license plate', 'vehicle registration plate X', 'X number plate'],
+  markierungen: ['X road markings', 'X road centre line', 'road in X'],
+};
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const strip = (html) => String(html ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 const hash = (s) => [...s].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) | 0, 7) >>> 0;
 
 const cache = new Map();
-async function categoryFiles(cat) {
-  if (cache.has(cat)) return cache.get(cat);
+const categoryFiles = (cat) =>
+  files(cat, { generator: 'categorymembers', gcmtitle: `Category:${cat}`, gcmtype: 'file', gcmlimit: '100' });
+const searchFiles = (q) =>
+  files(`search:${q}`, { generator: 'search', gsrsearch: `${q} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '30' });
+
+async function files(key, gen) {
+  if (cache.has(key)) return cache.get(key);
   const params = new URLSearchParams({
-    action: 'query', format: 'json', generator: 'categorymembers', gcmtitle: `Category:${cat}`, gcmtype: 'file',
-    gcmlimit: '100', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '960',
+    action: 'query', format: 'json', ...gen, prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '960',
     iiextmetadatafilter: 'LicenseShortName|Artist',
   });
-  let files = [];
+  let found = [];
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const res = await fetch(`${API}?${params}`, { headers: HEADERS });
       if (res.status === 429) { await sleep(5000); continue; }
       const j = await res.json();
-      files = Object.values(j.query?.pages ?? {})
+      found = Object.values(j.query?.pages ?? {})
+        .sort((a, b) => (a.index ?? 0) - (b.index ?? 0)) // search relevance
         .map((p) => ({ title: p.title, ii: p.imageinfo?.[0] }))
         .filter(({ title, ii }) => {
           if (!ii || ii.mime !== 'image/jpeg' || ii.width < 800) return false;
@@ -97,8 +109,8 @@ async function categoryFiles(cat) {
     }
   }
   await sleep(150);
-  cache.set(cat, files);
-  return files;
+  cache.set(key, found);
+  return found;
 }
 
 const metas = [];
@@ -108,6 +120,7 @@ for (const f of readdirSync('src/data/metas').sort()) {
 }
 const rejected = new Set(existsSync(REJECT) ? readFileSync(REJECT, 'utf8').split('\n').map((l) => l.trim()).filter(Boolean) : []);
 const old = existsSync(OUT) && !process.argv.includes('--redo') ? JSON.parse(readFileSync(OUT, 'utf8')) : {};
+const research = process.argv.includes('--search');
 const out = {};
 const usedByCountry = new Map();
 const titleOf = (img) => decodeURIComponent(img.page.split('/wiki/')[1]).replace(/_/g, ' ');
@@ -115,6 +128,7 @@ const titleOf = (img) => decodeURIComponent(img.page.split('/wiki/')[1]).replace
 // keep earlier picks that are still wanted and not rejected
 for (const m of metas) {
   const img = old[m.id];
+  if (research && SEARCH[m.category]) continue;
   if (img && !rejected.has(titleOf(img))) {
     out[m.id] = img;
     usedByCountry.set(m.country, (usedByCountry.get(m.country) ?? new Set()).add(img.page));
@@ -128,10 +142,12 @@ for (const [i, m] of metas.entries()) {
   if (!name) continue;
   const used = usedByCountry.get(m.country) ?? new Set();
   const cats = [...(TOPICS[m.category] ?? []), ...GENERIC].flatMap((c) => [c.replace('X', name), c.replace('X', `the ${name}`)]);
-  for (const cat of [...new Set(cats)]) {
-    const files = (await categoryFiles(cat)).filter((f) => !used.has(f.image.page) && !rejected.has(f.title));
-    if (files.length === 0) continue;
-    const pick = files.sort((a, b) => hash(a.title + m.id) - hash(b.title + m.id))[0];
+  const queries = (SEARCH[m.category] ?? []).map((q) => q.replace('X', name));
+  for (const src of [...queries.map((q) => ({ q })), ...[...new Set(cats)].map((cat) => ({ cat }))]) {
+    const list = (src.q ? await searchFiles(src.q) : await categoryFiles(src.cat)).filter((f) => !used.has(f.image.page) && !rejected.has(f.title));
+    if (list.length === 0) continue;
+    // search hits keep their relevance order, category files are spread per meta
+    const pick = src.q ? list[0] : list.sort((a, b) => hash(a.title + m.id) - hash(b.title + m.id))[0];
     out[m.id] = pick.image;
     used.add(pick.image.page);
     usedByCountry.set(m.country, used);
