@@ -1,0 +1,62 @@
+[
+ {
+  "id": "be-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Rote Schrift auf Weiß",
+  "text": "Weiß mit roter Schrift und rotem Rand, EU-Band „B“. Format 1-ABC-123.",
+  "mnemonic": "Belgien schreibt rot.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#c4161c",
+   "band": "eu",
+   "code": "B",
+   "sample": "1-ABC-123"
+  }
+ },
+ {
+  "id": "be-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Weiße Mittel- und Randlinien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "be-strassen",
+  "category": "strassen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Betonplatten-Straßen",
+  "text": "Viele Landstraßen sind aus grauen Betonplatten mit Querfugen, oft in schlechtem Zustand."
+ },
+ {
+  "id": "be-architektur",
+  "category": "architektur",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Jedes Haus anders",
+  "text": "Backsteinhäuser in sehr unterschiedlichen Stilen direkt nebeneinander, oft schmal und mit Garagentor."
+ },
+ {
+  "id": "be-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Niederländisch im Norden, Französisch im Süden",
+  "text": "Flandern spricht Niederländisch, Wallonien Französisch, ganz im Osten Deutsch. Brüssel ist zweisprachig beschriftet."
+ }
+]

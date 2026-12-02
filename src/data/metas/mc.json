@@ -1,0 +1,49 @@
+[
+ {
+  "id": "mc-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Kurzes weißes Kennzeichen mit Wappen",
+  "text": "Monegassische Kennzeichen sind weiß mit blauer Schrift und kurzer Nummer. Viele Autos tragen aber französische Kennzeichen.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#1f4fa0",
+   "sample": "A123"
+  }
+ },
+ {
+  "id": "mc-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien, sehr städtisch.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "mc-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Französisch, Stadtstaat am Meer",
+  "text": "Alles Französisch. Hochhäuser direkt an steilen Hängen über dem Mittelmeer.",
+  "confusions": [
+   {
+    "country": "fr",
+    "hint": "Frankreich: Côte d’Azur sieht fast gleich aus."
+   }
+  ]
+ }
+]

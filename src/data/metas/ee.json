@@ -1,0 +1,51 @@
+[
+ {
+  "id": "ee-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "EU-Kennzeichen „EST“",
+  "text": "Weiß mit EU-Band „EST“, drei Ziffern und drei Buchstaben.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "EST",
+   "sample": "123 ABC"
+  }
+ },
+ {
+  "id": "ee-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "ee-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„õ“: Estnisch",
+  "text": "Estnisch hat õ, ä, ö, ü. „tänav“ (Straße), „maantee“ (Landstraße).",
+  "confusions": [
+   {
+    "country": "fi",
+    "hint": "Finnisch: kein õ."
+   }
+  ]
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "ua-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Blau-gelbes Band „UA“",
+  "text": "Weiß mit blau-gelbem Flaggenband und „UA“ links.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "#0057b7",
+   "code": "UA",
+   "sample": "AA 1234 BB"
+  }
+ },
+ {
+  "id": "ua-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "ua-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Kyrillisch mit „і“, „ї“, „є“",
+  "text": "Ukrainisch nutzt і, ї, є, ґ, kein ы und э.",
+  "mnemonic": "Zwei Punkte auf dem i = Ukraine.",
+  "confusions": [
+   {
+    "country": "ru",
+    "hint": "Russisch: ы und э."
+   }
+  ]
+ }
+]

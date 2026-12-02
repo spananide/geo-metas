@@ -1,0 +1,55 @@
+[
+ {
+  "id": "rs-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Blaues Band „SRB“ mit Wappen",
+  "text": "Weiß mit blauem Band „SRB“, Städtekürzel, Wappen, dann Nummer.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "SRB",
+   "sample": "BG 123-AB"
+  }
+ },
+ {
+  "id": "rs-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "rs-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Kyrillisch mit „ђ“ und „ћ“",
+  "text": "Serbisch wird kyrillisch und lateinisch geschrieben. ђ, ћ, љ, њ, џ, ј sind typisch.",
+  "confusions": [
+   {
+    "country": "mk",
+    "hint": "Mazedonisch: ѓ und ќ statt ђ und ћ."
+   },
+   {
+    "country": "me",
+    "hint": "Montenegro: meist Latein."
+   }
+  ]
+ }
+]

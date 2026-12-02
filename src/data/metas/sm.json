@@ -1,0 +1,49 @@
+[
+ {
+  "id": "sm-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Kennzeichen mit Wappen, „RSM“",
+  "text": "Weiß mit blauer Schrift und dem Wappen San Marinos.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#1f4fa0",
+   "sample": "A1234"
+  }
+ },
+ {
+  "id": "sm-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien wie in Italien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "sm-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Italienisch, Berg mit Festung",
+  "text": "Italienisch; der Monte Titano mit Festungstürmen prägt die Landschaft.",
+  "confusions": [
+   {
+    "country": "it",
+    "hint": "Italien: italienische Kennzeichen."
+   }
+  ]
+ }
+]

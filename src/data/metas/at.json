@@ -1,0 +1,98 @@
+[
+ {
+  "id": "at-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Rot-weiß-roter Rand",
+  "text": "Weiß mit EU-Band „A“ und je einem roten Streifen oben und unten. Zwischen Bezirkskürzel und Nummer sitzt das Landeswappen.",
+  "mnemonic": "Die Flagge liegt als Rahmen ums Schild.",
+  "confusions": [
+   {
+    "country": "de",
+    "hint": "Deutschland: keine roten Streifen, runde Plaketten."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "A",
+   "sample": "W 12345A"
+  }
+ },
+ {
+  "id": "at-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Mittel- und Randlinien weiß.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "at-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Deutsch mit ß, „Gasse“ sehr häufig",
+  "text": "Österreich schreibt wie Deutschland „Straße“ mit ß. Typisch österreichisch: „Gasse“ als Straßenname, „Bundesstraße B 1“, „Gemeinde“, „Ortsteil“.",
+  "confusions": [
+   {
+    "country": "ch",
+    "hint": "Schweiz: kein ß."
+   },
+   {
+    "country": "de",
+    "hint": "Deutschland: dieselbe Schreibweise, gelbe Wegweiser."
+   }
+  ]
+ },
+ {
+  "id": "at-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Blaue Wegweiser, Autobahn grün",
+  "text": "Wegweiser auf Bundesstraßen sind meist blau, auf Autobahnen grün.",
+  "confusions": [
+   {
+    "country": "de",
+    "hint": "Deutschland: gelb, Autobahn blau."
+   }
+  ]
+ },
+ {
+  "id": "at-poller",
+  "category": "poller",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "Leitpfosten mit schwarzem Band",
+  "text": "Weißer Leitpfosten mit schwarzem Band ähnlich wie in Deutschland; die Unterscheidung allein über den Poller ist schwierig.",
+  "confusions": [
+   {
+    "country": "de",
+    "hint": "Deutschland: fast gleich."
+   }
+  ]
+ },
+ {
+  "id": "at-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Alpen und Almen",
+  "text": "Im Westen und Süden Hochgebirge mit Almen und Holzbalkonen, im Osten flaches bis hügeliges Land mit Weinbau."
+ }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "id": "is-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„þ“ und „ð“: Isländisch",
+  "text": "Isländisch nutzt þ und ð.",
+  "confusions": [
+   {
+    "country": "fo",
+    "hint": "Färöisch: ð, aber kein þ."
+   }
+  ]
+ },
+ {
+  "id": "is-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "Weiß mit blauer Schrift",
+  "text": "Weißes Schild mit blauen Zeichen und kleiner Flagge.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#1f4fa0",
+   "sample": "AB 123"
+  }
+ },
+ {
+  "id": "is-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "unsicher",
+  "title": "Weiße und gelbe Linien",
+  "text": "Mittellinien teils gelb, teils weiß; Ränder weiß. Hier nicht sicher geprüft."
+ },
+ {
+  "id": "is-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Warnschilder",
+  "text": "Warndreiecke gelb mit rotem Rand.",
+  "visual": {
+   "type": "sign",
+   "shape": "dreieck",
+   "bg": "#f7c600",
+   "border": "#d0021b"
+  }
+ },
+ {
+  "id": "is-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Baumlos, Lava, Moos",
+  "text": "Kaum Bäume, schwarzes Lavagestein, grünes Moos, Schotterstraßen."
+ }
+]

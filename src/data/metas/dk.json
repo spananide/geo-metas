@@ -1,0 +1,70 @@
+[
+ {
+  "id": "dk-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Roter Rand",
+  "text": "Weiß mit rotem Rand und EU-Band „DK“, Format AB 12 345.",
+  "mnemonic": "Roter Rahmen wie die Flagge.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "DK",
+   "sample": "AB 12 345"
+  }
+ },
+ {
+  "id": "dk-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Weiße Mittel- und Randlinien.",
+  "confusions": [
+   {
+    "country": "no",
+    "hint": "Norwegen: gelbe Mittellinie."
+   }
+  ],
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "dk-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Dänisch: „vej“, æ, ø, å",
+  "text": "Straßen heißen „vej“ oder „gade“.",
+  "confusions": [
+   {
+    "country": "no",
+    "hint": "Norwegisch: „vei“ oder „veg“."
+   },
+   {
+    "country": "se",
+    "hint": "Schwedisch: ä und ö statt æ und ø."
+   }
+  ]
+ },
+ {
+  "id": "dk-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Flach, Felder, Backstein",
+  "text": "Flaches Ackerland, Backsteinhöfe in Rot und Gelb, Windräder."
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "lv-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "EU-Kennzeichen „LV“",
+  "text": "Weiß mit EU-Band „LV“, zwei Buchstaben, Bindestrich, Zahlen.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "LV",
+   "sample": "AB-1234"
+  }
+ },
+ {
+  "id": "lv-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "lv-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Striche über Vokalen: ā, ē, ī, ū",
+  "text": "Lettisch nutzt Längestriche (ā, ē, ī, ū) und ģ, ķ, ļ, ņ. „iela“ (Straße).",
+  "mnemonic": "iela = Lettland.",
+  "confusions": [
+   {
+    "country": "lt",
+    "hint": "Litauisch: ė, į, ų, „gatvė“."
+   }
+  ]
+ }
+]

@@ -1,0 +1,55 @@
+[
+ {
+  "id": "mk-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Blaues Band „NMK“",
+  "text": "Weiß mit blauem Band „NMK“, beginnt mit dem Städtekürzel (z. B. SK für Skopje).",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "NMK",
+   "sample": "SK 1234 AB"
+  }
+ },
+ {
+  "id": "mk-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "mk-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Kyrillisch mit „ѓ“, „ќ“, „ѕ“",
+  "text": "Mazedonisch hat die Buchstaben ѓ, ќ und ѕ, die es im Serbischen und Bulgarischen nicht gibt. Viele Schilder zweisprachig in Latein.",
+  "confusions": [
+   {
+    "country": "bg",
+    "hint": "Bulgarisch: viele ъ, kein ѓ/ќ."
+   },
+   {
+    "country": "rs",
+    "hint": "Serbisch: ђ und ћ."
+   }
+  ]
+ }
+]

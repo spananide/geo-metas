@@ -1,0 +1,80 @@
+[
+ {
+  "id": "fi-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "EU-Kennzeichen „FIN“",
+  "text": "Weiß mit EU-Band „FIN“, Format ABC-123.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "FIN",
+   "sample": "ABC-123"
+  }
+ },
+ {
+  "id": "fi-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Mittellinie",
+  "text": "Mittellinie gelb, Ränder weiß.",
+  "confusions": [
+   {
+    "country": "no",
+    "hint": "Norwegen: auch gelbe Mitte."
+   }
+  ],
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "fi-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Warnschilder",
+  "text": "Warndreiecke gelb mit rotem Rand.",
+  "visual": {
+   "type": "sign",
+   "shape": "dreieck",
+   "bg": "#f7c600",
+   "border": "#d0021b"
+  }
+ },
+ {
+  "id": "fi-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Doppelbuchstaben: „aa“, „ää“, „kk“",
+  "text": "Finnisch hat viele Doppelvokale und -konsonanten, „katu“ (Straße), „tie“ (Weg).",
+  "mnemonic": "Viele ä und Doppelbuchstaben = Finnland.",
+  "confusions": [
+   {
+    "country": "ee",
+    "hint": "Estnisch: ähnlich, aber mit õ."
+   }
+  ]
+ },
+ {
+  "id": "fi-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Birken, Kiefern, Seen",
+  "text": "Flach, Wälder aus Birken und Kiefern, viele Seen."
+ }
+]

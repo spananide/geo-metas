@@ -1,0 +1,81 @@
+[
+ {
+  "id": "ch-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Kein EU-Band, Kantonskürzel",
+  "text": "Weiß ohne EU-Band. Vorn kleines Schild, hinten mit Schweizer Wappen und Kantonswappen. Beginnt mit dem Kanton, z. B. ZH, BE, GE.",
+  "mnemonic": "Nicht in der EU, also kein blaues Band.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "ZH 123456"
+  }
+ },
+ {
+  "id": "ch-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Weiße Mittel- und Randlinien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "ch-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Blaue Wegweiser, Autobahn grün",
+  "text": "Hauptstraßen blau, Autobahnen grün, Nebenstraßen weiß. Gelbe Wanderwegweiser sind überall.",
+  "confusions": [
+   {
+    "country": "it",
+    "hint": "Italien: gleiche Farben, aber italienische Ortsnamen."
+   },
+   {
+    "country": "cz",
+    "hint": "Tschechien: ebenfalls blau/grün."
+   }
+  ]
+ },
+ {
+  "id": "ch-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„Strasse“ ohne ß",
+  "text": "Die Schweiz schreibt Deutsch ohne ß. Viersprachig: im Westen Französisch, im Tessin Italienisch, in Graubünden auch Rätoromanisch.",
+  "mnemonic": "Kein ß in der Schweiz.",
+  "confusions": [
+   {
+    "country": "de",
+    "hint": "Deutschland: „Straße“."
+   },
+   {
+    "country": "at",
+    "hint": "Österreich: „Straße“."
+   }
+  ]
+ },
+ {
+  "id": "ch-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Sehr gepflegte Alpen und Mittelland",
+  "text": "Saubere Straßen, Chalets, Kühe, Seen; außerhalb der Alpen hügeliges Mittelland mit Einzelhöfen."
+ }
+]

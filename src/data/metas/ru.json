@@ -1,0 +1,62 @@
+[
+ {
+  "id": "ru-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Region in Kasten rechts",
+  "text": "Weiß, ohne Band links. Rechts ein Kasten mit Regionsnummer und kleiner Flagge „RUS“.",
+  "mnemonic": "Die Region steht rechts.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "A123BC 77"
+  }
+ },
+ {
+  "id": "ru-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien, oft verblasst.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "ru-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Kyrillisch mit „ы“ und „э“",
+  "text": "Russisch nutzt ы und э, die im Ukrainischen und Bulgarischen fehlen.",
+  "confusions": [
+   {
+    "country": "ua",
+    "hint": "Ukrainisch: і, ї, є."
+   },
+   {
+    "country": "bg",
+    "hint": "Bulgarisch: viele ъ."
+   }
+  ]
+ },
+ {
+  "id": "ru-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Endlos flach, Birken",
+  "text": "Weite flache Landschaft mit Birkenwäldern, Holzhäuser mit bunten Fensterrahmen."
+ }
+]

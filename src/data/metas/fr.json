@@ -1,0 +1,74 @@
+[
+ {
+  "id": "fr-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Blaue Bänder links und rechts",
+  "text": "Weiß, links EU-Band „F“, rechts ein blaues Band mit Regionslogo und Département-Nummer. Format AB-123-CD.",
+  "mnemonic": "Zwei blaue Ränder: Frankreich oder Italien.",
+  "confusions": [
+   {
+    "country": "it",
+    "hint": "Italien: rechts auch blau, aber Format AB 123CD ohne Bindestriche."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "F",
+   "sample": "AB-123-CD"
+  }
+ },
+ {
+  "id": "fr-markierungen",
+  "category": "markierungen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Weiß, Randlinien gestrichelt",
+  "text": "Alle Linien weiß. Auf Landstraßen sind die Randlinien oft lang gestrichelt.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   }
+  }
+ },
+ {
+  "id": "fr-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Grüne und weiße Wegweiser",
+  "text": "Fernziele grün mit weißer Schrift, lokale Ziele weiß mit schwarzer Schrift, Autobahn blau. Straßennummern: N = rot, D = gelb."
+ },
+ {
+  "id": "fr-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Französisch: „rue“, „route“, „é è ê ç“",
+  "text": "Viele Akzente, „rue“, „route“, „place“, „boulangerie“, „tabac“.",
+  "confusions": [
+   {
+    "country": "be",
+    "hint": "Belgien (Wallonien): auch Französisch."
+   }
+  ]
+ },
+ {
+  "id": "fr-schilder",
+  "category": "schilder",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Ortsschild weiß mit rotem Rand",
+  "text": "Ortseingangsschilder sind weiß mit rotem Rand und schwarzer Schrift."
+ }
+]

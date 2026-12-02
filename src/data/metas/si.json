@@ -1,0 +1,51 @@
+[
+ {
+  "id": "si-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "EU-Kennzeichen „SLO“ mit Stadtwappen",
+  "text": "Weiß mit EU-Band „SLO“, Städtekürzel (z. B. LJ) und kleinem Wappen.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "SLO",
+   "sample": "LJ AB-123"
+  }
+ },
+ {
+  "id": "si-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "si-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Slowenisch: nur č, š, ž",
+  "text": "Slowenisch hat č, š und ž, aber kein ć und đ. „ulica“, „cesta“.",
+  "confusions": [
+   {
+    "country": "hr",
+    "hint": "Kroatisch: auch ć und đ."
+   }
+  ]
+ }
+]

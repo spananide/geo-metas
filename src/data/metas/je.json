@@ -1,0 +1,50 @@
+[
+ {
+  "id": "je-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "„J“ plus Nummer",
+  "text": "Kennzeichen beginnen mit „J“ und einer Zahl, hinten gelb.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "J 12345",
+   "rearBg": "#f7c600"
+  }
+ },
+ {
+  "id": "je-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiß und gelb, Linksverkehr",
+  "text": "Britische Markierungen, Linksverkehr.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "je-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Französische Straßennamen",
+  "text": "Englisch, aber viele Straßen heißen „Rue de …“ oder „La …“.",
+  "confusions": [
+   {
+    "country": "gb",
+    "hint": "Großbritannien: englische Straßennamen."
+   }
+  ]
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "id": "lu-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbes Kennzeichen „L“",
+  "text": "Gelb mit EU-Band „L“, kurze Nummer aus zwei Buchstaben und vier Ziffern.",
+  "confusions": [
+   {
+    "country": "nl",
+    "hint": "Niederlande: auch gelb, Band „NL“, mit Bindestrichen."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#f7c600",
+   "text": "#111111",
+   "band": "eu",
+   "code": "L",
+   "sample": "AB 1234"
+  }
+ },
+ {
+  "id": "lu-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Weiße Mittel- und Randlinien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "lu-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Französische Schilder, luxemburgische Ortsnamen",
+  "text": "Straßenschilder meist Französisch („rue“, „route“), Ortsschilder zusätzlich auf Luxemburgisch."
+ }
+]

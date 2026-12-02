@@ -1,0 +1,91 @@
+[
+ {
+  "id": "se-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "EU-Kennzeichen „S“",
+  "text": "Weiß mit EU-Band „S“, drei Buchstaben und drei Zeichen (ABC 123 oder ABC 12D).",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "S",
+   "sample": "ABC 12D"
+  }
+ },
+ {
+  "id": "se-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Alle Linien weiß.",
+  "confusions": [
+   {
+    "country": "no",
+    "hint": "Norwegen: gelbe Mitte."
+   },
+   {
+    "country": "fi",
+    "hint": "Finnland: gelbe Mitte."
+   }
+  ],
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "se-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Warnschilder",
+  "text": "Warndreiecke gelb mit rotem Rand.",
+  "visual": {
+   "type": "sign",
+   "shape": "dreieck",
+   "bg": "#f7c600",
+   "border": "#d0021b"
+  }
+ },
+ {
+  "id": "se-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Schwedisch: „väg“, „gatan“, å, ä, ö",
+  "text": "Schwedisch mit å, ä, ö. Häufig: „gatan“, „vägen“.",
+  "confusions": [
+   {
+    "country": "fi",
+    "hint": "Finnland: an der Küste auch Schwedisch, sonst Finnisch."
+   }
+  ]
+ },
+ {
+  "id": "se-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Falunrote Holzhäuser",
+  "text": "Rote Holzhäuser mit weißen Ecken."
+ },
+ {
+  "id": "se-poller",
+  "category": "poller",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "Schwarzer Poller",
+  "text": "Schwarze Leitpfosten mit weißem Reflektor; Details hier nicht sicher geprüft."
+ }
+]

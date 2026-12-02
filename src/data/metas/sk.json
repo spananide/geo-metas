@@ -1,0 +1,79 @@
+[
+ {
+  "id": "sk-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "EU-Kennzeichen „SK“ mit Wappen",
+  "text": "Weiß mit EU-Band „SK“. Zwischen den zwei Buchstaben des Bezirks und der Nummer steht das kleine slowakische Wappen (rotes Feld, weißes Doppelkreuz).",
+  "confusions": [
+   {
+    "country": "cz",
+    "hint": "Tschechien: kein Wappen, beginnt mit Ziffer."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "SK",
+   "sample": "BA 123AB"
+  }
+ },
+ {
+  "id": "sk-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Mittel- und Randlinien sind weiß.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "sk-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„ä“, „ô“, „ľ“: Slowakisch",
+  "text": "Slowakisch hat ä, ô, ľ, ĺ und ŕ, die es im Tschechischen nicht gibt. Häufig: „ulica“, „obec“.",
+  "confusions": [
+   {
+    "country": "cz",
+    "hint": "Tschechisch: ř und ů."
+   }
+  ]
+ },
+ {
+  "id": "sk-poller",
+  "category": "poller",
+  "difficulty": "fortgeschritten",
+  "reliability": "unsicher",
+  "title": "Poller ähnlich wie in Tschechien",
+  "text": "Weiße Leitpfosten mit dunkler Kappe; die Unterschiede zu Tschechien sind gering.",
+  "confusions": [
+   {
+    "country": "cz",
+    "hint": "Tschechien: weiß, schwarze Kappe, oranger Reflektor."
+   }
+  ]
+ },
+ {
+  "id": "sk-landschaft",
+  "category": "landschaft",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Hohe Tatra und Hügelland",
+  "text": "Im Norden Gebirge (Tatra), im Süden flaches Ackerland an der Grenze zu Ungarn, wo Ortsschilder oft zweisprachig Slowakisch/Ungarisch sind."
+ }
+]

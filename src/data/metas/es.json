@@ -1,0 +1,67 @@
+[
+ {
+  "id": "es-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Vier Ziffern, drei Buchstaben",
+  "text": "Weiß mit EU-Band „E“. Format 1234 ABC; Vokale kommen nicht vor.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "E",
+   "sample": "1234 BCD"
+  }
+ },
+ {
+  "id": "es-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Weiße Mittel- und Randlinien. Gelbe Linien nur am Bordstein für Parkverbote.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "es-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„ñ“ und „Calle“",
+  "text": "Spanisch mit ñ, „Calle“, „Avenida“, „Carretera“. In Katalonien, Galicien und im Baskenland zweisprachige Schilder.",
+  "confusions": [
+   {
+    "country": "pt",
+    "hint": "Portugal: „Rua“, ã und õ."
+   }
+  ]
+ },
+ {
+  "id": "es-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Trocken, Olivenhaine, rötlicher Boden",
+  "text": "Im Inneren trockene Hochebenen, Olivenhaine im Süden, grüner Norden (Galicien, Asturien)."
+ },
+ {
+  "id": "es-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Blaue Autovía, weiße Nebenstraßen",
+  "text": "Autobahnen und Autovías blau, Nationalstraßen oft weiß mit schwarzer Schrift."
+ }
+]

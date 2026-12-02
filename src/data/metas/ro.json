@@ -1,0 +1,53 @@
+[
+ {
+  "id": "ro-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "EU-Kennzeichen „RO“ mit Kreiskürzel",
+  "text": "Weiß mit EU-Band „RO“. Format: Kreis (z. B. B, CJ), zwei Ziffern, drei Buchstaben.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "RO",
+   "sample": "CJ 12 ABC"
+  }
+ },
+ {
+  "id": "ro-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "ro-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„ș“, „ț“, „ă“: Rumänisch",
+  "text": "Rumänisch mit ș, ț, ă, â, î. Häufig: „Strada“, „Primăria“ (Rathaus)."
+ },
+ {
+  "id": "ro-masten",
+  "category": "masten",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Betonmasten mit Löchern",
+  "text": "Betonmasten mit Löchern, oft mit Straßenlampe daran."
+ }
+]

@@ -1,0 +1,109 @@
+[
+ {
+  "id": "nl-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbes Kennzeichen „NL“",
+  "text": "Vorn und hinten gelb mit EU-Band „NL“ und Bindestrichen (z. B. AB-123-C).",
+  "mnemonic": "Gelb vorn und hinten: Niederlande oder Luxemburg.",
+  "confusions": [
+   {
+    "country": "lu",
+    "hint": "Luxemburg: auch gelb, Band „L“, kürzere Nummer."
+   },
+   {
+    "country": "gb",
+    "hint": "Großbritannien: nur hinten gelb."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#f7c600",
+   "text": "#111111",
+   "band": "eu",
+   "code": "NL",
+   "sample": "AB-123-C"
+  }
+ },
+ {
+  "id": "nl-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Haifischzähne und gestrichelte Ränder",
+  "text": "Weiße Linien. Schmale Straßen haben oft keine Mittellinie, dafür gestrichelte Randlinien. Vorfahrt wird mit weißen Dreiecken („Haifischzähnen“) markiert.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "keine"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   }
+  }
+ },
+ {
+  "id": "nl-strassen",
+  "category": "strassen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Rote Radwege",
+  "text": "Radwege sind mit rotem Asphalt belegt, getrennt von der Fahrbahn. Viele Straßen aus Klinker.",
+  "mnemonic": "Roter Radweg = Niederlande."
+ },
+ {
+  "id": "nl-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Flach, Kanäle, Deiche",
+  "text": "Völlig flach, Wassergräben neben den Feldern, Deiche, Windmühlen, Reihen von Pappeln."
+ },
+ {
+  "id": "nl-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Backsteinhäuser mit großen Fenstern",
+  "text": "Dunkler Backstein, große Fenster ohne Vorhänge, Reihenhäuser."
+ },
+ {
+  "id": "nl-masten",
+  "category": "masten",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Kaum Strommasten",
+  "text": "Stromleitungen liegen fast überall unter der Erde.",
+  "confusions": [
+   {
+    "country": "be",
+    "hint": "Belgien: Betonmasten sind dagegen sichtbar."
+   }
+  ]
+ },
+ {
+  "id": "nl-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„ij“, „straat“, „weg“",
+  "text": "Niederländisch: „ij“ als Buchstabenpaar, viele Doppelvokale (aa, ee, oo). Häufig: „straat“, „weg“, „laan“, „dorp“.",
+  "confusions": [
+   {
+    "country": "be",
+    "hint": "Belgien (Flandern) spricht auch Niederländisch."
+   }
+  ]
+ },
+ {
+  "id": "nl-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Blaue Wegweiser",
+  "text": "Wegweiser auf allen Straßen sind blau mit weißer Schrift; Radwegweiser weiß mit roter Schrift."
+ }
+]

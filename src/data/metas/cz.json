@@ -1,0 +1,121 @@
+[
+ {
+  "id": "cz-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "EU-Kennzeichen „CZ“, beginnt mit einer Ziffer",
+  "text": "Weiß mit EU-Band „CZ“. Das Muster ist Ziffer, Buchstabe, Ziffer, Leerzeichen, vier Ziffern (z. B. 1A2 3456). Der Buchstabe steht für die Region.",
+  "confusions": [
+   {
+    "country": "sk",
+    "hint": "Slowakei: beginnt mit zwei Buchstaben und hat ein Wappen auf dem Schild."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "CZ",
+   "sample": "1A2 3456"
+  }
+ },
+ {
+  "id": "cz-poller",
+  "category": "poller",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weißer Poller mit schwarzer Kappe und orangem Reflektor",
+  "text": "Der tschechische Leitpfosten ist weiß, oben schwarz, mit einem orangen Reflektor in der schwarzen Kappe.",
+  "confusions": [
+   {
+    "country": "sk",
+    "hint": "Slowakei: sehr ähnliche Poller."
+   }
+  ],
+  "visual": {
+   "type": "bollard",
+   "body": "#f4f4f4",
+   "reflector": "#f28c00",
+   "cap": "#111111",
+   "shape": "eckig"
+  }
+ },
+ {
+  "id": "cz-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Mittel- und Randlinien sind weiß.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "cz-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Warnschilder",
+  "text": "Warndreiecke weiß mit rotem Rand.",
+  "confusions": [
+   {
+    "country": "pl",
+    "hint": "Polen: gelber Grund."
+   }
+  ],
+  "visual": {
+   "type": "sign",
+   "shape": "dreieck",
+   "bg": "#ffffff",
+   "border": "#d0021b"
+  }
+ },
+ {
+  "id": "cz-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Blaue Wegweiser, grün auf Autobahnen",
+  "text": "Normale Wegweiser sind blau mit weißer Schrift, Autobahnen (dálnice) grün.",
+  "confusions": [
+   {
+    "country": "ch",
+    "hint": "Schweiz und Italien: dieselbe Farbaufteilung blau/grün."
+   }
+  ]
+ },
+ {
+  "id": "cz-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„ř“ und „ů“ gibt es nur auf Tschechisch",
+  "text": "Tschechisch hat ř und ů, beides kommt im Slowakischen nicht vor. Häufig: „ulice“, „náměstí“ (Platz), „obec“ (Gemeinde).",
+  "mnemonic": "Kringel auf dem u = Tschechien.",
+  "confusions": [
+   {
+    "country": "sk",
+    "hint": "Slowakisch: ä, ô, ľ, ĺ, ŕ statt ř und ů."
+   }
+  ]
+ },
+ {
+  "id": "cz-masten",
+  "category": "masten",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Betonmasten mit Löchern",
+  "text": "Wie in Polen und der Slowakei: schlanke Betonmasten mit Löchern."
+ }
+]

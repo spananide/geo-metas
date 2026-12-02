@@ -1,0 +1,44 @@
+[
+ {
+  "id": "im-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Britisches Format mit „MN“ oder „MAN“",
+  "text": "Vorn weiß, hinten gelb wie in Großbritannien, aber mit „MN“ oder „MAN“ in der Nummer.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "MAN 123",
+   "rearBg": "#f7c600"
+  }
+ },
+ {
+  "id": "im-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien, Linksverkehr",
+  "text": "Weiße Mittellinien, Linksverkehr.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "im-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Manx-Namen auf Schildern",
+  "text": "Englisch, Ortsnamen auch auf Manx."
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "no-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiß, zwei Buchstaben, fünf Ziffern",
+  "text": "Weiß mit Flagge und „N“ links (kein EU-Band), Format AB 12345.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "#ba0c2f",
+   "code": "N",
+   "sample": "AB 12345"
+  }
+ },
+ {
+  "id": "no-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Mittellinie",
+  "text": "Mittellinie gelb, Ränder weiß.",
+  "mnemonic": "Gelb in der Mitte: Norwegen oder Finnland.",
+  "confusions": [
+   {
+    "country": "fi",
+    "hint": "Finnland: auch gelbe Mittellinie."
+   },
+   {
+    "country": "se",
+    "hint": "Schweden: weiß."
+   }
+  ],
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#f2c200",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "no-poller",
+  "category": "poller",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Schwarzer Poller mit gelbem Reflektor",
+  "text": "Schwarze Leitpfosten mit gelbem Reflektor.",
+  "visual": {
+   "type": "bollard",
+   "body": "#1c1c1c",
+   "reflector": "#f2c200",
+   "shape": "eckig"
+  }
+ },
+ {
+  "id": "no-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Warnschilder",
+  "text": "Warndreiecke gelb mit rotem Rand.",
+  "visual": {
+   "type": "sign",
+   "shape": "dreieck",
+   "bg": "#f7c600",
+   "border": "#d0021b"
+  }
+ },
+ {
+  "id": "no-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Norwegisch: „vei“/„veg“, æ, ø",
+  "text": "Straßen heißen „vei“, „veg“ oder „gate“.",
+  "confusions": [
+   {
+    "country": "dk",
+    "hint": "Dänisch: „vej“."
+   }
+  ]
+ },
+ {
+  "id": "no-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Fjorde und Holzhäuser",
+  "text": "Steile Fjorde, Holzhäuser in Rot, Weiß und Gelb."
+ }
+]

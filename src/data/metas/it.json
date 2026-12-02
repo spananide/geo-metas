@@ -1,0 +1,83 @@
+[
+ {
+  "id": "it-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Blaue Bänder links und rechts",
+  "text": "Weiß, links EU-Band „I“, rechts blaues Band mit Jahreszahl und Provinzkürzel. Format AB 123CD.",
+  "confusions": [
+   {
+    "country": "fr",
+    "hint": "Frankreich: Bindestriche zwischen den Gruppen."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "I",
+   "sample": "AB 123CD"
+  }
+ },
+ {
+  "id": "it-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Mittel- und Randlinien weiß, Ränder durchgezogen.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "it-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Blaue Wegweiser, Autobahn grün",
+  "text": "Normale Straßen blau, Autostrada grün, innerorts weiß.",
+  "confusions": [
+   {
+    "country": "ch",
+    "hint": "Schweiz: gleiche Farben."
+   }
+  ]
+ },
+ {
+  "id": "it-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Italienisch: „Via“, „Piazza“",
+  "text": "Straßen heißen „Via“, Plätze „Piazza“. Wörter enden oft auf Vokal.",
+  "confusions": [
+   {
+    "country": "sm",
+    "hint": "San Marino: auch Italienisch."
+   },
+   {
+    "country": "ch",
+    "hint": "Tessin (Schweiz): Italienisch, aber Schweizer Kennzeichen."
+   }
+  ]
+ },
+ {
+  "id": "it-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Ziegeldächer und Putz in Ocker",
+  "text": "Terrakotta-Dächer, Häuser in Ocker, Gelb und Rosa, Fensterläden. In der Toskana Zypressenalleen."
+ }
+]

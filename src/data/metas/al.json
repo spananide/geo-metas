@@ -1,0 +1,54 @@
+[
+ {
+  "id": "al-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "EU-ähnliches Kennzeichen „AL“",
+  "text": "Weiß mit blauem Band „AL“ links, Format AA 123 BB.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "AL",
+   "sample": "AA 123 BB"
+  }
+ },
+ {
+  "id": "al-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien, oft verblasst.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "al-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„ë“ und „ç“: Albanisch",
+  "text": "Albanisch nutzt viel ë und ç. Häufig: „Rruga“ (Straße), „Bashkia“ (Gemeinde).",
+  "mnemonic": "Rruga mit Doppel-R = Albanien."
+ },
+ {
+  "id": "al-sonstiges",
+  "category": "sonstiges",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Bunker und alte Mercedes",
+  "text": "Kleine Betonbunker in der Landschaft und auffallend viele ältere Mercedes-Benz."
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hr-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Schachbrett-Wappen auf dem Kennzeichen",
+  "text": "Weiß mit EU-Band „HR“. Zwischen Städtekürzel und Nummer steht das rot-weiße Schachbrett-Wappen.",
+  "mnemonic": "Schachbrett = Kroatien.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "HR",
+   "sample": "ZG 123-AB"
+  }
+ },
+ {
+  "id": "hr-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "hr-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Kroatisch: č, ć, đ",
+  "text": "Kroatisch in Lateinschrift. „ulica“, „trg“ (Platz). Häufig Karstlandschaft an der Küste.",
+  "confusions": [
+   {
+    "country": "si",
+    "hint": "Slowenisch: kein ć und đ."
+   }
+  ]
+ }
+]

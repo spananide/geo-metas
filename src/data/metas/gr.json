@@ -1,0 +1,75 @@
+[
+ {
+  "id": "gr-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "EU-Kennzeichen „GR“",
+  "text": "Weiß mit EU-Band „GR“, drei Buchstaben und vier Ziffern. Nur griechische Buchstaben, die wie lateinische aussehen (A, B, E, H, K, M, N, P, T, X …).",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "GR",
+   "sample": "ABE-1234"
+  }
+ },
+ {
+  "id": "gr-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien, Ränder oft durchgezogen.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "gr-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Warnschilder",
+  "text": "Warndreiecke mit gelbem Grund und rotem Rand.",
+  "visual": {
+   "type": "sign",
+   "shape": "dreieck",
+   "bg": "#f7c600",
+   "border": "#d0021b"
+  }
+ },
+ {
+  "id": "gr-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Griechisches Alphabet",
+  "text": "Schilder in griechischer Schrift, Wegweiser meist mit lateinischer Umschrift darunter."
+ },
+ {
+  "id": "gr-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Blaue Wegweiser zweizeilig",
+  "text": "Blaue Wegweiser, griechisch und darunter in Latein; Autobahnen grün."
+ },
+ {
+  "id": "gr-vegetation",
+  "category": "vegetation",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Olivenbäume und Macchia",
+  "text": "Trocken, Olivenhaine, Zypressen, karge Hügel; kleine Kapellen am Straßenrand."
+ }
+]

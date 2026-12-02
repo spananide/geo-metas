@@ -1,0 +1,43 @@
+[
+ {
+  "id": "ad-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Kennzeichen mit Wappen",
+  "text": "Andorranische Kennzeichen tragen das Landeswappen; spanische und französische Autos sind häufig."
+ },
+ {
+  "id": "ad-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien, Straßen in engen Tälern.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "ad-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Katalanisch in den Pyrenäen",
+  "text": "Amtssprache Katalanisch („carrer“, „l·l“). Steile Täler, Skiorte, Duty-free-Läden.",
+  "confusions": [
+   {
+    "country": "es",
+    "hint": "Katalonien in Spanien: ebenfalls Katalanisch."
+   }
+  ]
+ }
+]

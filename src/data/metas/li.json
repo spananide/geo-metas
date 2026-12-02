@@ -1,0 +1,50 @@
+[
+ {
+  "id": "li-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Schwarzes Kennzeichen „FL“",
+  "text": "Schwarzer Grund mit weißer Schrift, beginnt mit „FL“ und dem Landeswappen.",
+  "mnemonic": "Schwarz ist in Europa sonst nicht üblich.",
+  "visual": {
+   "type": "plate",
+   "bg": "#111111",
+   "text": "#ffffff",
+   "sample": "FL 12345"
+  }
+ },
+ {
+  "id": "li-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Mittel- und Randlinien, wie in der Schweiz.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "li-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Deutsch ohne ß",
+  "text": "Wie in der Schweiz wird „ss“ statt ß geschrieben. Das Land liegt im Rheintal zwischen Schweiz und Österreich.",
+  "confusions": [
+   {
+    "country": "ch",
+    "hint": "Schweiz: kaum zu unterscheiden außer am Kennzeichen."
+   }
+  ]
+ }
+]

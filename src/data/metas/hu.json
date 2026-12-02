@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hu-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "EU-Kennzeichen „H“",
+  "text": "Weiß mit EU-Band „H“. Ältere Schilder: drei Buchstaben, drei Ziffern (ABC-123). Seit 2022 vier Buchstaben und drei Ziffern (AA BB-123) mit kleinem Wappen.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "H",
+   "sample": "AA BB-123"
+  }
+ },
+ {
+  "id": "hu-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Mittel- und Randlinien weiß.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "hu-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„ő“ und „ű“: Ungarisch",
+  "text": "Die Doppel-Akzente ő und ű gibt es nur im Ungarischen. Häufig: „utca“ (Straße), „út“ (Weg), viele Wörter mit „sz“, „gy“, „cs“.",
+  "mnemonic": "Zwei Striche auf dem o = Ungarn."
+ },
+ {
+  "id": "hu-masten",
+  "category": "masten",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Betonmasten mit Löchern",
+  "text": "Betonmasten mit regelmäßigen Löchern sind sehr verbreitet."
+ },
+ {
+  "id": "hu-landschaft",
+  "category": "landschaft",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Flache Tiefebene",
+  "text": "Große Teile sind flach (Große Ungarische Tiefebene) mit weiten Feldern und Alleen."
+ }
+]

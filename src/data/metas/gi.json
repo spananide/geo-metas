@@ -1,0 +1,43 @@
+[
+ {
+  "id": "gi-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Kennzeichen mit „G“",
+  "text": "Gibraltarische Kennzeichen beginnen mit „G“; spanische Autos sind häufig."
+ },
+ {
+  "id": "gi-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien, Rechtsverkehr",
+  "text": "Weiße Linien. Anders als in Großbritannien wird rechts gefahren.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "gi-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch am Felsen",
+  "text": "Englische Schilder, britische Telefonzellen und der große Kalkfelsen.",
+  "confusions": [
+   {
+    "country": "gb",
+    "hint": "Großbritannien: Linksverkehr."
+   }
+  ]
+ }
+]

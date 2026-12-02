@@ -1,0 +1,102 @@
+[
+ {
+  "id": "pl-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weißes EU-Kennzeichen „PL“",
+  "text": "Weiß mit schwarzer Schrift und EU-Band „PL“. Der erste Buchstabe steht für die Woiwodschaft, z. B. W = Masowien (Warschau), K = Kleinpolen (Krakau), D = Niederschlesien.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "PL",
+   "sample": "WA 12345"
+  }
+ },
+ {
+  "id": "pl-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Mittel- und Randlinien sind weiß, die Mittellinie meist gestrichelt.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "pl-schilder",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Warnschilder",
+  "text": "Warndreiecke haben einen gelben Grund und roten Rand. In Mitteleuropa fast ein Alleinstellungsmerkmal; die Nachbarn Deutschland, Tschechien und die Slowakei haben weiße.",
+  "mnemonic": "Polen warnt in Gelb.",
+  "confusions": [
+   {
+    "country": "se",
+    "hint": "Schweden: ebenfalls gelbe Warnschilder, aber ganz andere Landschaft und Sprache."
+   },
+   {
+    "country": "cz",
+    "hint": "Tschechien: weißer Grund."
+   }
+  ],
+  "visual": {
+   "type": "sign",
+   "shape": "dreieck",
+   "bg": "#f7c600",
+   "border": "#d0021b"
+  }
+ },
+ {
+  "id": "pl-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Rote Nummernschilder der Landesstraßen",
+  "text": "Nummern der Landesstraßen (drogi krajowe) stehen weiß auf rotem Rechteck, Woiwodschaftsstraßen schwarz auf gelbem.",
+  "mnemonic": "Rot-weiß wie die Flagge: die wichtigen Straßen."
+ },
+ {
+  "id": "pl-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„ł“ kommt nur in Polen vor",
+  "text": "Polnisch nutzt ą ć ę ł ń ó ś ź ż. Das durchgestrichene ł gibt es in keinem anderen Street-View-Land. Häufig: „ul.“ (ulica, Straße), „sklep“ (Laden), „wieś“ (Dorf).",
+  "mnemonic": "Strich durchs l = Polen.",
+  "confusions": [
+   {
+    "country": "lt",
+    "hint": "Litauen hat auch ą und ę, aber kein ł und dafür ė, į, ų."
+   }
+  ]
+ },
+ {
+  "id": "pl-masten",
+  "category": "masten",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Betonmasten mit Löchern",
+  "text": "Schmale Betonmasten mit einer Reihe von Löchern sind in Polen häufig, ebenso in Tschechien, der Slowakei und Ungarn."
+ },
+ {
+  "id": "pl-architektur",
+  "category": "architektur",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Zeltdächer und Putzhäuser",
+  "text": "Viele Einfamilienhäuser mit flachem Walm- oder Zeltdach, verputzt in Pastelltönen, oft mit Metallzaun auf gemauertem Sockel."
+ }
+]

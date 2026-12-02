@@ -1,0 +1,45 @@
+[
+ {
+  "id": "me-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Blaues Band „MNE“",
+  "text": "Weiß mit blauem Band „MNE“, Städtekürzel und Wappen.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "MNE",
+   "sample": "PG AB123"
+  }
+ },
+ {
+  "id": "me-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien",
+  "text": "Weiße Linien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "me-sprache",
+  "category": "sprache",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Latein mit č, ć, š, ž",
+  "text": "Montenegrinisch meist in Lateinschrift, teils kyrillisch. Steile Küste und Berge."
+ }
+]

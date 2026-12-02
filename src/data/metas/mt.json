@@ -1,0 +1,54 @@
+[
+ {
+  "id": "mt-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "EU-Kennzeichen „M“",
+  "text": "Weiß mit EU-Band „M“, drei Buchstaben und drei Ziffern.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "M",
+   "sample": "ABC 123"
+  }
+ },
+ {
+  "id": "mt-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weiße Linien, Linksverkehr",
+  "text": "Weiße Linien, gefahren wird links.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "mt-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„ħ“, „ġ“, „ż“: Maltesisch",
+  "text": "Maltesisch nutzt ħ, ġ, ċ und ż; „Triq“ heißt Straße. Daneben Englisch.",
+  "mnemonic": "Triq = Straße = Malta."
+ },
+ {
+  "id": "mt-architektur",
+  "category": "architektur",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Kalkstein und bunte Holzbalkone",
+  "text": "Fast alles aus hellem, gelblichem Kalkstein, mit bunten geschlossenen Holzbalkonen."
+ }
+]

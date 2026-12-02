@@ -1,0 +1,72 @@
+[
+ {
+  "id": "pt-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbes Band rechts",
+  "text": "Weiß mit EU-Band „P“ links und einem gelben Band rechts (Jahr und Monat). Format AA-12-BB.",
+  "mnemonic": "Gelber Streifen rechts = Portugal.",
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "P",
+   "sample": "AA-12-BB"
+  }
+ },
+ {
+  "id": "pt-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Linien",
+  "text": "Weiße Mittel- und Randlinien.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "pt-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„Rua“, „ã“ und „õ“",
+  "text": "Portugiesisch: „Rua“, „Avenida“, Endungen auf -ção, Tilde auf ã und õ.",
+  "confusions": [
+   {
+    "country": "es",
+    "hint": "Spanien: „Calle“, ñ."
+   },
+   {
+    "country": "br",
+    "hint": "Brasilien: ebenfalls Portugiesisch."
+   }
+  ]
+ },
+ {
+  "id": "pt-vegetation",
+  "category": "vegetation",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Eukalyptus",
+  "text": "Viel Eukalyptus und Kiefern im Norden und in der Mitte, Korkeichen im Süden."
+ },
+ {
+  "id": "pt-strassen",
+  "category": "strassen",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Pflastermosaik",
+  "text": "Gehwege aus kleinen weißen und schwarzen Pflastersteinen (calçada portuguesa)."
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "id": "gb-kennzeichen",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Vorn weiß, hinten gelb",
+  "text": "Vorn weiß, hinten gelb, Format AB12 CDE. Das Länderband ist freiwillig.",
+  "mnemonic": "Gelber Rücken = Großbritannien (und Kanalinseln/Isle of Man).",
+  "confusions": [
+   {
+    "country": "nl",
+    "hint": "Niederlande: vorn und hinten gelb."
+   },
+   {
+    "country": "ie",
+    "hint": "Irland: weiß, Format mit Jahreszahl."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "sample": "AB12 CDE",
+   "rearBg": "#f7c600"
+  }
+ },
+ {
+  "id": "gb-markierungen",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weiße Mitte, gelbe Parkverbotslinien",
+  "text": "Mittellinien weiß, am Rand oft eine oder zwei gelbe Linien (Parkverbot). Linksverkehr.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#f2c200",
+    "style": "doppelt"
+   }
+  }
+ },
+ {
+  "id": "gb-chevrons",
+  "category": "chevrons",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Schwarz-weiße Chevrons",
+  "text": "Kurventafeln mit weißen Pfeilen auf Schwarz oder schwarzen auf Weiß.",
+  "visual": {
+   "type": "chevron",
+   "bg": "#111111",
+   "fg": "#ffffff"
+  }
+ },
+ {
+  "id": "gb-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "fortgeschritten",
+  "reliability": "sicher",
+  "title": "Grün mit gelben Nummern",
+  "text": "Hauptrouten grün mit gelben Straßennummern, Nebenstraßen weiß mit schwarzem Rand, Autobahn blau."
+ },
+ {
+  "id": "gb-sprache",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Englisch, in Wales zweisprachig",
+  "text": "Englisch. In Wales stehen walisische Namen mit vielen „ll“ und „w“, in Schottland teils Gälisch."
+ },
+ {
+  "id": "gb-strassen",
+  "category": "strassen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Hecken und Steinmauern",
+  "text": "Schmale Landstraßen zwischen hohen Hecken oder Trockenmauern."
+ }
+]
