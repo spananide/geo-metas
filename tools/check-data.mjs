@@ -6,7 +6,6 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const rootDir = resolve(__dirname, '..');
 const dataDir = join(rootDir, 'src', 'data');
 const metasDir = join(dataDir, 'metas');
-const publicDir = join(rootDir, 'public');
 
 const strict = process.argv.includes('--strict');
 
@@ -32,8 +31,11 @@ const ALLOWED_META_KEYS = new Set([
   'confusions',
   'visual',
   'image',
+  'source',
 ]);
 const HEX_COLOR_RE = /^#[0-9a-fA-F]{6}$/;
+const IMAGE_KEYS = ['src', 'credit', 'license', 'page'];
+const IMAGE_LICENSE_RE = /^(CC0|Public domain|PD|CC BY)/i;
 
 const errors = [];
 const warnings = [];
@@ -237,6 +239,7 @@ function validateVisual(v, ctx) {
 }
 
 const seenMetaIds = new Set();
+const seenImageSrcs = new Map();
 const categoriesByCountry = new Map();
 const metasPerContinent = Object.fromEntries(CONTINENTS.map((c) => [c, 0]));
 let totalMetas = 0;
@@ -353,14 +356,57 @@ if (existsSync(metasDir)) {
       }
 
       if (m.image !== undefined && m.image !== null) {
-        if (!isNonEmptyString(m.image)) {
-          errors.push(`${ctx}: "image" muss null oder ein nicht-leerer Pfad sein.`);
+        if (typeof m.image !== 'object' || Array.isArray(m.image)) {
+          errors.push(`${ctx}: "image" muss null oder ein Objekt sein.`);
         } else {
-          const relPath = m.image.replace(/^\/+/, '');
-          const resolved = resolve(publicDir, relPath);
-          if (!resolved.startsWith(publicDir) || !existsSync(resolved)) {
-            errors.push(`${ctx}: Bild "${m.image}" existiert nicht unter public/.`);
+          const keys = Object.keys(m.image);
+          const hasExactKeys =
+            keys.length === IMAGE_KEYS.length &&
+            IMAGE_KEYS.every((k) => Object.prototype.hasOwnProperty.call(m.image, k));
+          if (!hasExactKeys) {
+            errors.push(`${ctx}: "image" muss genau die Felder src, credit, license, page enthalten.`);
+          } else {
+            for (const k of IMAGE_KEYS) {
+              if (!isNonEmptyString(m.image[k])) {
+                errors.push(`${ctx}: image.${k} muss ein nicht-leerer String sein.`);
+              }
+            }
+            if (
+              typeof m.image.src === 'string' &&
+              !m.image.src.startsWith('https://upload.wikimedia.org/')
+            ) {
+              errors.push(`${ctx}: image.src muss mit "https://upload.wikimedia.org/" beginnen.`);
+            }
+            if (
+              typeof m.image.page === 'string' &&
+              !m.image.page.startsWith('https://commons.wikimedia.org/wiki/File:')
+            ) {
+              errors.push(
+                `${ctx}: image.page muss mit "https://commons.wikimedia.org/wiki/File:" beginnen.`,
+              );
+            }
+            if (typeof m.image.license === 'string' && !IMAGE_LICENSE_RE.test(m.image.license)) {
+              errors.push(
+                `${ctx}: image.license "${m.image.license}" muss mit CC0, Public domain, PD oder CC BY beginnen.`,
+              );
+            }
+            if (isNonEmptyString(m.image.src)) {
+              const prevId = seenImageSrcs.get(m.image.src);
+              if (prevId) {
+                errors.push(
+                  `${ctx}: image.src "${m.image.src}" wird bereits von "${prevId}" verwendet.`,
+                );
+              } else {
+                seenImageSrcs.set(m.image.src, m.id || ctx);
+              }
+            }
           }
+        }
+      }
+
+      if (m.source !== undefined) {
+        if (typeof m.source !== 'string' || !m.source.startsWith('https://')) {
+          errors.push(`${ctx}: "source" muss ein String sein, der mit "https://" beginnt.`);
         }
       }
 

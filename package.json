@@ -9,6 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "check-data": "node tools/check-data.mjs",
+    "check-images": "node tools/check-images.mjs",
     "test": "node --test src/lib/*.test.ts"
   },
   "dependencies": {

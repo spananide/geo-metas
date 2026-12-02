@@ -1,161 +1,287 @@
-import { Link } from 'react-router';
-import { PageHeader } from '../components/PageHeader.tsx';
-import { ProgressBar } from '../components/ProgressBar.tsx';
-import { cardMetas as metas, countries } from '../data/index.ts';
-import { today } from '../lib/dates.ts';
-import { buildSession } from '../lib/leitner.ts';
-import { learned, streak } from '../lib/store.ts';
-import { useProgress } from '../lib/useStore.ts';
-import { CONTINENT_LABEL, type Continent } from '../types.ts';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Link, useSearchParams } from 'react-router';
+import { FeedCard } from '../components/FeedCard.tsx';
+import { categories, countryById, metas } from '../data/index.ts';
+import { applyFilter, filterFromParams, filterToParams } from '../lib/filters.ts';
+import { CONTINENT_LABEL, type Continent, type Meta } from '../types.ts';
 
 const CONTINENTS: Continent[] = ['europa', 'amerika', 'asien', 'ozeanien', 'afrika'];
+const HIDE_STORAGE_KEY = 'geo-metas-hide';
+const CHUNK_SIZE = 12;
 
-const QUICK_QUIZZES = [
-  { to: '/quiz?typ=meta-land&n=10', label: 'Meta → Land' },
-  { to: '/quiz?typ=vorwahl&n=10', label: 'Vorwahl' },
-  { to: '/quiz?typ=passt-nicht&n=10', label: 'Welches passt nicht?' },
-];
+function shuffle<T>(items: T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function buildFeedOrder(allMetas: Meta[]): Meta[] {
+  const withImage = shuffle(allMetas.filter((m) => Boolean(m.image)));
+  const withoutImage = shuffle(allMetas.filter((m) => !m.image));
+  const ordered: Meta[] = [];
+  let i = 0;
+  let j = 0;
+
+  while (i < withImage.length && j < withoutImage.length) {
+    for (let k = 0; k < 3 && i < withImage.length; k++) {
+      ordered.push(withImage[i++]);
+    }
+    if (j < withoutImage.length) {
+      ordered.push(withoutImage[j++]);
+    }
+  }
+
+  while (i < withImage.length) ordered.push(withImage[i++]);
+  while (j < withoutImage.length) ordered.push(withoutImage[j++]);
+
+  return ordered;
+}
+
+let cachedFeedOrder: Meta[] | null = null;
+
+function getFeedOrder(): Meta[] {
+  if (!cachedFeedOrder) {
+    cachedFeedOrder = buildFeedOrder(metas);
+  }
+  return cachedFeedOrder;
+}
+
+function readHidePreference(): boolean {
+  try {
+    return localStorage.getItem(HIDE_STORAGE_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
 
 export default function Start() {
-  const progress = useProgress();
-  const todayStr = today();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const [orderedMetas, setOrderedMetas] = useState<Meta[]>(getFeedOrder);
+  const [hideCountry, setHideCountry] = useState<boolean>(readHidePreference);
+  const [revealedIds, setRevealedIds] = useState<Set<string>>(() => new Set());
+  const [visibleCount, setVisibleCount] = useState<number>(CHUNK_SIZE);
+  const sentinelRef = useRef<HTMLDivElement | null>(null);
 
-  const allMetaIds = metas.map((m) => m.id);
-  const sessionIds = buildSession(allMetaIds, progress.cards, todayStr, 20);
-  const dueCount = sessionIds.filter((id) => Boolean(progress.cards[id])).length;
-  const newCount = sessionIds.length - dueCount;
+  useEffect(() => {
+    document.title = 'Metawissen';
+  }, []);
 
-  const currentStreak = streak(progress.days, todayStr);
-  const totalLearned = learned(progress, allMetaIds);
+  const filter = useMemo(() => filterFromParams(searchParams), [searchParams]);
+  const activeContinent = filter.continents[0] ?? '';
+  const activeCategory = filter.categories[0] ?? '';
 
-  const countryContinent = new Map(countries.map((c) => [c.id, c.continent]));
-  const continentRows = CONTINENTS.map((continent) => {
-    const ids = metas
-      .filter((m) => countryContinent.get(m.country) === continent)
-      .map((m) => m.id);
-    const done = learned(progress, ids);
-    return {
-      continent,
-      label: CONTINENT_LABEL[continent],
-      done,
-      total: ids.length,
-    };
-  }).filter((row) => row.total > 0);
+  const filteredMetas = useMemo(
+    () => applyFilter(orderedMetas, countryById, filter),
+    [orderedMetas, filter],
+  );
+
+  const visibleMetas = useMemo(
+    () => filteredMetas.slice(0, visibleCount),
+    [filteredMetas, visibleCount],
+  );
+
+  const hasMore = visibleCount < filteredMetas.length;
+
+  useEffect(() => {
+    if (!hasMore) return;
+    const el = sentinelRef.current;
+    if (!el) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setVisibleCount((prev) => prev + CHUNK_SIZE);
+        }
+      },
+      { rootMargin: '300px' },
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [hasMore, visibleCount, filteredMetas.length]);
+
+  const selectContinent = (continent: string) => {
+    const nextContinents =
+      !continent || activeContinent === continent ? [] : [continent];
+    setSearchParams(
+      filterToParams({ ...filter, continents: nextContinents }),
+      { replace: true },
+    );
+    setVisibleCount(CHUNK_SIZE);
+  };
+
+  const selectCategory = (category: string) => {
+    setSearchParams(
+      filterToParams({ ...filter, categories: category ? [category] : [] }),
+      { replace: true },
+    );
+    setVisibleCount(CHUNK_SIZE);
+  };
+
+  const toggleHideCountry = () => {
+    setHideCountry((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem(HIDE_STORAGE_KEY, next ? '1' : '0');
+      } catch {
+        // ignore storage errors
+      }
+      if (next) {
+        setRevealedIds(new Set());
+      }
+      return next;
+    });
+  };
+
+  const revealCard = (id: string) => {
+    setRevealedIds((prev) => {
+      if (prev.has(id)) return prev;
+      const next = new Set(prev);
+      next.add(id);
+      return next;
+    });
+  };
+
+  const reshuffle = () => {
+    const nextOrder = buildFeedOrder(metas);
+    cachedFeedOrder = nextOrder;
+    setOrderedMetas(nextOrder);
+    setVisibleCount(CHUNK_SIZE);
+    setRevealedIds(new Set());
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   return (
-    <div className="space-y-10">
-      <PageHeader
-        title="Metawissen"
-        subtitle="GeoGuessr-Hinweise pro Land nachschlagen und systematisch einprägen."
-      />
+    <div className="space-y-6">
+      <p className="text-sm text-zinc-600 dark:text-zinc-400">
+        Metas durchscrollen. Land verdecken, um dich zu testen.
+      </p>
 
-      {/* 1. Heute lernen */}
-      <section className="rounded-lg border border-zinc-200 p-6 dark:border-zinc-800">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <h2 className="text-lg font-semibold text-zinc-900 dark:text-zinc-100">
-              Heute lernen
-            </h2>
-            {sessionIds.length > 0 ? (
-              <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
-                <span className="font-medium text-zinc-900 dark:text-zinc-100">
-                  {sessionIds.length} Karten
-                </span>{' '}
-                in der heutigen Sitzung ({dueCount} fällig · {newCount} neu)
-              </p>
-            ) : (
-              <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
-                Alles erledigt für heute.{' '}
-                <Link
-                  to="/quiz"
-                  className="font-medium text-accent underline-offset-4 hover:underline dark:text-teal-400"
+      <div className="sticky top-[60px] z-20 -mx-4 border-b border-zinc-200 bg-white/95 px-4 py-3 backdrop-blur md:top-0 md:-mx-8 md:px-8 dark:border-zinc-800 dark:bg-zinc-950/95">
+        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
+          <div
+            role="group"
+            aria-label="Kontinent filtern"
+            className="flex min-w-0 flex-nowrap items-center gap-1.5 overflow-x-auto pb-0.5 sm:pb-0"
+          >
+            <button
+              type="button"
+              aria-pressed={activeContinent === ''}
+              onClick={() => selectContinent('')}
+              className={`shrink-0 rounded-full border px-2.5 py-1 text-xs font-medium transition-colors duration-150 ${
+                activeContinent === ''
+                  ? 'border-accent bg-teal-50 text-accent dark:border-teal-500 dark:bg-teal-950/40 dark:text-teal-300'
+                  : 'border-zinc-200 text-zinc-600 hover:border-zinc-300 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-400 dark:hover:border-zinc-700 dark:hover:text-zinc-100'
+              }`}
+            >
+              Alle
+            </button>
+            {CONTINENTS.map((c) => {
+              const active = activeContinent === c;
+              return (
+                <button
+                  key={c}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => selectContinent(c)}
+                  className={`shrink-0 rounded-full border px-2.5 py-1 text-xs font-medium transition-colors duration-150 ${
+                    active
+                      ? 'border-accent bg-teal-50 text-accent dark:border-teal-500 dark:bg-teal-950/40 dark:text-teal-300'
+                      : 'border-zinc-200 text-zinc-600 hover:border-zinc-300 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-400 dark:hover:border-zinc-700 dark:hover:text-zinc-100'
+                  }`}
                 >
-                  Zum Quiz
-                </Link>
-              </p>
-            )}
+                  {CONTINENT_LABEL[c]}
+                </button>
+              );
+            })}
           </div>
 
-          {sessionIds.length > 0 && (
-            <Link
-              to="/lernen"
-              className="inline-flex shrink-0 items-center justify-center rounded-lg bg-accent px-4 py-2 text-sm font-medium text-white transition-colors duration-150 hover:bg-accent-800"
+          <div className="flex shrink-0 items-center justify-between gap-3 sm:justify-end">
+            <select
+              aria-label="Kategorie"
+              value={activeCategory}
+              onChange={(e) => selectCategory(e.target.value)}
+              className="rounded-lg border border-zinc-200 bg-white px-2.5 py-1.5 text-xs font-medium text-zinc-700 transition-colors duration-150 hover:border-zinc-300 focus:border-accent focus:outline-none dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-300 dark:hover:border-zinc-700"
             >
-              Jetzt lernen
-            </Link>
+              <option value="">Alle Kategorien</option>
+              {categories.map((cat) => (
+                <option key={cat.id} value={cat.id}>
+                  {cat.name}
+                </option>
+              ))}
+            </select>
+
+            <button
+              type="button"
+              role="switch"
+              aria-checked={hideCountry}
+              onClick={toggleHideCountry}
+              className="inline-flex items-center gap-2 text-xs font-medium text-zinc-700 dark:text-zinc-300"
+            >
+              <span
+                aria-hidden="true"
+                className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors duration-150 ${
+                  hideCountry ? 'bg-accent' : 'bg-zinc-300 dark:bg-zinc-700'
+                }`}
+              >
+                <span
+                  className={`inline-block h-3.5 w-3.5 rounded-full bg-white transition-transform duration-150 ${
+                    hideCountry ? 'translate-x-[18px]' : 'translate-x-[3px]'
+                  }`}
+                />
+              </span>
+              <span>Land verdecken</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {filteredMetas.length === 0 ? (
+        <div className="mx-auto max-w-[560px] rounded-xl border border-zinc-200 p-8 text-center dark:border-zinc-800">
+          <p className="text-sm text-zinc-600 dark:text-zinc-400">
+            Für diese Auswahl gibt es noch keine Metas.
+          </p>
+          <Link
+            to="/"
+            onClick={() => setVisibleCount(CHUNK_SIZE)}
+            className="mt-3 inline-block text-sm font-medium text-accent underline-offset-4 hover:underline dark:text-teal-400"
+          >
+            Filter zurücksetzen
+          </Link>
+        </div>
+      ) : (
+        <div className="mx-auto max-w-[560px] space-y-8">
+          {visibleMetas.map((meta) => (
+            <FeedCard
+              key={meta.id}
+              meta={meta}
+              hideCountry={hideCountry}
+              revealed={revealedIds.has(meta.id)}
+              onReveal={() => revealCard(meta.id)}
+            />
+          ))}
+
+          {hasMore ? (
+            <div ref={sentinelRef} className="h-4" aria-hidden="true" />
+          ) : (
+            <div className="flex flex-col items-center gap-3 pt-2 pb-4 text-center">
+              <p className="text-sm text-zinc-500 dark:text-zinc-400">
+                Das waren alle {filteredMetas.length} Metas.
+              </p>
+              <button
+                type="button"
+                onClick={reshuffle}
+                className="rounded-lg border border-zinc-200 px-3.5 py-2 text-sm font-medium text-zinc-700 transition-colors duration-150 hover:border-accent hover:text-accent dark:border-zinc-800 dark:text-zinc-300 dark:hover:border-teal-400 dark:hover:text-teal-400"
+              >
+                Neu mischen
+              </button>
+            </div>
           )}
         </div>
-      </section>
-
-      {/* 2. Lernserie und Gesamtfortschritt */}
-      <section className="flex flex-wrap gap-x-8 gap-y-2 border-y border-zinc-200 py-4 text-sm text-zinc-600 dark:border-zinc-800 dark:text-zinc-400">
-        <div>
-          Lernserie:{' '}
-          <span className="font-medium text-zinc-900 dark:text-zinc-100">
-            {currentStreak} {currentStreak === 1 ? 'Tag' : 'Tage'}
-          </span>
-        </div>
-        <div>
-          <span className="font-medium text-zinc-900 dark:text-zinc-100">
-            {totalLearned} von {metas.length}
-          </span>{' '}
-          Metas gelernt
-        </div>
-      </section>
-
-      {/* 3. Fortschritt nach Kontinent */}
-      {continentRows.length > 0 && (
-        <section>
-          <h2 className="mb-4 text-sm font-semibold text-zinc-900 dark:text-zinc-100">
-            Fortschritt nach Kontinent
-          </h2>
-          <div className="divide-y divide-zinc-200 rounded-lg border border-zinc-200 dark:divide-zinc-800 dark:border-zinc-800">
-            {continentRows.map((row) => (
-              <Link
-                key={row.continent}
-                to={`/laender?k=${row.continent}`}
-                className="flex items-center gap-4 px-4 py-3 text-sm transition-colors duration-150 hover:bg-zinc-50 dark:hover:bg-zinc-900/60"
-              >
-                <span className="w-24 shrink-0 font-medium text-zinc-900 dark:text-zinc-100">
-                  {row.label}
-                </span>
-                <ProgressBar
-                  value={row.done}
-                  max={row.total}
-                  className="flex-1"
-                  label={row.label}
-                />
-                <span className="w-14 shrink-0 text-right tabular-nums text-xs text-zinc-500 dark:text-zinc-400">
-                  {row.done}/{row.total}
-                </span>
-              </Link>
-            ))}
-          </div>
-        </section>
       )}
-
-      {/* 4. Schnelles Quiz */}
-      <section>
-        <h2 className="mb-3 text-sm font-semibold text-zinc-900 dark:text-zinc-100">
-          Schnelles Quiz
-        </h2>
-        <div className="flex flex-wrap gap-2.5">
-          {QUICK_QUIZZES.map((q) => (
-            <Link
-              key={q.to}
-              to={q.to}
-              className="rounded-lg border border-zinc-200 px-3.5 py-2 text-sm font-medium text-zinc-700 transition-colors duration-150 hover:border-accent hover:text-accent dark:border-zinc-800 dark:text-zinc-300 dark:hover:border-teal-400 dark:hover:text-teal-400"
-            >
-              {q.label}
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      {/* 5. Footer note */}
-      <footer className="pt-2 text-xs text-zinc-500 dark:text-zinc-400">
-        Inhalte von Claude geschrieben. Als „unsicher“ markierte Metas bitte selbst prüfen.
-      </footer>
     </div>
   );
 }

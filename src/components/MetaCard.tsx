@@ -2,7 +2,16 @@ import { Link } from 'react-router';
 import { categoryById, countryById } from '../data/index.ts';
 import { DIFFICULTY_LABEL, RELIABILITY_LABEL, type Meta } from '../types.ts';
 import { Flag } from './Flag.tsx';
+import { Photo } from './Photo.tsx';
 import { Visual } from './visuals/Visual.tsx';
+
+function getHostname(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return url;
+  }
+}
 
 export function MetaCard({
   meta,
@@ -14,6 +23,9 @@ export function MetaCard({
   const categoryName = categoryById.get(meta.category)?.name ?? meta.category;
   const country = showCountry ? countryById.get(meta.country) : undefined;
   const isUncertain = meta.reliability === 'unsicher';
+  const hasPhoto = Boolean(meta.image);
+  const hasVisual = Boolean(meta.visual);
+  const hasSideMedia = hasPhoto || hasVisual;
 
   return (
     <article
@@ -59,22 +71,41 @@ export function MetaCard({
       </h3>
 
       <div
-        className={`mt-3 flex flex-col gap-4${meta.visual ? ' md:flex-row md:items-start' : ''}`}
+        className={`mt-3 flex flex-col gap-4${hasSideMedia ? ' md:flex-row md:items-start' : ''}`}
       >
-        {meta.visual && (
-          <div
-            className={
-              meta.visual.type === 'bollard'
-                ? 'w-16 shrink-0'
-                : 'w-full max-w-[220px] shrink-0'
-            }
-          >
-            <Visual v={meta.visual} />
+        {meta.image ? (
+          <div className="w-full shrink-0 md:max-w-[360px]">
+            <Photo image={meta.image} alt={meta.title} />
           </div>
+        ) : (
+          meta.visual && (
+            <div
+              className={
+                meta.visual.type === 'bollard'
+                  ? 'w-16 shrink-0'
+                  : 'w-full max-w-[220px] shrink-0'
+              }
+            >
+              <Visual v={meta.visual} />
+            </div>
+          )
         )}
-        <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
-          {meta.text}
-        </p>
+        <div className="min-w-0 flex-1">
+          <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+            {meta.text}
+          </p>
+          {meta.image && meta.visual && (
+            <div
+              className={
+                meta.visual.type === 'bollard'
+                  ? 'mt-3 w-12'
+                  : 'mt-3 w-full max-w-[140px]'
+              }
+            >
+              <Visual v={meta.visual} />
+            </div>
+          )}
+        </div>
       </div>
 
       {meta.mnemonic && (
@@ -110,6 +141,19 @@ export function MetaCard({
             })}
           </ul>
         </div>
+      )}
+
+      {meta.source && (
+        <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+          <a
+            href={meta.source}
+            target="_blank"
+            rel="noopener"
+            className="underline-offset-2 transition-colors duration-150 hover:text-zinc-900 hover:underline dark:hover:text-zinc-100"
+          >
+            Quelle: {getHostname(meta.source)}
+          </a>
+        </p>
       )}
     </article>
   );

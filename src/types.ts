@@ -69,6 +69,13 @@ export type Visual =
       fg: string;
     };
 
+export interface MetaImage {
+  src: string;
+  credit: string;
+  license: string;
+  page: string;
+}
+
 export interface Meta {
   id: string;
   country: string;
@@ -81,7 +88,8 @@ export interface Meta {
   mnemonic?: string;
   confusions?: { country: string; hint: string }[];
   visual?: Visual;
-  image?: string | null;
+  image?: MetaImage | null;
+  source?: string; // URL of the guide/article the fact comes from
 }
 
 export const CONTINENT_LABEL: Record<Continent, string> = {
