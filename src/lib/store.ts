@@ -1,5 +1,6 @@
-import { addDays } from './dates.ts';
+import { addDays, today as todayStr } from './dates.ts';
 import type { LessonStats, Placement } from './lessons.ts';
+import { grade, isLearned, type Card } from './training.ts';
 
 export interface Progress {
   v: 2;
@@ -10,6 +11,7 @@ export interface Progress {
   wrong: string[];
   placement: Placement | null;
   daily: Record<string, number>;
+  cards: Record<string, Card>; // spaced repetition per meta
 }
 
 interface ProgressV1 {
@@ -32,6 +34,7 @@ export function emptyProgress(): Progress {
     wrong: [],
     placement: null,
     daily: {},
+    cards: {},
   };
 }
 
@@ -60,6 +63,17 @@ export function recordAnswer(
     days: withDay(p.days, today),
     wrong,
   };
+}
+
+// answers before the photo training: right more often than wrong -> review today
+function seedCards(answers: Progress['answers'], today: string): Record<string, Card> {
+  const cards: Record<string, Card> = {};
+  for (const [id, a] of Object.entries(answers)) if (a.r > a.w) cards[id] = { box: 2, due: today };
+  return cards;
+}
+
+export function gradeCard(p: Progress, id: string, correct: boolean, today: string): Progress {
+  return { ...p, cards: { ...p.cards, [id]: grade(p.cards[id], correct, today) } };
 }
 
 export function startLesson(p: Progress, id: string): Progress {
@@ -109,11 +123,10 @@ export function addXp(p: Progress, xp: number, today: string): Progress {
   };
 }
 
-export function setPlacement(p: Progress, placement: Placement): Progress {
-  return {
-    ...p,
-    placement,
-  };
+export function setPlacement(p: Progress, placement: Placement, today: string): Progress {
+  const cards = { ...p.cards };
+  for (const id of placement.known) cards[id] ??= { box: 3, due: today };
+  return { ...p, placement, cards };
 }
 
 export function recordDaily(
@@ -154,12 +167,7 @@ export function streak(days: string[], today: string): number {
 
 export function learned(p: Progress, ids: string[]): number {
   let count = 0;
-  for (const id of ids) {
-    const ans = p.answers[id];
-    if (ans && ans.r > ans.w) {
-      count += 1;
-    }
-  }
+  for (const id of ids) if (isLearned(p.cards[id])) count += 1;
   return count;
 }
 
@@ -215,7 +223,7 @@ export function load(storage: Storage | undefined): Progress {
     const rawV2 = storage.getItem(STORAGE_KEY);
     if (rawV2) {
       const parsed: unknown = JSON.parse(rawV2);
-      if (isValidProgress(parsed)) return parsed;
+      if (isValidProgress(parsed)) return { ...parsed, cards: parsed.cards ?? seedCards(parsed.answers, todayStr()) };
     }
   } catch {
     // ignore storage or parse errors and fall back to v1
@@ -224,7 +232,10 @@ export function load(storage: Storage | undefined): Progress {
     const rawV1 = storage.getItem(V1_STORAGE_KEY);
     if (rawV1) {
       const parsed: unknown = JSON.parse(rawV1);
-      if (isValidProgressV1(parsed)) return migrate(parsed);
+      if (isValidProgressV1(parsed)) {
+        const p = migrate(parsed);
+        return { ...p, cards: seedCards(p.answers, todayStr()) };
+      }
     }
   } catch {
     // ignore storage or parse errors

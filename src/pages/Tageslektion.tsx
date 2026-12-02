@@ -1,11 +1,12 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router';
-import { LessonRunner, primaryBtn, ResultView, secondaryBtn, type LessonResult } from '../components/LessonRunner.tsx';
-import { cardMetas, countries } from '../data/index.ts';
+import { primaryBtn, ResultView, Runner, secondaryBtn, type RunResult } from '../components/Runner.tsx';
+import { countries, trainPool } from '../data/index.ts';
 import { today } from '../lib/dates.ts';
-import { dailyQuestions, lessonXp } from '../lib/lessons.ts';
+import { lessonXp } from '../lib/lessons.ts';
 import { getName, saveName, submitDaily, validName } from '../lib/rangliste.ts';
-import { recordDaily, useProgress } from '../lib/useStore.ts';
+import { dailyTraining } from '../lib/training.ts';
+import { answer, gradeCard, recordDaily, useProgress } from '../lib/useStore.ts';
 
 type Submit = { state: 'idle' | 'sending' | 'done' } | { state: 'error'; msg: string };
 
@@ -13,9 +14,9 @@ export default function Tageslektion() {
   const navigate = useNavigate();
   const progress = useProgress();
   const [day] = useState(today);
-  const [questions] = useState(() => dailyQuestions(day, { metas: cardMetas, countries }));
+  const [steps] = useState(() => dailyTraining(day, { pool: trainPool, countries }).map((q) => ({ type: 'q' as const, q })));
   const [playedBefore] = useState(() => progress.daily[day] !== undefined);
-  const [result, setResult] = useState<LessonResult | null>(null);
+  const [result, setResult] = useState<RunResult | null>(null);
   const [name, setName] = useState(getName);
   const [submit, setSubmit] = useState<Submit>({ state: 'idle' });
 
@@ -23,7 +24,7 @@ export default function Tageslektion() {
     document.title = 'Tageslektion · Metawissen';
   }, []);
 
-  const send = async (n: string, r: LessonResult) => {
+  const send = async (n: string, r: RunResult) => {
     setSubmit({ state: 'sending' });
     try {
       await submitDaily({ name: n, day, score: r.firstTryCorrect, ms: r.ms });
@@ -37,13 +38,13 @@ export default function Tageslektion() {
     return (
       <div className="mx-auto max-w-[480px] space-y-6 py-10 text-center">
         <p className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Tageslektion</p>
-        <p className="text-3xl font-semibold text-zinc-900 dark:text-zinc-100">
-          Heute schon gespielt: {progress.daily[day]} von {questions.length}
+        <p className="text-3xl font-bold text-zinc-900 dark:text-zinc-100">
+          Heute: {progress.daily[day]} von {steps.length}
         </p>
-        <p className="text-sm text-zinc-600 dark:text-zinc-400">Morgen gibt es neue Fragen.</p>
+        <p className="text-sm text-zinc-600 dark:text-zinc-400">Morgen gibt es neue Fotos.</p>
         <div className="space-y-2.5">
           <Link to="/rangliste" className={primaryBtn}>Zur Rangliste</Link>
-          <Link to="/" className={secondaryBtn}>Zur Übersicht</Link>
+          <Link to="/" className={secondaryBtn}>Zur Startseite</Link>
         </div>
       </div>
     );
@@ -61,13 +62,13 @@ export default function Tageslektion() {
       void send(n, result);
     };
     return (
-      <ResultView xp={lessonXp(result.firstTryCorrect)} firstTryCorrect={result.firstTryCorrect} total={result.total}>
-        <div className="rounded-xl border border-zinc-200 p-4 text-left dark:border-zinc-800">
+      <ResultView xp={lessonXp(result.firstTryCorrect)} r={result}>
+        <div className="rounded-2xl border-2 border-zinc-200 p-4 text-left dark:border-zinc-800">
           {submit.state === 'done' ? (
-            <p className="text-sm font-medium text-accent dark:text-teal-400">Eingetragen als {name}.</p>
+            <p className="text-sm font-semibold text-accent dark:text-teal-400">Eingetragen als {name}.</p>
           ) : (
             <form onSubmit={onSubmitName} className="space-y-2.5">
-              <label htmlFor="rl-name" className="block text-sm font-medium text-zinc-900 dark:text-zinc-100">
+              <label htmlFor="rl-name" className="block text-sm font-semibold text-zinc-900 dark:text-zinc-100">
                 Name für die Rangliste
               </label>
               <div className="flex gap-2">
@@ -76,13 +77,9 @@ export default function Tageslektion() {
                   value={name}
                   maxLength={16}
                   onChange={(e) => setName(e.target.value)}
-                  className="min-w-0 flex-1 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm focus:border-accent focus:outline-none dark:border-zinc-800 dark:bg-zinc-950"
+                  className="min-w-0 flex-1 rounded-xl border-2 border-zinc-200 bg-white px-3 py-2 text-sm focus:border-accent focus:outline-none dark:border-zinc-800 dark:bg-zinc-950"
                 />
-                <button
-                  type="submit"
-                  disabled={submit.state === 'sending'}
-                  className="shrink-0 rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-accent-800 disabled:opacity-60"
-                >
+                <button type="submit" disabled={submit.state === 'sending'} className="shrink-0 rounded-xl bg-accent px-4 py-2 text-sm font-bold text-white disabled:opacity-60">
                   Eintragen
                 </button>
               </div>
@@ -91,16 +88,18 @@ export default function Tageslektion() {
           )}
         </div>
         <Link to="/rangliste" className={primaryBtn}>Zur Rangliste</Link>
-        <Link to="/" className={secondaryBtn}>Zur Übersicht</Link>
+        <Link to="/" className={secondaryBtn}>Zur Startseite</Link>
       </ResultView>
     );
   }
 
   return (
-    <LessonRunner
-      title="Tageslektion"
-      intro={[]}
-      questions={questions}
+    <Runner
+      steps={steps}
+      onAnswer={(id, correct) => {
+        gradeCard(id, correct);
+        answer(id, correct);
+      }}
       onExit={() => navigate('/')}
       onFinish={(r) => {
         recordDaily(day, r.firstTryCorrect, lessonXp(r.firstTryCorrect));

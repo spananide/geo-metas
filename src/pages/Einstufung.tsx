@@ -1,11 +1,11 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
-import { primaryBtn, secondaryBtn } from '../components/LessonRunner.tsx';
+import { primaryBtn, secondaryBtn } from '../components/Runner.tsx';
 import { ProgressBar } from '../components/ProgressBar.tsx';
 import { QuestionCard } from '../components/QuestionCard.tsx';
-import { cardMetas, countries, countryById, lessons, metaById } from '../data/index.ts';
+import { cardMetas, countries, countryById, metaById } from '../data/index.ts';
 import { today } from '../lib/dates.ts';
-import { lessonKnown, placementQuestions, placementResult, questionMetaId, type Placement } from '../lib/lessons.ts';
+import { placementQuestions, placementResult, questionMetaId, type Placement } from '../lib/lessons.ts';
 import type { Question } from '../lib/quiz.ts';
 import { answer, setPlacement } from '../lib/useStore.ts';
 import { CONTINENT_LABEL, DIFFICULTY_LABEL, type Continent } from '../types.ts';
@@ -103,7 +103,7 @@ export default function Einstufung() {
 }
 
 function PlacementResultView({ p, onRepeat }: { p: Placement; onRepeat: () => void }) {
-  const knownCount = useMemo(() => lessons.filter((l) => lessonKnown(l, p, metaById, countryById)).length, [p]);
+  const knownCount = p.known.length;
   const rows = (Object.entries(p.byContinent) as [Continent, { r: number; w: number }][]).map(([c, s]) => ({
     c,
     ...s,
@@ -150,7 +150,7 @@ function PlacementResultView({ p, onRepeat }: { p: Placement; onRepeat: () => vo
       )}
 
       <p className="text-center text-sm text-zinc-600 dark:text-zinc-400">
-        {knownCount === 1 ? '1 Lektion kannst du schon.' : `${knownCount} Lektionen kannst du schon.`}
+        {knownCount === 1 ? '1 Meta überspringst du im Training.' : `${knownCount} Metas überspringst du im Training.`}
       </p>
 
       <div className="space-y-2.5">

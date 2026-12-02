@@ -20,7 +20,6 @@ export function FeedCard({
   const country = countryById.get(meta.country);
   const isUncertain = meta.reliability === 'unsicher';
   const showCountry = !hideCountry || revealed;
-  const confusions = meta.confusions?.slice(0, 2) ?? [];
 
   return (
     <article
@@ -65,16 +64,16 @@ export function FeedCard({
         {meta.title}
       </h2>
 
-      <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
-        {meta.text}
-      </p>
-
-      {meta.mnemonic && (
-        <p className="mt-2.5 text-sm text-accent dark:text-teal-400">
-          <span className="font-medium">Merksatz: </span>
-          {meta.mnemonic}
-        </p>
-      )}
+      <details className="mt-2">
+        <summary className="cursor-pointer text-sm font-medium text-accent select-none hover:underline dark:text-teal-400">Mehr</summary>
+        <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{meta.text}</p>
+        {meta.mnemonic && (
+          <p className="mt-2 text-sm text-accent dark:text-teal-400">
+            <span className="font-medium">Merksatz: </span>
+            {meta.mnemonic}
+          </p>
+        )}
+      </details>
 
       <footer className="mt-4 border-t border-zinc-100 pt-3.5 dark:border-zinc-900">
         {showCountry ? (
@@ -87,30 +86,6 @@ export function FeedCard({
               <span>{country?.name ?? meta.country}</span>
             </Link>
 
-            {confusions.length > 0 && (
-              <ul className="mt-2.5 space-y-1 text-xs text-zinc-500 dark:text-zinc-400">
-                {confusions.map((cf) => {
-                  const target = countryById.get(cf.country);
-                  return (
-                    <li
-                      key={cf.country}
-                      className="flex flex-wrap items-baseline gap-x-1.5"
-                    >
-                      <span>Ähnlich:</span>
-                      <Link
-                        to={`/laender/${cf.country}`}
-                        className="inline-flex items-center gap-1.5 font-medium text-zinc-700 transition-colors duration-150 hover:text-accent dark:text-zinc-300 dark:hover:text-teal-400"
-                      >
-                        <Flag id={cf.country} />
-                        <span>{target?.name ?? cf.country}</span>
-                      </Link>
-                      <span aria-hidden="true">–</span>
-                      <span>{cf.hint}</span>
-                    </li>
-                  );
-                })}
-              </ul>
-            )}
           </div>
         ) : (
           <button

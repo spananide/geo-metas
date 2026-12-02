@@ -6,11 +6,10 @@ import Entdecken from './pages/Entdecken.tsx';
 import Laender from './pages/Laender.tsx';
 import Land from './pages/Land.tsx';
 import LernenStart from './pages/LernenStart.tsx';
-import Lektion from './pages/Lektion.tsx';
-import Lektionen from './pages/Lektionen.tsx';
 import NichtGefunden from './pages/NichtGefunden.tsx';
 import Rangliste from './pages/Rangliste.tsx';
 import Tageslektion from './pages/Tageslektion.tsx';
+import Training from './pages/Training.tsx';
 import Vergleich from './pages/Vergleich.tsx';
 
 function ScrollManager() {
@@ -37,8 +36,7 @@ export default function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<LernenStart />} />
-          <Route path="/lektion/:id" element={<Lektion />} />
-          <Route path="/lektionen" element={<Lektionen />} />
+          <Route path="/training" element={<Training />} />
           <Route path="/tageslektion" element={<Tageslektion />} />
           <Route path="/einstufung" element={<Einstufung />} />
           <Route path="/entdecken" element={<Entdecken />} />

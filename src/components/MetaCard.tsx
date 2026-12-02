@@ -90,8 +90,9 @@ export function MetaCard({
             </div>
           )
         )}
-        <div className="min-w-0 flex-1">
-          <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+        <details className="min-w-0 flex-1">
+          <summary className="cursor-pointer text-sm font-medium text-accent select-none hover:underline dark:text-teal-400">Mehr</summary>
+          <p className="mt-2 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
             {meta.text}
           </p>
           {meta.image && meta.visual && (
@@ -105,9 +106,6 @@ export function MetaCard({
               <Visual v={meta.visual} />
             </div>
           )}
-        </div>
-      </div>
-
       {meta.mnemonic && (
         <p className="mt-3 rounded-r border-l-2 border-accent bg-accent-50/70 px-3 py-2 text-sm text-zinc-800 dark:bg-accent-800/20 dark:text-zinc-200">
           <span className="font-medium text-accent dark:text-teal-400">Merksatz: </span>
@@ -155,6 +153,8 @@ export function MetaCard({
           </a>
         </p>
       )}
+        </details>
+      </div>
     </article>
   );
 }

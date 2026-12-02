@@ -12,6 +12,8 @@ import {
   recordDaily as recordDailyState,
   save,
   setPlacement as setPlacementState,
+  gradeCard as gradeCardState,
+  addXp as addXpState,
   startLesson as startLessonState,
   type Progress,
 } from './store.ts';
@@ -50,6 +52,14 @@ export function answer(key: string, correct: boolean): void {
   commit(recordAnswer(currentProgress, key, correct, today()));
 }
 
+export function addXp(xp: number): void {
+  commit(addXpState(currentProgress, xp, today()));
+}
+
+export function gradeCard(id: string, correct: boolean): void {
+  commit(gradeCardState(currentProgress, id, correct, today()));
+}
+
 export function startLesson(id: string): void {
   commit(startLessonState(currentProgress, id));
 }
@@ -59,7 +69,7 @@ export function finishLesson(id: string, pct: number, xp: number): void {
 }
 
 export function setPlacement(placement: Placement): void {
-  commit(setPlacementState(currentProgress, placement));
+  commit(setPlacementState(currentProgress, placement, today()));
 }
 
 export function recordDaily(date: string, score: number, xp: number): void {

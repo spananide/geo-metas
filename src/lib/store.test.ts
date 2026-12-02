@@ -3,6 +3,7 @@ import test from 'node:test';
 import {
   emptyProgress,
   finishLesson,
+  gradeCard,
   learned,
   load,
   recordAnswer,
@@ -121,13 +122,14 @@ test('recordDaily records score and xp only once per date', () => {
   assert.equal(todayXp(p, '2026-12-02'), 20);
 });
 
-test('learned counts ids with r > w and streak counts consecutive days', () => {
+test('learned counts cards in box 3+, wrong answers reset; streak counts consecutive days', () => {
   let p = emptyProgress();
-  p = recordAnswer(p, 'a', true, '2026-12-01');
-  p = recordAnswer(p, 'b', true, '2026-12-01');
-  p = recordAnswer(p, 'b', false, '2026-12-01'); // r=1, w=1 -> not learned
-  p = recordAnswer(p, 'c', false, '2026-12-02');
-  assert.equal(learned(p, ['a', 'b', 'c', 'missing']), 1);
+  for (let i = 0; i < 3; i++) p = gradeCard(p, 'a', true, '2026-12-01'); // box 3
+  p = gradeCard(p, 'b', true, '2026-12-01');
+  p = gradeCard(p, 'b', true, '2026-12-01');
+  p = gradeCard(p, 'b', false, '2026-12-01'); // back to box 1
+  assert.equal(p.cards.b.due, '2026-12-02');
+  assert.equal(learned(p, ['a', 'b', 'missing']), 1);
 
   assert.equal(streak(['2026-12-01', '2026-12-02'], '2026-12-02'), 2);
   assert.equal(streak(['2026-12-01', '2026-12-02'], '2026-12-03'), 2);
@@ -145,7 +147,7 @@ test('load and save roundtrip v2 and fall back to empty on invalid data', () => 
     byContinent: { europa: { r: 3, w: 0 } },
     mastered: { europa: 'profi' },
     known: ['de-plate'],
-  });
+  }, '2026-12-02');
   save(storage, p);
   assert.deepEqual(load(storage), p);
 

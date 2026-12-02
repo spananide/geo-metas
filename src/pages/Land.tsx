@@ -6,10 +6,10 @@ import { PageHeader } from '../components/PageHeader.tsx';
 import {
   categories,
   countryById,
-  lessonById,
   metas,
   metasByCountry,
 } from '../data/index.ts';
+import { UNITS } from '../lib/lessons.ts';
 import { CONTINENT_LABEL, COVERAGE_LABEL, type Coverage } from '../types.ts';
 
 const COVERAGE_NOTE: Partial<Record<Coverage, string>> = {
@@ -132,9 +132,9 @@ export default function Land() {
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
-            {lessonById.has(`land-${country.id}-1`) && (
+            {UNITS.some((u) => u.countries.includes(country.id)) && (
               <Link
-                to={`/lektion/land-${country.id}-1`}
+                to={`/training?einheit=${UNITS.find((u) => u.countries.includes(country.id))!.id}`}
                 className="rounded-lg bg-accent px-3.5 py-2 text-sm font-medium text-white transition-colors duration-150 hover:bg-accent-800"
               >
                 Lernen
