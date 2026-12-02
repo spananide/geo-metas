@@ -2,6 +2,8 @@ import { useEffect } from 'react';
 import { HashRouter, Route, Routes, useLocation } from 'react-router';
 import { Layout } from './components/Layout.tsx';
 import Einstufung from './pages/Einstufung.tsx';
+import Karte from './pages/Karte.tsx';
+import Kartenspiel from './pages/Kartenspiel.tsx';
 import Entdecken from './pages/Entdecken.tsx';
 import Laender from './pages/Laender.tsx';
 import Land from './pages/Land.tsx';
@@ -39,6 +41,8 @@ export default function App() {
           <Route path="/training" element={<Training />} />
           <Route path="/tageslektion" element={<Tageslektion />} />
           <Route path="/einstufung" element={<Einstufung />} />
+          <Route path="/karte" element={<Karte />} />
+          <Route path="/kartenspiel" element={<Kartenspiel />} />
           <Route path="/entdecken" element={<Entdecken />} />
           <Route path="/rangliste" element={<Rangliste />} />
           <Route path="/laender" element={<Laender />} />

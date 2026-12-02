@@ -93,6 +93,17 @@ export default function LernenStart() {
       </Link>
 
       <Link
+        to="/kartenspiel"
+        className="flex items-center justify-between gap-3 rounded-2xl border-2 border-sky-300 bg-sky-50 px-5 py-4 transition-colors duration-150 hover:border-sky-400 dark:border-sky-900 dark:bg-sky-950/30 dark:hover:border-sky-700"
+      >
+        <div>
+          <p className="text-xs font-bold tracking-wide text-sky-700 uppercase dark:text-sky-300">Kartenspiel</p>
+          <p className="mt-0.5 font-bold text-zinc-900 dark:text-zinc-100">5 Fotos: tippe auf die Karte, wo das ist</p>
+        </div>
+        <span aria-hidden="true" className="text-xl text-sky-600 dark:text-sky-400">→</span>
+      </Link>
+
+      <Link
         to={dailyScore === undefined ? '/tageslektion' : '/rangliste'}
         className="flex items-center justify-between gap-3 rounded-2xl border-2 border-orange-300 bg-orange-50 px-5 py-4 transition-colors duration-150 hover:border-orange-400 dark:border-orange-900 dark:bg-orange-950/30 dark:hover:border-orange-700"
       >

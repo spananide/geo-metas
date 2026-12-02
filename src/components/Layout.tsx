@@ -41,6 +41,17 @@ const NAV_ITEMS = [
     ),
   },
   {
+    to: '/karte',
+    label: 'Karte',
+    end: false,
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" />
+        <ellipse cx="12" cy="12" rx="4" ry="9" />
+        <path d="M3.5 12h17" />
+      </svg>
+    ),
+  },  {
     to: '/entdecken',
     label: 'Entdecken',
     end: false,
@@ -51,18 +62,7 @@ const NAV_ITEMS = [
       </svg>
     ),
   },
-  {
-    to: '/laender',
-    label: 'Länder',
-    end: false,
-    icon: (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="9" />
-        <ellipse cx="12" cy="12" rx="4" ry="9" />
-        <path d="M3.5 12h17" />
-      </svg>
-    ),
-  },
+
   {
     to: '/rangliste',
     label: 'Rangliste',

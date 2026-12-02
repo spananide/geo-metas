@@ -1,0 +1,7 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[103.847,1.272],[103.806,1.325],[103.762,1.431],[103.648,1.308],[103.847,1.272]]]},"properties":{"cc":"sg","name":"South West","de":"South West Singapore","lx":103.705,"ly":1.33718}},
+{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[103.898,1.305],[103.899,1.386],[103.909,1.413],[103.881,1.427],[103.806,1.325],[103.847,1.272],[103.898,1.305]]]},"properties":{"cc":"sg","name":"Central Singapore","de":"Central Singapore","lx":103.846,"ly":1.31704}},
+{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[103.966,1.39],[103.899,1.386],[103.898,1.305],[103.966,1.39]]]},"properties":{"cc":"sg","name":"South East","de":"Südost","lx":103.932,"ly":1.33524}},
+{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[103.909,1.413],[103.899,1.386],[103.966,1.39],[103.909,1.413]]]},"properties":{"cc":"sg","name":"North East","de":"North East","lx":103.925,"ly":1.38379}},
+{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[103.762,1.431],[103.806,1.325],[103.881,1.427],[103.762,1.431]]]},"properties":{"cc":"sg","name":"North West","de":"North West","lx":103.808,"ly":1.41809}}
+]}
