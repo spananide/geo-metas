@@ -1,0 +1,3348 @@
+[
+ {
+  "id": "eg",
+  "name": "Ägypten",
+  "aliases": [
+   "Egypt",
+   "Arab Republic of Egypt"
+  ],
+  "continent": "afrika",
+  "region": "Nordafrika",
+  "coverage": "nur-trekker",
+  "phone": "+20",
+  "tld": ".eg",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Arabisch"
+  ],
+  "script": "Arabisch",
+  "specialChars": [],
+  "pos": [
+   579,
+   144.3
+  ]
+ },
+ {
+  "id": "al",
+  "name": "Albanien",
+  "aliases": [
+   "Albania",
+   "Shqipëri",
+   "Shqipëria",
+   "Shqipnia"
+  ],
+  "continent": "europa",
+  "region": "Südosteuropa",
+  "coverage": "offiziell",
+  "phone": "+355",
+  "tld": ".al",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Albanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ë",
+   "ç"
+  ],
+  "pos": [
+   548.9,
+   97
+  ]
+ },
+ {
+  "id": "as",
+  "name": "Amerikanisch-Samoa",
+  "aliases": [
+   "American Samoa",
+   "Amerika Sāmoa",
+   "Amelika Sāmoa",
+   "Sāmoa Amelika"
+  ],
+  "continent": "ozeanien",
+  "region": "Polynesien",
+  "coverage": "offiziell",
+  "phone": "+1684",
+  "tld": ".as",
+  "drivingSide": "rechts",
+  "hemisphere": "S",
+  "languages": [
+   "Englisch",
+   "Samoanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   34.8,
+   296.7
+  ]
+ },
+ {
+  "id": "vi",
+  "name": "Amerikanische Jungferninseln",
+  "aliases": [
+   "United States Virgin Islands",
+   "Virgin Islands, U.S."
+  ],
+  "continent": "amerika",
+  "region": "Karibik",
+  "coverage": "offiziell",
+  "phone": "+1340",
+  "tld": ".vi",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   324,
+   175.3
+  ]
+ },
+ {
+  "id": "ad",
+  "name": "Andorra",
+  "aliases": [
+   "Principality of Andorra",
+   "Principat d'Andorra"
+  ],
+  "continent": "europa",
+  "region": "Südeuropa",
+  "coverage": "offiziell",
+  "phone": "+376",
+  "tld": ".ad",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Katalanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "à",
+   "ç",
+   "è",
+   "é",
+   "í",
+   "ï",
+   "l·l",
+   "ò",
+   "ó",
+   "ú"
+  ],
+  "pos": [
+   503.6,
+   92.3
+  ]
+ },
+ {
+  "id": "ar",
+  "name": "Argentinien",
+  "aliases": [
+   "Argentina",
+   "Argentine Republic",
+   "República Argentina"
+  ],
+  "continent": "amerika",
+  "region": "Südamerika",
+  "coverage": "offiziell",
+  "phone": "+54",
+  "tld": ".ar",
+  "drivingSide": "rechts",
+  "hemisphere": "S",
+  "languages": [
+   "Guaraní",
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   336.9,
+   366.6
+  ]
+ },
+ {
+  "id": "au",
+  "name": "Australien",
+  "aliases": [
+   "Australia"
+  ],
+  "continent": "ozeanien",
+  "region": "Australien/Neuseeland",
+  "coverage": "offiziell",
+  "phone": "+61",
+  "tld": ".au",
+  "drivingSide": "links",
+  "hemisphere": "S",
+  "languages": [
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   850.1,
+   342.4
+  ]
+ },
+ {
+  "id": "bd",
+  "name": "Bangladesch",
+  "aliases": [
+   "Bangladesh",
+   "People's Republic of Bangladesh",
+   "Gônôprôjatôntri Bangladesh"
+  ],
+  "continent": "asien",
+  "region": "Südasien",
+  "coverage": "offiziell",
+  "phone": "+880",
+  "tld": ".bd",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Bengalisch"
+  ],
+  "script": "Bengalisch",
+  "specialChars": [],
+  "pos": [
+   739.6,
+   154.9
+  ]
+ },
+ {
+  "id": "be",
+  "name": "Belgien",
+  "aliases": [
+   "Belgium",
+   "België",
+   "Belgie",
+   "Belgique",
+   "Kingdom of Belgium",
+   "Koninkrijk België"
+  ],
+  "continent": "europa",
+  "region": "Westeuropa",
+  "coverage": "offiziell",
+  "phone": "+32",
+  "tld": ".be",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Niederländisch",
+   "Französisch",
+   "Deutsch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "é",
+   "è",
+   "ë",
+   "ç"
+  ],
+  "pos": [
+   509.1,
+   67
+  ]
+ },
+ {
+  "id": "bm",
+  "name": "Bermuda",
+  "aliases": [
+   "The Islands of Bermuda",
+   "The Bermudas",
+   "Somers Isles"
+  ],
+  "continent": "amerika",
+  "region": "Nordamerika",
+  "coverage": "offiziell",
+  "phone": "+1441",
+  "tld": ".bm",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   333.6,
+   125.8
+  ]
+ },
+ {
+  "id": "bt",
+  "name": "Bhutan",
+  "aliases": [
+   "Kingdom of Bhutan"
+  ],
+  "continent": "asien",
+  "region": "Südasien",
+  "coverage": "offiziell",
+  "phone": "+975",
+  "tld": ".bt",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Dzongkha"
+  ],
+  "script": "Tibetisch",
+  "specialChars": [],
+  "pos": [
+   737.7,
+   142.5
+  ]
+ },
+ {
+  "id": "bo",
+  "name": "Bolivien",
+  "aliases": [
+   "Bolivia",
+   "Buliwya",
+   "Wuliwya",
+   "Bolivia, Plurinational State of",
+   "Plurinational State of Bolivia",
+   "Estado Plurinacional de Bolivia"
+  ],
+  "continent": "amerika",
+  "region": "Südamerika",
+  "coverage": "offiziell",
+  "phone": "+591",
+  "tld": ".bo",
+  "drivingSide": "rechts",
+  "hemisphere": "S",
+  "languages": [
+   "Aymara",
+   "Guaraní",
+   "Quechua",
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   323.2,
+   306.5
+  ]
+ },
+ {
+  "id": "ba",
+  "name": "Bosnien und Herzegowina",
+  "aliases": [
+   "Bosnia and Herzegovina",
+   "Bosnia-Herzegovina",
+   "Босна и Херцеговина"
+  ],
+  "continent": "europa",
+  "region": "Südosteuropa",
+  "coverage": "unsicher",
+  "phone": "+387",
+  "tld": ".ba",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Bosnisch",
+   "Kroatisch",
+   "Serbisch"
+  ],
+  "script": "Latein / Kyrillisch",
+  "specialChars": [
+   "č",
+   "ć",
+   "đ",
+   "š",
+   "ž"
+  ],
+  "pos": [
+   543.2,
+   87.5
+  ]
+ },
+ {
+  "id": "bw",
+  "name": "Botswana",
+  "aliases": [
+   "Republic of Botswana",
+   "Lefatshe la Botswana"
+  ],
+  "continent": "afrika",
+  "region": "Südliches Afrika",
+  "coverage": "offiziell",
+  "phone": "+267",
+  "tld": ".bw",
+  "drivingSide": "links",
+  "hemisphere": "S",
+  "languages": [
+   "Englisch",
+   "Tswana"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   564.3,
+   324.6
+  ]
+ },
+ {
+  "id": "br",
+  "name": "Brasilien",
+  "aliases": [
+   "Brazil",
+   "Brasil",
+   "Federative Republic of Brazil",
+   "República Federativa do Brasil"
+  ],
+  "continent": "amerika",
+  "region": "Südamerika",
+  "coverage": "offiziell",
+  "phone": "+55",
+  "tld": ".br",
+  "drivingSide": "rechts",
+  "hemisphere": "beide",
+  "languages": [
+   "Portugiesisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ã",
+   "õ",
+   "ç"
+  ],
+  "pos": [
+   348.3,
+   280.7
+  ]
+ },
+ {
+  "id": "bg",
+  "name": "Bulgarien",
+  "aliases": [
+   "Bulgaria",
+   "Republic of Bulgaria",
+   "Република България"
+  ],
+  "continent": "europa",
+  "region": "Südosteuropa",
+  "coverage": "offiziell",
+  "phone": "+359",
+  "tld": ".bg",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Bulgarisch"
+  ],
+  "script": "Kyrillisch",
+  "specialChars": [
+   "ъ",
+   "щ",
+   "ь",
+   "ю",
+   "я"
+  ],
+  "pos": [
+   560.4,
+   90.7
+  ]
+ },
+ {
+  "id": "cl",
+  "name": "Chile",
+  "aliases": [
+   "Republic of Chile",
+   "República de Chile"
+  ],
+  "continent": "amerika",
+  "region": "Südamerika",
+  "coverage": "offiziell",
+  "phone": "+56",
+  "tld": ".cl",
+  "drivingSide": "rechts",
+  "hemisphere": "S",
+  "languages": [
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   319.4,
+   364.9
+  ]
+ },
+ {
+  "id": "cr",
+  "name": "Costa Rica",
+  "aliases": [
+   "Republic of Costa Rica",
+   "República de Costa Rica"
+  ],
+  "continent": "amerika",
+  "region": "Mittelamerika",
+  "coverage": "offiziell",
+  "phone": "+506",
+  "tld": ".cr",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   268.4,
+   206
+  ]
+ },
+ {
+  "id": "cw",
+  "name": "Curaçao",
+  "aliases": [
+   "Curacao",
+   "Kòrsou",
+   "Country of Curaçao",
+   "Land Curaçao",
+   "Pais Kòrsou"
+  ],
+  "continent": "amerika",
+  "region": "Karibik",
+  "coverage": "offiziell",
+  "phone": "+599",
+  "tld": ".cw",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Niederländisch",
+   "Papiamentu"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "è",
+   "ò",
+   "ù"
+  ],
+  "pos": [
+   310.6,
+   198.2
+  ]
+ },
+ {
+  "id": "dk",
+  "name": "Dänemark",
+  "aliases": [
+   "Denmark",
+   "Danmark",
+   "Kingdom of Denmark",
+   "Kongeriget Danmark"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+45",
+  "tld": ".dk",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Dänisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "æ",
+   "ø",
+   "å"
+  ],
+  "pos": [
+   521.7,
+   52.6
+  ]
+ },
+ {
+  "id": "de",
+  "name": "Deutschland",
+  "aliases": [
+   "Germany",
+   "Federal Republic of Germany",
+   "Bundesrepublik Deutschland"
+  ],
+  "continent": "europa",
+  "region": "Westeuropa",
+  "coverage": "offiziell",
+  "phone": "+49",
+  "tld": ".de",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Deutsch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ä",
+   "ö",
+   "ü",
+   "ß"
+  ],
+  "pos": [
+   520.5,
+   66.5
+  ]
+ },
+ {
+  "id": "do",
+  "name": "Dominikanische Republik",
+  "aliases": [
+   "Dominican Republic"
+  ],
+  "continent": "amerika",
+  "region": "Karibik",
+  "coverage": "offiziell",
+  "phone": "+1",
+  "tld": ".do",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   308.8,
+   172.9
+  ]
+ },
+ {
+  "id": "ec",
+  "name": "Ecuador",
+  "aliases": [
+   "Republic of Ecuador",
+   "República del Ecuador"
+  ],
+  "continent": "amerika",
+  "region": "Südamerika",
+  "coverage": "offiziell",
+  "phone": "+593",
+  "tld": ".ec",
+  "drivingSide": "rechts",
+  "hemisphere": "beide",
+  "languages": [
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   284.8,
+   250.8
+  ]
+ },
+ {
+  "id": "ee",
+  "name": "Estland",
+  "aliases": [
+   "Estonia",
+   "Eesti",
+   "Republic of Estonia",
+   "Eesti Vabariik"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+372",
+  "tld": ".ee",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Estnisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ä",
+   "õ",
+   "ö",
+   "ü",
+   "š",
+   "ž"
+  ],
+  "pos": [
+   554.9,
+   44.8
+  ]
+ },
+ {
+  "id": "sz",
+  "name": "Eswatini",
+  "aliases": [
+   "Swaziland",
+   "weSwatini",
+   "Swatini",
+   "Ngwane",
+   "Kingdom of Eswatini",
+   "Umbuso weSwatini"
+  ],
+  "continent": "afrika",
+  "region": "Südliches Afrika",
+  "coverage": "offiziell",
+  "phone": "+268",
+  "tld": ".sz",
+  "drivingSide": "links",
+  "hemisphere": "S",
+  "languages": [
+   "Englisch",
+   "Swazi"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   583.1,
+   340.6
+  ]
+ },
+ {
+  "id": "fo",
+  "name": "Färöer-Inseln",
+  "aliases": [
+   "Faroe Islands",
+   "Føroyar",
+   "Færøerne",
+   "Faeroe Islands"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+298",
+  "tld": ".fo",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Dänisch",
+   "Färöisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "á",
+   "ð",
+   "í",
+   "ó",
+   "ú",
+   "ý",
+   "æ",
+   "ø"
+  ],
+  "pos": [
+   485.6,
+   37.4
+  ]
+ },
+ {
+  "id": "fi",
+  "name": "Finnland",
+  "aliases": [
+   "Finland",
+   "Suomi",
+   "Republic of Finland",
+   "Suomen tasavalta",
+   "Republiken Finland"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+358",
+  "tld": ".fi",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Finnisch",
+   "Schwedisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ä",
+   "ö",
+   "å"
+  ],
+  "pos": [
+   552.2,
+   32.8
+  ]
+ },
+ {
+  "id": "fr",
+  "name": "Frankreich",
+  "aliases": [
+   "France",
+   "French Republic",
+   "République française"
+  ],
+  "continent": "europa",
+  "region": "Westeuropa",
+  "coverage": "offiziell",
+  "phone": "+33",
+  "tld": ".fr",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Französisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "é",
+   "è",
+   "ê",
+   "à",
+   "ç",
+   "ë",
+   "ï",
+   "ô",
+   "û",
+   "œ"
+  ],
+  "pos": [
+   505.9,
+   79.8
+  ]
+ },
+ {
+  "id": "gh",
+  "name": "Ghana",
+  "aliases": [],
+  "continent": "afrika",
+  "region": "Westafrika",
+  "coverage": "offiziell",
+  "phone": "+233",
+  "tld": ".gh",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Twi u. a."
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   494.5,
+   213.5
+  ]
+ },
+ {
+  "id": "gi",
+  "name": "Gibraltar",
+  "aliases": [],
+  "continent": "europa",
+  "region": "Südeuropa",
+  "coverage": "offiziell",
+  "phone": "+350",
+  "tld": ".gi",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   486.5,
+   113
+  ]
+ },
+ {
+  "id": "gr",
+  "name": "Griechenland",
+  "aliases": [
+   "Greece",
+   "Elláda",
+   "Hellenic Republic",
+   "Ελληνική Δημοκρατία"
+  ],
+  "continent": "europa",
+  "region": "Südeuropa",
+  "coverage": "offiziell",
+  "phone": "+30",
+  "tld": ".gr",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Griechisch"
+  ],
+  "script": "Griechisch",
+  "specialChars": [],
+  "pos": [
+   554.5,
+   103.5
+  ]
+ },
+ {
+  "id": "gl",
+  "name": "Grönland",
+  "aliases": [
+   "Greenland",
+   "Grønland"
+  ],
+  "continent": "amerika",
+  "region": "Nordamerika",
+  "coverage": "teilweise",
+  "phone": "+299",
+  "tld": ".gl",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Grönländisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "æ",
+   "ø",
+   "å"
+  ],
+  "pos": [
+   396.4,
+   32.3
+  ]
+ },
+ {
+  "id": "gu",
+  "name": "Guam",
+  "aliases": [
+   "Guåhån"
+  ],
+  "continent": "ozeanien",
+  "region": "Mikronesien",
+  "coverage": "offiziell",
+  "phone": "+1671",
+  "tld": ".gu",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Chamorro",
+   "Englisch",
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   896.9,
+   193.2
+  ]
+ },
+ {
+  "id": "gt",
+  "name": "Guatemala",
+  "aliases": [],
+  "continent": "amerika",
+  "region": "Mittelamerika",
+  "coverage": "offiziell",
+  "phone": "+502",
+  "tld": ".gt",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   253.7,
+   185.7
+  ]
+ },
+ {
+  "id": "hk",
+  "name": "Hongkong",
+  "aliases": [
+   "Hong Kong"
+  ],
+  "continent": "asien",
+  "region": "Ostasien",
+  "coverage": "offiziell",
+  "phone": "+852",
+  "tld": ".hk",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Chinesisch (Kantonesisch)",
+   "Englisch"
+  ],
+  "script": "Chinesisch (traditionell) / Latein",
+  "specialChars": [],
+  "pos": [
+   805.8,
+   161.1
+  ]
+ },
+ {
+  "id": "in",
+  "name": "Indien",
+  "aliases": [
+   "India",
+   "Bhārat",
+   "Republic of India",
+   "Bharat Ganrajya",
+   "இந்தியா"
+  ],
+  "continent": "asien",
+  "region": "Südasien",
+  "coverage": "teilweise",
+  "phone": "+91",
+  "tld": ".in",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Hindi",
+   "Englisch",
+   "regionale Sprachen"
+  ],
+  "script": "Devanagari u. a. / Latein",
+  "specialChars": [],
+  "pos": [
+   707.7,
+   169.3
+  ]
+ },
+ {
+  "id": "id",
+  "name": "Indonesien",
+  "aliases": [
+   "Indonesia",
+   "Republic of Indonesia",
+   "Republik Indonesia"
+  ],
+  "continent": "asien",
+  "region": "Südostasien",
+  "coverage": "offiziell",
+  "phone": "+62",
+  "tld": ".id",
+  "drivingSide": "links",
+  "hemisphere": "beide",
+  "languages": [
+   "Indonesisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   832.7,
+   262
+  ]
+ },
+ {
+  "id": "im",
+  "name": "Insel Man",
+  "aliases": [
+   "Isle of Man",
+   "Ellan Vannin",
+   "Mann",
+   "Mannin"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+44",
+  "tld": ".im",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Manx"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   490.1,
+   57.4
+  ]
+ },
+ {
+  "id": "ie",
+  "name": "Irland",
+  "aliases": [
+   "Ireland",
+   "Éire",
+   "Republic of Ireland",
+   "Poblacht na hÉireann"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+353",
+  "tld": ".ie",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Irisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "á",
+   "é",
+   "í",
+   "ó",
+   "ú"
+  ],
+  "pos": [
+   482.1,
+   60.8
+  ]
+ },
+ {
+  "id": "is",
+  "name": "Island",
+  "aliases": [
+   "Iceland",
+   "Republic of Iceland",
+   "Lýðveldið Ísland"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+354",
+  "tld": ".is",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Isländisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "á",
+   "ð",
+   "é",
+   "í",
+   "ó",
+   "ú",
+   "ý",
+   "þ",
+   "æ",
+   "ö"
+  ],
+  "pos": [
+   464.2,
+   30.6
+  ]
+ },
+ {
+  "id": "il",
+  "name": "Israel",
+  "aliases": [
+   "State of Israel",
+   "Medīnat Yisrā'el"
+  ],
+  "continent": "asien",
+  "region": "Naher Osten",
+  "coverage": "offiziell",
+  "phone": "+972",
+  "tld": ".il",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Arabisch",
+   "Hebräisch"
+  ],
+  "script": "Hebräisch",
+  "specialChars": [],
+  "pos": [
+   590.7,
+   128.7
+  ]
+ },
+ {
+  "id": "it",
+  "name": "Italien",
+  "aliases": [
+   "Italy",
+   "Italian Republic",
+   "Repubblica italiana"
+  ],
+  "continent": "europa",
+  "region": "Südeuropa",
+  "coverage": "offiziell",
+  "phone": "+39",
+  "tld": ".it",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Italienisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "à",
+   "è",
+   "é",
+   "ì",
+   "ò",
+   "ù"
+  ],
+  "pos": [
+   531,
+   91.2
+  ]
+ },
+ {
+  "id": "jp",
+  "name": "Japan",
+  "aliases": [
+   "Nippon",
+   "Nihon"
+  ],
+  "continent": "asien",
+  "region": "Ostasien",
+  "coverage": "offiziell",
+  "phone": "+81",
+  "tld": ".jp",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Japanisch"
+  ],
+  "script": "Japanisch",
+  "specialChars": [],
+  "pos": [
+   847.9,
+   113.4
+  ]
+ },
+ {
+  "id": "je",
+  "name": "Jersey",
+  "aliases": [
+   "Bailiwick of Jersey",
+   "Bailliage de Jersey",
+   "Bailliage dé Jèrri"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+44",
+  "tld": ".je",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Französisch",
+   "Jèrriais"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   495,
+   71.6
+  ]
+ },
+ {
+  "id": "jo",
+  "name": "Jordanien",
+  "aliases": [
+   "Jordan",
+   "Hashemite Kingdom of Jordan",
+   "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+  ],
+  "continent": "asien",
+  "region": "Naher Osten",
+  "coverage": "offiziell",
+  "phone": "+962",
+  "tld": ".jo",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Arabisch"
+  ],
+  "script": "Arabisch",
+  "specialChars": [],
+  "pos": [
+   593.1,
+   130.4
+  ]
+ },
+ {
+  "id": "kh",
+  "name": "Kambodscha",
+  "aliases": [
+   "Cambodia",
+   "Kingdom of Cambodia"
+  ],
+  "continent": "asien",
+  "region": "Südostasien",
+  "coverage": "offiziell",
+  "phone": "+855",
+  "tld": ".kh",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Khmer"
+  ],
+  "script": "Khmer",
+  "specialChars": [],
+  "pos": [
+   788.1,
+   194.9
+  ]
+ },
+ {
+  "id": "ca",
+  "name": "Kanada",
+  "aliases": [
+   "Canada"
+  ],
+  "continent": "amerika",
+  "region": "Nordamerika",
+  "coverage": "offiziell",
+  "phone": "+1",
+  "tld": ".ca",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Französisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   274.6,
+   63.7
+  ]
+ },
+ {
+  "id": "kz",
+  "name": "Kasachstan",
+  "aliases": [
+   "Kazakhstan",
+   "Qazaqstan",
+   "Казахстан",
+   "Republic of Kazakhstan",
+   "Қазақстан Республикасы",
+   "Qazaqstan Respublïkası"
+  ],
+  "continent": "asien",
+  "region": "Zentralasien",
+  "coverage": "offiziell",
+  "phone": "+7",
+  "tld": ".kz",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Kasachisch",
+   "Russisch"
+  ],
+  "script": "Kyrillisch",
+  "specialChars": [
+   "ә",
+   "ғ",
+   "қ",
+   "ң",
+   "ө",
+   "ұ",
+   "ү",
+   "һ",
+   "і"
+  ],
+  "pos": [
+   658.3,
+   75.3
+  ]
+ },
+ {
+  "id": "qa",
+  "name": "Katar",
+  "aliases": [
+   "Qatar",
+   "State of Qatar",
+   "Dawlat Qaṭar"
+  ],
+  "continent": "asien",
+  "region": "Naher Osten",
+  "coverage": "offiziell",
+  "phone": "+974",
+  "tld": ".qa",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Arabisch"
+  ],
+  "script": "Arabisch",
+  "specialChars": [],
+  "pos": [
+   635.7,
+   149.6
+  ]
+ },
+ {
+  "id": "ke",
+  "name": "Kenia",
+  "aliases": [
+   "Kenya",
+   "Republic of Kenya",
+   "Jamhuri ya Kenya"
+  ],
+  "continent": "afrika",
+  "region": "Ostafrika",
+  "coverage": "offiziell",
+  "phone": "+254",
+  "tld": ".ke",
+  "drivingSide": "links",
+  "hemisphere": "beide",
+  "languages": [
+   "Swahili",
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   605.5,
+   239.6
+  ]
+ },
+ {
+  "id": "kg",
+  "name": "Kirgisistan",
+  "aliases": [
+   "Kyrgyzstan",
+   "Киргизия",
+   "Kyrgyz Republic",
+   "Кыргыз Республикасы",
+   "Kyrgyz Respublikasy"
+  ],
+  "continent": "asien",
+  "region": "Zentralasien",
+  "coverage": "offiziell",
+  "phone": "+996",
+  "tld": ".kg",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Kirgisisch",
+   "Russisch"
+  ],
+  "script": "Kyrillisch",
+  "specialChars": [
+   "ң",
+   "ө",
+   "ү"
+  ],
+  "pos": [
+   683.5,
+   97
+  ]
+ },
+ {
+  "id": "cc",
+  "name": "Kokosinseln",
+  "aliases": [
+   "Cocos (Keeling) Islands",
+   "Keeling Islands",
+   "Cocos Islands"
+  ],
+  "continent": "ozeanien",
+  "region": "Australien/Neuseeland",
+  "coverage": "offiziell",
+  "phone": "+61",
+  "tld": ".cc",
+  "drivingSide": "links",
+  "hemisphere": "S",
+  "languages": [
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   765.9,
+   289.9
+  ]
+ },
+ {
+  "id": "co",
+  "name": "Kolumbien",
+  "aliases": [
+   "Colombia",
+   "Republic of Colombia",
+   "República de Colombia"
+  ],
+  "continent": "amerika",
+  "region": "Südamerika",
+  "coverage": "offiziell",
+  "phone": "+57",
+  "tld": ".co",
+  "drivingSide": "rechts",
+  "hemisphere": "beide",
+  "languages": [
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   300.2,
+   228.4
+  ]
+ },
+ {
+  "id": "hr",
+  "name": "Kroatien",
+  "aliases": [
+   "Croatia",
+   "Hrvatska",
+   "Republic of Croatia",
+   "Republika Hrvatska"
+  ],
+  "continent": "europa",
+  "region": "Südosteuropa",
+  "coverage": "offiziell",
+  "phone": "+385",
+  "tld": ".hr",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Kroatisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "č",
+   "ć",
+   "đ",
+   "š",
+   "ž"
+  ],
+  "pos": [
+   538,
+   83.2
+  ]
+ },
+ {
+  "id": "la",
+  "name": "Laos",
+  "aliases": [
+   "Lao People's Democratic Republic",
+   "Sathalanalat Paxathipatai Paxaxon Lao"
+  ],
+  "continent": "asien",
+  "region": "Südostasien",
+  "coverage": "offiziell",
+  "phone": "+856",
+  "tld": ".la",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Laotisch"
+  ],
+  "script": "Laotisch",
+  "specialChars": [],
+  "pos": [
+   784.8,
+   176.6
+  ]
+ },
+ {
+  "id": "ls",
+  "name": "Lesotho",
+  "aliases": [
+   "Kingdom of Lesotho",
+   "Muso oa Lesotho"
+  ],
+  "continent": "afrika",
+  "region": "Südliches Afrika",
+  "coverage": "offiziell",
+  "phone": "+266",
+  "tld": ".ls",
+  "drivingSide": "links",
+  "hemisphere": "S",
+  "languages": [
+   "Englisch",
+   "Sesotho"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   574.2,
+   351.1
+  ]
+ },
+ {
+  "id": "lv",
+  "name": "Lettland",
+  "aliases": [
+   "Latvia",
+   "Republic of Latvia",
+   "Latvijas Republika"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+371",
+  "tld": ".lv",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Lettisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ā",
+   "č",
+   "ē",
+   "ģ",
+   "ī",
+   "ķ",
+   "ļ",
+   "ņ",
+   "š",
+   "ū",
+   "ž"
+  ],
+  "pos": [
+   553.9,
+   50
+  ]
+ },
+ {
+  "id": "lb",
+  "name": "Libanon",
+  "aliases": [
+   "Lebanon",
+   "Lebanese Republic",
+   "Al-Jumhūrīyah Al-Libnānīyah"
+  ],
+  "continent": "asien",
+  "region": "Naher Osten",
+  "coverage": "unsicher",
+  "phone": "+961",
+  "tld": ".lb",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Arabisch",
+   "Französisch (verbreitet)"
+  ],
+  "script": "Arabisch",
+  "specialChars": [],
+  "pos": [
+   591.4,
+   120.7
+  ]
+ },
+ {
+  "id": "li",
+  "name": "Liechtenstein",
+  "aliases": [
+   "Principality of Liechtenstein",
+   "Fürstentum Liechtenstein"
+  ],
+  "continent": "europa",
+  "region": "Westeuropa",
+  "coverage": "offiziell",
+  "phone": "+423",
+  "tld": ".li",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Deutsch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ä",
+   "ö",
+   "ü"
+  ],
+  "pos": [
+   522.3,
+   77.5
+  ]
+ },
+ {
+  "id": "lt",
+  "name": "Litauen",
+  "aliases": [
+   "Lithuania",
+   "Republic of Lithuania",
+   "Lietuvos Respublika"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+370",
+  "tld": ".lt",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Litauisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ą",
+   "č",
+   "ę",
+   "ė",
+   "į",
+   "š",
+   "ų",
+   "ū",
+   "ž"
+  ],
+  "pos": [
+   552.2,
+   52.6
+  ]
+ },
+ {
+  "id": "lu",
+  "name": "Luxemburg",
+  "aliases": [
+   "Luxembourg",
+   "Grand Duchy of Luxembourg",
+   "Grand-Duché de Luxembourg",
+   "Großherzogtum Luxemburg",
+   "Groussherzogtum Lëtzebuerg"
+  ],
+  "continent": "europa",
+  "region": "Westeuropa",
+  "coverage": "offiziell",
+  "phone": "+352",
+  "tld": ".lu",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Luxemburgisch",
+   "Französisch",
+   "Deutsch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ä",
+   "ë",
+   "é"
+  ],
+  "pos": [
+   514.2,
+   70.1
+  ]
+ },
+ {
+  "id": "mo",
+  "name": "Macao",
+  "aliases": [
+   "Macau",
+   "Macao Special Administrative Region of the People's Republic of China",
+   "中華人民共和國澳門特別行政區",
+   "Região Administrativa Especial de Macau da República Popular da China"
+  ],
+  "continent": "asien",
+  "region": "Ostasien",
+  "coverage": "offiziell",
+  "phone": "+853",
+  "tld": ".mo",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Chinesisch (Kantonesisch)",
+   "Portugiesisch"
+  ],
+  "script": "Chinesisch (traditionell) / Latein",
+  "specialChars": [],
+  "pos": [
+   804.2,
+   161.5
+  ]
+ },
+ {
+  "id": "mg",
+  "name": "Madagaskar",
+  "aliases": [
+   "Madagascar",
+   "Republic of Madagascar",
+   "Repoblikan'i Madagasikara",
+   "République de Madagascar"
+  ],
+  "continent": "afrika",
+  "region": "Ostafrika",
+  "coverage": "unsicher",
+  "phone": "+261",
+  "tld": ".mg",
+  "drivingSide": "rechts",
+  "hemisphere": "S",
+  "languages": [
+   "Französisch",
+   "Malagasy"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   626.8,
+   317.4
+  ]
+ },
+ {
+  "id": "my",
+  "name": "Malaysia",
+  "aliases": [],
+  "continent": "asien",
+  "region": "Südostasien",
+  "coverage": "offiziell",
+  "phone": "+60",
+  "tld": ".my",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Malaiisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   812.4,
+   234
+  ]
+ },
+ {
+  "id": "mt",
+  "name": "Malta",
+  "aliases": [
+   "Republic of Malta",
+   "Repubblika ta' Malta"
+  ],
+  "continent": "europa",
+  "region": "Südeuropa",
+  "coverage": "offiziell",
+  "phone": "+356",
+  "tld": ".mt",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Maltesisch",
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ċ",
+   "ġ",
+   "ħ",
+   "ż"
+  ],
+  "pos": [
+   536.8,
+   114
+  ]
+ },
+ {
+  "id": "mx",
+  "name": "Mexiko",
+  "aliases": [
+   "Mexico",
+   "Mexicanos",
+   "United Mexican States",
+   "Estados Unidos Mexicanos"
+  ],
+  "continent": "amerika",
+  "region": "Nordamerika",
+  "coverage": "offiziell",
+  "phone": "+52",
+  "tld": ".mx",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   227.5,
+   158.5
+  ]
+ },
+ {
+  "id": "mc",
+  "name": "Monaco",
+  "aliases": [
+   "Principality of Monaco",
+   "Principauté de Monaco"
+  ],
+  "continent": "europa",
+  "region": "Westeuropa",
+  "coverage": "offiziell",
+  "phone": "+377",
+  "tld": ".mc",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Französisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "é",
+   "è",
+   "à",
+   "ç"
+  ],
+  "pos": [
+   517.8,
+   88.4
+  ]
+ },
+ {
+  "id": "mn",
+  "name": "Mongolei",
+  "aliases": [
+   "Mongolia"
+  ],
+  "continent": "asien",
+  "region": "Ostasien",
+  "coverage": "offiziell",
+  "phone": "+976",
+  "tld": ".mn",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Mongolisch"
+  ],
+  "script": "Kyrillisch",
+  "specialChars": [
+   "ө",
+   "ү"
+  ],
+  "pos": [
+   748.2,
+   81.4
+  ]
+ },
+ {
+  "id": "me",
+  "name": "Montenegro",
+  "aliases": [
+   "Crna Gora"
+  ],
+  "continent": "europa",
+  "region": "Südosteuropa",
+  "coverage": "offiziell",
+  "phone": "+382",
+  "tld": ".me",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Montenegrinisch"
+  ],
+  "script": "Latein / Kyrillisch",
+  "specialChars": [
+   "č",
+   "ć",
+   "đ",
+   "š",
+   "ž",
+   "ś",
+   "ź"
+  ],
+  "pos": [
+   546.8,
+   92.3
+  ]
+ },
+ {
+  "id": "nz",
+  "name": "Neuseeland",
+  "aliases": [
+   "New Zealand",
+   "Aotearoa"
+  ],
+  "continent": "ozeanien",
+  "region": "Australien/Neuseeland",
+  "coverage": "offiziell",
+  "phone": "+64",
+  "tld": ".nz",
+  "drivingSide": "links",
+  "hemisphere": "S",
+  "languages": [
+   "Englisch",
+   "Māori"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   925.7,
+   389.7
+  ]
+ },
+ {
+  "id": "nl",
+  "name": "Niederlande",
+  "aliases": [
+   "Netherlands",
+   "Holland",
+   "Nederland",
+   "The Netherlands"
+  ],
+  "continent": "europa",
+  "region": "Westeuropa",
+  "coverage": "offiziell",
+  "phone": "+31",
+  "tld": ".nl",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Niederländisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ij",
+   "ë"
+  ],
+  "pos": [
+   512.9,
+   62.2
+  ]
+ },
+ {
+  "id": "ng",
+  "name": "Nigeria",
+  "aliases": [
+   "Nijeriya",
+   "Naíjíríà",
+   "Federal Republic of Nigeria"
+  ],
+  "continent": "afrika",
+  "region": "Westafrika",
+  "coverage": "teilweise",
+  "phone": "+234",
+  "tld": ".ng",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Hausa",
+   "Yoruba",
+   "Igbo"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   522.1,
+   206
+  ]
+ },
+ {
+  "id": "mp",
+  "name": "Nördliche Marianen",
+  "aliases": [
+   "Northern Mariana Islands",
+   "Commonwealth of the Northern Mariana Islands",
+   "Sankattan Siha Na Islas Mariånas"
+  ],
+  "continent": "ozeanien",
+  "region": "Mikronesien",
+  "coverage": "offiziell",
+  "phone": "+1670",
+  "tld": ".mp",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Karolinisch",
+   "Chamorro",
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   898.1,
+   186.8
+  ]
+ },
+ {
+  "id": "mk",
+  "name": "Nordmazedonien",
+  "aliases": [
+   "North Macedonia",
+   "The former Yugoslav Republic of Macedonia",
+   "Republic of North Macedonia",
+   "Macedonia, The Former Yugoslav Republic of",
+   "Република Северна Македонија",
+   "Macedonia"
+  ],
+  "continent": "europa",
+  "region": "Südosteuropa",
+  "coverage": "offiziell",
+  "phone": "+389",
+  "tld": ".mk",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Mazedonisch"
+  ],
+  "script": "Kyrillisch",
+  "specialChars": [
+   "ѓ",
+   "ќ",
+   "ѕ",
+   "љ",
+   "њ",
+   "џ",
+   "ј"
+  ],
+  "pos": [
+   553.5,
+   94.4
+  ]
+ },
+ {
+  "id": "no",
+  "name": "Norwegen",
+  "aliases": [
+   "Norway",
+   "Norge",
+   "Noreg",
+   "Kingdom of Norway",
+   "Kongeriket Norge",
+   "Kongeriket Noreg"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+47",
+  "tld": ".no",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Norwegisch",
+   "Samisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "æ",
+   "ø",
+   "å"
+  ],
+  "pos": [
+   518.6,
+   39.8
+  ]
+ },
+ {
+  "id": "om",
+  "name": "Oman",
+  "aliases": [
+   "Sultanate of Oman",
+   "Salṭanat ʻUmān"
+  ],
+  "continent": "asien",
+  "region": "Naher Osten",
+  "coverage": "unsicher",
+  "phone": "+968",
+  "tld": ".om",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Arabisch"
+  ],
+  "script": "Arabisch",
+  "specialChars": [],
+  "pos": [
+   653.3,
+   165.7
+  ]
+ },
+ {
+  "id": "at",
+  "name": "Österreich",
+  "aliases": [
+   "Austria",
+   "Osterreich",
+   "Oesterreich"
+  ],
+  "continent": "europa",
+  "region": "Mitteleuropa",
+  "coverage": "offiziell",
+  "phone": "+43",
+  "tld": ".at",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Deutsch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ä",
+   "ö",
+   "ü",
+   "ß"
+  ],
+  "pos": [
+   531.2,
+   77.3
+  ]
+ },
+ {
+  "id": "ps",
+  "name": "Palästina",
+  "aliases": [
+   "Palestine",
+   "Palestine, State of",
+   "State of Palestine",
+   "Dawlat Filasṭin"
+  ],
+  "continent": "asien",
+  "region": "Naher Osten",
+  "coverage": "offiziell",
+  "phone": "+970",
+  "tld": ".ps",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Arabisch"
+  ],
+  "script": "Arabisch",
+  "specialChars": [],
+  "pos": [
+   590.6,
+   127.3
+  ]
+ },
+ {
+  "id": "pa",
+  "name": "Panama",
+  "aliases": [
+   "Republic of Panama",
+   "República de Panamá"
+  ],
+  "continent": "amerika",
+  "region": "Mittelamerika",
+  "coverage": "teilweise",
+  "phone": "+507",
+  "tld": ".pa",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   279.1,
+   209.7
+  ]
+ },
+ {
+  "id": "pe",
+  "name": "Peru",
+  "aliases": [
+   "Republic of Peru",
+   "República del Perú"
+  ],
+  "continent": "amerika",
+  "region": "Südamerika",
+  "coverage": "offiziell",
+  "phone": "+51",
+  "tld": ".pe",
+  "drivingSide": "rechts",
+  "hemisphere": "S",
+  "languages": [
+   "Aymara",
+   "Quechua",
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   290.4,
+   280.7
+  ]
+ },
+ {
+  "id": "ph",
+  "name": "Philippinen",
+  "aliases": [
+   "Philippines",
+   "Republic of the Philippines",
+   "Repúblika ng Pilipinas"
+  ],
+  "continent": "asien",
+  "region": "Südostasien",
+  "coverage": "offiziell",
+  "phone": "+63",
+  "tld": ".ph",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Filipino",
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   834.7,
+   194.9
+  ]
+ },
+ {
+  "id": "pl",
+  "name": "Polen",
+  "aliases": [
+   "Poland",
+   "Republic of Poland",
+   "Rzeczpospolita Polska"
+  ],
+  "continent": "europa",
+  "region": "Mitteleuropa",
+  "coverage": "offiziell",
+  "phone": "+48",
+  "tld": ".pl",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Polnisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ą",
+   "ć",
+   "ę",
+   "ł",
+   "ń",
+   "ó",
+   "ś",
+   "ź",
+   "ż"
+  ],
+  "pos": [
+   545.1,
+   63.7
+  ]
+ },
+ {
+  "id": "pt",
+  "name": "Portugal",
+  "aliases": [
+   "Portuguesa",
+   "Portuguese Republic",
+   "República Portuguesa"
+  ],
+  "continent": "europa",
+  "region": "Südeuropa",
+  "coverage": "offiziell",
+  "phone": "+351",
+  "tld": ".pt",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Portugiesisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ã",
+   "õ",
+   "ç",
+   "á",
+   "â",
+   "ê",
+   "é",
+   "í",
+   "ó",
+   "ô",
+   "ú"
+  ],
+  "pos": [
+   480.2,
+   101.9
+  ]
+ },
+ {
+  "id": "pr",
+  "name": "Puerto Rico",
+  "aliases": [
+   "Commonwealth of Puerto Rico",
+   "Estado Libre Asociado de Puerto Rico"
+  ],
+  "continent": "amerika",
+  "region": "Karibik",
+  "coverage": "offiziell",
+  "phone": "+1",
+  "tld": ".pr",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   319.7,
+   175.7
+  ]
+ },
+ {
+  "id": "re",
+  "name": "Réunion",
+  "aliases": [
+   "Reunion"
+  ],
+  "continent": "afrika",
+  "region": "Ostafrika",
+  "coverage": "offiziell",
+  "phone": "+262",
+  "tld": ".re",
+  "drivingSide": "rechts",
+  "hemisphere": "S",
+  "languages": [
+   "Französisch",
+   "Réunion-Kreolisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "é",
+   "è",
+   "ê",
+   "à",
+   "ç"
+  ],
+  "pos": [
+   649.2,
+   321.6
+  ]
+ },
+ {
+  "id": "rw",
+  "name": "Ruanda",
+  "aliases": [
+   "Rwanda",
+   "Republic of Rwanda",
+   "Repubulika y'u Rwanda",
+   "République du Rwanda"
+  ],
+  "continent": "afrika",
+  "region": "Ostafrika",
+  "coverage": "offiziell",
+  "phone": "+250",
+  "tld": ".rw",
+  "drivingSide": "rechts",
+  "hemisphere": "S",
+  "languages": [
+   "Englisch",
+   "Französisch",
+   "Kinyarwanda"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   583.3,
+   250.8
+  ]
+ },
+ {
+  "id": "ro",
+  "name": "Rumänien",
+  "aliases": [
+   "Romania",
+   "Rumania",
+   "Roumania",
+   "România"
+  ],
+  "continent": "europa",
+  "region": "Südosteuropa",
+  "coverage": "offiziell",
+  "phone": "+40",
+  "tld": ".ro",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Rumänisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ă",
+   "â",
+   "î",
+   "ș",
+   "ț"
+  ],
+  "pos": [
+   559.1,
+   81.4
+  ]
+ },
+ {
+  "id": "ru",
+  "name": "Russland",
+  "aliases": [
+   "Russia",
+   "Russian Federation",
+   "Российская Федерация"
+  ],
+  "continent": "europa",
+  "region": "Osteuropa",
+  "coverage": "offiziell",
+  "phone": "+7",
+  "tld": ".ru",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Russisch"
+  ],
+  "script": "Kyrillisch",
+  "specialChars": [
+   "ы",
+   "э",
+   "ъ",
+   "ё"
+  ],
+  "pos": [
+   597.9,
+   52.6
+  ]
+ },
+ {
+  "id": "sm",
+  "name": "San Marino",
+  "aliases": [
+   "Republic of San Marino",
+   "Repubblica di San Marino"
+  ],
+  "continent": "europa",
+  "region": "Südeuropa",
+  "coverage": "offiziell",
+  "phone": "+378",
+  "tld": ".sm",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Italienisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "à",
+   "è",
+   "é",
+   "ì",
+   "ò",
+   "ù"
+  ],
+  "pos": [
+   529.8,
+   88.3
+  ]
+ },
+ {
+  "id": "st",
+  "name": "São Tomé und Príncipe",
+  "aliases": [
+   "São Tomé and Príncipe",
+   "Democratic Republic of São Tomé and Príncipe",
+   "Sao Tome and Principe",
+   "República Democrática de São Tomé e Príncipe"
+  ],
+  "continent": "afrika",
+  "region": "Zentralafrika",
+  "coverage": "unsicher",
+  "phone": "+239",
+  "tld": ".st",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Portugiesisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   519.4,
+   239.6
+  ]
+ },
+ {
+  "id": "se",
+  "name": "Schweden",
+  "aliases": [
+   "Sweden",
+   "Kingdom of Sweden",
+   "Konungariket Sverige"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+46",
+  "tld": ".se",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Schwedisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "å",
+   "ä",
+   "ö"
+  ],
+  "pos": [
+   530.8,
+   37.4
+  ]
+ },
+ {
+  "id": "ch",
+  "name": "Schweiz",
+  "aliases": [
+   "Switzerland",
+   "Swiss Confederation",
+   "Suisse",
+   "Svizzera",
+   "Svizra"
+  ],
+  "continent": "europa",
+  "region": "Westeuropa",
+  "coverage": "offiziell",
+  "phone": "+41",
+  "tld": ".ch",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Deutsch",
+   "Französisch",
+   "Italienisch",
+   "Rätoromanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ä",
+   "ö",
+   "ü",
+   "é",
+   "è"
+  ],
+  "pos": [
+   518.8,
+   78.3
+  ]
+ },
+ {
+  "id": "sn",
+  "name": "Senegal",
+  "aliases": [
+   "Republic of Senegal",
+   "République du Sénégal"
+  ],
+  "continent": "afrika",
+  "region": "Westafrika",
+  "coverage": "offiziell",
+  "phone": "+221",
+  "tld": ".sn",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Französisch",
+   "Wolof"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "é",
+   "è",
+   "ë",
+   "ñ"
+  ],
+  "pos": [
+   461.7,
+   191.2
+  ]
+ },
+ {
+  "id": "rs",
+  "name": "Serbien",
+  "aliases": [
+   "Serbia",
+   "Srbija",
+   "Republika Srbija",
+   "Србија",
+   "Република Србија",
+   "Republic of Serbia"
+  ],
+  "continent": "europa",
+  "region": "Südosteuropa",
+  "coverage": "offiziell",
+  "phone": "+381",
+  "tld": ".rs",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Serbisch"
+  ],
+  "script": "Kyrillisch / Latein",
+  "specialChars": [
+   "ћ",
+   "ђ",
+   "љ",
+   "њ",
+   "џ",
+   "ј",
+   "č",
+   "ć",
+   "đ"
+  ],
+  "pos": [
+   550.4,
+   87.5
+  ]
+ },
+ {
+  "id": "sg",
+  "name": "Singapur",
+  "aliases": [
+   "Singapore",
+   "Singapura",
+   "Republik Singapura",
+   "新加坡共和国"
+  ],
+  "continent": "asien",
+  "region": "Südostasien",
+  "coverage": "offiziell",
+  "phone": "+65",
+  "tld": ".sg",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Malaiisch",
+   "Chinesisch",
+   "Tamil"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   788.3,
+   238.2
+  ]
+ },
+ {
+  "id": "sk",
+  "name": "Slowakei",
+  "aliases": [
+   "Slovakia",
+   "Slovak Republic",
+   "Slovenská republika"
+  ],
+  "continent": "europa",
+  "region": "Mitteleuropa",
+  "coverage": "offiziell",
+  "phone": "+421",
+  "tld": ".sk",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Slowakisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "á",
+   "ä",
+   "č",
+   "ď",
+   "é",
+   "í",
+   "ĺ",
+   "ľ",
+   "ň",
+   "ó",
+   "ô",
+   "ŕ",
+   "š",
+   "ť",
+   "ú",
+   "ý",
+   "ž"
+  ],
+  "pos": [
+   545.2,
+   73.3
+  ]
+ },
+ {
+  "id": "si",
+  "name": "Slowenien",
+  "aliases": [
+   "Slovenia",
+   "Republic of Slovenia",
+   "Republika Slovenija"
+  ],
+  "continent": "europa",
+  "region": "Mitteleuropa",
+  "coverage": "offiziell",
+  "phone": "+386",
+  "tld": ".si",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Slowenisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "č",
+   "š",
+   "ž"
+  ],
+  "pos": [
+   535,
+   81
+  ]
+ },
+ {
+  "id": "es",
+  "name": "Spanien",
+  "aliases": [
+   "Spain",
+   "Kingdom of Spain",
+   "Reino de España"
+  ],
+  "continent": "europa",
+  "region": "Südeuropa",
+  "coverage": "offiziell",
+  "phone": "+34",
+  "tld": ".es",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ",
+   "á",
+   "é",
+   "í",
+   "ó",
+   "ú",
+   "ü"
+  ],
+  "pos": [
+   490.2,
+   100.3
+  ]
+ },
+ {
+  "id": "lk",
+  "name": "Sri Lanka",
+  "aliases": [
+   "ilaṅkai",
+   "Democratic Socialist Republic of Sri Lanka"
+  ],
+  "continent": "asien",
+  "region": "Südasien",
+  "coverage": "offiziell",
+  "phone": "+94",
+  "tld": ".lk",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Singhalesisch",
+   "Tamil"
+  ],
+  "script": "Singhalesisch / Tamil",
+  "specialChars": [],
+  "pos": [
+   724.2,
+   217.2
+  ]
+ },
+ {
+  "id": "za",
+  "name": "Südafrika",
+  "aliases": [
+   "South Africa",
+   "Suid-Afrika",
+   "Republic of South Africa"
+  ],
+  "continent": "afrika",
+  "region": "Südliches Afrika",
+  "coverage": "offiziell",
+  "phone": "+27",
+  "tld": ".za",
+  "drivingSide": "links",
+  "hemisphere": "S",
+  "languages": [
+   "Englisch",
+   "Afrikaans",
+   "Zulu",
+   "Xhosa",
+   "7 weitere"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ê",
+   "ë",
+   "ô"
+  ],
+  "pos": [
+   562.6,
+   349.4
+  ]
+ },
+ {
+  "id": "kr",
+  "name": "Südkorea",
+  "aliases": [
+   "South Korea",
+   "Korea, Republic of",
+   "Republic of Korea"
+  ],
+  "continent": "asien",
+  "region": "Ostasien",
+  "coverage": "offiziell",
+  "phone": "+82",
+  "tld": ".kr",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Koreanisch"
+  ],
+  "script": "Hangul",
+  "specialChars": [],
+  "pos": [
+   819.6,
+   110.1
+  ]
+ },
+ {
+  "id": "tw",
+  "name": "Taiwan",
+  "aliases": [
+   "Táiwān",
+   "Republic of China",
+   "中華民國",
+   "Zhōnghuá Mínguó",
+   "Chinese Taipei"
+  ],
+  "continent": "asien",
+  "region": "Ostasien",
+  "coverage": "offiziell",
+  "phone": "+886",
+  "tld": ".tw",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Chinesisch (Mandarin)"
+  ],
+  "script": "Chinesisch (traditionell)",
+  "specialChars": [],
+  "pos": [
+   822.7,
+   156.7
+  ]
+ },
+ {
+  "id": "th",
+  "name": "Thailand",
+  "aliases": [
+   "Prathet",
+   "Thai",
+   "Kingdom of Thailand",
+   "ราชอาณาจักรไทย",
+   "Ratcha Anachak Thai"
+  ],
+  "continent": "asien",
+  "region": "Südostasien",
+  "coverage": "offiziell",
+  "phone": "+66",
+  "tld": ".th",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Thai"
+  ],
+  "script": "Thai",
+  "specialChars": [],
+  "pos": [
+   773.2,
+   187.6
+  ]
+ },
+ {
+  "id": "cz",
+  "name": "Tschechien",
+  "aliases": [
+   "Czechia",
+   "Česká republika",
+   "Česko"
+  ],
+  "continent": "europa",
+  "region": "Mitteleuropa",
+  "coverage": "offiziell",
+  "phone": "+420",
+  "tld": ".cz",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Tschechisch",
+   "Slowakisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "á",
+   "č",
+   "ď",
+   "é",
+   "ě",
+   "í",
+   "ň",
+   "ó",
+   "ř",
+   "š",
+   "ť",
+   "ú",
+   "ů",
+   "ý",
+   "ž"
+  ],
+  "pos": [
+   535.6,
+   70.1
+  ]
+ },
+ {
+  "id": "tn",
+  "name": "Tunesien",
+  "aliases": [
+   "Tunisia",
+   "Republic of Tunisia",
+   "al-Jumhūriyyah at-Tūnisiyyah"
+  ],
+  "continent": "afrika",
+  "region": "Nordafrika",
+  "coverage": "offiziell",
+  "phone": "+216",
+  "tld": ".tn",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Arabisch",
+   "Französisch (verbreitet)"
+  ],
+  "script": "Arabisch / Latein",
+  "specialChars": [],
+  "pos": [
+   522.9,
+   120.1
+  ]
+ },
+ {
+  "id": "tr",
+  "name": "Türkei",
+  "aliases": [
+   "Türkiye",
+   "Turkiye",
+   "Republic of Turkey",
+   "Türkiye Cumhuriyeti"
+  ],
+  "continent": "asien",
+  "region": "Naher Osten",
+  "coverage": "teilweise",
+  "phone": "+90",
+  "tld": ".tr",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Türkisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ç",
+   "ğ",
+   "ı",
+   "İ",
+   "ö",
+   "ş",
+   "ü"
+  ],
+  "pos": [
+   586.7,
+   103.5
+  ]
+ },
+ {
+  "id": "ug",
+  "name": "Uganda",
+  "aliases": [
+   "Republic of Uganda",
+   "Jamhuri ya Uganda"
+  ],
+  "continent": "afrika",
+  "region": "Ostafrika",
+  "coverage": "offiziell",
+  "phone": "+256",
+  "tld": ".ug",
+  "drivingSide": "links",
+  "hemisphere": "beide",
+  "languages": [
+   "Englisch",
+   "Swahili",
+   "Luganda"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   588.9,
+   239.6
+  ]
+ },
+ {
+  "id": "ua",
+  "name": "Ukraine",
+  "aliases": [
+   "Ukrayina"
+  ],
+  "continent": "europa",
+  "region": "Osteuropa",
+  "coverage": "offiziell",
+  "phone": "+380",
+  "tld": ".ua",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Ukrainisch"
+  ],
+  "script": "Kyrillisch",
+  "specialChars": [
+   "і",
+   "ї",
+   "є",
+   "ґ"
+  ],
+  "pos": [
+   573.9,
+   72.3
+  ]
+ },
+ {
+  "id": "hu",
+  "name": "Ungarn",
+  "aliases": [
+   "Hungary"
+  ],
+  "continent": "europa",
+  "region": "Mitteleuropa",
+  "coverage": "offiziell",
+  "phone": "+36",
+  "tld": ".hu",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Ungarisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "á",
+   "é",
+   "í",
+   "ó",
+   "ö",
+   "ő",
+   "ú",
+   "ü",
+   "ű"
+  ],
+  "pos": [
+   546.9,
+   78.3
+  ]
+ },
+ {
+  "id": "uy",
+  "name": "Uruguay",
+  "aliases": [
+   "Oriental Republic of Uruguay",
+   "República Oriental del Uruguay"
+  ],
+  "continent": "amerika",
+  "region": "Südamerika",
+  "coverage": "offiziell",
+  "phone": "+598",
+  "tld": ".uy",
+  "drivingSide": "rechts",
+  "hemisphere": "S",
+  "languages": [
+   "Spanisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ñ"
+  ],
+  "pos": [
+   356.6,
+   363.2
+  ]
+ },
+ {
+  "id": "va",
+  "name": "Vatikanstadt",
+  "aliases": [
+   "Vatican City",
+   "Holy See (Vatican City State)",
+   "Vatican City State",
+   "Vatican",
+   "Stato della Città del Vaticano"
+  ],
+  "continent": "europa",
+  "region": "Südeuropa",
+  "coverage": "nur-trekker",
+  "phone": "+39",
+  "tld": ".va",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Italienisch",
+   "Latein"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "à",
+   "è",
+   "é",
+   "ì",
+   "ò",
+   "ù"
+  ],
+  "pos": [
+   530.3,
+   94.2
+  ]
+ },
+ {
+  "id": "ae",
+  "name": "Vereinigte Arabische Emirate",
+  "aliases": [
+   "United Arab Emirates",
+   "Emirates"
+  ],
+  "continent": "asien",
+  "region": "Naher Osten",
+  "coverage": "offiziell",
+  "phone": "+971",
+  "tld": ".ae",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Arabisch"
+  ],
+  "script": "Arabisch",
+  "specialChars": [],
+  "pos": [
+   643.8,
+   154.9
+  ]
+ },
+ {
+  "id": "us",
+  "name": "Vereinigte Staaten",
+  "aliases": [
+   "United States",
+   "United States of America"
+  ],
+  "continent": "amerika",
+  "region": "Nordamerika",
+  "coverage": "offiziell",
+  "phone": "+1",
+  "tld": ".us",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch",
+   "Spanisch (verbreitet)"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   257.2,
+   103.5
+  ]
+ },
+ {
+  "id": "gb",
+  "name": "Vereinigtes Königreich",
+  "aliases": [
+   "United Kingdom",
+   "Great Britain"
+  ],
+  "continent": "europa",
+  "region": "Nordeuropa",
+  "coverage": "offiziell",
+  "phone": "+44",
+  "tld": ".uk",
+  "drivingSide": "links",
+  "hemisphere": "N",
+  "languages": [
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   495.6,
+   58.1
+  ]
+ },
+ {
+  "id": "vn",
+  "name": "Vietnam",
+  "aliases": [
+   "Socialist Republic of Vietnam",
+   "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+   "Viet Nam"
+  ],
+  "continent": "asien",
+  "region": "Südostasien",
+  "coverage": "unsicher",
+  "phone": "+84",
+  "tld": ".vn",
+  "drivingSide": "rechts",
+  "hemisphere": "N",
+  "languages": [
+   "Vietnamesisch"
+  ],
+  "script": "Latein",
+  "specialChars": [
+   "ă",
+   "â",
+   "đ",
+   "ê",
+   "ô",
+   "ơ",
+   "ư"
+  ],
+  "pos": [
+   793.9,
+   183.3
+  ]
+ },
+ {
+  "id": "cx",
+  "name": "Weihnachtsinsel",
+  "aliases": [
+   "Christmas Island",
+   "Territory of Christmas Island"
+  ],
+  "continent": "ozeanien",
+  "region": "Australien/Neuseeland",
+  "coverage": "offiziell",
+  "phone": "+61",
+  "tld": ".cx",
+  "drivingSide": "links",
+  "hemisphere": "S",
+  "languages": [
+   "Englisch"
+  ],
+  "script": "Latein",
+  "specialChars": [],
+  "pos": [
+   791.2,
+   282.5
+  ]
+ }
+]

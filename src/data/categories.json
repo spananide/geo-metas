@@ -1,0 +1,20 @@
+[
+ { "id": "kennzeichen", "name": "Kennzeichen", "description": "Farbe, Form und Länderband der Nummernschilder, vorn und hinten.", "order": 1, "core": true },
+ { "id": "poller", "name": "Poller", "description": "Leitpfosten am Straßenrand: Farbe, Form, Reflektor.", "order": 2, "core": false },
+ { "id": "markierungen", "name": "Straßenmarkierung", "description": "Mittel- und Randlinien: Farbe, durchgezogen oder gestrichelt.", "order": 3, "core": true },
+ { "id": "schilder", "name": "Verkehrsschilder", "description": "Warn-, Stopp- und Gebotsschilder: Form, Grundfarbe, Rand.", "order": 4, "core": false },
+ { "id": "wegweiser", "name": "Wegweiser", "description": "Richtungs- und Ortsschilder: Farben, Schrift, Nummern.", "order": 5, "core": false },
+ { "id": "chevrons", "name": "Chevrons", "description": "Kurvenwarntafeln mit Pfeilen.", "order": 6, "core": false },
+ { "id": "leitplanken", "name": "Leitplanken", "description": "Form und Pfosten der Schutzplanken.", "order": 7, "core": false },
+ { "id": "masten", "name": "Strommasten", "description": "Holz, Beton, Stahl, Löcher, Querträger.", "order": 8, "core": false },
+ { "id": "google-car", "name": "Google-Auto", "description": "Was vom Kamerawagen im Bild ist: Farbe, Antenne, Dachträger, Begleitfahrzeug.", "order": 9, "core": false },
+ { "id": "kamera", "name": "Kamera-Generation", "description": "Bildqualität und Kamerageneration (Gen 2, 3, 4) als Hinweis.", "order": 10, "core": false },
+ { "id": "sprache", "name": "Sprache und Schrift", "description": "Schrift, Sonderzeichen, typische Wörter.", "order": 11, "core": true },
+ { "id": "telefon-domain", "name": "Vorwahl und Domain", "description": "Vorwahlen und Webadressen auf Schildern und Werbung.", "order": 12, "core": false },
+ { "id": "architektur", "name": "Architektur", "description": "Häuser, Dächer, Zäune, Mauern.", "order": 13, "core": false },
+ { "id": "vegetation", "name": "Vegetation", "description": "Bäume, Felder, typische Pflanzen.", "order": 14, "core": false },
+ { "id": "landschaft", "name": "Landschaft und Boden", "description": "Gelände, Bodenfarbe, Klima.", "order": 15, "core": false },
+ { "id": "strassen", "name": "Straßenbau", "description": "Belag, Bordsteine, Straßenränder.", "order": 16, "core": false },
+ { "id": "fahrzeuge", "name": "Fahrzeuge", "description": "Typische Autos, Busse, Taxis, Zweiräder.", "order": 17, "core": false },
+ { "id": "sonstiges", "name": "Sonstiges", "description": "Alles, was in keine andere Kategorie passt.", "order": 18, "core": false }
+]

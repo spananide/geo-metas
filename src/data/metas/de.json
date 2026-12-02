@@ -1,0 +1,147 @@
+[
+ {
+  "id": "de-plate",
+  "category": "kennzeichen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Weißes Schild mit EU-Band „D“ und runden Plaketten",
+  "text": "Vorn und hinten weiß mit schwarzer Schrift. Links das blaue EU-Band mit „D“. Zwischen Ortskürzel und Nummer sitzen ein oder zwei runde Siegel (Zulassung, Hauptuntersuchung).",
+  "mnemonic": "Runde Stempel in der Mitte = Deutschland.",
+  "confusions": [
+   {
+    "country": "at",
+    "hint": "Österreich: rot-weiß-roter Rand oben und unten, Wappen in der Mitte."
+   }
+  ],
+  "visual": {
+   "type": "plate",
+   "bg": "#ffffff",
+   "text": "#111111",
+   "band": "eu",
+   "code": "D",
+   "sample": "K AB 123"
+  }
+ },
+ {
+  "id": "de-bollard",
+  "category": "poller",
+  "difficulty": "einsteiger",
+  "reliability": "meistens",
+  "title": "Weißer Leitpfosten mit schwarzem Band",
+  "text": "Weißer Pfosten mit schräg abgeschnittenem Kopf und einem schwarzen Band oben. Im Band sitzt rechts der Straße ein länglicher Reflektor, links zwei runde.",
+  "confusions": [
+   {
+    "country": "at",
+    "hint": "Österreich: weiß mit schwarzem Band und meist weißem oder gelbem Reflektor; schwer zu trennen."
+   }
+  ],
+  "visual": {
+   "type": "bollard",
+   "body": "#f4f4f4",
+   "band": "#111111",
+   "reflector": "#f2f2f2",
+   "shape": "eckig"
+  }
+ },
+ {
+  "id": "de-markings",
+  "category": "markierungen",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Alles weiß, Mittellinie gestrichelt",
+  "text": "Mittel- und Randlinien sind weiß. Auf Landstraßen ist die Mittellinie meist gestrichelt, der Rand durchgezogen oder unterbrochen.",
+  "visual": {
+   "type": "marking",
+   "center": {
+    "color": "#ffffff",
+    "style": "gestrichelt"
+   },
+   "edge": {
+    "color": "#ffffff",
+    "style": "durchgezogen"
+   }
+  }
+ },
+ {
+  "id": "de-wegweiser",
+  "category": "wegweiser",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Wegweiser außerorts",
+  "text": "Wegweiser an Bundes- und Landstraßen sind gelb mit schwarzer Schrift. Autobahn: blau. Innerorts zu Zielen im Ort: weiß. Bundesstraßennummern stehen schwarz auf gelbem Rechteck.",
+  "mnemonic": "Gelb wie die alte Post."
+ },
+ {
+  "id": "de-ortsschild",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Gelbe Ortstafel",
+  "text": "Ortseingangsschilder sind gelb mit schwarzer Schrift und schwarzem Rand, darunter oft der Landkreis oder die Gemeinde.",
+  "visual": {
+   "type": "sign",
+   "shape": "rechteck",
+   "bg": "#f7c600",
+   "border": "#111111",
+   "label": "Köln"
+  }
+ },
+ {
+  "id": "de-warning",
+  "category": "schilder",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "Warnschild: weißes Dreieck mit rotem Rand",
+  "text": "Wie in den meisten Ländern Westeuropas. Hilft vor allem gegen Länder mit gelben Warnschildern (Polen, Schweden, Finnland, Island, Griechenland).",
+  "visual": {
+   "type": "sign",
+   "shape": "dreieck",
+   "bg": "#ffffff",
+   "border": "#d0021b"
+  }
+ },
+ {
+  "id": "de-sharp-s",
+  "category": "sprache",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "„ß“ heißt Deutschland oder Österreich",
+  "text": "Deutsch mit ä, ö, ü. Das ß kommt in der Schweiz und in Liechtenstein nicht vor, dort steht „ss“. Typisch: „Straße“, „Str.“, „Bäckerei“.",
+  "mnemonic": "Straße mit ß: DE oder AT. Strasse mit ss: CH oder LI.",
+  "confusions": [
+   {
+    "country": "ch",
+    "hint": "Schweiz: „Strasse“ ohne ß."
+   },
+   {
+    "country": "at",
+    "hint": "Österreich: gleiche Schreibweise, eigene Wörter wie „Gasse“ sehr häufig."
+   }
+  ]
+ },
+ {
+  "id": "de-blur",
+  "category": "kamera",
+  "difficulty": "fortgeschritten",
+  "reliability": "meistens",
+  "title": "Alte Aufnahmen und verpixelte Häuser",
+  "text": "Viel Material stammt aus 2008/2009 (Gen 2/3, niedrige Auflösung). Wegen des Widerspruchsrechts sind einzelne Häuser komplett verpixelt. Neuere Gen-4-Aufnahmen gibt es seit etwa 2022.",
+  "mnemonic": "Ganze Hausfassaden unscharf = Deutschland."
+ },
+ {
+  "id": "de-guardrail",
+  "category": "leitplanken",
+  "difficulty": "profi",
+  "reliability": "unsicher",
+  "title": "Schutzplanken mit Sigma-Pfosten",
+  "text": "Stahlschutzplanken auf Pfosten mit Σ-Profil sind sehr häufig. Kommt aber in vielen Nachbarländern ähnlich vor."
+ },
+ {
+  "id": "de-phone",
+  "category": "telefon-domain",
+  "difficulty": "einsteiger",
+  "reliability": "sicher",
+  "title": "+49 und .de",
+  "text": "Festnetznummern beginnen mit 0 und Ortsvorwahl (z. B. 030 Berlin, 089 München), Webadressen enden auf .de."
+ }
+]
