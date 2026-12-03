@@ -3,9 +3,12 @@ import { uniqueTitleMetas } from '../lib/lessons.ts';
 import { trainingPool } from '../lib/training.ts';
 import rawCategories from './categories.json';
 import rawCountries from './countries.json';
-import rawExamples from './examples.json';
+import rawPhotos from './photos.json';
 
 type RawMeta = Omit<Meta, 'country'>;
+
+const BASE = import.meta.env?.BASE_URL ?? '/';
+const photosById = rawPhotos as unknown as Record<string, MetaImage[]>;
 
 const metaModules = import.meta.glob<RawMeta[]>('./metas/*.json', {
   eager: true,
@@ -37,8 +40,13 @@ for (const [path, entries] of Object.entries(metaModules).sort(([a], [b]) =>
   const countryMetas: Meta[] = [];
   for (const entry of entries) {
     const meta: Meta = { ...entry, country: countryId };
-    const example = (rawExamples as Record<string, Omit<MetaImage, 'example'>>)[meta.id];
-    if (!meta.image && example) meta.image = { ...example, example: true };
+    const mapped = photosById[meta.id];
+    if (mapped?.length) {
+      meta.photos = mapped.map((p) => ({ ...p, src: BASE + p.src, source: 'mapillary' }));
+    } else {
+      meta.photos = meta.image ? [meta.image] : [];
+    }
+    meta.image = meta.photos[0] ?? null;
     metas.push(meta);
     countryMetas.push(meta);
     const catList = metasByCategory.get(meta.category);

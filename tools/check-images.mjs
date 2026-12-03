@@ -19,16 +19,11 @@ if (existsSync(metasDir)) {
     const entries = JSON.parse(readFileSync(join(metasDir, file), 'utf8'));
     if (!Array.isArray(entries)) continue;
     for (const meta of entries) {
-      if (meta?.image?.src) {
+      if (meta?.image?.src && !/^\/?photos\//.test(meta.image.src)) {
         targets.push({ id: meta.id ?? file, src: meta.image.src });
       }
     }
   }
-}
-
-const examplesFile = join(rootDir, 'src', 'data', 'examples.json');
-if (existsSync(examplesFile)) {
-  for (const [id, img] of Object.entries(JSON.parse(readFileSync(examplesFile, 'utf8')))) targets.push({ id, src: img.src });
 }
 
 async function checkOne(item) {

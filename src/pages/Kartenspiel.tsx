@@ -2,6 +2,7 @@ import * as maplibregl from 'maplibre-gl';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { Flag } from '../components/Flag.tsx';
+import { photoSource } from '../components/Photo.tsx';
 import { primaryBtn, secondaryBtn } from '../components/Runner.tsx';
 import { countryById, trainPool } from '../data/index.ts';
 import { contains, extend, EXTRA_POINTS, km, loadCountries, mainBounds, type Outline } from '../lib/geo.ts';
@@ -177,7 +178,7 @@ export default function Kartenspiel() {
               <div className="min-w-0">
                 <p className="text-xs font-bold text-zinc-500 uppercase dark:text-zinc-400">Wo ist das?</p>
                 <p className="mt-0.5 font-semibold leading-snug text-zinc-900 dark:text-zinc-100">{meta.title}</p>
-                <p className="mt-1 truncate text-[11px] text-zinc-400">Foto: {meta.image!.credit} · Wikimedia Commons</p>
+                <p className="mt-1 truncate text-[11px] text-zinc-400">Foto: {meta.image!.credit} · {photoSource(meta.image!)}</p>
               </div>
             </div>
             {revealed && last ? (

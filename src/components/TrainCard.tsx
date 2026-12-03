@@ -3,28 +3,27 @@ import { countryById, metaById } from '../data/index.ts';
 import type { TrainQuestion } from '../lib/training.ts';
 import type { Meta } from '../types.ts';
 import { Flag } from './Flag.tsx';
-import { Photo } from './Photo.tsx';
+import { Photo, photoSource } from './Photo.tsx';
 import { isTypingTarget } from './QuestionCard.tsx';
 
 const countryName = (id: string) => countryById.get(id)?.name ?? id;
+const trainPhoto = (meta: Meta) => meta.photos?.[1] ?? meta.photos?.[0];
 
-// "Mehr": the long text only on request
-export function MoreText({ meta }: { meta: Meta }) {
-  const [open, setOpen] = useState(false);
-  if (!meta.text && !meta.mnemonic) return null;
-  return open ? (
-    <div className="space-y-1.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
-      <p>{meta.text}</p>
-      {meta.mnemonic && <p className="text-accent dark:text-teal-400">Merksatz: {meta.mnemonic}</p>}
-    </div>
-  ) : (
-    <button type="button" onClick={() => setOpen(true)} className="text-sm font-medium text-accent hover:underline dark:text-teal-400">
-      Mehr
-    </button>
+function ConfusionLine({ meta }: { meta: Meta }) {
+  const confusion = meta.confusions?.[0];
+  if (!confusion) return null;
+  return (
+    <p className="text-sm text-zinc-500 dark:text-zinc-400">
+      Nicht verwechseln: <Flag id={confusion.country} className="mr-1" />
+      {countryName(confusion.country)} – {confusion.hint}
+    </p>
   );
 }
 
 export function NewMetaCard({ meta, onNext }: { meta: Meta; onNext: () => void }) {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [meta.id]);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Enter' && !isTypingTarget(e.target)) {
@@ -35,17 +34,19 @@ export function NewMetaCard({ meta, onNext }: { meta: Meta; onNext: () => void }
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   });
+  const photo = meta.photos?.[0];
   return (
     <div className="space-y-4">
-      <p className="text-xs font-bold tracking-wide text-orange-600 uppercase dark:text-orange-400">Neu</p>
-      {meta.image && <Photo image={meta.image} alt={meta.title} className="[&_img]:max-h-[48vh]" />}
+      <span className="inline-block rounded-full bg-[#F5C400] px-2.5 py-0.5 text-xs font-bold text-zinc-900">Neu</span>
+      {photo && <Photo image={photo} alt={meta.title} clue="mark" bleed className="[&>div]:max-h-[48vh]" />}
       <div className="flex items-center gap-2.5">
         <Flag id={meta.country} className="text-2xl" />
         <span className="text-lg font-bold text-zinc-900 dark:text-zinc-100">{countryName(meta.country)}</span>
       </div>
       <p className="text-xl leading-snug font-semibold text-zinc-900 dark:text-zinc-100">{meta.title}</p>
-      <MoreText meta={meta} />
-      <button type="button" onClick={onNext} className="w-full rounded-2xl bg-accent px-4 py-3.5 text-base font-bold text-white shadow-[0_4px_0_0_#0b4f4a] active:translate-y-1 active:shadow-none">
+      <p className="text-[15px] leading-relaxed text-zinc-600 dark:text-zinc-300">{meta.text}</p>
+      <ConfusionLine meta={meta} />
+      <button type="button" onClick={onNext} className="sticky bottom-[64px] z-20 w-full rounded-2xl bg-accent md:static px-4 py-3.5 text-base font-bold text-white shadow-[0_4px_0_0_#0b4f4a] active:translate-y-1 active:shadow-none">
         Verstanden
       </button>
     </div>
@@ -66,6 +67,10 @@ export function TrainCard({
 }) {
   const [picked, setPicked] = useState<number | null>(null);
   const feedback = useRef<HTMLDivElement | null>(null);
+  // every question starts at the top, so its photo is fully visible
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
   const meta = metaById.get(q.metaId)!;
   const answered = picked !== null;
   const correct = picked === q.answer;
@@ -76,9 +81,9 @@ export function TrainCard({
     onAnswer(i === q.answer);
   };
 
-  // keep "Weiter" above the mobile tab bar
+  // desktop: bring "Weiter" into view; mobile keeps the zoomed photo in view, "Weiter" is sticky
   useEffect(() => {
-    if (picked !== null) feedback.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    if (picked !== null && window.matchMedia('(min-width: 768px)').matches) feedback.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }, [picked]);
 
   useEffect(() => {
@@ -105,6 +110,11 @@ export function TrainCard({
     dim: 'border-zinc-200 opacity-40 dark:border-zinc-800',
   };
 
+  const photo = trainPhoto(meta);
+  const optionPhotos =
+    q.kind === 'land-foto' ? q.options.map((id) => trainPhoto(metaById.get(id)!)!) : [];
+  const optionSources = [...new Set(optionPhotos.map(photoSource))];
+
   return (
     <div className="space-y-4">
       {retry && (
@@ -116,7 +126,7 @@ export function TrainCard({
       {q.kind === 'foto-land' ? (
         <>
           <h2 className="text-xl font-bold text-zinc-900 dark:text-zinc-100">Aus welchem Land?</h2>
-          {meta.image && <Photo image={meta.image} alt={meta.title} className="[&_img]:max-h-[42vh]" />}
+          {photo && <Photo image={photo} alt={meta.title} bleed clue={answered ? 'zoom' : 'off'} className="[&>div]:max-h-[42vh]" />}
           <p className="text-lg leading-snug font-semibold text-zinc-900 dark:text-zinc-100">{meta.title}</p>
           <div className="grid grid-cols-2 gap-2.5">
             {q.options.map((cid, i) => (
@@ -152,7 +162,7 @@ export function TrainCard({
                   onClick={() => choose(i)}
                   className={`overflow-hidden rounded-2xl border-[3px] bg-white text-left transition-colors duration-150 active:translate-y-px dark:bg-zinc-950 ${ring[state(i)]}`}
                 >
-                  <img src={m.image!.src} alt="" loading="eager" className="aspect-[4/3] w-full bg-zinc-100 object-cover dark:bg-zinc-900" />
+                  <img src={optionPhotos[i].src} alt="" loading="eager" className="aspect-[4/3] w-full bg-zinc-100 object-cover dark:bg-zinc-900" />
                   <span className="block px-2 py-1.5 text-xs leading-snug font-medium text-zinc-700 line-clamp-2 dark:text-zinc-300">
                     {answered && <Flag id={m.country} className="mr-1" />}
                     {m.title}
@@ -162,7 +172,7 @@ export function TrainCard({
             })}
           </div>
           <p className="truncate text-[11px] text-zinc-400 dark:text-zinc-500">
-            Fotos: {q.options.map((id) => metaById.get(id)!.image!.credit).join(', ')} · Wikimedia Commons
+            Fotos: {optionPhotos.map((p) => p.credit).join(', ')} · {optionSources.join(' / ')}
           </p>
         </>
       )}
@@ -175,11 +185,12 @@ export function TrainCard({
           {q.kind === 'land-foto' && (
             <p className="font-semibold text-zinc-900 dark:text-zinc-100">{meta.title}</p>
           )}
-          <MoreText meta={meta} />
+          <p className="text-[15px] leading-relaxed text-zinc-600 dark:text-zinc-300">{meta.text}</p>
+          <ConfusionLine meta={meta} />
           <button
             type="button"
             onClick={onNext}
-            className={`w-full rounded-2xl px-4 py-3.5 text-base font-bold text-white active:translate-y-1 ${
+            className={`sticky bottom-[64px] z-20 w-full rounded-2xl px-4 py-3.5 text-base font-bold text-white active:translate-y-1 md:static ${
               correct ? 'bg-accent shadow-[0_4px_0_0_#0b4f4a]' : 'bg-red-600 shadow-[0_4px_0_0_#991b1b]'
             } active:shadow-none`}
           >

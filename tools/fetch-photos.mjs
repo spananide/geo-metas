@@ -145,10 +145,10 @@ const runLimited = createLimiter(CONCURRENCY);
 
 async function fetchWithRetry(url, mode, label) {
   let lastErr;
-  for (let attempt = 0; attempt < 4; attempt++) {
+  for (let attempt = 0; attempt < 2; attempt++) {
     if (attempt > 0) await sleep(1000 * 2 ** (attempt - 1));
     try {
-      const res = await runLimited(() => fetch(url));
+      const res = await runLimited(() => fetch(url, { signal: AbortSignal.timeout(25000) })); // Mapillary sometimes hangs 30 s+
       if (res.status === 429 || res.status >= 500) {
         await res.body?.cancel().catch(() => {});
         lastErr = new Error(`${label}: HTTP ${res.status}`);

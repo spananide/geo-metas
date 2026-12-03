@@ -1,18 +1,24 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
-import type { Country, Meta } from '../types.ts';
+import type { Country, Meta, MetaImage } from '../types.ts';
 import { uniqueTitleMetas } from './lessons.ts';
 import { mulberry32 } from './quiz.ts';
 import { buildRound, dailyTraining, grade, makeQuestion, trainingPool, unitPool, type Card } from './training.ts';
 
 const countries = JSON.parse(fs.readFileSync('src/data/countries.json', 'utf8')) as Country[];
-const examples = JSON.parse(fs.readFileSync('src/data/examples.json', 'utf8')) as Record<string, Meta['image']>;
+const photos = JSON.parse(fs.readFileSync('src/data/photos.json', 'utf8')) as Record<string, MetaImage[]>;
 const metas: Meta[] = [];
 for (const f of fs.readdirSync('src/data/metas')) {
   for (const e of JSON.parse(fs.readFileSync(`src/data/metas/${f}`, 'utf8'))) {
     const m = { ...e, country: f.replace('.json', '') } as Meta;
-    if (!m.image && examples[m.id]) m.image = examples[m.id];
+    const mapped = photos[m.id];
+    m.photos = mapped?.length
+      ? mapped.map((p) => ({ ...p, src: `/${p.src}`, source: 'mapillary' as const }))
+      : m.image
+        ? [m.image]
+        : [];
+    m.image = m.photos[0] ?? null;
     metas.push(m);
   }
 }
@@ -29,7 +35,7 @@ test('grade moves up on correct, back to box 1 (tomorrow) on wrong', () => {
 });
 
 test('pool has only photo metas, Germany first', () => {
-  assert.ok(pool.length > 500);
+  assert.ok(pool.length > 300);
   assert.ok(pool.every((m) => m.image));
   assert.ok(['de', 'at', 'ch', 'li'].includes(pool[0].country));
 });

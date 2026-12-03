@@ -74,7 +74,8 @@ export interface MetaImage {
   credit: string;
   license: string;
   page: string;
-  example?: boolean; // typical photo of the topic in that country, not the exact detail
+  clue?: [number, number, number, number];
+  source?: 'mapillary' | 'commons';
 }
 
 export interface Meta {
@@ -90,6 +91,7 @@ export interface Meta {
   confusions?: { country: string; hint: string }[];
   visual?: Visual;
   image?: MetaImage | null;
+  photos?: MetaImage[];
   source?: string; // URL of the guide/article the fact comes from
 }
 

@@ -445,23 +445,54 @@ if (missingCore.length > 0) {
   }
 }
 
-// example photos (tools/fetch-examples.mjs) for metas without an own image
-const examplesFile = join(dataDir, 'examples.json');
-if (existsSync(examplesFile)) {
-  const examples = JSON.parse(readFileSync(examplesFile, 'utf8'));
-  const ownImage = new Map();
-  for (const f of readdirSync(metasDir).filter((x) => x.endsWith('.json'))) {
-    for (const m of JSON.parse(readFileSync(join(metasDir, f), 'utf8'))) ownImage.set(m.id, Boolean(m.image));
-  }
-  for (const [id, img] of Object.entries(examples)) {
-    const ctx = `examples.json (${id})`;
-    if (!ownImage.has(id)) errors.push(`${ctx}: unbekannte Meta-ID.`);
-    else if (ownImage.get(id)) warnings.push(`${ctx}: Meta hat schon ein eigenes Foto, Beispielfoto wird ignoriert.`);
-    if (!IMAGE_KEYS.every((k) => isNonEmptyString(img?.[k]))) errors.push(`${ctx}: braucht src, credit, license, page.`);
-    else {
-      if (!/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(img.src)) errors.push(`${ctx}: src muss auf wikimedia.org liegen.`);
-      if (!img.page.startsWith('https://commons.wikimedia.org/wiki/File:')) errors.push(`${ctx}: page muss eine Commons-Dateiseite sein.`);
-      if (!IMAGE_LICENSE_RE.test(img.license)) errors.push(`${ctx}: Lizenz "${img.license}" nicht erlaubt.`);
+// Mapillary photos (src/data/photos.json)
+const PHOTO_SRC_RE = /^photos\/[a-z0-9-]+-\d\.webp$/;
+const photosFile = join(dataDir, 'photos.json');
+if (existsSync(photosFile)) {
+  const photos = readJson(photosFile, 'photos.json');
+  if (!photos || typeof photos !== 'object' || Array.isArray(photos)) {
+    if (photos !== null) errors.push('photos.json: Muss ein Objekt sein.');
+  } else {
+    for (const [id, entries] of Object.entries(photos)) {
+      const ctx = `photos.json (${id})`;
+      if (!seenMetaIds.has(id)) {
+        errors.push(`${ctx}: Unbekannte Meta-ID.`);
+      }
+      if (!Array.isArray(entries)) {
+        errors.push(`${ctx}: Muss ein Array sein.`);
+        continue;
+      }
+      for (let i = 0; i < entries.length; i++) {
+        const p = entries[i];
+        const pCtx = `${ctx}[${i}]`;
+        if (!p || typeof p !== 'object' || Array.isArray(p)) {
+          errors.push(`${pCtx}: Eintrag muss ein Objekt sein.`);
+          continue;
+        }
+        if (typeof p.src !== 'string' || !PHOTO_SRC_RE.test(p.src)) {
+          errors.push(`${pCtx}: src muss auf "photos/<id>-<n>.webp" passen.`);
+        } else if (!existsSync(join(rootDir, 'public', p.src))) {
+          errors.push(`${pCtx}: Datei "public/${p.src}" fehlt.`);
+        }
+        if (
+          !Array.isArray(p.clue) ||
+          p.clue.length !== 4 ||
+          !p.clue.every((n) => typeof n === 'number' && Number.isFinite(n) && n >= 0 && n <= 1) ||
+          p.clue[2] <= p.clue[0] ||
+          p.clue[3] <= p.clue[1]
+        ) {
+          errors.push(`${pCtx}: clue muss [x0, y0, x1, y1] im Bereich 0..1 mit x1 > x0 und y1 > y0 sein.`);
+        }
+        if (!isNonEmptyString(p.credit)) {
+          errors.push(`${pCtx}: credit muss ein nicht-leerer String sein.`);
+        }
+        if (!isNonEmptyString(p.license)) {
+          errors.push(`${pCtx}: license muss ein nicht-leerer String sein.`);
+        }
+        if (typeof p.page !== 'string' || !p.page.startsWith('https://www.mapillary.com/')) {
+          errors.push(`${pCtx}: page muss mit "https://www.mapillary.com/" beginnen.`);
+        }
+      }
     }
   }
 }
