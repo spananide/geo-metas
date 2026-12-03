@@ -174,7 +174,7 @@ export default function Kartenspiel() {
         ) : meta ? (
           <div className="space-y-3">
             <div className="flex gap-3 lg:block lg:space-y-3">
-              <img src={meta.image!.src} alt="" className="aspect-[4/3] w-32 shrink-0 rounded-xl bg-zinc-100 object-cover sm:w-44 lg:w-full dark:bg-zinc-900" />
+              <img src={meta.image!.src} alt="" className={`aspect-[4/3] w-32 shrink-0 rounded-xl bg-zinc-100 sm:w-44 lg:w-full ${meta.image!.source === 'mapillary' ? 'object-cover' : 'object-contain'}`} />
               <div className="min-w-0">
                 <p className="text-xs font-bold text-zinc-500 uppercase dark:text-zinc-400">Wo ist das?</p>
                 <p className="mt-0.5 font-semibold leading-snug text-zinc-900 dark:text-zinc-100">{meta.title}</p>

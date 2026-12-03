@@ -162,7 +162,7 @@ export function TrainCard({
                   onClick={() => choose(i)}
                   className={`overflow-hidden rounded-2xl border-[3px] bg-white text-left transition-colors duration-150 active:translate-y-px dark:bg-zinc-950 ${ring[state(i)]}`}
                 >
-                  <img src={optionPhotos[i].src} alt="" loading="eager" className="aspect-[4/3] w-full bg-zinc-100 object-cover dark:bg-zinc-900" />
+                  <img src={optionPhotos[i].src} alt="" loading="eager" className={`aspect-[4/3] w-full bg-zinc-100 ${optionPhotos[i].source === 'mapillary' ? 'object-cover' : 'object-contain'}`} />
                   <span className="block px-2 py-1.5 text-xs leading-snug font-medium text-zinc-700 line-clamp-2 dark:text-zinc-300">
                     {answered && <Flag id={m.country} className="mr-1" />}
                     {m.title}

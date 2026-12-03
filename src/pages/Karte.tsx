@@ -310,7 +310,7 @@ export default function Karte() {
                     <li key={m.id}>
                       <Link to={`/laender/${m.country}#${m.id}`} className="block overflow-hidden rounded-2xl border-2 border-zinc-200 hover:border-accent dark:border-zinc-800">
                         {m.image ? (
-                          <img src={thumb(m.image.src)} alt="" loading="lazy" className="aspect-[4/3] w-full bg-zinc-100 object-cover dark:bg-zinc-900" />
+                          <img src={thumb(m.image.src)} alt="" loading="lazy" className={`aspect-[4/3] w-full bg-zinc-100 ${m.image.source === 'mapillary' ? 'object-cover' : 'object-contain'}`} />
                         ) : (
                           <div className="aspect-[4/3] w-full bg-zinc-100 dark:bg-zinc-900" />
                         )}

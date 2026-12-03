@@ -119,7 +119,8 @@ export function Photo({
             decoding="async"
             className={`h-full w-full ${
               // drawings (traffic-sign SVGs) must not be cropped and need a light background
-              isSvg ? 'bg-white object-contain p-4' : 'object-cover'
+              // Commons photos come in any shape (a whole number plate is 5:1): show them whole, never crop
+              isSvg ? 'bg-white object-contain p-4' : image.source === 'mapillary' ? 'object-cover' : 'object-contain'
             }`}
           />
           {geom && markerStyle && (
