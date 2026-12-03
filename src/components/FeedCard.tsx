@@ -1,10 +1,14 @@
-import { Link } from 'react-router';
-import { categoryById, countryById } from '../data/index.ts';
-import type { Meta } from '../types.ts';
-import { Flag } from './Flag.tsx';
-import { Photo } from './Photo.tsx';
-import { Visual } from './visuals/Visual.tsx';
+import { Link } from "react-router";
+import { categoryById, countryById } from "../data/index.ts";
+import type { Meta } from "../types.ts";
+import { Flag } from "./Flag.tsx";
+import { Photo } from "./Photo.tsx";
+import { Visual } from "./visuals/Visual.tsx";
 
+const chip =
+  "inline-flex items-center gap-1.5 rounded-full bg-zinc-200/80 px-3 py-1 text-xs font-medium text-zinc-700";
+
+// One meta as a list row: photo left, text right (stacked on phones).
 export function FeedCard({
   meta,
   hideCountry,
@@ -18,85 +22,75 @@ export function FeedCard({
 }) {
   const categoryName = categoryById.get(meta.category)?.name ?? meta.category;
   const country = countryById.get(meta.country);
-  const isUncertain = meta.reliability === 'unsicher';
   const showCountry = !hideCountry || revealed;
 
   return (
     <article
       id={meta.id}
-      className="scroll-mt-32 rounded-xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-950"
+      className={`grid scroll-mt-24 gap-4 border-b border-zinc-100 py-6 last:border-0 md:gap-8 ${meta.image || meta.visual ? "md:grid-cols-[minmax(0,420px)_1fr]" : ""}`}
     >
-      {meta.image ? (
-        <div className="mb-4">
-          <Photo image={meta.image} alt={meta.title} />
+      {(meta.image || meta.visual) && (
+        <div className="min-w-0">
+          {meta.image ? (
+            <Photo image={meta.image} alt={meta.title} />
+          ) : (
+            meta.visual && (
+              <div className="flex aspect-[4/3] w-full items-center justify-center rounded-2xl bg-zinc-100 p-6">
+                <div
+                  className={
+                    meta.visual.type === "bollard" ? "w-[22%]" : "w-[60%]"
+                  }
+                >
+                  <Visual v={meta.visual} />
+                </div>
+              </div>
+            )
+          )}
         </div>
-      ) : (
-        meta.visual && (
-          <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center rounded-lg bg-zinc-50 p-6 dark:bg-zinc-900">
-            <div className={meta.visual.type === 'bollard' ? 'w-[22%]' : 'w-[60%]'}>
-              <Visual v={meta.visual} />
-            </div>
-          </div>
-        )
       )}
 
-      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-zinc-500 dark:text-zinc-400">
-        <span>{categoryName}</span>
-        {meta.region && showCountry && (
-          <>
-            <span aria-hidden="true">·</span>
-            <span className="rounded bg-zinc-100 px-1.5 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
-              {meta.region}
-            </span>
-          </>
-        )}
-        {isUncertain && (
-          <>
-            <span aria-hidden="true">·</span>
-            <span className="font-medium text-amber-600 dark:text-amber-400">
-              unsicher
-            </span>
-          </>
-        )}
-      </div>
-
-      <h2 className="mt-1.5 text-lg font-semibold leading-snug text-zinc-900 dark:text-zinc-100">
-        {meta.title}
-      </h2>
-
-      <details className="mt-2">
-        <summary className="cursor-pointer text-sm font-medium text-accent select-none hover:underline dark:text-teal-400">Mehr</summary>
-        <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">{meta.text}</p>
+      <div className="min-w-0">
+        <h2 className="text-[17px] leading-snug font-semibold text-zinc-900">
+          {meta.title}
+        </h2>
+        <p className="mt-1.5 text-[15px] leading-relaxed text-zinc-700">
+          {meta.text}
+        </p>
         {meta.mnemonic && (
-          <p className="mt-2 text-sm text-accent dark:text-teal-400">
-            <span className="font-medium">Merksatz: </span>
-            {meta.mnemonic}
+          <p className="mt-2 text-sm text-zinc-500">
+            Merksatz: {meta.mnemonic}
           </p>
         )}
-      </details>
 
-      <footer className="mt-4 border-t border-zinc-100 pt-3.5 dark:border-zinc-900">
-        {showCountry ? (
-          <div>
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          {showCountry ? (
             <Link
               to={`/laender/${meta.country}#${meta.id}`}
-              className="inline-flex items-center gap-2 text-sm font-medium text-zinc-800 transition-colors duration-150 hover:text-accent dark:text-zinc-200 dark:hover:text-teal-400"
+              className={`${chip} hover:bg-zinc-300/80`}
             >
               <Flag id={meta.country} />
-              <span>{country?.name ?? meta.country}</span>
+              {country?.name ?? meta.country}
             </Link>
-
-          </div>
-        ) : (
-          <button
-            type="button"
-            onClick={onReveal}
-            className="w-full rounded-lg border border-dashed border-zinc-300 px-3 py-2 text-sm font-medium text-zinc-600 transition-colors duration-150 hover:border-accent hover:text-accent dark:border-zinc-700 dark:text-zinc-400 dark:hover:border-teal-400 dark:hover:text-teal-400"
-          >
-            Land aufdecken
-          </button>
-        )}
-      </footer>
+          ) : (
+            <button
+              type="button"
+              onClick={onReveal}
+              className="rounded-full border border-dashed border-zinc-300 px-3 py-1 text-xs font-medium text-zinc-600 hover:border-[#0b84d8] hover:text-[#0b84d8]"
+            >
+              Land aufdecken
+            </button>
+          )}
+          <span className={chip}>{categoryName}</span>
+          {meta.region && showCountry && (
+            <span className={chip}>{meta.region}</span>
+          )}
+          {meta.reliability === "unsicher" && (
+            <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-medium text-amber-800">
+              unsicher
+            </span>
+          )}
+        </div>
+      </div>
     </article>
   );
 }

@@ -153,7 +153,7 @@ export default function Kartenspiel() {
   const last = results[i];
 
   return (
-    <div className="fixed inset-x-0 top-[61px] bottom-[calc(57px+env(safe-area-inset-bottom))] z-10 md:top-0 md:bottom-0 md:left-[232px]">
+    <div className="fixed inset-x-0 top-[53px] bottom-[calc(57px+env(safe-area-inset-bottom))] z-10 md:top-[64px] md:bottom-0 md:left-0">
       <div className="absolute inset-0 bg-zinc-100 dark:bg-zinc-950">
         <div ref={box} className="h-full w-full" />
       </div>

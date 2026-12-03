@@ -113,14 +113,14 @@ export default function Land() {
   const coverageNote = COVERAGE_NOTE[country.coverage];
 
   return (
-    <div className="max-w-[720px] space-y-8">
+    <div className="space-y-8">
       {/* Header */}
       <header className="space-y-5 border-b border-zinc-200 pb-6 dark:border-zinc-800">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
           <div className="flex items-center gap-4">
             <Flag id={country.id} className="text-[48px] leading-none" />
             <div>
-              <h1 className="text-2xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-100">
+              <h1 className="text-[28px] leading-tight font-bold text-zinc-900 md:text-[32px]">
                 {country.name}
               </h1>
               <p className="mt-0.5 text-sm text-zinc-600 dark:text-zinc-400">
@@ -135,9 +135,9 @@ export default function Land() {
             {UNITS.some((u) => u.countries.includes(country.id)) && (
               <Link
                 to={`/training?einheit=${UNITS.find((u) => u.countries.includes(country.id))!.id}`}
-                className="rounded-lg bg-accent px-3.5 py-2 text-sm font-medium text-white transition-colors duration-150 hover:bg-accent-800"
+                className="rounded-lg bg-[#0ea5e9] px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#0b84d8]"
               >
-                Lernen
+                Training starten
               </Link>
             )}
             <Link
@@ -232,14 +232,14 @@ export default function Land() {
       ) : (
         <div className="space-y-10">
           {categorySections.map(({ category, metas: items }) => (
-            <section key={category.id} className="space-y-4">
+            <section key={category.id}>
               <h2
                 id={`cat-${category.id}`}
-                className="scroll-mt-20 text-lg font-semibold text-zinc-900 dark:text-zinc-100"
+                className="scroll-mt-20 text-[22px] font-bold text-zinc-900"
               >
                 {category.name}
               </h2>
-              <div className="space-y-3">
+              <div>
                 {items.map((m) => (
                   <MetaCard key={m.id} meta={m} />
                 ))}

@@ -12,7 +12,7 @@ export interface RunResult {
 }
 
 export const primaryBtn =
-  'block w-full rounded-2xl bg-accent px-4 py-3.5 text-center text-base font-bold text-white shadow-[0_4px_0_0_#0b4f4a] transition-transform duration-100 hover:bg-accent-800 active:translate-y-1 active:shadow-none';
+  'block w-full rounded-2xl bg-accent px-4 py-3.5 text-center text-base font-bold text-white shadow-[0_4px_0_0_#086aae] transition-transform duration-100 hover:bg-accent-800 active:translate-y-1 active:shadow-none';
 export const secondaryBtn =
   'block w-full rounded-2xl border-2 border-zinc-200 px-4 py-3 text-center text-sm font-bold text-zinc-700 transition-colors duration-150 hover:border-zinc-300 hover:text-zinc-900 dark:border-zinc-800 dark:text-zinc-300 dark:hover:border-zinc-700 dark:hover:text-zinc-100';
 

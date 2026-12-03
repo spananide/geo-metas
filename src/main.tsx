@@ -1,4 +1,4 @@
-import '@fontsource-variable/inter';
+import '@fontsource-variable/rubik';
 import 'flag-icons/css/flag-icons.min.css';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';

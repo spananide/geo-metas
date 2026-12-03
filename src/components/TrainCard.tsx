@@ -46,7 +46,7 @@ export function NewMetaCard({ meta, onNext }: { meta: Meta; onNext: () => void }
       <p className="text-xl leading-snug font-semibold text-zinc-900 dark:text-zinc-100">{meta.title}</p>
       <p className="text-[15px] leading-relaxed text-zinc-600 dark:text-zinc-300">{meta.text}</p>
       <ConfusionLine meta={meta} />
-      <button type="button" onClick={onNext} className="sticky bottom-[64px] z-20 w-full rounded-2xl bg-accent md:static px-4 py-3.5 text-base font-bold text-white shadow-[0_4px_0_0_#0b4f4a] active:translate-y-1 active:shadow-none">
+      <button type="button" onClick={onNext} className="sticky bottom-[64px] z-20 w-full rounded-2xl bg-accent md:static px-4 py-3.5 text-base font-bold text-white shadow-[0_4px_0_0_#086aae] active:translate-y-1 active:shadow-none">
         Verstanden
       </button>
     </div>
@@ -191,7 +191,7 @@ export function TrainCard({
             type="button"
             onClick={onNext}
             className={`sticky bottom-[64px] z-20 w-full rounded-2xl px-4 py-3.5 text-base font-bold text-white active:translate-y-1 md:static ${
-              correct ? 'bg-accent shadow-[0_4px_0_0_#0b4f4a]' : 'bg-red-600 shadow-[0_4px_0_0_#991b1b]'
+              correct ? 'bg-accent shadow-[0_4px_0_0_#086aae]' : 'bg-red-600 shadow-[0_4px_0_0_#991b1b]'
             } active:shadow-none`}
           >
             Weiter

@@ -156,11 +156,16 @@ export default function Entdecken() {
 
   return (
     <div className="space-y-6">
-      <p className="text-sm text-zinc-600 dark:text-zinc-400">
-        Metas durchscrollen. Land verdecken, um dich zu testen.
-      </p>
+      <header>
+        <h1 className="text-[28px] leading-tight font-bold text-zinc-900 md:text-[32px]">
+          {categories.find((c) => c.id === activeCategory)?.name ?? 'Alle Metas'}
+        </h1>
+        <p className="mt-2 max-w-[70ch] text-[15px] text-zinc-600">
+          {categories.find((c) => c.id === activeCategory)?.description ?? 'Metas durchscrollen. Land verdecken, um dich zu testen.'}
+        </p>
+      </header>
 
-      <div className="sticky top-[60px] z-20 -mx-4 border-b border-zinc-200 bg-white/95 px-4 py-3 backdrop-blur md:top-0 md:-mx-8 md:px-8 dark:border-zinc-800 dark:bg-zinc-950/95">
+      <div className="sticky top-[60px] z-20 -mx-4 border-b border-zinc-200 bg-white/95 px-4 py-3 backdrop-blur md:top-0 md:-mx-10 md:px-10 dark:border-zinc-800 dark:bg-zinc-950/95">
         <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
           <div
             role="group"
@@ -253,7 +258,7 @@ export default function Entdecken() {
           </Link>
         </div>
       ) : (
-        <div className="mx-auto max-w-[560px] space-y-8">
+        <div>
           {visibleMetas.map((meta) => (
             <FeedCard
               key={meta.id}

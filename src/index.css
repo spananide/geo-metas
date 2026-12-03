@@ -3,13 +3,25 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-sans: 'Inter Variable', system-ui, sans-serif;
-  --color-accent: #0f766e;
-  --color-accent-50: #f0fdfa;
-  --color-accent-100: #ccfbf1;
-  --color-accent-600: #0d9488;
-  --color-accent-700: #0f766e;
-  --color-accent-800: #115e59;
+  --font-sans: 'Rubik Variable', system-ui, sans-serif;
+  --color-accent: #0b84d8;
+  --color-accent-50: #eff8ff;
+  --color-accent-100: #dbeefe;
+  --color-accent-600: #0ea5e9;
+  --color-accent-700: #0b84d8;
+  --color-accent-800: #086aae;
+  /* old teal classes everywhere now render blue (geometas look) */
+  --color-teal-50: #eff8ff;
+  --color-teal-100: #dbeefe;
+  --color-teal-200: #bfe2fd;
+  --color-teal-300: #93cffb;
+  --color-teal-400: #5fb4f6;
+  --color-teal-500: #2b97ea;
+  --color-teal-600: #0b84d8;
+  --color-teal-700: #086aae;
+  --color-teal-800: #0b588d;
+  --color-teal-900: #0f4a74;
+  --color-teal-950: #0b2f4d;
 }
 
 @layer base {
