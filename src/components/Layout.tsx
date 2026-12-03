@@ -1,11 +1,11 @@
-import { useEffect, useState, type ReactNode } from "react";
-import { NavLink } from "react-router";
-import { SearchDialog } from "./SearchDialog.tsx";
+import { useEffect, useState, type ReactNode } from 'react';
+import { NavLink } from 'react-router';
+import { SearchDialog } from './SearchDialog.tsx';
 
 const NAV_ITEMS = [
   {
-    to: "/",
-    label: "Lernen",
+    to: '/',
+    label: 'Lernen',
     end: true,
     icon: (
       <svg
@@ -25,8 +25,8 @@ const NAV_ITEMS = [
     ),
   },
   {
-    to: "/karte",
-    label: "Karte",
+    to: '/karte',
+    label: 'Karte',
     end: false,
     icon: (
       <svg
@@ -47,8 +47,8 @@ const NAV_ITEMS = [
     ),
   },
   {
-    to: "/entdecken",
-    label: "Entdecken",
+    to: '/entdecken',
+    label: 'Entdecken',
     end: false,
     icon: (
       <svg
@@ -69,8 +69,8 @@ const NAV_ITEMS = [
   },
 
   {
-    to: "/rangliste",
-    label: "Rangliste",
+    to: '/rangliste',
+    label: 'Rangliste',
     end: false,
     icon: (
       <svg
@@ -91,29 +91,12 @@ const NAV_ITEMS = [
   },
 ];
 
+// logo: the priority-road diamond, yellow with white edge
 function Wordmark() {
   return (
-    <NavLink
-      to="/"
-      className="flex items-center gap-2 text-lg font-bold text-[#0b84d8]"
-    >
-      <span
-        className="grid h-7 w-7 place-items-center rounded-[7px] bg-[#0b84d8] text-white"
-        aria-hidden="true"
-      >
-        <svg
-          width="16"
-          height="16"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2.2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        >
-          <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" />
-          <circle cx="12" cy="10" r="2.3" />
-        </svg>
+    <NavLink to="/" className="flex items-center gap-3 text-[19px] font-extrabold tracking-tight text-white">
+      <span className="grid h-8 w-8 place-items-center" aria-hidden="true">
+        <span className="block h-[22px] w-[22px] rotate-45 rounded-[3px] bg-signyellow outline-2 outline-offset-[-5px] outline-white ring-2 ring-white" />
       </span>
       <span>Metawissen</span>
     </NavLink>
@@ -121,15 +104,7 @@ function Wordmark() {
 }
 
 const searchIcon = (
-  <svg
-    width="17"
-    height="17"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    aria-hidden="true"
-  >
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
     <circle cx="11" cy="11" r="7" />
     <path d="m20 20-3.5-3.5" strokeLinecap="round" />
   </svg>
@@ -140,47 +115,39 @@ export function Layout({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
         setSearchOpen((prev) => !prev);
         return;
       }
-      if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey) {
         const el = e.target as HTMLElement | null;
         const tag = el?.tagName;
-        if (
-          tag === "INPUT" ||
-          tag === "TEXTAREA" ||
-          tag === "SELECT" ||
-          el?.isContentEditable
-        ) {
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || el?.isContentEditable) {
           return;
         }
         e.preventDefault();
         setSearchOpen(true);
       }
     };
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#f6f5f4] text-zinc-900">
-      <header className="sticky top-0 z-30 bg-[#f6f5f4]/95 backdrop-blur md:static">
-        <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-4 py-3 md:px-6 md:py-4">
+    <div className="min-h-screen bg-concrete text-asphalt">
+      <header className="sticky top-0 z-30 bg-asphalt md:static">
+        <div className="mx-auto flex h-14 max-w-[1200px] items-center justify-between gap-4 px-4 md:px-6">
           <Wordmark />
-          <div className="flex items-center gap-6">
-            <nav
-              aria-label="Hauptnavigation"
-              className="hidden items-center gap-6 md:flex"
-            >
+          <div className="flex items-center gap-1">
+            <nav aria-label="Hauptnavigation" className="hidden items-center gap-1 md:flex">
               {NAV_ITEMS.map((item) => (
                 <NavLink
                   key={item.to}
                   to={item.to}
                   end={item.end}
                   className={({ isActive }) =>
-                    `text-[15px] font-medium transition-colors duration-150 ${isActive ? "text-zinc-900" : "text-zinc-500 hover:text-zinc-900"}`
+                    `rounded-md px-3 py-1.5 text-[15px] font-bold transition-colors duration-150 ${isActive ? 'bg-signyellow text-asphalt' : 'text-white/75 hover:text-white'}`
                   }
                 >
                   {item.label}
@@ -191,7 +158,7 @@ export function Layout({ children }: { children: ReactNode }) {
               type="button"
               onClick={() => setSearchOpen(true)}
               aria-label="Suche öffnen"
-              className="flex items-center gap-2 rounded-full bg-zinc-200/70 px-3 py-1.5 text-sm font-medium text-zinc-700 transition-colors duration-150 hover:bg-zinc-300/70"
+              className="ml-2 flex items-center gap-2 rounded-md border border-white/25 px-3 py-1.5 text-sm font-bold text-white/85 transition-colors duration-150 hover:border-white/60 hover:text-white"
             >
               {searchIcon}
               <span className="hidden md:inline">Suchen</span>
@@ -200,24 +167,18 @@ export function Layout({ children }: { children: ReactNode }) {
         </div>
       </header>
 
-      <main className="mx-auto max-w-[1200px] pb-24 md:px-6 md:pb-6">
-        <div className="min-h-[60vh] bg-white px-4 py-5 md:rounded-2xl md:border md:border-zinc-200/70 md:px-10 md:py-9 md:shadow-[0_1px_3px_rgba(0,0,0,0.05)]">
-          {children}
-        </div>
-      </main>
+      <main className="mx-auto max-w-[1200px] px-4 pt-6 pb-24 md:px-6 md:pt-8 md:pb-6">{children}</main>
 
-      <footer className="space-y-1 px-4 pt-6 pb-28 text-center text-xs text-zinc-500 md:pb-10">
-        <p>
-          Fotos: Mitwirkende von Mapillary (CC BY-SA 4.0) und Wikimedia Commons
-        </p>
+      <footer className="mx-auto max-w-[1200px] space-y-1 px-4 pt-10 pb-28 text-xs text-zinc-500 md:px-6 md:pb-10">
+        <p>Fotos: Mitwirkende von Mapillary (CC BY-SA 4.0) und Wikimedia Commons</p>
         <p>Metas recherchiert nach Plonk It und weiteren GeoGuessr-Guides</p>
       </footer>
 
       {/* Mobile Bottom Tab Bar */}
       <nav
         aria-label="Mobile Navigation"
-        style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
-        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 border-t border-zinc-200 bg-white/95 backdrop-blur md:hidden"
+        style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
+        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 bg-asphalt md:hidden"
       >
         {NAV_ITEMS.map((item) => (
           <NavLink
@@ -225,7 +186,7 @@ export function Layout({ children }: { children: ReactNode }) {
             to={item.to}
             end={item.end}
             className={({ isActive }) =>
-              `flex flex-col items-center justify-center gap-0.5 py-2 text-[10px] font-medium transition-colors duration-150 ${isActive ? "text-[#0b84d8]" : "text-zinc-500"}`
+              `flex flex-col items-center justify-center gap-0.5 py-2 text-[10px] font-bold transition-colors duration-150 ${isActive ? 'text-signyellow' : 'text-white/60'}`
             }
           >
             {item.icon}

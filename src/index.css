@@ -2,30 +2,94 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Look: road signage. Direction-sign green, traffic yellow, asphalt, concrete. */
 @theme {
-  --font-sans: 'Rubik Variable', system-ui, sans-serif;
-  --color-accent: #0b84d8;
-  --color-accent-50: #eff8ff;
-  --color-accent-100: #dbeefe;
-  --color-accent-600: #0ea5e9;
-  --color-accent-700: #0b84d8;
-  --color-accent-800: #086aae;
-  /* old teal classes everywhere now render blue (geometas look) */
-  --color-teal-50: #eff8ff;
-  --color-teal-100: #dbeefe;
-  --color-teal-200: #bfe2fd;
-  --color-teal-300: #93cffb;
-  --color-teal-400: #5fb4f6;
-  --color-teal-500: #2b97ea;
-  --color-teal-600: #0b84d8;
-  --color-teal-700: #086aae;
-  --color-teal-800: #0b588d;
-  --color-teal-900: #0f4a74;
-  --color-teal-950: #0b2f4d;
+  --font-sans: 'Overpass Variable', system-ui, sans-serif;
+  --color-asphalt: #1d2124;
+  --color-concrete: #ecedea;
+  --color-sign: #00704a;
+  --color-signyellow: #f6c400;
+  --color-euband: #003399;
+  --color-accent: #00704a;
+  --color-accent-50: #e7f4ee;
+  --color-accent-100: #c9e7d8;
+  --color-accent-600: #1a8a5c;
+  --color-accent-700: #00704a;
+  --color-accent-800: #005c3d;
+  /* the old teal classes all over the app render as sign green */
+  --color-teal-50: #e7f4ee;
+  --color-teal-100: #c9e7d8;
+  --color-teal-200: #9fd3b9;
+  --color-teal-300: #6dbb95;
+  --color-teal-400: #3fa274;
+  --color-teal-500: #1a8a5c;
+  --color-teal-600: #00704a;
+  --color-teal-700: #005c3d;
+  --color-teal-800: #004a31;
+  --color-teal-900: #003a27;
+  --color-teal-950: #00241a;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  /* a real sign: coloured plate with a white line just inside the edge */
+  .sign {
+    border-radius: 14px;
+    outline: 2.5px solid #fff;
+    outline-offset: -7px;
+  }
+  /* sticker-like hard shadow */
+  .hard {
+    box-shadow: 4px 4px 0 var(--color-asphalt);
+  }
+  .hard-sm {
+    box-shadow: 3px 3px 0 var(--color-asphalt);
+  }
+  /* country chip as a tiny number plate with the blue EU band */
+  .plate {
+    display: inline-flex;
+    align-items: stretch;
+    overflow: hidden;
+    border: 1.5px solid var(--color-asphalt);
+    border-radius: 5px;
+    background: #fff;
+    color: var(--color-asphalt);
+    font-weight: 700;
+    line-height: 1;
+  }
+  .plate > .eu {
+    display: flex;
+    align-items: flex-end;
+    padding: 2px 4px 3px;
+    background: var(--color-euband);
+    color: #fff;
+    font-size: 9px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .plate > .txt {
+    padding: 5px 8px 4px;
+  }
+  /* section break: a strip of road with a dashed centre line */
+  .road {
+    height: 18px;
+    border-radius: 4px;
+    background-color: #2b3034;
+    background-image: linear-gradient(90deg, #fff 0 50%, transparent 50% 100%);
+    background-size: 44px 3px;
+    background-repeat: repeat-x;
+    background-position: 0 center;
+  }
+}
+
+@layer components {
+  /* yellow signs (Ortstafel) have a black line instead of a white one */
+  .sign-dark {
+    outline-color: var(--color-asphalt);
   }
 }

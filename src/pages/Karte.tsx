@@ -236,7 +236,7 @@ export default function Karte() {
   if (view.region) crumbs.push({ label: view.region, go: view });
 
   return (
-    <div className="fixed inset-x-0 top-[53px] bottom-[calc(57px+env(safe-area-inset-bottom))] z-10 md:top-[64px] md:bottom-0 md:left-0">
+    <div className="fixed inset-x-0 top-[56px] bottom-[calc(57px+env(safe-area-inset-bottom))] z-10 md:top-[56px] md:bottom-0 md:left-0">
       <div className="absolute inset-0 bg-zinc-100 dark:bg-zinc-950">
         <div ref={box} className="h-full w-full" />
       </div>

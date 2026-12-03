@@ -165,7 +165,7 @@ export default function Entdecken() {
         </p>
       </header>
 
-      <div className="sticky top-[60px] z-20 -mx-4 border-b border-zinc-200 bg-white/95 px-4 py-3 backdrop-blur md:top-0 md:-mx-10 md:px-10 dark:border-zinc-800 dark:bg-zinc-950/95">
+      <div className="sticky top-[56px] z-20 -mx-4 border-b-2 border-asphalt bg-concrete/95 px-4 py-3 backdrop-blur md:top-0 md:-mx-6 md:px-6 dark:border-zinc-800 dark:bg-zinc-950/95">
         <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
           <div
             role="group"
@@ -258,7 +258,7 @@ export default function Entdecken() {
           </Link>
         </div>
       ) : (
-        <div>
+        <div className="space-y-5">
           {visibleMetas.map((meta) => (
             <FeedCard
               key={meta.id}

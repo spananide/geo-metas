@@ -135,7 +135,7 @@ export default function Land() {
             {UNITS.some((u) => u.countries.includes(country.id)) && (
               <Link
                 to={`/training?einheit=${UNITS.find((u) => u.countries.includes(country.id))!.id}`}
-                className="rounded-lg bg-[#0ea5e9] px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#0b84d8]"
+                className="rounded-lg hard-sm border-2 border-asphalt bg-sign px-5 py-2.5 text-sm font-bold text-white transition-colors duration-150 hover:bg-accent-800"
               >
                 Training starten
               </Link>
@@ -239,7 +239,7 @@ export default function Land() {
               >
                 {category.name}
               </h2>
-              <div>
+              <div className="mt-4 space-y-5">
                 {items.map((m) => (
                   <MetaCard key={m.id} meta={m} />
                 ))}
