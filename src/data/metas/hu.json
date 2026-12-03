@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "EU-Kennzeichen „H“",
-  "text": "Weiß mit EU-Band „H“. Ältere Schilder: drei Buchstaben, drei Ziffern (ABC-123). Seit 2022 vier Buchstaben und drei Ziffern (AA BB-123) mit kleinem Wappen.",
+  "text": "Weiße Kennzeichen zeigen links das blaue EU-Band mit „H“ sowie drei oder vier Buchstaben vor drei Ziffern. Neuere Schilder seit 2022 tragen ein kleines Wappen.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Mittel- und Randlinien weiß.",
+  "text": "Mittelstreifen und äußere Randlinien sind durchweg weiß auf der Fahrbahn markiert. Gelbe Dauerlinien treten im Normalverkehr nicht auf.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„ő“ und „ű“",
-  "text": "Die Doppel-Akzente ő und ű gibt es nur im Ungarischen. Häufig: „utca“ (Straße), „út“ (Weg), viele Wörter mit „sz“, „gy“, „cs“.",
+  "text": "Auf Schildern erscheinen die exklusiven Doppel-Akzente „ő“ sowie „ű“ und häufig „sz“, „gy“ und „cs“. Straßen heißen meist „utca“ oder „út“.",
   "mnemonic": "Zwei Striche auf dem o = Ungarn."
  },
  {
@@ -49,7 +49,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Betonmasten mit Löchern",
-  "text": "Betonmasten mit regelmäßigen Löchern sind sehr verbreitet."
+  "text": "Entlang vieler Straßen stehen graue Betonmasten mit einer gleichmäßigen Reihe von Löchern. Diese Bauform ist im ganzen Land verbreitet."
  },
  {
   "id": "hu-landschaft",
@@ -57,6 +57,6 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Flache Tiefebene",
-  "text": "Große Teile sind flach (Große Ungarische Tiefebene) mit weiten Feldern und Alleen."
+  "text": "Weite Landstriche bestehen aus einer völlig flachen Tiefebene mit großen Äckern und Baumalleen. Höhere Berge fehlen dort am Horizont."
  }
 ]

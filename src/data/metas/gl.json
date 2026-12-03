@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Bunte Holzhäuser auf Fels",
-  "text": "Rote, blaue, gelbe Holzhäuser auf nacktem Fels, keine Bäume."
+  "text": "Kräftig rot, blau oder gelb gestrichene Holzhäuser stehen direkt auf nacktem Fels. Rund um die Siedlungen wachsen keine Bäume."
  },
  {
   "id": "gl-sprache",
@@ -13,7 +13,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Sehr lange Wörter mit vielen q",
-  "text": "Grönländisch mit sehr langen Wörtern und vielen q; daneben Dänisch."
+  "text": "Auf Schildern stehen extrem lange Wörter mit auffällig vielen „q“. Daneben finden sich häufig dänische Beschriftungen."
  },
  {
   "id": "gl-sonstiges",
@@ -21,6 +21,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Wenig Abdeckung",
-  "text": "Nur wenige Orte, vor allem Nuuk."
+  "text": "Nur wenige Orte sind abgedeckt, vor allem die Hauptstadt Nuuk."
  }
 ]

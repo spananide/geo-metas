@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "EU-Kennzeichen „LT“",
-  "text": "Weiß mit EU-Band „LT“, drei Buchstaben und drei Ziffern.",
+  "text": "Weiße Kennzeichen tragen links das blaue „LT“-Band, gefolgt von drei Buchstaben und drei Ziffern.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Sowohl Mittel- als auch Randmarkierungen auf der Fahrbahn sind weiß.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„ė“, „į“, „ų“",
-  "text": "Litauisch hat ė, į, ų, ą, ę. „gatvė“ (Straße).",
+  "text": "Auf Straßenschildern erscheint häufig „gatvė“ (Straße) zusammen mit Buchstaben wie ė, į, ų, ą und ę.",
   "confusions": [
    {
     "country": "lv",

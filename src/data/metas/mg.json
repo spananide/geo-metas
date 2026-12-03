@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Madagassisch",
-  "text": "Madagassisch mit langen Wörtern, viele Ortsnamen auf -tra, -vo."
+  "text": "Auf Schildern stehen auffällig lange Wörter, wobei Ortsnamen häufig auf „-tra“ oder „-vo“ enden."
  },
  {
   "id": "mg-sonstiges",
@@ -13,6 +13,6 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Abdeckung unsicher",
-  "text": "Ob und wo es Abdeckung gibt, ist hier nicht sicher geprüft."
+  "text": "Ob und in welchen Gebieten überhaupt Straßenbilder vorliegen, ist bislang offen. Genauere Angaben zur Verbreitung bleiben unsicher."
  }
 ]

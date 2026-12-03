@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Randlinien, Linksverkehr",
-  "text": "Gefahren wird links. Wie in Südafrika.",
+  "text": "Der Verkehr fließt auf der linken Straßenseite mit gelben Außenlinien. Die Markierungen gleichen damit dem System in Südafrika.",
   "confusions": [
    {
     "country": "za",
@@ -30,7 +30,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Gelbe Kennzeichen",
-  "text": "Gelbes Kennzeichen; nicht sicher geprüft."
+  "text": "Fahrzeuge tragen auffällig gelbe Nummernschilder. Diese Angabe ist jedoch noch unbestätigt."
  },
  {
   "id": "bw-sprache",
@@ -38,7 +38,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch und Tswana",
-  "text": "Englische Schilder."
+  "text": "Straßen- und Hinweisschilder sind in englischer Sprache verfasst. Diese Beschriftung begegnet überall im öffentlichen Raum."
  },
  {
   "id": "bw-landschaft",
@@ -46,6 +46,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Flach, Dornbusch, Kalahari",
-  "text": "Sehr flach, trocken, Dornbüsche, sandiger Boden, Rinder und Esel."
+  "text": "Die Landschaft ist extrem flach und trocken mit sandigem Boden und niedrigen Dornbüschen. Am Straßenrand laufen oft Rinder und Esel frei herum."
  }
 ]

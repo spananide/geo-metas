@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Runde Kringelschrift",
-  "text": "Singhalesisch besteht aus runden, schleifenartigen Zeichen; daneben Tamil und Englisch.",
+  "text": "Auf Schildern stehen runde, schleifenförmige singhalesische Zeichen, oft begleitet von Tamil und Englisch.",
   "mnemonic": "Kringelschrift = Sri Lanka."
  },
  {
@@ -14,7 +14,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Vorn weiß, hinten gelb",
-  "text": "Vorn weiß, hinten gelb; nicht sicher geprüft.",
+  "text": "Fahrzeuge tragen vorn weiße und hinten gelbe Nummernschilder. Dieses Farbschema ist als Hinweis noch unsicher.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -29,7 +29,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Linksverkehr",
-  "text": "Gefahren wird links. Weiße Linien.",
+  "text": "Der Verkehr fährt auf der linken Straßenseite, und die Fahrbahnmarkierungen sind weiß.",
   "visual": {
    "type": "marking",
    "center": {
@@ -48,6 +48,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Tuk-Tuks",
-  "text": "Viele Tuk-Tuks, Palmen, tropisches Grün."
+  "text": "Unzählige dreirädrige Tuk-Tuks fahren zwischen Palmen und dichtem tropischem Grün."
  }
 ]

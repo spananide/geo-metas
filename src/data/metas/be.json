@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Rote Schrift auf Weiß",
-  "text": "Weiß mit roter Schrift und rotem Rand, EU-Band „B“. Format 1-ABC-123.",
+  "text": "Weiße Nummernschilder zeigen rote Buchstaben, einen dünnen roten Rahmen und links ein blaues „B“-Band. Gängig ist das siebenteilige Format wie 1-ABC-123.",
   "mnemonic": "Belgien schreibt rot.",
   "visual": {
    "type": "plate",
@@ -22,7 +22,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Weiße Mittel- und Randlinien.",
+  "text": "Sowohl Mittellinien als auch Fahrbahnränder sind durchgängig weiß markiert.",
   "visual": {
    "type": "marking",
    "center": {
@@ -41,7 +41,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Betonplatten-Straßen",
-  "text": "Viele Landstraßen sind aus grauen Betonplatten mit Querfugen, oft in schlechtem Zustand."
+  "text": "Viele Landstraßen bestehen aus grauen Betonplatten mit regelmäßigen Querfugen. Der Belag wirkt dabei häufig geflickt oder in schlechtem Zustand."
  },
  {
   "id": "be-architektur",
@@ -49,7 +49,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Jedes Haus anders",
-  "text": "Backsteinhäuser in sehr unterschiedlichen Stilen direkt nebeneinander, oft schmal und mit Garagentor."
+  "text": "Schmale Backsteinhäuser mit Garagentoren stehen in stark wechselnden Baustilen Wand an Wand. Diese uneinheitliche Häuserzeile prägt viele Straßenzüge."
  },
  {
   "id": "be-sprache",
@@ -57,6 +57,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Niederländisch im Norden, Französisch im Süden",
-  "text": "Flandern spricht Niederländisch, Wallonien Französisch, ganz im Osten Deutsch. Brüssel ist zweisprachig beschriftet."
+  "text": "Schilder tragen im Norden (Flandern) Niederländisch, im Süden (Wallonien) Französisch und ganz im Osten Deutsch. In Brüssel stehen beide Hauptsprachen gemeinsam."
  }
 ]

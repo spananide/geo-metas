@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Blau-gelbes Band „UA“",
-  "text": "Weiß mit blau-gelbem Flaggenband und „UA“ links.",
+  "text": "Weiße Nummernschilder tragen links ein zweifarbiges Band in Blau und Gelb mit dem Kürzel „UA“. Das ist landesweit sicher.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Sowohl Mittel- als auch Randlinien auf den Fahrbahnen sind weiß aufgemalt.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Kyrillisch mit „і“, „ї“, „є“",
-  "text": "Ukrainisch nutzt і, ї, є, ґ, kein ы und э.",
+  "text": "Die kyrillische Schrift auf Schildern nutzt die Buchstaben і, ї, є und ґ, verzichtet aber auf ы und э. Das grenzt sicher von Russland ab.",
   "mnemonic": "Zwei Punkte auf dem i = Ukraine.",
   "confusions": [
    {

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Roter Rand",
-  "text": "Weiß mit rotem Rand und EU-Band „DK“, Format AB 12 345.",
+  "text": "Weiße Nummernschilder besitzen einen schmalen roten Außenrand und links das blaue EU-Band „DK“. Die Kombination folgt dem Muster AB 12 345.",
   "mnemonic": "Roter Rahmen wie die Flagge.",
   "visual": {
    "type": "plate",
@@ -22,7 +22,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Weiße Mittel- und Randlinien.",
+  "text": "Sowohl die Mittellinie als auch beide Randlinien auf den Straßen sind weiß aufgemalt.",
   "confusions": [
    {
     "country": "no",
@@ -47,7 +47,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„vej“, æ, ø, å",
-  "text": "Straßen heißen „vej“ oder „gade“.",
+  "text": "Auf Straßenschildern enden die Namen typischerweise auf „vej“ oder „gade“, dazu kommen die Zeichen æ, ø und å. Diese Schreibweise ist sicher.",
   "confusions": [
    {
     "country": "no",
@@ -65,6 +65,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Flach, Felder, Backstein",
-  "text": "Flaches Ackerland, Backsteinhöfe in Rot und Gelb, Windräder."
+  "text": "Topfebene Ackerfelder wechseln sich mit Bauernhöfen aus rotem oder gelbem Backstein ab. Am Horizont drehen sich zudem häufig Windräder."
  }
 ]

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Runde Schrift, ähnlich Thai",
-  "text": "Laotisch ähnelt Thai, wirkt aber runder und schlichter.",
+  "text": "Die geschwungene Landesschrift ähnelt den Zeichen im Nachbarland Thailand, wirkt aber runder und schlichter. Sie erscheint auf fast allen Schildern.",
   "confusions": [
    {
     "country": "th",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Wenig Markierung",
-  "text": "Rechtsverkehr, oft unmarkierte Straßen."
+  "text": "Der Verkehr fährt rechts, und viele Straßen haben gar keine Bodenmarkierungen."
  },
  {
   "id": "la-kennzeichen",
@@ -27,7 +27,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Gelbe Kennzeichen",
-  "text": "Privatwagen haben meist gelbe Kennzeichen; nicht sicher geprüft."
+  "text": "Privatwagen tragen meist gelbe Nummernschilder, allerdings nicht durchgängig sicher belegt."
  },
  {
   "id": "la-landschaft",
@@ -35,6 +35,6 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Bergig und grün",
-  "text": "Bergiges, dicht bewachsenes Land, Holzhäuser."
+  "text": "Dicht begrünte Bergzüge umgeben die Straßen, an denen schlichte Holzhäuser stehen. Das gebirgige Profil prägt das Land meistens."
  }
 ]

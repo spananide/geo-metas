@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Weiß mit Flagge und „GH“",
-  "text": "Weißes Kennzeichen mit Regionskürzel (z. B. GR für Greater Accra) und kleiner Flagge.",
+  "text": "Weiße Nummernschilder zeigen eine kleine Landesflagge sowie ein Regionskürzel wie „GR“ für Greater Accra. Das weiße Format ist bei Pkw üblich.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Rechtsverkehr, weiße Linien",
-  "text": "Rechtsverkehr, weiße Mittellinien, Ränder oft gelb.",
+  "text": "Gefahren wird auf der rechten Seite mit weißen Mittellinien und oft gelben Außenstreifen. Diese Farbaufteilung hilft bei der Einordnung.",
   "visual": {
    "type": "marking",
    "center": {
@@ -38,7 +38,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch",
-  "text": "Englische Schilder, viele Kirchenwerbung und Sprüche auf Läden."
+  "text": "Schilder sind auf Englisch verfasst, zudem fallen häufige Kirchenplakate und religiöse Sprüche auf Ladenfassaden auf. Beides prägt fast jeden Ort."
  },
  {
   "id": "gh-landschaft",
@@ -46,6 +46,6 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Rote Erde, Palmen",
-  "text": "Rote Erde, Palmen, im Norden Savanne."
+  "text": "Auffallend rote Erde und zahlreiche Palmen prägen das Straßenbild im Süden. Weiter nördlich geht die Landschaft in offenere Savanne über."
  }
 ]

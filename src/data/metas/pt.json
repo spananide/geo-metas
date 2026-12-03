@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbes Band rechts",
-  "text": "Weiß mit EU-Band „P“ links und einem gelben Band rechts (Jahr und Monat). Format AA-12-BB.",
+  "text": "Weiße Nummernschilder zeigen links ein blaues „P“-Band und rechts einen gelben Streifen mit Zulassungsdatum. Die Zeichenfolge folgt dem Muster AA-12-BB.",
   "mnemonic": "Gelber Streifen rechts = Portugal.",
   "visual": {
    "type": "plate",
@@ -22,7 +22,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Weiße Mittel- und Randlinien.",
+  "text": "Sowohl die Mittellinie als auch die Ränder der Fahrbahn sind weiß markiert.",
   "visual": {
    "type": "marking",
    "center": {
@@ -41,7 +41,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„Rua“, „ã“ und „õ“",
-  "text": "Portugiesisch: „Rua“, „Avenida“, Endungen auf -ção, Tilde auf ã und õ.",
+  "text": "Straßenschilder nennen „Rua“ oder „Avenida“, Texte zeigen oft „-ção“ sowie Tilden über „ã“ und „õ“. Diese Kombination trennt die Sprache klar vom Spanischen.",
   "confusions": [
    {
     "country": "es",
@@ -59,7 +59,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Eukalyptus",
-  "text": "Viel Eukalyptus und Kiefern im Norden und in der Mitte, Korkeichen im Süden."
+  "text": "Helle Eukalyptusbäume und Kiefern prägen Wälder im Norden und Zentrum. Im trockeneren Süden dominieren stattdessen knorrige Korkeichen."
  },
  {
   "id": "pt-strassen",
@@ -67,6 +67,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Pflastermosaik",
-  "text": "Gehwege aus kleinen weißen und schwarzen Pflastersteinen (calçada portuguesa)."
+  "text": "Gehwege sind kunstvoll aus kleinen weißen und schwarzen Natursteinen gepflastert. Dieses traditionelle Steinmosaik zieht sich durch viele Orte."
  }
 ]

@@ -6,7 +6,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Weißes Schild mit orangem Punkt links",
-    "text": "Die Kennzeichen sind weiß mit schwarzer Schrift (ein Buchstabe und vier Ziffern) sowie blauem Landesnamen darunter. In der Street-View-Verpixelung erscheint das Wappen auf der linken Seite als charakteristischer oranger Punkt, der in Europa einzigartig ist.",
+    "text": "Weiße Kennzeichen zeigen schwarze Zeichen und links durch die Verpixelung einen auffälligen orangen Wappen-Punkt. In Europa ist dieser orange Fleck links einzigartig.",
     "mnemonic": "Weißes Schild + oranger Klecks links = Pyrenäen-Kleinstaat",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/A_9723_Andorra_license_plate.jpg/960px-A_9723_Andorra_license_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -23,7 +23,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Mittellange Antenne auf dem Kamerafahrzeug",
-    "text": "Bei Aufnahmen der Generation 3 ist auf dem Google-Fahrzeug stets eine mittelkurze Dachantenne sichtbar. Da Generation 3 den Großteil des Landes abdeckt, ist diese Antenne in den engen Bergtälern ein sehr verlässlicher Hinweis.",
+    "text": "Auf dem Kamerawagen sitzt bei Gen-3-Aufnahmen stets eine mittelkurze Dachantenne. Da Gen 3 den Großteil der engen Bergtäler abdeckt, ist sie ein verlässlicher Hinweis.",
     "image": null,
     "source": "https://www.plonkit.net/andorra"
   },
@@ -34,7 +34,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Nur Kamera-Generationen 2 und 3",
-    "text": "Das Straßennetz wurde ausschließlich mit Kameras der Generationen 2 und 3 erfasst, neuere Aufnahmen der Generation 4 fehlen völlig. Generation 3 überwiegt deutlich, während die ältere Generation 2 fast nur noch auf wenigen kleineren Nebenstraßen zu finden ist.",
+    "text": "Alle Bilder stammen aus Generation 2 oder 3, moderne Gen-4-Aufnahmen fehlen komplett. Gen 3 überwiegt stark, während Gen 2 nur auf wenigen Nebenstraßen vorkommt.",
     "image": null,
     "source": "https://www.plonkit.net/andorra"
   },
@@ -45,7 +45,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Viele Schneemobil-Aufnahmen in Skigebieten",
-    "text": "Besonders auf Skipisten und in Wintersportorten gibt es ungewöhnlich viele Trekker-Aufnahmen der Generation 2 im Schnee. Gemessen an der geringen Landesfläche ist die Dichte solcher Pistenaufnahmen hier weltweit am höchsten.",
+    "text": "Ungewöhnlich viele Gen-2-Trekker zeigen verschneite Skipisten und Wintersportorte. Bezogen auf die geringe Fläche ist diese Dichte an Pistenbildern weltweit am höchsten.",
     "image": null,
     "source": "https://www.plonkit.net/andorra"
   },
@@ -56,7 +56,7 @@
     "difficulty": "einsteiger",
     "reliability": "meistens",
     "title": "Buntes Herbstlaub an Laubbäumen",
-    "text": "Sämtliche Aufnahmen der Generation 3 entstanden im Oktober, weshalb viele Laubbäume in Gelb-, Orange- und Rottönen gefärbt sind. Zusammen mit steilen Gebirgshängen weist diese Herbststimmung rasch in das richtige Gebiet.",
+    "text": "Viele Laubbäume leuchten in Gelb, Orange und Rot, weil alle Gen-3-Bilder aus dem Oktober stammen. Zusammen mit steilen Berghängen grenzt diese Herbststimmung rasch ein.",
     "image": null,
     "source": "https://www.plonkit.net/andorra"
   },
@@ -67,7 +67,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Traditionelle graue Steinhäuser mit Schieferdach",
-    "text": "Fast überall im Land prägen Gebäude aus dunklem Bruchstein mit grauen Schieferdächern und dunklen Holzelementen das Ortsbild. Sowohl historische Dorfkerne als auch viele moderne Wohnbauten greifen diesen Baustil auf.",
+    "text": "Gebäude aus dunklem Bruchstein tragen graue Schieferdächer und dunkle Holzelemente. Sowohl alte Dorfkerne als auch moderne Wohnbauten greifen diesen Baustil auf.",
     "confusions": [
       {
         "country": "es",
@@ -93,7 +93,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Farbige Schneestangen aus Holz am Straßenrand",
-    "text": "Entlang von Berg- und Passstraßen stehen Schneestangen aus Holz, die ganz unterschiedlich farbig gestrichen sein können. Sie markieren den Straßenverlauf im Winter bei hoher Schneedecke.",
+    "text": "An Berg- und Passstraßen stehen schmale Holzstangen in verschiedenen Farben am Straßenrand. Sie markieren bei hohem Schnee im Winter den genauen Verlauf der Fahrbahn.",
     "image": null,
     "source": "https://www.plonkit.net/andorra"
   },
@@ -104,7 +104,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Weißer Leitpfosten mit orangem Reflektor",
-    "text": "An Hauptstraßen stehen gelegentlich weiße Leitpfosten mit schwarzem Band und einem orangen Reflektor. Da genau dieser Pfostentyp auch jenseits der Südgrenze vorkommt, sollte man immer auf Sprache und Umgebung achten.",
+    "text": "An Hauptstraßen stehen vereinzelt weiße Leitpfosten mit schwarzem Band und orangem Reflektor. Da derselbe Typ auch jenseits der Südgrenze steht, entscheidet die Sprache.",
     "confusions": [
       {
         "country": "es",
@@ -121,7 +121,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Katalanisch mit „i“ statt „y“ und „l·l“",
-    "text": "Alleinige Amtssprache ist Katalanisch, erkennbar am Wort „i“ für „und“ (statt spanisch „y“), vielen Wörtern mit Konsonant am Ende sowie der Schreibweise „l·l“ mit Mittelpunkt. Im Gegensatz zu Spanien taucht Spanisch auf öffentlichen Tafeln praktisch nicht auf.",
+    "text": "Öffentliche Tafeln sind katalanisch: „i“ statt „y“ für „und“, Wörter enden oft auf Konsonant oder zeigen „l·l“. Im Gegensatz zu Spanien fehlt Spanisch fast völlig.",
     "mnemonic": "„i“ statt „y“ und der Punkt im „l·l“ zeigen Katalanisch",
     "confusions": [
       {
@@ -144,7 +144,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Straßenschilder mit dem Wort „Carrer“",
-    "text": "Statt „Calle“ oder „Rue“ tragen Straßennamensschilder fast immer das katalanische Wort „Carrer“ für Straße. Häufig sind die Schilder direkt an den steinernen Häuserwänden in engen Gassen befestigt.",
+    "text": "An steinernen Hauswänden in engen Gassen hängen Straßentafeln mit dem katalanischen „Carrer“. Spanisches „Calle“ oder französisches „Rue“ fehlen hier.",
     "confusions": [
       {
         "country": "es",
@@ -166,7 +166,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Kilometertafeln mit Kürzeln CG und CS",
-    "text": "Entlang der Überlandstraßen stehen Kilometertafeln mit den Kürzeln „CG“ (Carretera General, roter Balken) oder „CS“ (Carretera Secundària, grüner Balken) über der Angabe „Km.“. Auch wenn die Tafelform an Spanien erinnert, sind diese Straßenkürzel hier eindeutig.",
+    "text": "Kilometertafeln zeigen einen roten Balken mit „CG“ oder einen grünen mit „CS“ über der Kilometerzahl. Trotz spanischer Form sind diese beiden Kürzel eindeutig.",
     "confusions": [
       {
         "country": "es",
@@ -188,7 +188,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Gelbe Reflektoren an Metallleitplanken",
-    "text": "In den Profilen der stählernen Leitplanken sitzen kleine gelbe Reflektoren. Innerhalb Europas setzen sonst nur noch Spanien und Belgien gelbe Leitplanken-Reflektoren ein.",
+    "text": "In den Mulden der stählernen Leitplanken sitzen kleine gelbe Reflektoren. In Europa verwenden sonst nur noch Spanien und Belgien diese gelben Einsätze.",
     "confusions": [
       {
         "country": "es",
@@ -209,7 +209,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Gelbe und türkisgrüne Leitkegel",
-    "text": "An Baustellen und Straßensperrungen stehen landesweit auffällige gelbe oder türkisgrüne Leitkegel statt der in den meisten Nachbarländern üblichen orangefarbenen Kegel.",
+    "text": "An Baustellen stehen auffällige gelbe oder türkisgrüne Leitkegel am Straßenrand. In den Nachbarländern sind stattdessen fast immer orangefarbene Kegel üblich.",
     "image": null,
     "source": "https://www.plonkit.net/andorra"
   },
@@ -220,7 +220,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Fußgängerschilder mit acht Zebrastreifen",
-    "text": "Dreieckige Warnschilder vor Fußgängerüberwegen zeigen genau acht weiße Streifen unter dem Fußgänger-Symbol. In Europa besitzt sonst nur noch Spanien acht Streifen auf diesem Schild.",
+    "text": "Dreieckige Warnschilder für Fußgänger zeigen genau acht weiße Streifen unter der Figur. In Europa hat sonst nur Spanien acht Streifen auf diesem Schild.",
     "confusions": [
       {
         "country": "es",
@@ -242,7 +242,7 @@
     "difficulty": "einsteiger",
     "reliability": "meistens",
     "title": "Weiße Fahrbahnmarkierungen in engen Tälern",
-    "text": "Die Gebirgsstraßen führen durch enge Täler und besitzen weiße Randlinien sowie weiße, gestrichelte oder durchgezogene Mittellinien. Damit lassen sich Regionen mit gelben Mittellinien direkt ausschließen.",
+    "text": "Gebirgsstraßen durch enge Täler tragen weiße Randlinien sowie weiße, gestrichelte oder durchgezogene Mittellinien. Gelbe Mittellinien kommen hier nicht vor.",
     "confusions": [
       {
         "country": "es",
@@ -268,7 +268,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Enge Hochgebirgstäler mit Skiorten und Einkaufszentren",
-    "text": "Die Siedlungen reihen sich tief eingeschnitten entlang der steilen Pyrenäentäler rund um die Valira-Flüsse auf. Charakteristisch sind zudem zahlreiche Skiorte, Seilbahnen sowie eine auffallend hohe Dichte an Tankstellen und zollfreien Einkaufshäusern.",
+    "text": "Siedlungen drängen sich in tiefen Pyrenäentälern zwischen steilen Hängen, Seilbahnen und Skiorten. Zudem fallen ungewöhnlich viele Tankstellen und Einkaufshäuser auf.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Valley_of_Valira_d%27Orient_%281%29.jpg/960px-Valley_of_Valira_d%27Orient_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Krzysztof Golik",
@@ -284,7 +284,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Länderdomain .ad und sechsstellige Telefonnummern",
-    "text": "Auf Geschäftsschildern, Plakaten und Lieferwagen finden sich Internetadressen mit der Endung „.ad“ sowie kurze, sechsstellige Telefonnummern (Mobilnummern beginnen mit 3 oder 6, Festnetz mit 7 oder 8; Landesvorwahl +376).",
+    "text": "Läden und Lieferwagen zeigen Webadressen auf „.ad“ sowie kurze, sechsstellige Rufnummern. Mobilnummern starten mit 3 oder 6, Festnetz mit 7 oder 8 nach der Vorwahl +376.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Andorra_Telecom_Booth_in_2021.02.jpg/960px-Andorra_Telecom_Booth_in_2021.02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "CAPTAIN RAJU",
@@ -300,7 +300,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Dicht bebaute Talstadt auf über 1.000 Metern",
-    "text": "Die Hauptstadt ist mit 1.023 Metern die höchstgelegene Hauptstadt Europas und liegt dicht bebaut in einem engen Gebirgskessel. Aus nahezu jeder Straße blickt man unmittelbar auf steil aufragende, bewaldete Bergflanken.",
+    "text": "Eine dicht bebaute Stadt füllt einen engen Gebirgskessel, eingerahmt von steilen, bewaldeten Bergflanken aus jeder Straße. Andorra la Vella liegt über 1000 Meter hoch.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Andorra_la_Vella_-_31320056377.jpg/960px-Andorra_la_Vella_-_31320056377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Fernando Prada Sanroman",
@@ -316,7 +316,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Gläserner Spitz-Turm und Riesenrad im Zentrum",
-    "text": "Im städtischen Kern rund um die Hauptstadt (Gemeinde Escaldes-Engordany) überragt der 80 Meter hohe, spitze Glasturm der Therme Caldea als höchstes Bauwerk des Landes die Dächer. In Street View fällt dort oft auch ein großes weißes Riesenrad ins Auge.",
+    "text": "Ein 80 Meter hoher, spitzer Glasturm überragt die Dächer, oft ergänzt durch ein großes weißes Riesenrad. Diese Silhouette prägt das Zentrum von Escaldes-Engordany.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Caldea_vista_de_la_n%C3%B2ria_d%27Escaldes.JPG/960px-Caldea_vista_de_la_n%C3%B2ria_d%27Escaldes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Boigandorra",
@@ -332,7 +332,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Hochalpiner Grenzort voller Läden oberhalb der Baumgrenze",
-    "text": "Der östliche Ski- und Einkaufsort Pas de la Casa liegt auf rund 2.080 Metern Höhe direkt an der Grenze zu Frankreich. Man erkennt ihn sofort an den dicht aneinander gereihten Geschäften und Hotels sowie den völlig baumlosen Berghängen rundherum.",
+    "text": "Dicht gereihte Geschäfte und Hotels liegen direkt unter völlig baumlosen, kahlen Berghängen. Das ist der Grenzort Pas de la Casa in Encamp auf über 2000 Metern.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/View_of_Pas_de_la_Casa_%281%29.jpg/960px-View_of_Pas_de_la_Casa_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Krzysztof Golik",

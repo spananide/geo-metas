@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Bemalte Fensterrahmen",
-  "text": "Traditionelle Häuser mit bunt bemalten Holzfenstern und flachen Dächern."
+  "text": "Traditionelle Gebäude besitzen flache Dächer und auffällig bunt verzierte Holzrahmen um die Fenster. Dieser Baustil prägt sowohl Dörfer als auch größere Orte."
  },
  {
   "id": "bt-sprache",
@@ -13,7 +13,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Dzongkha in tibetischer Schrift",
-  "text": "Tibetische Schrift mit Punkten zwischen den Silben, dazu Englisch."
+  "text": "Auf Schildern steht neben Englisch eine geschwungene Schrift mit regelmäßigen kleinen Punkten zwischen den Silben."
  },
  {
   "id": "bt-markierungen",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Linksverkehr in den Bergen",
-  "text": "Gefahren wird links. Schmale Bergstraßen."
+  "text": "Auf engen, kurvenreichen Bergstraßen herrscht Linksverkehr."
  },
  {
   "id": "bt-kennzeichen",
@@ -29,6 +29,6 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Rote Kennzeichen",
-  "text": "Privatwagen mit roten Kennzeichen; nicht sicher geprüft."
+  "text": "Privatwagen tragen rote Nummernschilder, allerdings ist die Verbreitung noch unsicher."
  }
 ]

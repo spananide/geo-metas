@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Linksverkehr, australische Schilder",
-  "text": "Gefahren wird links. Australische Schilder und Markierungen.",
+  "text": "Der Verkehr rollt links, während Straßenschilder und Fahrbahnlinien dem australischen Standard folgen.",
   "visual": {
    "type": "marking",
    "center": {
@@ -24,7 +24,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Eigene Kennzeichen",
-  "text": "Eigene Inselkennzeichen; nicht sicher geprüft."
+  "text": "Fahrzeuge tragen vermutlich eigene lokale Nummernschilder. Genaueres zu Farbe und Gestaltung ist allerdings noch unsicher."
  },
  {
   "id": "cx-sprache",
@@ -32,6 +32,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Englisch, chinesische und malaiische Schrift",
-  "text": "Englisch, dazu chinesische Tempel und Moscheen. Regenwald."
+  "text": "Zwischen dichtem Regenwald stehen englische Schilder neben chinesischen Tempeln und Moscheen."
  }
 ]

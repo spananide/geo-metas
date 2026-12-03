@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "EU-Kennzeichen „SLO“ mit Stadtwappen",
-  "text": "Weiß mit EU-Band „SLO“, Städtekürzel (z. B. LJ) und kleinem Wappen.",
+  "text": "Weiße Schilder zeigen links das blaue EU-Band mit „SLO“, gefolgt von einem Städtekürzel wie „LJ“ und einem kleinen Wappen.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Die aufgemalten Linien zur Markierung der Fahrbahn sind weiß.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Nur „č“, „š“, „ž“, kein „ć“",
-  "text": "Slowenisch hat č, š und ž, aber kein ć und đ. „ulica“, „cesta“.",
+  "text": "Die Landessprache nutzt die Buchstaben „č“, „š“ und „ž“, aber kein „ć“ oder „đ“. Typische Straßenwörter sind „ulica“ und „cesta“.",
   "confusions": [
    {
     "country": "hr",

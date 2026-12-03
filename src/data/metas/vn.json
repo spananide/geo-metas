@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Mehrere Akzente auf einem Buchstaben",
-  "text": "Lateinschrift mit sehr vielen Tonzeichen (ơ, ư, đ, ạ, ế …).",
+  "text": "Schilder nutzen lateinische Buchstaben mit ungewöhnlich vielen Ton- und Häkchenzeichen wie ơ, ư, đ, ạ oder ế.",
   "mnemonic": "Zwei Akzente auf einem Buchstaben = Vietnam."
  },
  {
@@ -14,7 +14,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Mopeds überall",
-  "text": "Mopeds in großen Mengen."
+  "text": "Sehr große Mengen an Mopeds prägen das gesamte Straßenbild."
  },
  {
   "id": "vn-sonstiges",
@@ -22,6 +22,6 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Abdeckung unsicher",
-  "text": "Ob und wo es offizielle Abdeckung gibt, ist hier nicht sicher geprüft."
+  "text": "Ob und wo es offizielle Straßenaufnahmen gibt, ist bislang nicht sicher geklärt."
  }
 ]

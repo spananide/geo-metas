@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Offene Fale-Häuser",
-  "text": "Traditionelle offene Rundhäuser (Fale), bunte Kirchen."
+  "text": "Traditionelle offene Rundhäuser, sogenannte Fale, stehen neben bunten Kirchen."
  },
  {
   "id": "as-sprache",
@@ -13,7 +13,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Samoanisch und Englisch",
-  "text": "Samoanisch mit vielen Vokalen und ʻ, US-Schilder."
+  "text": "Wörter auf Schildern haben sehr viele Vokale und den Haken ʻ. Die Verkehrsschilder folgen dem US-Stil."
  },
  {
   "id": "as-kennzeichen",
@@ -21,7 +21,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "US-Format",
-  "text": "Kennzeichen im US-Format mit „American Samoa“.",
+  "text": "Autokennzeichen sind kurz und rechteckig statt langer europäischer Schilder. Meist steht darauf der Name des Gebiets.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -36,7 +36,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Gelbe Mitte",
-  "text": "Gelbe Mittellinien wie in den USA; nicht sicher geprüft.",
+  "text": "Die Mittellinien sind gelb wie in den USA. Weitere Details dazu sind allerdings unsicher.",
   "visual": {
    "type": "marking",
    "center": {

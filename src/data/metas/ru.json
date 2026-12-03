@@ -6,7 +6,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Rein weiße Schilder mit Regionskasten rechts",
-    "text": "Die Kennzeichen sind komplett weiß mit schwarzer Schrift und besitzen kein blaues Band am linken Rand. Rechts ist ein abgetrennter Kasten mit zwei- oder dreistelliger Regionsnummer, dem Kürzel RUS und meist einer kleinen Trikolore aufgedruckt.",
+    "text": "Kennzeichen sind komplett weiß ohne blaues Band links. Im abgetrennten Kasten rechts stehen eine Regionsnummer, das Kürzel RUS und meist eine kleine Trikolore.",
     "mnemonic": "Weiß ohne EU-Balken links, dafür Regionszahl im Kasten rechts.",
     "confusions": [
       {
@@ -29,7 +29,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Alphabetisch sortierte Regionszahlen auf Fahrzeugen",
-    "text": "In älteren Gen-3-Aufnahmen sind unzensierte Kennzeichen häufiger, zudem stehen die Regionscodes oft groß auf der Rückseite von Lkw und Transportern. Die Nummern sind innerhalb der Verwaltungstypen alphabetisch geordnet (Republiken ab 01 wie Adygeja, Regionen ab 22, Oblaste ab 28 wie Amur), wobei bei dreistelligen Codes die erste Ziffer wegfällt (z. B. 123 entspricht 23 für Krasnodar).",
+    "text": "Große zweistellige Regionsnummern stehen oft hinten auf Lkw und Transportern. Innerhalb der Verwaltungstypen sind sie alphabetisch geordnet, ab 01 für Republiken.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/4373_Russian_license_plate_Toyota_car.jpg/960px-4373_Russian_license_plate_Toyota_car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Rakoon",
@@ -45,7 +45,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Kyrillisch mit „ы“, „э“, „ё“ und „ъ“",
-    "text": "Auf Schildern und Ladenfronten steht kyrillische Schrift mit den charakteristischen Buchstaben ы, э, ё und ъ. Während ъ auch im Bulgarischen und ё im Mongolischen vorkommt, fehlen ы und э sowohl im Ukrainischen als auch im Bulgarischen; selten taucht diese Sprache allerdings auch in der Ukraine und im Osten Estlands auf.",
+    "text": "Schilder tragen Kyrillisch mit den Buchstaben ы, э, ё und ъ. Im Ukrainischen und Bulgarischen fehlen ы und э, selten tauchen sie auch dort oder in Ost-Estland auf.",
     "mnemonic": "ы und э zusammen schließen Ukraine und Bulgarien sofort aus.",
     "confusions": [
       {
@@ -67,7 +67,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Adresszusätze „улица“ (ул.) und „город“ (г.)",
-    "text": "Straßennamen tragen auf Schildern das Wort „улица“ (abgekürzt „ул.“), Ortsnamen oft den Zusatz „город“ (abgekürzt „г.“) für Stadt. Damit lassen sich Adressen klar vom Ukrainischen abgrenzen, das „вулиця“ („вул.“) und „місто“ („м.“) nutzt, während „улица“ auch in Bulgarien und anderen slawischen Ländern vorkommt.",
+    "text": "Auf Schildern stehen bei Straßen „улица“ und bei Städten oft „город“ als Zusatz. Das Ukrainische nutzt stattdessen „вулиця“ und „місто“, Bulgarien kennt nur „улица“.",
     "confusions": [
       {
         "country": "ua",
@@ -93,7 +93,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Drei typische Leitpfostenformen am Fahrbahnrand",
-    "text": "Am Straßenrand stehen vor allem drei Leitpfostentypen: ein Modell mit schwarzer Kappe und senkrechtem rotem Reflektor darunter, ein klassischer Pfosten mit diagonalem schwarzem Band wie in Deutschland sowie eine sehr dünne Variante auf einem Stab.",
+    "text": "Am Rand stehen Pfosten mit schwarzer Kappe und senkrechtem rotem Reflektor, solche mit schrägem schwarzem Band wie in Deutschland oder dünne auf einem Stab.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Stolbik_r.JPG/960px-Stolbik_r.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Ecolm",
@@ -109,7 +109,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Sehr dünne Reflektoraufsätze auf schmalen Stäben",
-    "text": "Extrem schmale Leitpfosten, bei denen der Reflektorkopf auf einem dünnen Stab sitzt, treten vor allem im östlichen Landesteil ab etwa Omsk auf. Daneben bleiben die regulären breiteren Leitpfosten im Osten weiterhin zahlreich vorhanden.",
+    "text": "Sehr schmale Leitpfosten tragen ihren Reflektorkopf oben auf einem dünnen Stab. Sie stehen meist ab Omsk in Sibirien und im Fernen Osten neben regulären Pfosten.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -120,7 +120,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Dichte Reihen vieler Leitpfosten an Kreuzungen",
-    "text": "An Einmündungen und Kreuzungen stehen häufig ungewöhnlich viele Leitpfosten dicht hintereinander am Straßenrand. Dieses gehäufte Auftreten von Pollern an Abzweigen ist ein schnelles Erkennungsmerkmal entlang von Überlandstraßen.",
+    "text": "An Einmündungen und Abzweigen stehen oft ungewöhnlich viele Leitpfosten dicht hintereinander am Straßenrand. Entlang von Überlandstraßen ist diese Häufung sehr typisch.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -131,7 +131,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Auffallend breite Einmündungen und Kreuzungen",
-    "text": "Viele Straßenkreuzungen und Abzweige wirken im Vergleich zu anderen Ländern überproportional weitläufig und breit ausgebaut. Sie sind oft zusätzlich von langen Leitpfostenreihen gesäumt.",
+    "text": "Kreuzungen und Abzweige sind auffällig weitläufig und breit ausgebaut. Häufig säumen zusätzlich lange Reihen aus Leitpfosten den Straßenrand.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -142,7 +142,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Schwarz gestrichener unterer Teil der Schildermasten",
-    "text": "Der untere Abschnitt von Verkehrsschild-Pfosten ist sehr häufig schwarz lackiert. Dieses Merkmal kommt landesweit oft vor und tritt ähnlich auch in Kasachstan auf.",
+    "text": "Der untere Abschnitt vieler Verkehrsschild-Pfosten ist schwarz lackiert. Das kommt landesweit vor und tritt ähnlich auch in Kasachstan auf.",
     "confusions": [
       {
         "country": "kz",
@@ -159,7 +159,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Quadratische Betonmasten entlang der Straße",
-    "text": "Als Strom- und Telegrafenmasten dominieren rechteckige bis quadratische Betonpfosten ohne Lochmuster. Sie sind ein Basismerkmal im gesamten Land, kommen aber auch in mehreren anderen postsowjetischen Staaten vor.",
+    "text": "Entlang der Straßen stehen rechteckige bis quadratische Betonmasten ohne Löcher. Sie sind überall verbreitet, treten aber auch in anderen postsowjetischen Staaten auf.",
     "confusions": [
       {
         "country": "ua",
@@ -185,7 +185,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Beton-Stützfüße heben Holzmasten über den Boden",
-    "text": "Am unteren Ende von Strommasten sitzen oft schräge oder klotzförmige Betonstützen, die besonders Holzmasten leicht über dem Erdreich halten. Ähnliche Konstruktionen kommen allerdings auch in einigen Ländern Mittel- und Osteuropas vor.",
+    "text": "Am Fuß vieler Holzmasten sitzen schräge oder klotzförmige Betonstützen, die den Mast über dem Boden halten. Ähnliches gibt es aber auch in Mittel- und Osteuropa.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -196,7 +196,7 @@
     "difficulty": "einsteiger",
     "reliability": "meistens",
     "title": "Schwarz-weiß gestreifte Warntafeln an Masten",
-    "text": "Entlang von Fernstraßen, besonders im europäischen Landesteil, sind an Straßenmasten häufig schwarz-weiß gestreifte Markierungstafeln angebracht.",
+    "text": "An Straßenmasten entlang von Fernstraßen hängen häufig schwarz-weiß gestreifte Markierungstafeln. Besonders oft kommen sie im europäischen Teil vor.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -207,7 +207,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Schwarzes oder weißes Auto mit langer Antenne",
-    "text": "In der Street-View-Generation 3 tauchen hauptsächlich ein schwarzes und ein weißes Kamerafahrzeug mit jeweils langer Dachantenne auf, seltener eine kurze Antenne ohne sichtbares Auto. Schwarze und weiße Wagen mit langer Antenne sind hier deutlich typischer als im übrigen Europa.",
+    "text": "In Gen 3 ist meist ein schwarzes oder weißes Kamerafahrzeug mit langer Dachantenne sichtbar, seltener nur eine kurze Antenne. Im übrigen Europa ist das viel seltener.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -218,7 +218,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Fußgängerschild mit drei Streifen und gelbem Rand",
-    "text": "Das blaue Fußgängerüberwegs-Schild zeigt ein schlicht gezeichnetes Strichmännchen auf drei Zebrastreifen und besitzt meist einen leuchtend gelben Rahmen. Dieses Grunddesign teilen sich auch Länder wie die Ukraine, Litauen, die Mongolei, Kasachstan und Kirgisistan.",
+    "text": "Das blaue Fußgängerschild zeigt ein Strichmännchen auf drei Zebrastreifen mit meist leuchtend gelbem Rahmen. Dasselbe Design nutzen etwa auch die Ukraine und Kasachstan.",
     "confusions": [
       {
         "country": "ua",
@@ -244,7 +244,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Abwechselnd weiß und gelb gestreifte Zebrastreifen",
-    "text": "Fußgängerüberwege sind auf dem Asphalt sehr häufig abwechselnd mit weißen und gelben Balken markiert. Außerhalb des Landes ist dieses Muster vor allem in Kasachstan weit verbreitet.",
+    "text": "Zebrastreifen auf dem Asphalt wechseln sich sehr häufig mit weißen und gelben Balken ab. Außerhalb des Landes ist dieses Muster vor allem in Kasachstan verbreitet.",
     "mnemonic": "Zebrastreifen in Weiß-Gelb statt reinem Weiß.",
     "confusions": [
       {
@@ -267,7 +267,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Schwarz-weiß gestreifte Leitplanken und Bordsteine",
-    "text": "Leitplanken, Brückengeländer und Bordsteinkanten sind besonders an Brücken, Kurven und in Städten oft auffällig schwarz-weiß gestreift angemalt.",
+    "text": "Leitplanken, Brückengeländer und Bordsteine sind oft auffällig schwarz-weiß gestreift gestrichen. Dieses Muster tritt besonders an Brücken, Kurven und in Städten auf.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -278,7 +278,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Große rechteckige Beton-Wohnblocks in Städten",
-    "text": "Städtische Wohnviertel werden stark von schlichten, quaderförmigen Plattenbauten aus Beton geprägt. In wohlhabenderen Innenstädten und Neubaugebieten finden sich dazwischen zunehmend moderne Apartmenthäuser.",
+    "text": "Städtische Viertel werden von schlichten, quaderförmigen Beton-Plattenbauten geprägt. In wohlhabenderen Zentren und Neubaugebieten stehen dazwischen moderne Wohnhäuser.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/1-510_%D0%BF%D0%BE_%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D1%83_%D0%97%D0%B0%D0%BC%D0%BE%D1%80%D1%91%D0%BD%D0%BE%D0%B2%D0%B0%2C_41.jpg/960px-1-510_%D0%BF%D0%BE_%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D1%83_%D0%97%D0%B0%D0%BC%D0%BE%D1%80%D1%91%D0%BD%D0%BE%D0%B2%D0%B0%2C_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "ЛеАЗ-1977",
@@ -294,7 +294,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Einfache ländliche Holzhäuser mit Blechdächern",
-    "text": "In Dörfern und Vororten bestehen die meisten Wohnhäuser aus schlichten Holz- oder Blockbauten, die überwiegend mit Wellblech oder Metalldächern gedeckt sind.",
+    "text": "Dörfer und Vororte bestehen meist aus schlichten Holz- oder Blockhäusern mit Wellblech- oder Metalldächern. Diese Bauweise prägt fast alle ländlichen Siedlungen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Russian_wooden_house_village_between_Peter_%26_Moscow.jpg/960px-Russian_wooden_house_village_between_Peter_%26_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Rakoon",
@@ -310,7 +310,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Reich verzierte, oft blaue Holz-Fensterrahmen",
-    "text": "Traditionelle Blockhäuser tragen rund um die Fenster aufwendig geschnitzte Holzverzierungen (Nalitschniki), die besonders häufig hellblau oder bunt gestrichen sind.",
+    "text": "Rund um die Fenster traditioneller Blockhäuser sitzen aufwendig geschnitzte Holzrahmen, sogenannte Nalitschniki. Besonders häufig sind sie hellblau oder bunt gestrichen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Russia_-_windows_of_the_building_-_021.jpg/960px-Russia_-_windows_of_the_building_-_021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Dmitry Makeev",
@@ -326,7 +326,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Oberirdisch verlegte Fernwärmerohre auf Stützen",
-    "text": "In Städten und Siedlungen verlaufen isolierte Versorgungsrohre oft offen oberirdisch und werden von senkrechten Stahlstützen über Einfahrten oder Gehwegen gehalten. Ähnliche Leitungen sieht man auch in Georgien und seltener in der Ukraine.",
+    "text": "Isolierte Versorgungsrohre verlaufen offen über der Erde auf senkrechten Stahlstützen über Wegen und Einfahrten. Ähnliche Rohre gibt es in Georgien und der Ukraine.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -337,7 +337,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Weiße Birken und dichte reine Birkenwälder",
-    "text": "Birken mit weiß abblätternder Rinde sind weit verbreitet, fehlen im europäischen Teil aber meist im äußersten Süden und ganz im Norden. Stehen sie extrem dicht beieinander oder bilden reine Birkenwälder, deutet das stark auf Gebiete östlich des Urals zwischen Tscheljabinsk und Nowosibirsk hin.",
+    "text": "Birken mit weiß abblätternder Rinde wachsen fast überall außer ganz im Norden und Süden. Dichte, reine Birkenwälder liegen meist östlich des Urals bis Nowosibirsk.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Birkenw%C3%A4ldchen_-_panoramio.jpg/960px-Birkenw%C3%A4ldchen_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Kurt Basis",
@@ -353,7 +353,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Taiga mit Lärchen, dunklen Fichten und Holzhäusern",
-    "text": "Weite Nadel- und Mischwälder mit Holzhäusern prägen die Taiga: Lärchen nehmen nach Osten sowie in höheren Lagen immer stärker zu und haben nach oben gerichtete, lichtere Äste. Immergrüne Fichten wirken dunkler mit dicht hängenden Zweigen, während im Kaukasus Tannen mit geordneteren, geraden Ästen wachsen.",
+    "text": "Weite Nadelwälder mit Holzhäusern prägen Sibirien und den Osten. Nach Osten nehmen lichte Lärchen mit aufwärts gerichteten Ästen gegenüber dunklen Fichten zu.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Crowns_of_Siberian_larch_in_winter.jpg/960px-Crowns_of_Siberian_larch_in_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Александр Байдуков",
@@ -369,7 +369,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Riesenblättrige Pestwurz am Straßenrand",
-    "text": "Der großblättrige Japanische Pestwurz (auch „Sachalin-Kohl“) wächst sehr häufig entlang der Straßen in der Oblast Sachalin, vor allem in der Süd­hälfte der Insel. Ähnliche Riesenstauden kommen nur äußerst selten noch in Adygeja vor.",
+    "text": "Großblättriger Pestwurz mit riesigen Blättern säumt dicht die Straßenränder. Er wächst fast nur in der Südhälfte der Oblast Sachalin, äußerst selten in Adygeja.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Petasites_japonicus_Russia.JPG/960px-Petasites_japonicus_Russia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Vihljun",
@@ -385,7 +385,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Mannshohe weiße Doldenblüten am Wegrand",
-    "text": "Der hochwüchsige Sosnowsky-Bärenklau mit seinen großen weißen Blütendolden tritt besonders massenhaft rund um Moskau sowie in der Republik Komi und der Region Perm auf.",
+    "text": "Der hohe Sosnowsky-Bärenklau wächst mit großen weißen Blütendolden am Straßenrand. Massenhaft tritt er rund um Moskau, in der Republik Komi und in Perm auf.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Heracleum_sosnowskyi_Inflorescences.jpg/960px-Heracleum_sosnowskyi_Inflorescences.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "SKas",
@@ -401,7 +401,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Dichte Bestände rosa-roter Weidenröschen",
-    "text": "Große Flächen des rosa bis rötlich blühenden Schmalblättrigen Weidenröschens weisen auf nördliche Landesteile hin. Sie sind vor allem nördlich von Moskau und bis nach Murmansk hinauf weit verbreitet.",
+    "text": "Große Flächen rosa bis rötlich blühender Weidenröschen wachsen entlang von Böschungen und Lichtungen. Sie sind im Norden ab oberhalb von Moskau bis Murmansk verbreitet.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%D0%98%D0%B2%D0%B0%D0%BD-%D1%87%D0%B0%D0%B9_%D0%B2_%D0%B4._%D0%9D%D0%BE%D0%B2%D0%BE%D0%B3%D1%80%D1%83%D0%B4%D0%B8%D0%BD%D0%B8%D0%BD%D0%B0.jpg/960px-%D0%98%D0%B2%D0%B0%D0%BD-%D1%87%D0%B0%D0%B9_%D0%B2_%D0%B4._%D0%9D%D0%BE%D0%B2%D0%BE%D0%B3%D1%80%D1%83%D0%B4%D0%B8%D0%BD%D0%B8%D0%BD%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Виталий Уайлд.",
@@ -417,7 +417,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Ausgedehnte gelbe Sonnenblumenfelder",
-    "text": "Sonnenblumenfelder finden sich häufig im Süden nahe der Grenze zur Ukraine sowie weiter östlich in den Oblasten Uljanowsk, Samara und im Norden von Orenburg.",
+    "text": "Weite gelbe Sonnenblumenfelder liegen im Süden nahe der Ukraine. Ebenso häufig sind sie im Wolga-Ural-Raum um Uljanowsk, Samara und Nord-Orenburg.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sunflower_field_in_Russia.JPG/960px-Sunflower_field_in_Russia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "andrew",
@@ -433,7 +433,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Blauviolette Lupinen entlang von Wiesenrändern",
-    "text": "Vielblättrige Lupinen blühen sehr häufig im Norden der Oblast Wladimir, im Osten der Oblast Iwanowo sowie im Südwesten der Oblast Kostroma. Seltener treten sie in der Oblast Kirow und Richtung Baltikum auf.",
+    "text": "Blauviolette Lupinen blühen dicht an Wiesen- und Straßenrändern. Schwerpunkte sind Nord-Wladimir, Ost-Iwanowo und Südwest-Kostroma, seltener Kirow und das Baltikum.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lupinus_perennis.JPG/960px-Lupinus_perennis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Borealis55",
@@ -449,7 +449,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Schwarz-Pappeln und silbrige Ölweiden im Süden",
-    "text": "Die Schwarz-Pappel steht häufig im Süden nahe der ukrainischen Grenze sowie am westlichen Grenzverlauf zu Kasachstan. Die Schmalblättrige Ölweide (silbrig-grüne Sträucher) wächst typischerweise entlang der Grenze zu Kasachstan.",
+    "text": "Silbrig-grüne Ölweiden-Sträucher säumen die Grenze zu Kasachstan, während Schwarz-Pappeln dort im Westen und im Süden nahe der Ukraine stehen.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -460,7 +460,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Dichte Eichenalleen mit weißem Stammring",
-    "text": "Entlang vieler Überlandstraßen der Exklave Kaliningrad stehen alte Eichen in engen Alleen, deren Stämme oft jeweils mit einem einzigen weißen Querstreifen markiert sind.",
+    "text": "Alte Eichen bilden enge Alleen am Straßenrand, wobei die Stämme oft einen einzelnen weißen Querstreifen tragen. Dieses Bild ist typisch für die Oblast Kaliningrad.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -471,7 +471,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Locker gepflanzte Lärchenreihen an offenen Feldern",
-    "text": "Spärlich angepflanzte Lärchenreihen entlang der Straße vor weiten, leicht welligen Agrarflächen sind typisch für Tatarstan und unmittelbar angrenzende Föderationssubjekte.",
+    "text": "Spärliche Lärchenreihen stehen entlang der Straße vor weiten, leicht welligen Feldern. Sie sind typisch für die Republik Tatarstan und direkt angrenzende Gebiete.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -482,7 +482,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Palmen und subtropische Pflanzen an der Küste",
-    "text": "Tropische bzw. subtropische Pflanzen wie Palmen wachsen im Freiland ausschließlich an der Schwarzmeerküste, vor allem rund um Sotschi.",
+    "text": "Freiland-Palmen und andere subtropische Pflanzen wachsen direkt an Straßen und Promenaden. Sie kommen nur an der Schwarzmeerküste der Region Krasnodar um Sotschi vor.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sochi._Arboretum_Park._Lace_of_palm_trees.jpg/960px-Sochi._Arboretum_Park._Lace_of_palm_trees.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Александр Байдуков",
@@ -498,7 +498,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Sandige Straßenränder oder auffällig rote Erde",
-    "text": "Sandige Bankette findet man vor allem in Chanty-Mansi, Jamalo-Nenez, rund um Nischni Nowgorod an der Wolga sowie in Karelien, Murmansk und West-Sacha. Rote Erde fällt besonders bei Ischewsk und Perm, in Archangelsk, Leningrad, Pskow sowie bei Wolgograd und Astrachan auf (sowie vereinzelt nahe Flüssen oder Erzminen).",
+    "text": "Sandige Bankette prägen Chanty-Mansi, Karelien, Murmansk, West-Sacha und Nischni Nowgorod. Rote Erde fällt besonders um Perm, Ischewsk, Pskow und Wolgograd auf.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -509,7 +509,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Vulkankegel am Horizont über grauem Schotterboden",
-    "text": "Die Halbinsel Kamtschatka erkennt man an grauem, vulkanischem Schotterboden und markanten Vulkanen im Hintergrund, besonders nahe Orten wie Kljutschi. Zudem stammt ein Großteil der Fußgänger-Trekkers im Land von dieser Halbinsel.",
+    "text": "Grauer Vulkanschotter bedeckt den Boden vor markanten Vulkankegeln am Horizont. Auf der Halbinsel Kamtschatka stammen zudem besonders viele Bilder von Fußgänger-Trekkern.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Petropavlovsk-Kamchatsky_with_Koryaksky_Volcano_in_background.jpg/960px-Petropavlovsk-Kamchatsky_with_Koryaksky_Volcano_in_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Vfp15",
@@ -525,7 +525,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Dunstige Bergpisten mit dunklem Schotter",
-    "text": "Die östliche Hälfte der Kolyma-Trasse Richtung Magadan führt auf unbefestigtem, dunklem Schotterboden durch dunstige hohe Berge. Südlich von Jakutsk wechseln sich Asphalt und breiter Schotter zwischen Lärchen und großen Bergen ab (nördlich von Berkakit mit weißem Gen-4-Auto), während östlich von Jakutsk ab Keskil sehr dunkler, grober Schotter beginnt.",
+    "text": "Unbefestigte Pisten aus dunklem, grobem Schotter ziehen durch dunstige hohe Berge und Lärchenwälder. Das prägt Sacha sowie die Kolyma-Trasse in der Oblast Magadan.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/R504_Kolyma_in_autumn.jpg/960px-R504_Kolyma_in_autumn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "FKU Uprdor \"Vilyui\" (Rosavtodor)",
@@ -541,7 +541,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Üppiger, artenreicher Mischwald im Hügelland",
-    "text": "Die Region rund um Wladiwostok wirkt spürbar wärmer, mit dichten, artenreichen Wäldern auf hügeligem Gelände, meist bedecktem Himmel und weißem Auto mit langer Antenne. Ganz im Süden nahe dem Dreiländereck öffnet sich die Landschaft zu sanften, offeneren Gras-Hügeln.",
+    "text": "Dichte, artenreiche Wälder bedecken weiche Hügel unter meist grauem Himmel bei weißem Auto mit langer Antenne. Das ist typisch für die Region Primorje um Wladiwostok.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -552,7 +552,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Grassteppe, Gebirgsbecken und sandige Seehügel",
-    "text": "Burjatien zeigt offene Graslandschaften mit Sträuchern und Bergen, die Richtung Baikalsee grüner werden. Der Tunkinski-Nationalpark im Westen bildet ein sattgrünes Flusstal mit schroffen Bergen im Norden, während die einzige Straße der Insel Olchon bei Sonnenuntergang über sandige Hügel mit Blick auf den See und die Bergkette gegenüber führt.",
+    "text": "Offene Grassteppe mit Sträuchern vor Bergen wird zum Baikalsee hin grüner. Auf Olchon führt die einzige Piste bei Sonnenuntergang über sandige Hügel am See entlang.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg/960px-Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Vyacheslav Argenberg",
@@ -568,7 +568,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Gebirgsstraßen durch feuchte Täler oder Trockensteppe",
-    "text": "Die Hauptstraße der Republik Altai fährt mit schwarzem Auto und langer Antenne nordwärts durch hohe Berge, oft bei Nebel oder Regen. Trockene Steppenberge mit langer Antenne weisen dagegen meist auf die Republik Tuwa hin, wobei Fahrtrichtung und Bewölkung bei der Abgrenzung helfen.",
+    "text": "Hohe Berge mit Nebel oder Regen und schwarzem Auto samt langer Antenne kennzeichnen die Republik Altai. Trockene Steppenberge mit langer Antenne liegen meist in Tuwa.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/GoraBeluha.jpg/960px-GoraBeluha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Elgin Yuri,",
@@ -584,7 +584,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Karge Tundra, niedriges Gebüsch und Randfelsen",
-    "text": "Der hohe Norden zeigt flache Tundra mit sehr niedriger Vegetation; in der Oblast Murmansk prägen offene Hügel mit Zwergsträuchern (je nördlicher, desto niedriger) und Weidenröschen das Bild. Große Felsen direkt am Straßenrand sind in Karelien und Murmansk extrem häufig, seltener und kleiner auch in Perm und Burjatien.",
+    "text": "Flache Tundra mit Zwergsträuchern und großen Felsen direkt am Straßenrand prägt Murmansk und Karelien. Kleinere Randfelsen gibt es selten auch in Perm und Burjatien.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/8/87/Tundra_in_Siberia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Dr. Andreas Hugentobler",
@@ -600,7 +600,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Grüne Äcker mit isolierten Birkenwäldchen",
-    "text": "Grüne Landwirtschaftsflächen, die regelmäßig von kleinen, inselartigen Birkengehölzen unterbrochen werden, sind in sommerlicher Gen-4-Abdeckung typisch für die Oblast Omsk (mit leichten Übergängen in den Süden von Tjumen und nach West-Nowosibirsk um Tatarsk). In Gen 3 kommt diese Landschaft deutlich großräumiger vor.",
+    "text": "Weite grüne Äcker wechseln sich regelmäßig mit kleinen, inselartigen Birkengehölzen ab. Im Sommer in Gen 4 ist dieses Muster typisch für die Oblast Omsk.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -611,7 +611,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Trockene Halbwüste und frühe Frühlings-Buschsteppe",
-    "text": "Westlich des Kaspischen Meeres herrscht in Kalmückien, Astrachan und Dagestan extrem trockene, flache Steppe vor; komplett flache, unbefestigte Gen-4-Feldwege dort sind auf Nord-Dagestan und Südwest-Astrachan beschränkt. Grasige, buschige Ebenen oder Berge in Vorfrühlings-Gen-4 mit vereinzelten Blumen sprechen klar für Dagestan.",
+    "text": "Extrem trockene, flache Steppe liegt in Kalmückien, Astrachan und Dagestan. Grasige Vorfrühlings-Gen-4-Ebenen oder Berge mit einzelnen Blumen deuten klar auf Dagestan.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Steppe_near_Khulkhuta.jpg/960px-Steppe_near_Khulkhuta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Dor Shabashewitz",
@@ -627,7 +627,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Schneebedecktes Hochgebirge im Süden",
-    "text": "Steile Hochgebirgsketten prägen den äußersten Süden des Landes entlang der Grenze zu Georgien. Der höchste Gipfel, der Elbrus, erhebt sich an der Grenze zwischen Kabardino-Balkarien und Karatschai-Tscherkessien.",
+    "text": "Steile Hochgebirgsketten liegen im Süden an der Grenze zu Georgien. Im Nordkaukasus ragt der Elbrus zwischen Kabardino-Balkarien und Karatschai-Tscherkessien auf.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mount_Elbrus_%28cropped%29.jpg/960px-Mount_Elbrus_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Aleksandr Markin",
@@ -643,7 +643,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Telefonvorwahlen nach West, Mitte und Ost gegliedert",
-    "text": "Festnetz-Ortsvorwahlen auf Plakaten helfen grob bei der Ost-West-Orientierung: Vorwahlen mit 8 am Anfang liegen im Westen, 3er-Vorwahlen im Zentrum (Ural und Sibirien) und 4er-Vorwahlen sowohl rund um die Hauptstadt als auch im Fernen Osten.",
+    "text": "Festnetz-Vorwahlen auf Plakaten zeigen die Zone: 8 steht im Westen, 3 in Ural und Sibirien. Vorwahlen mit 4 liegen um die Hauptstadt sowie im Fernen Osten.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -654,7 +654,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Regional unverwechselbare Bushaltestellen-Designs",
-    "text": "Viele Föderationssubjekte besitzen eigene, einheitliche Wartehäuschen aus Beton oder Metall entlang der Überlandstraßen. Besonders markante und häufige Bauformen gibt es unter anderem in der Region Krasnojarsk, Tschuwaschien, Tatarstan und Mari El.",
+    "text": "Wartehäuschen aus Beton oder Metall haben an Überlandstraßen oft ein regionales Design. Markante Formen stehen etwa in Krasnojarsk, Tschuwaschien, Tatarstan und Mari El.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -665,7 +665,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Rechtslenker trotz Rechtsverkehr",
-    "text": "Obwohl Rechtsverkehr gilt, fahren auf den Straßen viele importierte japanische Autos mit dem Lenkrad auf der rechten Seite. Der Anteil dieser Rechtslenker beginnt ab etwa Nowosibirsk merklich zu steigen und nimmt weiter nach Osten immer stärker zu.",
+    "text": "Trotz Rechtsverkehr sitzen viele Fahrer japanischer Importautos auf der rechten Seite. Ihr Anteil steigt ab Nowosibirsk in Sibirien bis in den Fernen Osten stark an.",
     "mnemonic": "Je weiter östlich hinter Nowosibirsk, desto öfter sitzt der Fahrer rechts.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
@@ -677,7 +677,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Schwarz ummantelter Pfostenfuß an Verkehrsschildern",
-    "text": "Ein breiter, schwarz gefärbter Unterbau am Fuß von Verkehrsschild-Masten kommt hauptsächlich in der Region Stawropol, in Tschetschenien und im Westen Dagestans vor. Selten findet man diese Bauform auch unlackiert in anderen Südregionen wie Kabardino-Balkarien.",
+    "text": "Am Fuß von Schildermasten sitzt ein breiter, schwarz gestrichener Sockel. Er steht meist in Stawropol, Tschetschenien und West-Dagestan, selten unlackiert im Umfeld.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -688,7 +688,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Metallklammern an den Außenkanten von Schildern",
-    "text": "Auffällige Befestigungs-Clips an den Rändern von Verkehrsschildern sind nahezu ausschließlich in St. Petersburg und der umliegenden Oblast Leningrad anzutreffen. Nur äußerst vereinzelt tauchen sie in Pskow, Nowgorod oder anderswo auf.",
+    "text": "Kleine Metallklammern sitzen ringsum an den Außenkanten von Verkehrsschildern. Fast nur in Sankt Petersburg und der Oblast Leningrad sind sie verbreitet.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -699,7 +699,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Gestrichelte weiße Außenlinien am Fahrbahnrand",
-    "text": "Unterbrochene äußere Fahrbahn-Randlinien ziehen sich typischerweise durch die Oblast Kursk. Bekannte Ausnahmen mit demselben Muster gibt es in der Republik Tuwa sowie deutlich seltener in Karelien, Primorje und Chabarowsk.",
+    "text": "Die weißen Außenlinien am Fahrbahnrand sind gestrichelt statt durchgezogen. Dieses Muster ist typisch für die Oblast Kursk und Tuwa, seltener für Karelien oder Primorje.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -710,7 +710,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Aus verlegten Betonplatten gebaute Überlandstraßen",
-    "text": "Im hohen Norden bestehen viele Überland- und Versorgungsstraßen aus aneinandergereihten rechteckigen Betonplatten statt Asphalt. Besonders verbreitet ist dieser Belag in der Republik Komi sowie in Nenez und Jamalo-Nenez.",
+    "text": "Viele Überlandstraßen bestehen aus verlegten rechteckigen Betonplatten statt Asphalt. Im hohen Norden ist das besonders in Komi, Nenez und Jamalo-Nenez verbreitet.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0%2C_%D0%BD%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D0%B5%D0%BC%D0%B0%D1%8F_%D0%B2_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B5_%22%D0%B1%D0%B5%D1%82%D0%BE%D0%BD%D0%BA%D0%B0%22%2C_%D0%B2%D1%8B%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%B8%D0%B7_%D0%B1%D0%B5%D1%82%D0%BE%D0%BD%D0%BD%D1%8B%D1%85_%D0%BF%D0%BB%D0%B8%D1%82.jpg/960px-%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0%2C_%D0%BD%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D0%B5%D0%BC%D0%B0%D1%8F_%D0%B2_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B5_%22%D0%B1%D0%B5%D1%82%D0%BE%D0%BD%D0%BA%D0%B0%22%2C_%D0%B2%D1%8B%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%B8%D0%B7_%D0%B1%D0%B5%D1%82%D0%BE%D0%BD%D0%BD%D1%8B%D1%85_%D0%BF%D0%BB%D0%B8%D1%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "GvozdevN",
@@ -726,7 +726,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Zweisprachige Straßenschilder mit „урамы“ oder „урем“",
-    "text": "Mehrere Republiken beschriften Ortseingangs-, Wegweiser- und Straßenschilder zweisprachig mit eigenen Wörtern für Straße: Tatarisch nutzt meist abgekürzt „урамы“ („ур.“ in Tatarstan), Baschkirisch meist ausgeschrieben „урамы“ (Baschkortostan), Tschuwaschisch „урамӗ“ (Tschuwaschien), Mari „урем“ (Mari El) und Komi „улича“ (Republik Komi).",
+    "text": "Autonome Republiken nutzen eigene Wörter auf zweisprachigen Schildern: „урамы“ in Tatarstan und Baschkortostan, „урамӗ“ in Tschuwaschien, „урем“ in Mari El.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C._%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%97%D0%BE%D1%80%D0%B3%D0%B5%2C53._%D0%90%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BD%D0%B0%D1%8F_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B0.JPG/960px-%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C._%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%97%D0%BE%D1%80%D0%B3%D0%B5%2C53._%D0%90%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BD%D0%B0%D1%8F_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B0.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "MarSaf",
@@ -742,7 +742,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Lateinische Transliteration und braune Touristenschilder",
-    "text": "Orts- und Wegweisertafeln in kyrillischer und zusätzlich lateinischer Schrift häufen sich nahe den baltischen Grenzen, um Moskau sowie schwächer an der finnischen Grenze. Braune Touristik-Hinweisschilder stehen besonders dicht in der Oblast Moskau und ihren Nachbaroblasten, seltener in anderen Stadtzentren.",
+    "text": "Wegweiser mit Lateinschrift häufen sich nahe dem Baltikum und um Moskau. Braune Touristenschilder stehen besonders dicht in der Oblast Moskau und ihren Nachbaroblasten.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bridge_over_the_Keb_river%2C_route_R23.jpg/960px-Bridge_over_the_Keb_river%2C_route_R23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Alandislands",
@@ -758,7 +758,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Markante Stadt- und Touristenschilder großer Zentren",
-    "text": "Drei Städte fallen durch einzigartige Beschilderung auf: In Moskau weisen blaue Tafeln mit englischer Übersetzung auf Sehenswürdigkeiten hin, in der Innenstadt von St. Petersburg stehen Straßennamen mit lateinischer Transliteration auf schwarzem Grund, und in Saransk gibt es runde Straßenschilder in bis zu vier Sprachen.",
+    "text": "Moskau zeigt blaue Touristenschilder mit Englisch, Sankt Petersburg schwarze Straßenschilder mit Lateinschrift. Saransk nutzt runde Tafeln in bis zu vier Sprachen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Trilingual_street_sign_in_Saransk.jpg/960px-Trilingual_street_sign_in_Saransk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "SarRus",
@@ -774,7 +774,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Bauten aus weißem Kalkstein oder rotem Backstein",
-    "text": "Häuser aus hellem, weißem Kalkstein-Ziegel weisen stark auf Dagestan und benachbarte Nordkaukasus-Regionen hin. Überwiegen dagegen Gebäude fast komplett aus rotem Backstein, deutet das meist auf den Süden hin, mit wichtigen Ausnahmen in Magnitogorsk, Orsk und Omsk.",
+    "text": "Helle Kalkstein-Ziegelhäuser weisen auf Dagestan und den Nordkaukasus hin. Fast reine rote Backsteinbauten liegen meist im Süden, selten auch in Orsk oder Omsk.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -785,7 +785,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Moscheen mit Minaretten im Ortsbild",
-    "text": "Obwohl es im ganzen Land Moscheen gibt, treten sie mit Abstand am häufigsten in mehrheitlich muslimischen Regionen auf. Schwerpunkte sind der Süden (Nordkaukasus) sowie die Wolga-Ural-Republiken Tatarstan und Baschkortostan.",
+    "text": "Kuppelbauten mit schlanken Minaretten prägen häufig das Ortsbild. Schwerpunkte sind der muslimische Süden im Nordkaukasus sowie Tatarstan und Baschkortostan.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Masjid_Omet_PS.jpg/960px-Masjid_Omet_PS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "КарпКарпКарпКарп",
@@ -801,7 +801,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Grüne Dächer auf rotem Backstein mit weißer Zierde",
-    "text": "Historische Gebäude und Kirchen in der Republik Mari El zeigen häufig einen markanten Baustil aus rotem Backstein, weißen Ziersteinen und leuchtend grünen Dächern.",
+    "text": "Historische Bauten und Kirchen verbinden roten Backstein mit weißen Ziersteinen und leuchtend grünen Dächern. Dieser markante Stil ist typisch für die Republik Mari El.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Yoshkar-Ola_P8122161_2200.jpg/960px-Yoshkar-Ola_P8122161_2200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Alexxx1979",
@@ -817,7 +817,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Aufgeständerte Wohnblocks in kahler Winterlandschaft",
-    "text": "Wohnblocks mit hohen, offenen Permafrost-Fundamenten in trister Winterabdeckung und teils rötlichem Boden kennzeichnen Workuta im Norden der Republik Komi. Ähnliche Winterbilder gibt es in Sowjetskaja Gawan und Wanino in Ost-Chabarowsk, dort jedoch hügeliger und weniger karg.",
+    "text": "Wohnblocks stehen im Winter auf hohen, offenen Permafrost-Fundamenten. Flache, kahle Bilder zeigen Workuta in der Republik Komi, hügeligere den Osten von Chabarowsk.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -828,7 +828,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Alte Straßen mit Kopfsteinpflaster",
-    "text": "Kopfsteinpflasterstraßen sind in der Exklave Kaliningrad besonders verbreitet. Darüber hinaus findet man sie auffällig oft in Nischni Tagil (Oblast Swerdlowsk) und in Kisel (Region Perm).",
+    "text": "Ganze Straßen sind noch mit altem Kopfsteinpflaster belegt. Besonders häufig liegt das in der Exklave Kaliningrad sowie im Ural in Nischni Tagil und Kisel.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Kaliningrad_-_Cathedral_and_cobblestones.jpg/960px-Kaliningrad_-_Cathedral_and_cobblestones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Alexander Grebenkov",
@@ -844,7 +844,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Rot-weiße Masten, gelbe Platten oder Doppelbänder",
-    "text": "Regionale Mastmarkierungen helfen beim Stadt-Rating: abwechselnd rot-weiße Masten in Uljanowsk (seltener Nischni Nowgorod), gestreift rot-weiße in Saransk und Mordwinien, komplett rot gestrichene Masten in Murom, gelbe Blechschilder mit Metallband in Tatarstan sowie zwei gelbe Bänder um Schildermasten entlang der Hauptstraße von Murmansk und 2018 in Karelien.",
+    "text": "Rot-weiße Masten stehen in Uljanowsk und Mordwinien, rote in Murom. Gelbe Blechschilder an Masten weisen nach Tatarstan, zwei gelbe Bänder nach Murmansk oder Karelien.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -855,7 +855,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Gittermasten und weit ausladende Isolator-Ausleger",
-    "text": "Strommasten mit Gitterrahmen sind typisch für Petrosawodsk (selten auch Toljatti). Verlängerte Isolator-Querträger am Mast findet man im Süden von Tscheljabinsk, Osten von Orenburg und Süden von Kemerowo, während eine schräg abgewinkelte Variante in Tschita vorkommt.",
+    "text": "Gitterrahmen-Masten stehen typisch in Petrosawodsk, schräge Isolator-Ausleger in Tschita. Verlängerte Querträger gibt es im Ural um Süd-Tscheljabinsk und Ost-Orenburg.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -866,7 +866,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Leitpfosten mit grauem Rechteck und Doppelreflektor",
-    "text": "Ein spezieller Leitpfosten mit einem grauen Rechteck und zwei roten Reflektoren direkt übereinander findet sich ausschließlich auf der Fernstraße P100 in der Oblast Kostroma.",
+    "text": "Ein graues Rechteck mit zwei roten Reflektoren direkt übereinander sitzt auf dem Leitpfosten. Dieser Sondertyp steht nur an der Fernstraße P100 in der Oblast Kostroma.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -877,7 +877,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "U-Haken, Zierrahmen und Hängehalterungen für Schilder",
-    "text": "Drei Städte oder Gebiete besitzen markante Halterungen für Fußgängerschilder: U-förmige Befestigungshaken am Mast in Tscheljabinsk, verschnörkelte Zierhalterungen in der Oblast Pskow sowie quer über der Fahrbahn hängende Fußgängerschilder in Nischnewartowsk.",
+    "text": "Fußgängerschilder tragen U-Haken am Mast in Tscheljabinsk und Zierhalterungen in Pskow. In Nischnewartowsk hängen diese Schilder quer über der Fahrbahn.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -888,7 +888,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Markante Schutzgitter mit Mittelsteg oder in Orange",
-    "text": "Abgerundete Rechteckgitter mit waagerechtem Mittelsteg stehen in der Oblast Tscheljabinsk und im Osten von Orenburg. Gitter mit schmalen abgerundeten Rechtecken am Oberrand findet man in Sysran, Samara und Toljatti (dort oft gelb), während leuchtend orange Ziergitter einzigartig für Irkutsk sind.",
+    "text": "Rechteck-Gitter mit Mittelsteg stehen in Tscheljabinsk und Ost-Orenburg, oft gelbe mit Oberrand-Rechtecken in Samara. Leuchtend orange Ziergitter gibt es nur in Irkutsk.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -899,7 +899,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Kurze Dachantennen nach Wulst-Form und Neigung",
-    "text": "Bei den kurzen Gen-3-Antennen verrät die Form der Unschärfe-Welle oft die Region: Typ A (höchster Kamm rechts) um Kaluga, Orenburg und Krasnodar; Typ B (links) bei Nischni Nowgorod, Elista, Jekaterinburg und Tjumen (eckig-ausgeprägt in Moskau, Kurgan, Krasnojarsk, SW-Krasnodar); Typ C (niedrig/gedreht) nördlich und östlich von Moskau bis Rostow; links geneigt auf der Achse St. Petersburg–Wolgograd; stark verschwommen um Ufa und von Stawropol bis Machatschkala.",
+    "text": "Bei kurzen Gen-3-Antennen sitzt die höchste Unschärfe-Welle rechts um Kaluga und Orenburg, links um Jekaterinburg, Moskau und Tjumen. Stark verschwommen ist sie um Ufa.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -910,7 +910,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Lange Antennen und weiße Gen-3-Fahrzeuge",
-    "text": "Weißes Auto mit langer Antenne fährt vor allem im Süden von Tscheljabinsk, bei Schnee rund um Nowosibirsk sowie im Fernen Osten ab Amur (auf Kamtschatka ein silbernes Auto, das weiß wirkt) und trägt fast immer Typ-A-Antennen (höchster Kamm rechts, ebenso in Leningrad, Karelien und Wologda). Typ B (links) häuft sich von Jaroslawl bis Wladimir, in Tula, Tuwa und Irkutsk; eine verschwommene lange Antenne auf Sachalin, Oststraßen, Chanty-Mansi, West-Brjansk und teils Tula.",
+    "text": "Ein weißes Gen-3-Auto mit langer Antenne fährt meist in Süd-Tscheljabinsk, um Nowosibirsk bei Schnee und ab Amur ostwärts. Es trägt fast immer einen rechts hohen Wulst.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -921,7 +921,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Rote, weiße oder schwarze Motorhauben in Gen 4",
-    "text": "In Generation 4 hilft die sichtbare Fahrzeugfarbe beim Eingrenzen: Das rote Auto ist am häufigsten und fährt vor allem in Chanty-Mansi, entlang der Fernstraßen bis Irkutsk und Ulan-Ude sowie bei Pensa, Tatarstan und Rostow am Don. Das weiße Auto tritt bei Lipezk (Mai), im Stadtgebiet Moskau sowie nördlich von Berkakit in Sacha und Magadan auf; das schwarze Auto vor allem bei Moskau, Twer, Woronesch und in Tatarstan.",
+    "text": "In Gen 4 überwiegt ein rotes Auto bis Ulan-Ude und in Chanty-Mansi. Weiße Hauben fahren in Moskau, Lipezk und Sacha, schwarze um Moskau, Twer, Woronesch und Tatarstan.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -932,7 +932,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Großes rotes Bremslicht und reine Herbst-Aufnahmen",
-    "text": "Ein großes rotes Bremslicht am Kamerafahrzeug ist sehr häufig in der Exklave Kaliningrad und vereinzelt in älterer West-Abdeckung zu sehen. Herbstliche Gen-3-Bilder kommen neben Kaliningrad (das ausschließlich Herbstabdeckung hat) vor allem in den Oblasten Brjansk, Tula und Belgorod vor.",
+    "text": "Ein großes rotes Bremslicht am Kamerawagen fällt bei herbstlichem Laub auf. Kaliningrad zeigt nur solche Herbstbilder in Gen 3, seltener Brjansk, Tula und Belgorod.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -943,7 +943,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Saisonale Gen-4-Abdeckung von Winter bis Herbst",
-    "text": "Street View deckt den Norden und Osten nur dünn ab, und dem Altai sowie weiten Teilen des Fernen Ostens fehlt Gen 4 komplett. Winter-Gen-4 liegt überwiegend im Süden von Rjasan bis Kabardino-Balkarien und Dagestan (besonders viel Schnee in Saratow und Ost-Woronesch), Frühling bei Kemerowo, Krasnojarsk, Orenburg, Kamyschin, Lipezk und Moskau, seltener Herbst um Kasan, Murmansk und Ulan-Ude und Sommer fast überall sonst.",
+    "text": "Schnee in Gen 4 liegt meist südlich von Rjasan bis Saratow und Dagestan. Frühling deckt Moskau, Orenburg und Krasnojarsk ab, Herbst etwa Kasan, Murmansk und Ulan-Ude.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   },
@@ -954,7 +954,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Wetter-, Sonnenstands- und Dunstrouten im Osten",
-    "text": "Einige Fernost-Strecken sind anhand der Aufnahme sofort erkennbar: Chabarowsk–Wanino (sonnige Berge, schwarzes Auto mit verschwommener langer Antenne westwärts), die Jüdische Autonome Oblast (Westteil regnerisch-neblig, Ostteil regen-nass), P-297 in Amur zwischen Newer und Siwaki (tiefer Sonnenuntergang), Nord-Sachalin nach Ocha (sandige Schotterpiste, verkrüppelte Büsche) sowie Waldbrand-Dunst bei Mirny in Sacha (bewaldet) gegenüber dem offenen Hügelland am Gussinoje-See in Burjatien.",
+    "text": "Fernost-Pisten zeigen klare Lichtspuren: tiefen Sonnenuntergang an der P-297 in Amur, Dunst bei Mirny in Sacha. Die Jüdische Autonome Oblast liegt unter Regen und Nebel.",
     "image": null,
     "source": "https://www.plonkit.net/russia"
   }

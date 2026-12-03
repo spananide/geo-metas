@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Schwarzes Kennzeichen",
-  "text": "Schwarz mit weißer Schrift, Anfangsbuchstabe zeigt den Bundesstaat (W = Kuala Lumpur).",
+  "text": "Schwarze Nummernschilder tragen schlichte weiße Schrift. Der erste Buchstabe nennt den Bundesstaat, etwa „W“ für Kuala Lumpur.",
   "confusions": [
    {
     "country": "sg",
@@ -29,7 +29,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Mitte, gelbe Ränder",
-  "text": "Gefahren wird links. Mittellinien weiß, Randlinien oft gelb; nicht sicher geprüft.",
+  "text": "Der Verkehr fährt links auf Straßen mit weißen Mittellinien und oft gelben Rändern. Die Linienfarbe ist aber nicht ganz sicher.",
   "visual": {
    "type": "marking",
    "center": {
@@ -48,7 +48,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„Jalan“ ausgeschrieben",
-  "text": "Malaiisch in Lateinschrift: „Jalan“ (Straße), „Kampung“ (Dorf).",
+  "text": "Orts- und Straßenschilder nutzen Lateinschrift mit häufigen Begriffen wie „Jalan“ für Straße und „Kampung“ für Dorf.",
   "confusions": [
    {
     "country": "id",
@@ -62,6 +62,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Ölpalmen",
-  "text": "Riesige Ölpalmen-Plantagen."
+  "text": "Endlose, gleichmäßig gepflanzte Plantagen voller Palmöl-Bäume säumen viele Überlandstraßen."
  }
 ]

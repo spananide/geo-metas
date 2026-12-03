@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "„J“ plus Nummer",
-  "text": "Kennzeichen beginnen mit „J“ und einer Zahl, hinten gelb.",
+  "text": "Die Nummernschilder starten mit einem „J“ gefolgt von Ziffern und sind am Heck gelb gefärbt.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -20,7 +20,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiß und gelb, Linksverkehr",
-  "text": "Britische Markierungen, Linksverkehr.",
+  "text": "Auf den Straßen herrscht Linksverkehr mit typisch britischen weißen und gelben Bodenmarkierungen.",
   "visual": {
    "type": "marking",
    "center": {
@@ -39,7 +39,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Französische Straßennamen",
-  "text": "Englisch, aber viele Straßen heißen „Rue de …“ oder „La …“.",
+  "text": "Trotz englischer Alltagssprache tragen viele Straßenschilder Namen mit „Rue de“ oder „La“.",
   "confusions": [
    {
     "country": "gb",

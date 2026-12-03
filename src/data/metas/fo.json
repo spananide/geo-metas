@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„ð“ ohne „þ“",
-  "text": "Färöisch hat ð, ø und æ, aber kein þ.",
+  "text": "Orts- und Hinweisschilder verwenden die Sonderzeichen ð, ø und æ, kennen im Gegensatz zu Island aber kein þ.",
   "confusions": [
    {
     "country": "is",
@@ -19,7 +19,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Kennzeichen mit Flagge",
-  "text": "Färöische Kennzeichen tragen die Flagge links."
+  "text": "Die Autokennzeichen tragen am linken Rand eine kleine eigene Flagge. Da dieses Detail nicht umfassend geprüft ist, bleibt es unsicher."
  },
  {
   "id": "fo-markierungen",
@@ -27,7 +27,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Linien",
-  "text": "Weiße Linien, viele einspurige Straßen und Tunnel."
+  "text": "Die Fahrbahnmarkierungen sind weiß auf vielen schmalen, einspurigen Straßen und durch zahlreiche Tunnel. Als alleiniger Hinweis jedoch unsicher."
  },
  {
   "id": "fo-landschaft",
@@ -35,7 +35,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Steile grüne Hänge, keine Bäume",
-  "text": "Grün, steil, baumlos, Schafe, Meer überall."
+  "text": "Steile, sattgrüne Berghänge fallen ohne einen einzigen Baum direkt ins Meer ab. Überall laufen Schafe frei über die Weiden."
  },
  {
   "id": "fo-google-car",
@@ -43,6 +43,6 @@
   "difficulty": "profi",
   "reliability": "sicher",
   "title": "Sheep View",
-  "text": "Ein Teil der Bilder stammt von Kameras auf Schafen (2016) und Booten."
+  "text": "Einige ungewöhnliche Aufnahmen von 2016 stammen direkt von Kameras auf dem Rücken von Schafen oder von kleinen Booten."
  }
 ]

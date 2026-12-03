@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "EU-Kennzeichen „EST“",
-  "text": "Weiß mit EU-Band „EST“, drei Ziffern und drei Buchstaben.",
+  "text": "Weiße Nummernschilder zeigen links ein blaues EU-Band mit „EST“, gefolgt von drei Ziffern und drei Buchstaben.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Die Markierungslinien auf den Fahrbahnen sind weiß.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„õ“ mit Tilde",
-  "text": "Estnisch hat õ, ä, ö, ü. „tänav“ (Straße), „maantee“ (Landstraße).",
+  "text": "Texte nutzen neben ä, ö und ü auch das besondere „õ“ mit geschwungener Welle. Typische Wörter auf Schildern sind „tänav“ für Straße und „maantee“ für Landstraße.",
   "confusions": [
    {
     "country": "fi",

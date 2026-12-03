@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Kurzes weißes Kennzeichen mit Wappen",
-  "text": "Monegassische Kennzeichen sind weiß mit blauer Schrift und kurzer Nummer. Viele Autos tragen aber französische Kennzeichen.",
+  "text": "Einheimische Nummernschilder sind kurz, weiß und tragen blaue Schrift samt Wappen. Viele Autos im Verkehr fahren jedoch mit französischen Schildern.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien, sehr städtisch.",
+  "text": "Die Fahrbahnlinien sind weiß aufgemalt und verlaufen durch ein dicht bebautes Stadtgebiet.",
   "visual": {
    "type": "marking",
    "center": {
@@ -38,7 +38,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Französisch, Stadtstaat am Meer",
-  "text": "Alles Französisch. Hochhäuser direkt an steilen Hängen über dem Mittelmeer.",
+  "text": "Sämtliche Schilder sind auf Französisch. Dichte Hochhäuser ziehen sich über steile Hänge direkt am Mittelmeer hoch.",
   "confusions": [
    {
     "country": "fr",

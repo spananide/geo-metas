@@ -6,7 +6,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Weißes EU-Kennzeichen mit blauem Band „PL“",
-    "text": "Fahrzeuge tragen weiße, längliche Nummernschilder mit schwarzer Schrift und linkem blauem EU-Streifen samt Kürzel „PL“. Der erste Buchstabe kodiert die Woiwodschaft (z. B. W = Masowien/Warschau, K = Kleinpolen/Krakau, D = Niederschlesien; seit 2022 ergänzen Zusatzbuchstaben wie A, J oder V stark ausgelastete Regionen). Neuere Elektroautos erhalten grüne Kennzeichen.",
+    "text": "Längliche weiße Schilder zeigen schwarze Schrift, links ein blaues „PL“-Band und am Anfang einen Regionalbuchstaben wie W oder K. Neue Elektroautos tragen grüne Schilder.",
     "mnemonic": "W wie Warschau, K wie Krakau – links leuchtet das blaue PL-Band.",
     "confusions": [
       {
@@ -37,7 +37,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Weißer Leitpfosten mit umlaufendem rotem Band",
-    "text": "Weiße Straßenleitpfosten besitzen ein schräges rotes Band, das einmal komplett um den Pfosten herumgeführt ist. Auf der Vorderseite sitzt ein roter Reflektor, auf der Rückseite ein weißer, oft ergänzt durch aufgedruckte Kilometerzahlen; daneben gibt es eine schmalere, leicht gebogene Variante.",
+    "text": "Um weiße Straßenpfosten läuft ein schräges rotes Band mit rotem Reflektor vorn, weißem hinten und oft aufgedruckten Zahlen. Es gibt auch eine schmalere, gebogene Form.",
     "mnemonic": "Rotes Band rundherum, roter Reflektor vorn, weißer hinten.",
     "confusions": [
       {
@@ -60,7 +60,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Schmale Betonmasten mit Durchsicht-Löchern",
-    "text": "Entlang von Straßen stehen meist schlanke Beton-Strommasten mit einer Reihe durchgehender Öffnungen („Lochmasten“), die häufig nicht bis ganz zum Mastfuß reichen. Oft werden zwei Masten gekoppelt oder als A-Gestell aufgestellt, vereinzelt kommen auch runde Betonmasten vor.",
+    "text": "Schlanke Betonmasten besitzen eine senkrechte Reihe rechteckiger Durchsicht-Öffnungen, oft paarweise oder als A-Gestell. Die Löcher enden meist oberhalb des Mastfußes.",
     "mnemonic": "Dünne Lochmasten, bei denen die Löcher unten oft aufhören.",
     "confusions": [
       {
@@ -87,7 +87,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Durchgehend weiße Linien und häufige Doppelmittellinien",
-    "text": "Alle regulären Fahrbahn- und Randlinien sind weiß (gelb nur bei temporären Baustellen). Besonders häufig treten doppelte Mittellinien auf – sowohl durchgezogen als auch kombiniert mit einer gestrichelten Linie –, was ein starkes Erkennungsmerkmal ist.",
+    "text": "Alle dauerhaften Fahrbahnlinien sind weiß, wobei doppelte Mittellinien besonders oft auch mit gestrichelter Linie kombiniert auftreten. Gelb gilt nur in Baustellen.",
     "confusions": [
       {
         "country": "dk",
@@ -113,7 +113,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Eckige Leitplanken mit runden roten Reflektoren",
-    "text": "Schutzplanken besitzen ein kastenförmiges, kantiges B-Profil und tragen kleine runde rote Reflektoren. In Europa setzt kaum ein anderes Land genau diese eckige Leitplankenform ein.",
+    "text": "Stahlleitplanken haben ein kantiges, kastenförmiges B-Profil und tragen kleine runde rote Reflektoren. In Europa wird diese genaue Kombination sonst kaum verbaut.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/4752_Road_A2_Poland_Lodz_Voivodeship_2019.JPG/960px-4752_Road_A2_Poland_Lodz_Voivodeship_2019.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Rakoon",
@@ -129,7 +129,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Gelbe Warndreiecke mit dünnem rotem Rand",
-    "text": "Dreieckige Gefahrenschilder haben einen gelben Hintergrund mit einem auffällig schmalen roten Rand. Diese Kombination aus Gelb und dünnem rotem Rahmen ist in Europa einzigartig, während Nachbarn wie Deutschland, Tschechien und die Slowakei weißen Grund verwenden.",
+    "text": "Dreieckige Warnschilder sind gelb mit auffällig schmalem rotem Rand und schwarzem Symbol. In Europa ist diese Kombination einzigartig, da Nachbarn weißen Grund nutzen.",
     "mnemonic": "Gelbes Dreieck mit hauchdünnem rotem Rahmen.",
     "confusions": [
       {
@@ -160,7 +160,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Runde Verbotsschilder mit weißem Grund",
-    "text": "Anders als die gelben Warndreiecke besitzen runde Vorschrifts- und Verbotsschilder einen weißen Hintergrund und einen dickeren roten Rand. Gerade in Kombination mit gelben Gefahrenschildern ist dieser Kontrast sehr typisch.",
+    "text": "Runde Vorschrifts- und Verbotsschilder haben anders als die gelben Warndreiecke einen weißen Grund und breiteren roten Rand. Dieser Farbkontrast ist sehr zuverlässig.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Goscino-three-road-signs-detour-to-Lubkowice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Grzegorz W. Tężycki",
@@ -176,7 +176,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Fußgängerschild mit nur einer waagerechten Linie",
-    "text": "Auf dem blauen Hinweisschild für Zebrastreifen läuft das Fußgänger-Piktogramm statt über mehrere Streifen über eine einzige waagerechte Linie. Dieses reduzierte Symbol ist ein sehr verlässliches Erkennungsmerkmal.",
+    "text": "Auf dem blauen Zebrastreifen-Schild schreitet die weiße Figur über einen einzelnen Querstrich statt über mehrere Streifen. Das reduzierte Symbol ist äußerst verlässlich.",
     "mnemonic": "Nur ein einziger Querstrich unter den Füßen.",
     "confusions": [
       {
@@ -203,7 +203,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Grüne Wegweiser mit charakteristischer Schriftart",
-    "text": "Reguläre Richtungswegweiser haben einen grünen Hintergrund und verwenden eine eigenständige, schmale Verkehrsschrift. Auf Autobahnen und Schnellstraßen sind die Tafeln dagegen blau gehalten.",
+    "text": "Normale Richtungswegweiser sind grün mit weißer, auffällig schmaler Verkehrsschrift. Auf Autobahnen und Schnellstraßen wechseln die Tafeln zu Blau.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/178_way_PL.JPG/960px-178_way_PL.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "MOs810",
@@ -219,7 +219,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Rote Landesstraßen- und gelbe Regionalstraßen-Schilder",
-    "text": "Nummern der Landesstraßen (drogi krajowe) stehen weiß auf rotem Rechteck, während Woiwodschaftsstraßen schwarz auf gelbem Rechteck angezeigt werden. Autobahnnummern erscheinen mit vorangestelltem „A“ ebenfalls in Rot.",
+    "text": "Fernstraßennummern stehen weiß auf rotem Rechteck (Autobahnen mit „A“), Regionalstraßen schwarz auf gelbem Rechteck. Beide Nummernkästchen prägen Wegweiser landesweit.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/National-road-no-8-sign-Poland.jpg/960px-National-road-no-8-sign-Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Grzegorz W. Tężycki",
@@ -235,7 +235,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Grünes Ortsschild und weißes Skyline-Symbol",
-    "text": "An Ortseingängen begegnet man zwei Tafeln: einem grünen Schild mit dem Ortsnamen in der markanten Landesschrift sowie einem weißen Schild mit schwarzer, stilisierter Stadt-Silhouette für die geschlossene Ortschaft.",
+    "text": "Am Ortseingang stehen oft ein grünes Schild mit dem Ortsnamen sowie eine weiße Tafel mit schwarzer Stadtsilhouette. Diese Doppelkombination ist sehr charakteristisch.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2011-10_Mierz%C4%99cin_03.jpg/960px-2011-10_Mierz%C4%99cin_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Ralf Lotys (Sicherlich)",
@@ -251,7 +251,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Kurventafeln mit weißen und roten Pfeilen",
-    "text": "Richtungstafeln in scharfen Kurven sind weiß mit kräftigen roten Winkelpfeilen. Sie stehen je nach Kurvenradius als einzelne Schilder oder breite mehrteilige Tafeln am äußeren Fahrbahnrand.",
+    "text": "In scharfen Kurven stehen weiße Tafeln mit kräftigen roten Winkelpfeilen am äußeren Fahrbahnrand. Je nach Kurve erscheinen sie als Einzelschild oder breites Band.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Biala-Podlaska-U-3-sign-19QWJTTM.jpg/960px-Biala-Podlaska-U-3-sign-19QWJTTM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Grzegorz W. Tężycki",
@@ -267,7 +267,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Durchgestrichenes „ł“ und viele Konsonanten mit „w“",
-    "text": "Verwendet werden die Sonderzeichen ą, ć, ę, ł, ń, ó, ś, ź und ż – insbesondere das durchgestrichene ł, ń und ż sind sofort erkennbar. Wörter bilden dichte Konsonantencluster mit häufigem z, k, c sowie w (statt v), und auf Schildern stehen oft „ul.“ (Straße) oder „sklep“ (Geschäft).",
+    "text": "Auf Schildern häufen sich ą, ę, ł, ń, ś, ż und Konsonanten mit w, z, c sowie Alltagswörter wie „ul.“ (Straße) und „sklep“ (Geschäft).",
     "mnemonic": "ł, ń, ż plus viel w, z, k, c ohne v.",
     "confusions": [
       {
@@ -294,7 +294,7 @@
     "difficulty": "einsteiger",
     "reliability": "meistens",
     "title": "Flache bis sanft wellige Agrarlandschaft",
-    "text": "Weite Teile des Landes sind flach bis leicht hügelig, sehr grün und von Landwirtschaft mit mittlerem Waldanteil geprägt. Richtige Berge tauchen erst ganz im Süden nahe der Landesgrenze auf.",
+    "text": "Grüne Felder, Wiesen und kleinere Wälder ziehen sich über flaches bis leicht welliges Gelände. Höhere Berge erscheinen erst ganz im Süden entlang der Grenze.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/DSC_0237_May_2016_in_Podlaskie_Voivodeship.jpg/960px-DSC_0237_May_2016_in_Podlaskie_Voivodeship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "kamil.gopaniuk",
@@ -310,7 +310,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Lange Überlandstraßen mit dichten Baumalleen",
-    "text": "Sehr viele Land- und Regionalstraßen werden auf beiden Seiten von durchgehenden Baumreihen gesäumt. Auf geraden Überlandabschnitten entsteht dadurch ein typischer grüner Allee-Korridor.",
+    "text": "Beide Ränder von Land- und Regionalstraßen werden oft kilometerweit von dicht gepflanzten Bäumen gesäumt. Auf geraden Strecken bilden sie lange grüne Alleen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/MOs810_WG_2015_22_%28Notecka_III%29_%28Folsztyn%2C_aleja%29.JPG/960px-MOs810_WG_2015_22_%28Notecka_III%29_%28Folsztyn%2C_aleja%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "MOs810",
@@ -326,7 +326,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Sauber verlegte graue oder rötliche Gehweg-Pflastersteine",
-    "text": "Gehwege bestehen fast überall aus ordentlich verlegtem Beton-Verbundpflaster oder größeren quadratischen Platten, meist in Grau oder hellem Rotbraun. Mitunter sind sogar komplette Nebenstraßen und Einfahrten gepflastert.",
+    "text": "Bürgersteige zeigen fast überall sauber verlegtes Verbundpflaster in Grau oder hellem Rotbraun. Oft sind auch Einfahrten und Nebenstraßen komplett gepflastert.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2012_Powiat_wodzis%C5%82awski%2C_Skrbe%C5%84sko%2C_Chodnik_mi%C4%99dzy_ulicami_Szkoln%C4%85_i_Zielon%C4%85.jpg/960px-2012_Powiat_wodzis%C5%82awski%2C_Skrbe%C5%84sko%2C_Chodnik_mi%C4%99dzy_ulicami_Szkoln%C4%85_i_Zielon%C4%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Marcin Konsek",
@@ -342,7 +342,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Heller Pastellputz, kastenförmige Häuser und Wohnblöcke",
-    "text": "Freistehende Einfamilienhäuser tragen meist hellen oder pastellfarbenen Putz auf schlichten Steinwänden und wirken oft blockartig; Dächer sind ordentlich in Orange-Rot, Schwarz oder Braun gedeckt (auf dem Land teils mit Wellblech). In größeren Städten prägen sanierte oder schlichte Wohnblöcke aus sozialistischer Zeit sowie dichte Altstadtkerne das Bild.",
+    "text": "Einfamilienhäuser sind meist blockartig in Pastellfarben verputzt mit ordentlich gedeckten roten, braunen oder schwarzen Dächern. Städte prägen sanierte Wohnblocks.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Wodzis%C5%82aw_%C5%9Al%C4%85ski%2C_Bracka_7%2C_dom_jednorodzinny_kostka_01.jpg/960px-Wodzis%C5%82aw_%C5%9Al%C4%85ski%2C_Bracka_7%2C_dom_jednorodzinny_kostka_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Kamil Czaiński",
@@ -358,7 +358,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Katholische Wegkapellen, Kreuze und blau-weiße Fahnen",
-    "text": "Am Straßenrand stehen häufig kleine gemauerte oder hölzerne christliche Wegkapellen und Wegkreuze. Manchmal sieht man an Häusern oder Masten auch blau-weiße sowie gelb-weiße katholische Kirchenfahnen.",
+    "text": "Kleine gemauerte oder hölzerne Bildstöcke und Kreuze stehen häufig am Straßenrand. Teils hängen an Häusern oder Masten auch blau-weiße oder gelb-weiße Kirchenfahnen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kapliczka_Skar%C5%BCyn.jpg/960px-Kapliczka_Skar%C5%BCyn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "NerixonPlay",
@@ -374,7 +374,7 @@
     "difficulty": "profi",
     "reliability": "unsicher",
     "title": "Schwarzes oder weißes Kamerafahrzeug der Generation 4",
-    "text": "Gelegentlich taucht ein schwarzes oder weißes Street-View-Aufnahmefahrzeug der vierten Generation auf. Da diese Fahrzeuge auch in zahlreichen anderen europäischen Ländern im Einsatz sind, ist das Merkmal allein nicht eindeutig.",
+    "text": "Gelegentlich erscheint im unteren Bildrand ein schwarzes oder weißes Gen-4-Kamerafahrzeug. Da derselbe Wagentyp europaweit fährt, ist das allein nicht eindeutig.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2024_Warszawa_plac_Politechniki%2C_Google_Street_View%2C_1.jpg/960px-2024_Warszawa_plac_Politechniki%2C_Google_Street_View%2C_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Cybularny",
@@ -390,7 +390,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Dreistellige gelbe Straßennummern nach Regionen geordnet",
-    "text": "Dreistellige Regionalstraßennummern in gelben Kästchen sind nach ihrer ersten Ziffer regional geclustert (etwa 1xx im Nordwesten, 9xx im Süden), wobei es an Regionsrändern einzelne Überschneidungen gibt. Zweistellige Landesstraßen folgen dieser geografischen Ordnung meist nicht.",
+    "text": "Dreistellige Nummern auf gelben Schildern ordnen sich nach der ersten Ziffer räumlich, etwa 1xx im Nordwesten und 9xx im Süden. Zweistellige Nummern folgen dem nicht.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/936_Way_in_Poland.jpg/960px-936_Way_in_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "MOs810",
@@ -406,7 +406,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Neunstellige Festnetznummern mit regionaler Vorwahl",
-    "text": "Festnetznummern bestehen aus neun Ziffern, deren erste beide Ziffern als Vorwahl geografisch geordnet sind (z. B. 22 Warschau, 12 Krakau, 58 Danzig, 61 Posen, 71 Breslau, 85 Białystok, 91 Stettin). Mobilfunknummern sind ebenfalls neunstellig, überschneiden sich bei den ersten zwei Ziffern aber nicht mit Festnetzvorwahlen.",
+    "text": "Neunstellige Festnetznummern tragen zweistellige Ortsvorwahlen wie 22 (Warschau), 12 (Krakau), 58 (Danzig) oder 71 (Breslau). Mobilnummern nutzen eigene Anfangsziffern.",
     "image": null,
     "source": "https://en.wikipedia.org/wiki/Telephone_numbers_in_Poland"
   },
@@ -417,7 +417,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Ortsnamen-Endungen „-owo“ im Norden und „-ów“ im Süden",
-    "text": "Ortsnamen auf „-owo“ beschränken sich weitgehend auf die nördliche Landeshälfte, während „-ów“ stark im Süden konzentriert ist. Zudem treten „-ino“ und „-yno“ vorwiegend im Nordwesten sowie „-ew“ rund um die Landesmitte auf.",
+    "text": "Ortsnamen auf „-owo“ häufen sich in der nördlichen Landeshälfte, Namen auf „-ów“ stark im Süden. Endungen wie „-ino“ liegen eher im Nordwesten, „-ew“ in der Mitte.",
     "mnemonic": "Kraków liegt im Süden – genau wie fast alle anderen -ów-Orte.",
     "image": null,
     "source": "https://www.plonkit.net/poland"
@@ -429,7 +429,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Zweisprachige Ortsschilder in Minderheitensprachen",
-    "text": "Seltene zweisprachige Schilder grenzen die Region genau ein: Kaschubisch (viele Umlaute/Akzente wie ë, ò, ã) im Norden, Deutsch überwiegend in der Woiwodschaft Oppeln, Litauisch um Puńsk nahe der litauischen Grenze, Belarussisch an der Grenze zu Belarus und Lemkisch (Kyrillisch) im Südosten.",
+    "text": "Zweisprachige Ortstafeln grenzen stark ein: Kaschubisch (ë, ò) steht im Norden, Deutsch um Oppeln, Litauisch bei Puńsk, Belarussisch im Osten, Kyrillisch im Südosten.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Bilingual_Polish-Kashubian_road_sign_in_Ko%C5%9Bcierzyna.jpg/960px-Bilingual_Polish-Kashubian_road_sign_in_Ko%C5%9Bcierzyna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Slawojar2",
@@ -445,7 +445,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Hügelige bis bergige Landschaft nahe der Südgrenze",
-    "text": "Während das übrige Land überwiegend eben ist, wird das Relief im südlichen Grenzraum deutlich hügelig bis gebirgig. Spürbare Steigungen und höhere bewaldete Bergzüge deuten klar auf den Süden hin.",
+    "text": "Deutliche Steigungen und bewaldete Bergzüge lösen die sonst vorherrschende Ebene ab. Solche Höhenlagen treten verlässlich in Südpolen nahe der Grenze auf.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Wielka_P%C4%99tla_Bieszczadzka_przy_Prze%C5%82%C4%99czy_Wy%C5%BCniej_2.jpg/960px-Wielka_P%C4%99tla_Bieszczadzka_przy_Prze%C5%82%C4%99czy_Wy%C5%BCniej_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Gorofil",
@@ -461,7 +461,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Traditionelle bunte oder naturbelassene Holzhäuser",
-    "text": "Traditionelle eingeschossige Holzhäuser prägen vor allem ländliche Dörfer im Osten des Landes. Besonders konzentriert treten sie in der Woiwodschaft Podlachien auf.",
+    "text": "Eingeschossige Bauernhäuser aus naturbelassenem oder bunt gestrichenem Holz säumen ländliche Dorfstraßen. Am häufigsten stehen sie im Osten, besonders in Podlachien.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/20221030_095829_October_2022_in_Podlaskie_Voivodeship.jpg/960px-20221030_095829_October_2022_in_Podlaskie_Voivodeship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Rakoon",
@@ -477,7 +477,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Ausgedehnte Obstplantagen entlang von Landstraßen",
-    "text": "Große, in dichten Reihen gepflanzte Obstgärten konzentrieren sich vor allem auf die Gegenden rund um Grójec südlich von Warschau sowie bei Sandomierz im Südosten.",
+    "text": "Dichte Reihen niedriger Obstbäume erstrecken sich beiderseits von Landstraßen. Solche Großplantagen ballen sich in Masowien bei Grójec und in Heiligkreuz um Sandomierz.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sady_mi%C4%99dzy_Szyd%C5%82owem_a_Kotuszowem_2024.jpg/960px-Sady_mi%C4%99dzy_Szyd%C5%82owem_a_Kotuszowem_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "A.Budz.",
@@ -493,7 +493,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Strommasten mit gelben Farbmarkierungen",
-    "text": "Beton- und Strommasten mit aufgemalten gelben Nummernfeldern oder Markierungsstreifen finden sich überwiegend in der westlichen und südlichen Landeshälfte.",
+    "text": "Betonmasten tragen auffällige gelbe Farbfelder oder aufgemalte Streifen mit Ziffern. Solche gelben Markierungen konzentrieren sich auf West- und Südpolen.",
     "image": null,
     "source": "https://www.plonkit.net/poland"
   },
@@ -504,7 +504,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Strommasten mit schwarzen Farbmarkierungen",
-    "text": "Schwarze Mastmarkierungen oder Bänder auf dem Beton treten am häufigsten im Südosten sowie in einigen Teilen des Nordens auf.",
+    "text": "Auf Betonmasten sitzen schwarze Farbbänder oder dunkel hinterlegte Kennziffern. Diese Markierung häuft sich in Südost- und Nordpolen.",
     "image": null,
     "source": "https://www.plonkit.net/poland"
   },
@@ -515,7 +515,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Mastmarkierungen auf weißem Hintergrundfeld",
-    "text": "Kennzeichnungen an Strommasten mit weiß gestrichenem Hintergrundfeld sind hauptsächlich in der Woiwodschaft Podlachien zu sehen, kommen vereinzelt aber auch in der Region Łódź und anderswo vor.",
+    "text": "Strommasten tragen Nummern auf einem weiß aufgemalten Rechteckfeld. Das kommt vor allem in Podlachien vor, seltener auch rund um Łódź oder anderswo.",
     "image": null,
     "source": "https://www.plonkit.net/poland"
   },
@@ -526,7 +526,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Straßenlaternen direkt auf der Mastspitze montiert",
-    "text": "Direkt auf der Mastspitze montierte Straßenleuchten werden nach Nordosten hin deutlich häufiger (mit einzelnen Nestern ganz im Süden). Seitlich am Mast befestigte Leuchten fehlen im Nordosten dagegen weitgehend.",
+    "text": "Lampenköpfe sitzen mittig oben auf der Mastspitze statt an einem seitlichen Ausleger. Diese Bauform dominiert in Nordostpolen, mit einzelnen Ausnahmen ganz im Süden.",
     "image": null,
     "source": "https://www.plonkit.net/poland"
   },
@@ -537,7 +537,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Schroffes Hochgebirge mit alpinen Gipfeln im Süden",
-    "text": "Bei Zakopane an der Grenze zur Slowakei erhebt sich das höchste Gebirge des Landes. Felsige Alpengipfel und steile Gebirgstäler sind unverwechselbar für diese Region.",
+    "text": "Steile Felsgipfel und tiefe Täler bilden an der slowakischen Grenze ein echtes Hochgebirge. Diese alpine Kulisse rund um Zakopane ist einzigartig für Kleinpolen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Tatry_Zakopane_2022-08-25_02.jpg/960px-Tatry_Zakopane_2022-08-25_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Agnieszka Kwiecień, Nova",
@@ -553,7 +553,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Historische Giebelhäuser nach niederländischem Vorbild",
-    "text": "Das historische Zentrum der großen Hafenstadt im Nordwesten fällt durch schmale, reich verzierte Giebelhäuser auf, die von der Architektur des niederländischen Goldenen Zeitalters inspiriert sind und an Amsterdam erinnern.",
+    "text": "Schmale, reich verzierte Giebelhäuser im Stil von Amsterdam säumen die Altstadt der großen Hafenstadt. Diese Backstein- und Prunkfassaden weisen nach Pommern.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Gda%C5%84sk_kamienice_przy_D%C5%82ugim_Targu.jpg/960px-Gda%C5%84sk_kamienice_przy_D%C5%82ugim_Targu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Marcin Białek",
@@ -569,7 +569,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Küstenwaldstraße mit parallel laufendem Bahngleis",
-    "text": "Auf einer schmalen Ostsee-Nehrung im Norden verläuft die Hauptstraße durch lichten Küstenwald, während unmittelbar neben der Fahrbahn eine eingleisige Bahnstrecke parallel führt.",
+    "text": "Eine schmale Hauptstraße führt durch lichten Küstenwald direkt neben einem eingleisigen Bahngleis. Diese Nehrungsstrecke liegt in Pommern an der Ostsee.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Hels_spit_near_Cha%C5%82upy.jpg/960px-Hels_spit_near_Cha%C5%82upy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Jarba",
@@ -585,7 +585,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Türkisfarbene Straßenschilder mit Stadtteil-Angabe",
-    "text": "In Białystok sind Straßennamensschilder markant türkis gefärbt und tragen unter dem Straßennamen den Namen des jeweiligen Stadtteils.",
+    "text": "Straßenschilder leuchten auffällig türkis mit weißer Schrift und nennen unten den Stadtteil. Dieses Design führt eindeutig nach Białystok in Podlachien.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ulica_Aleksandra_Rybnika_w_Bia%C5%82ymstoku.jpg/960px-Ulica_Aleksandra_Rybnika_w_Bia%C5%82ymstoku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Henryk Borawski",
@@ -601,7 +601,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Grün-blaue Straßenschilder mit Stadtteil-Streifen",
-    "text": "In Szczecin (Stettin) fallen Straßenschilder durch eine bunte Kombination aus Grün oben und einem blauen Streifen unten auf, auf dem der Stadtbezirk vermerkt ist.",
+    "text": "Straßenschilder kombinieren ein grünes Hauptfeld oben mit einem blauen Bezirksstreifen darunter. Diese zweifarbigen Schilder stehen in Szczecin in Westpommern.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Beniowskiego%2C_Szczecin.JPG/960px-Beniowskiego%2C_Szczecin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "MOs810",
@@ -617,7 +617,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Schwarze Straßenschilder mit blauem Stadtteil-Balken",
-    "text": "In Poznań (Posen) sind Straßenschilder überwiegend schwarz mit weißer Schrift gehalten und zeigen im blauen unteren Abschnitt den zugehörigen Stadtteil.",
+    "text": "Straßenschilder sind überwiegend schwarz mit weißer Schrift und tragen unten einen blauen Stadtteil-Balken. Dieses Format stammt aus Poznań in Großpolen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2023-06-17_Street_signs_in_Pozna%C5%84_01.jpg/960px-2023-06-17_Street_signs_in_Pozna%C5%84_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Bärbel Miemietz",

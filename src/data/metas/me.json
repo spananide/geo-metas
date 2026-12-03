@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Blaues Band „MNE“",
-  "text": "Weiß mit blauem Band „MNE“, Städtekürzel und Wappen.",
+  "text": "Weiße Nummernschilder tragen ein blaues Band mit „MNE“, dazu ein Städtekürzel und ein Wappen.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Die Fahrbahnmarkierungen in der Mitte und am Rand sind durchweg weiß.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,6 +40,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Latein mit č, ć, š, ž",
-  "text": "Montenegrinisch meist in Lateinschrift, teils kyrillisch. Steile Küste und Berge."
+  "text": "Beschriftungen nutzen meist Lateinschrift mit č, ć, š oder ž, teils auch Kyrillisch. Dazu kommen steile Küsten und hohe Berge."
  }
 ]

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Jahr, Grafschaft, Nummer",
-  "text": "Weiß mit EU-Band „IRL“. Format Jahr – Grafschaft – Nummer (z. B. 191-D-12345). Darüber steht der Grafschaftsname auf Irisch.",
+  "text": "Weiße Schilder mit EU-Band „IRL“ folgen dem Muster Jahr–Kürzel–Nummer (etwa 191-D-12345). Oben steht der Grafschaftsname in der keltischen Landessprache.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Randlinien",
-  "text": "Mittellinie weiß, die Randlinien auf Landstraßen sind gelb, oft gestrichelt.",
+  "text": "Auf Landstraßen ist die Mittellinie weiß, während die Fahrbahnränder oft gestrichelt in Gelb markiert sind. Dieses Muster gilt landesweit sicher.",
   "mnemonic": "Gelber Rand = Irland.",
   "confusions": [
    {
@@ -47,7 +47,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Warn-Rauten",
-  "text": "Warnschilder sind gelbe Rauten mit schwarzem Rand wie in Amerika.",
+  "text": "Gefahrenschilder sind gelbe Rauten mit schwarzem Rand wie in Amerika. Zusammen mit Linksverkehr sind sie in Europa ein klares Erkennungszeichen.",
   "confusions": [
    {
     "country": "gb",
@@ -67,7 +67,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Zweisprachig, Irisch kursiv",
-  "text": "Wegweiser zeigen Irisch (kursiv) über Englisch. Geschwindigkeit in km/h.",
+  "text": "Wegweiser sind zweisprachig mit kursiver keltischer Schrift oben und englischem Namen darunter. Tempolimits werden in km/h angegeben.",
   "confusions": [
    {
     "country": "gb",
@@ -81,6 +81,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch und Irisch",
-  "text": "Irisch mit Akzenten (á, é, í, ó, ú), z. B. „Baile Átha Cliath“. Linksverkehr."
+  "text": "Neben englischem Text steht eine zweite Sprache mit Akzenten (á, é, í, ó, ú) wie in „Baile Átha Cliath“. Zudem herrscht Linksverkehr."
  }
 ]

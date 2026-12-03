@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiß mit Landesschrift und Provinz",
-  "text": "Weiß, schwarze Thai-Zeichen und Ziffern, darunter der Provinzname.",
+  "text": "Weiße Nummernschilder zeigen schwarze Zeichen der Landesschrift und Ziffern, darunter klein den Provinznamen. Das Format ist landesweit sicher.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -20,7 +20,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "Gefahren wird links. Mittellinien meist gelb.",
+  "text": "Der Verkehr fährt links, auf den Straßen liegen meist gelbe Mittellinien und weiße Ränder. Beide Hinweise treten gemeinsam meistens auf.",
   "visual": {
    "type": "marking",
    "center": {
@@ -39,7 +39,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Schrift mit Kringeln und Haken",
-  "text": "Thai-Schrift mit kleinen Kringeln am Anfang der Zeichen und Zeichen über der Zeile.",
+  "text": "Die Schrift auf Schildern besitzt kleine Kringel am Anfang vieler Buchstaben sowie Zusatzzeichen über der Zeile. Sie unterscheidet sich klar vom Nachbarn Laos.",
   "confusions": [
    {
     "country": "la",
@@ -57,6 +57,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Betonmasten mit vielen Kabeln",
-  "text": "Betonmasten, oft mit dicken Kabelbündeln."
+  "text": "Entlang der Straßen stehen Betonmasten, oft dicht behangen mit dicken Kabelbündeln."
  }
 ]

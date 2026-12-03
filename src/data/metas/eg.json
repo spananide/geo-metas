@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Nur Sehenswürdigkeiten",
-  "text": "Street View nur zu Fuß an Sehenswürdigkeiten wie den Pyramiden von Gizeh."
+  "text": "Aufnahmen gibt es hier nicht von Straßen, sondern nur zu Fuß rund um berühmte Monumente wie die Pyramiden von Gizeh."
  },
  {
   "id": "eg-sprache",
@@ -13,6 +13,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Arabisch",
-  "text": "Arabische Schrift."
+  "text": "Alle Hinweistafeln und Beschriftungen sind in arabischer Schrift gehalten."
  }
 ]

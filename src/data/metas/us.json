@@ -6,7 +6,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Rote Schreibschrift auf weißem Kennzeichen",
-  "text": "Weißes Kennzeichen, oben „California“ in roter Schreibschrift, Nummer dunkelblau.",
+  "text": "Auf weißen Schildern in Kalifornien steht oben „California“ in roter Schreibschrift über dunkelblauen Zeichen.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -22,7 +22,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Botts’ Dots statt Linien",
-  "text": "Statt gemalter Linien oft kleine runde Bodenknöpfe (Botts’ Dots)."
+  "text": "Fahrspuren in Kalifornien sind oft mit runden, erhabenen Bodenknöpfen (Botts’ Dots) statt durchgezogener Farbe markiert."
  },
  {
   "id": "us-wegweiser-texas",
@@ -31,7 +31,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "„Farm to Market“-Straßen",
-  "text": "Viele Landstraßen sind „Farm to Market Road“ mit eigenem Schild."
+  "text": "Viele Landstraßen in Texas heißen „Farm to Market Road“ und haben dafür ein eigenes Straßenschild."
  },
  {
   "id": "us-kennzeichen-newyork",
@@ -40,7 +40,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Gelb-orange Kennzeichen",
-  "text": "Gelb-orange mit blauer Schrift.",
+  "text": "Autokennzeichen in New York sind meist gelb-orange mit blauer Schrift.",
   "visual": {
    "type": "plate",
    "bg": "#f3b23a",
@@ -56,7 +56,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Orange in der Kennzeichenmitte",
-  "text": "Weiß mit einer Orange zwischen den Zeichen."
+  "text": "Weiße Autokennzeichen in Florida tragen mittig zwischen den Zeichen eine abgebildete Orange."
  },
  {
   "id": "us-landschaft-sudwesten",
@@ -65,7 +65,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Wüste und Saguaro-Kakteen",
-  "text": "Arizona und New Mexico: Wüste, Saguaro-Kakteen (Arizona), rote Felsen."
+  "text": "Trockene Wüsten, rote Felsen und hohe Saguaro-Kakteen prägen den Südwesten, vor allem Arizona und New Mexico."
  },
  {
   "id": "us-landschaft-mittlererwesten",
@@ -74,7 +74,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Mais, Soja und Meilenraster",
-  "text": "Flache Mais- und Sojafelder, schnurgerade Straßen im Meilenraster."
+  "text": "Im Mittleren Westen ziehen sich flache Mais- und Sojafelder entlang schnurgerader Straßen im Meilenraster."
  },
  {
   "id": "us-landschaft-hawaii",
@@ -83,7 +83,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Vulkaninseln, Regenbogen-Kennzeichen",
-  "text": "Tropisch, schwarze Lava, Regenbogen-Kennzeichen."
+  "text": "Weiße Autokennzeichen auf Hawaii zeigen einen Regenbogen inmitten tropischer Vegetation und schwarzer Lavafelder."
  },
  {
   "id": "us-kennzeichen",
@@ -91,7 +91,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Jeder Bundesstaat anders, oft nur hinten",
-  "text": "Kennzeichen unterscheiden sich je Staat in Farbe und Motiv. In rund 20 Staaten gibt es vorn kein Kennzeichen. Format kurz und breit (30 × 15 cm).",
+  "text": "Die kurzen, breiten Nummernschilder (30 × 15 cm) wechseln je Bundesstaat Farbe und Motiv. In rund 20 Staaten fehlt vorn das Schild ganz.",
   "mnemonic": "Kein Kennzeichen vorn: Amerika, nicht Europa.",
   "visual": {
    "type": "plate",
@@ -107,7 +107,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "Gegenverkehr wird mit gelben Linien getrennt (doppelt gelb = Überholverbot), Ränder weiß.",
+  "text": "Gelbe Linien in der Straßenmitte trennen den Gegenverkehr, während die äußeren Fahrbahnränder weiß bleiben. Doppelt Gelb bedeutet Überholverbot.",
   "confusions": [
    {
     "country": "ca",
@@ -132,7 +132,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Warnrauten, „SPEED LIMIT“ in mph",
-  "text": "Warnschilder sind gelbe Rauten. Tempolimits stehen als weißes Rechteck „SPEED LIMIT 55“ in Meilen pro Stunde.",
+  "text": "Warnschilder stehen als gelbe Raute auf der Spitze. Tempolimits erscheinen auf weißen Rechtecken mit „SPEED LIMIT“ in Meilen pro Stunde.",
   "confusions": [
    {
     "country": "ca",
@@ -152,7 +152,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Grüne Wegweiser, Interstate-Schild rot-blau",
-  "text": "Wegweiser grün mit weißer Schrift. Interstates haben ein rot-blaues Wappenschild, US-Highways ein weißes Schild."
+  "text": "Grüne Wegweiser mit weißer Schrift zeigen oft blaue Wappenschilder mit rotem Balken für Schnellstraßen oder weiße Highway-Schilder."
  },
  {
   "id": "us-masten",
@@ -160,7 +160,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Holzmasten",
-  "text": "Fast überall Holzmasten, oft mit Transformator-Tonnen."
+  "text": "Fast überall stehen hölzerne Masten, an denen häufig Transformator-Tonnen hängen."
  },
  {
   "id": "us-chevrons",
@@ -168,7 +168,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Schwarz auf Gelb",
-  "text": "Kurventafeln: schwarzer Pfeil auf gelbem Grund.",
+  "text": "In Kurven stehen gelbe Tafeln, auf denen ein schwarzer Winkelpfeil in die Biegung zeigt.",
   "visual": {
    "type": "chevron",
    "bg": "#f7c600",
@@ -181,6 +181,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch, im Süden auch Spanisch",
-  "text": "Englisch, an der Grenze zu Mexiko viel Spanisch auf Werbung."
+  "text": "Schilder sind auf Englisch beschriftet; nahe der Grenze zu Mexiko hängt jedoch auch viel spanische Werbung."
  }
 ]

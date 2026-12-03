@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Britisches Format mit „MN“ oder „MAN“",
-  "text": "Vorn weiß, hinten gelb wie in Großbritannien, aber mit „MN“ oder „MAN“ in der Nummer.",
+  "text": "Autokennzeichen sind vorn weiß und hinten gelb wie in Großbritannien. In der Buchstabenfolge taucht jedoch meist „MN“ oder „MAN“ auf.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -20,7 +20,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien, Linksverkehr",
-  "text": "Weiße Mittellinien, Linksverkehr.",
+  "text": "Bei Linksverkehr sind die Mittellinien auf der Fahrbahn weiß.",
   "visual": {
    "type": "marking",
    "center": {
@@ -39,6 +39,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Manx-Namen auf Schildern",
-  "text": "Englisch, Ortsnamen auch auf Manx."
+  "text": "Wegweiser sind auf Englisch, Ortsnamen stehen häufig zusätzlich in einer zweiten lokalen Sprache."
  }
 ]

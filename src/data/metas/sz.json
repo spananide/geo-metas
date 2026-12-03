@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Grüne Hügel, Zuckerrohr",
-  "text": "Hügelig und grüner als Südafrika, Zuckerrohr und Forste."
+  "text": "Das Gelände ist deutlich hügeliger und grüner als in Südafrika, mit weiten Zuckerrohrfeldern und Baumforsten. Das hilft bei der Abgrenzung im südlichen Afrika."
  },
  {
   "id": "sz-markierungen",
@@ -13,7 +13,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Randlinien, Linksverkehr",
-  "text": "Gefahren wird links.",
+  "text": "Der Straßenverkehr rollt durchgehend auf der linken Fahrbahnseite. Diese Verkehrsführung gilt im ganzen Land.",
   "visual": {
    "type": "marking",
    "center": {
@@ -32,7 +32,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Swazi und Englisch",
-  "text": "Englische Schilder."
+  "text": "Straßen- und Hinweisschilder sind in englischer Sprache verfasst. Diese Beschriftung begegnet überall im öffentlichen Raum."
  },
  {
   "id": "sz-kennzeichen",
@@ -40,6 +40,6 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Eigene Kennzeichen",
-  "text": "Eigene Kennzeichen; Details nicht sicher geprüft."
+  "text": "Fahrzeuge verwenden ein landeseigenes Nummernschild-Format. Genauere Merkmale dieses Designs sind bislang unbestätigt."
  }
 ]

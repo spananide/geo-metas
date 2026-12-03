@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Blaues Band „NMK“",
-  "text": "Weiß mit blauem Band „NMK“, beginnt mit dem Städtekürzel (z. B. SK für Skopje).",
+  "text": "Weiße Kennzeichen zeigen links ein blaues Band mit „NMK“. Die Kombination beginnt mit dem Kürzel der Stadt wie SK für Skopje.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Die Fahrbahn trägt weiße Markierungen.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Kyrillisch mit „ѓ“, „ќ“, „ѕ“",
-  "text": "Mazedonisch hat die Buchstaben ѓ, ќ und ѕ, die es im Serbischen und Bulgarischen nicht gibt. Viele Schilder zweisprachig in Latein.",
+  "text": "Kyrillische Schilder enthalten die Buchstaben ѓ, ќ und ѕ, die weder im Serbischen noch im Bulgarischen stehen. Viele Tafeln sind zusätzlich lateinisch.",
   "confusions": [
    {
     "country": "bg",

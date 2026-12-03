@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Viele Zeichenteile unter der Zeile",
-  "text": "Khmer mit vielen Zeichenteilen unter der Grundlinie.",
+  "text": "Schilder nutzen die Khmer-Schrift, bei der auffällig viele kleine Bögen und Haken unterhalb der eigentlichen Zeile hängen.",
   "confusions": [
    {
     "country": "th",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Kaum Markierungen",
-  "text": "Viele Straßen ohne Markierung; Rechtsverkehr."
+  "text": "Viele Straßen besitzen gar keine Fahrbahnlinien, und der Verkehr fährt rechts. Als alleiniges Merkmal bleibt das unsicher."
  },
  {
   "id": "kh-kennzeichen",
@@ -27,7 +27,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Kennzeichen mit Landesnamen",
-  "text": "Weiß oder blau mit Provinzname in Khmer und „CAMBODIA“."
+  "text": "Weiße oder blaue Schilder zeigen den Provinznamen in Khmer und darunter den englischen Landesnamen."
  },
  {
   "id": "kh-landschaft",
@@ -35,6 +35,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Flach, Reis und Zuckerpalmen",
-  "text": "Flache Reisfelder mit einzelnen Zuckerpalmen, Stelzenhäuser, roter Boden."
+  "text": "Weite, ebene Reisfelder auf rötlicher Erde werden von einzelnen hohen Zuckerpalmen und einfachen Häusern auf Stelzen unterbrochen."
  }
 ]

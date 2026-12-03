@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Schwarzes Kennzeichen „FL“",
-  "text": "Schwarzer Grund mit weißer Schrift, beginnt mit „FL“ und dem Landeswappen.",
+  "text": "Auf den schwarzen Nummernschildern stehen weiße Zeichen, beginnend mit „FL“ und einem kleinen Landeswappen.",
   "mnemonic": "Schwarz ist in Europa sonst nicht üblich.",
   "visual": {
    "type": "plate",
@@ -20,7 +20,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Mittel- und Randlinien, wie in der Schweiz.",
+  "text": "Mittel- und Außenlinien sind wie in der benachbarten Schweiz in Weiß aufgemalt.",
   "visual": {
    "type": "marking",
    "center": {
@@ -39,7 +39,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Deutsch ohne ß",
-  "text": "Wie in der Schweiz wird „ss“ statt ß geschrieben. Das Land liegt im Rheintal zwischen Schweiz und Österreich.",
+  "text": "Auf Schildern steht wie in der Schweiz „ss“ statt „ß“. Die Gegend liegt im Rheintal direkt zwischen der Schweiz und Österreich.",
   "confusions": [
    {
     "country": "ch",

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiß mit schwarzer Schrift",
-  "text": "Weiß, Format ABC123.",
+  "text": "Fahrzeuge tragen weiße Nummernschilder mit schwarzer Schrift im Format dreier Buchstaben und dreier Ziffern. Farbige Ränder oder Bänder fehlen meist.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Gefahren wird links. Weiße Linien.",
+  "text": "Der Verkehr rollt auf der linken Straßenseite zwischen weißen Fahrbahnlinien. Diese Kombination grenzt die Inseln klar von vielen anderen Gebieten ab.",
   "visual": {
    "type": "marking",
    "center": {
@@ -38,7 +38,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Warnrauten",
-  "text": "Warnschilder gelbe Rauten.",
+  "text": "Warnschilder haben die Form gelber, auf der Spitze stehender Rauten mit schwarzen Symbolen. Dieses Design gilt landesweit an Überlandstraßen.",
   "visual": {
    "type": "sign",
    "shape": "raute",
@@ -52,7 +52,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Weißer Pfosten mit rotem Band",
-  "text": "Weiße Leitpfosten mit rotem Band oder Reflektor; nicht sicher geprüft."
+  "text": "Am Straßenrand stehen weiße Leitpfosten mit einem roten Band oder Reflektor. Dieser Hinweis ist allerdings noch unbestätigt."
  },
  {
   "id": "nz-landschaft",
@@ -60,7 +60,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Grüne Hügel, Schafe, Farne",
-  "text": "Sehr grüne, hügelige Weiden mit Schafen und Baumfarnen."
+  "text": "Saftig grüne, hügelige Weideflächen mit Schafherden wechseln sich mit hohen Baumfarnen ab. Diese Vegetation ist für die Inseln sehr typisch."
  },
  {
   "id": "nz-sprache",
@@ -68,6 +68,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch und Māori",
-  "text": "Englisch, viele Māori-Ortsnamen (Wh-, -ngā, Kai-)."
+  "text": "Schilder sind auf Englisch verfasst, doch viele Ortsnamen stammen aus dem Māori. Typisch sind Silben wie „Wh-“, „-ngā“ oder „Kai-“."
  }
 ]

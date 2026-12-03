@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„þ“ und „ð“",
-  "text": "Isländisch nutzt þ und ð.",
+  "text": "Texte auf Schildern enthalten die besonderen Buchstaben þ und ð.",
   "confusions": [
    {
     "country": "fo",
@@ -19,7 +19,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Weiß mit blauer Schrift",
-  "text": "Weißes Schild mit blauen Zeichen und kleiner Flagge.",
+  "text": "Autokennzeichen sind weiß gehalten, tragen blaue Zeichen und eine kleine Flagge. Genauere Details sind jedoch unsicher.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -33,7 +33,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße und gelbe Linien",
-  "text": "Mittellinien teils gelb, teils weiß; Ränder weiß. Hier nicht sicher geprüft."
+  "text": "Die Randlinien sind weiß, während die Mittellinien teils gelb und teils weiß ausfallen. Genaue Regeln sind unsicher."
  },
  {
   "id": "is-schilder",
@@ -41,7 +41,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Warnschilder",
-  "text": "Warndreiecke gelb mit rotem Rand.",
+  "text": "Dreieckige Warnschilder tragen einen gelben Hintergrund und einen roten Rand.",
   "visual": {
    "type": "sign",
    "shape": "dreieck",
@@ -55,6 +55,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Baumlos, Lava, Moos",
-  "text": "Kaum Bäume, schwarzes Lavagestein, grünes Moos, Schotterstraßen."
+  "text": "Schwarzes Lavagestein und grünes Moos prägen eine Landschaft mit kaum Bäumen. Viele Wege sind Schotterstraßen."
  }
 ]

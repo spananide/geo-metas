@@ -5,7 +5,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Blaues Band „BIH“",
-  "text": "Weiß mit blauem Band „BIH“; nur Buchstaben, die kyrillisch und lateinisch gleich aussehen."
+  "text": "Weiße Kennzeichen tragen links ein blaues Band mit „BIH“. Die Kombinationen nutzen nur Buchstaben, die in Latein und Kyrillisch identisch aussehen."
  },
  {
   "id": "ba-sprache",
@@ -13,7 +13,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Latein und Kyrillisch gemischt",
-  "text": "Bosnisch, Kroatisch und Serbisch; Schilder je nach Landesteil in Latein oder Kyrillisch."
+  "text": "Je nach Landesteil stehen Schilder in lateinischer oder kyrillischer Schrift. Die Texte ähneln dem Kroatischen und Serbischen."
  },
  {
   "id": "ba-sonstiges",
@@ -21,6 +21,6 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Abdeckung unsicher",
-  "text": "Ob und wo es offizielle Abdeckung gibt, ist hier nicht sicher geprüft."
+  "text": "Ob und wo offizielle Straßenaufnahmen vorliegen, ist bislang nicht sicher geklärt."
  }
 ]

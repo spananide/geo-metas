@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Vorn weiß, hinten gelb",
-  "text": "Wie in Großbritannien: vorn weiß, hinten gelb, kurze Nummern (AB 1234).",
+  "text": "Kennzeichen sind vorn weiß und hinten gelb mit kurzen Kombinationen wie AB 1234. Das Farbschema entspricht dem britischen System.",
   "confusions": [
    {
     "country": "gb",
@@ -26,7 +26,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Linksverkehr, gelbe Parkverbotslinien",
-  "text": "Gefahren wird links. Mittellinien weiß, am Rand oft gelbe Linien.",
+  "text": "Fahrzeuge fahren auf der linken Spur, mit weißen Mittellinien und häufig gelben Linien am Fahrbahnrand. Dieses Muster gilt fast im gesamten Straßennetz.",
   "visual": {
    "type": "marking",
    "center": {
@@ -45,6 +45,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Chinesisch und Englisch",
-  "text": "Zweisprachige Schilder, traditionelle Zeichen. Sehr dicht, Hochhäuser."
+  "text": "Zweisprachige Tafeln zeigen englischen Text neben traditionellen chinesischen Zeichen. Ringsum ragen extrem dicht gedrängte Hochhäuser auf."
  }
 ]

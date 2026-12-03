@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Weiß mit grüner Schrift",
-  "text": "Palästinensische Kennzeichen sind weiß mit grüner Schrift und „P“; israelische gelbe sind auch häufig."
+  "text": "Einheimische Nummernschilder zeigen grüne Schrift auf weißem Grund mit einem „P“, daneben fahren oft gelbe israelische Wagen. Daher unsicher."
  },
  {
   "id": "ps-sprache",
@@ -13,7 +13,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Arabisch",
-  "text": "Arabische Schrift, Häuser aus hellem Stein, Olivenbäume."
+  "text": "Schilder tragen arabische Schrift inmitten von Olivenbäumen und Häusern aus hellem Stein."
  },
  {
   "id": "ps-markierungen",
@@ -21,6 +21,6 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Linien",
-  "text": "Weiße Linien; nicht sicher geprüft."
+  "text": "Auf den Fahrbahnen sind einfache weiße Streifen aufgemalt. Als alleiniges Zeichen bleibt das unsicher."
  }
 ]

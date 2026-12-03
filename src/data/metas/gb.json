@@ -6,7 +6,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Vorderes Kennzeichen weiß, hinteres gelb",
-    "text": "Fahrzeuge tragen vorn ein weißes und hinten ein gelbes Nummernschild, meist im Format AB12 CDE (in Nordirland abweichend). Ein blaues Länderfeld links ist freiwillig und fehlt oft; Elektroautos haben teils einen grünen Seitenstreifen.",
+    "text": "Autos tragen vorn ein weißes und hinten ein gelbes Schild im Format AB12 CDE, teils mit grünem Rand bei E-Autos. Ein blaues Feld links fehlt meist.",
     "mnemonic": "Vorn weiß, hinten gelb – wie ein Spiegelei von hinten.",
     "confusions": [
       {
@@ -33,7 +33,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Linksverkehr auf allen Straßen",
-    "text": "Der gesamte Straßenverkehr fährt auf der linken Fahrbahnseite, Schilder stehen entsprechend ausgerichtet. Innerhalb Europas kommt Linksverkehr sonst nur auf drei Inseln vor.",
+    "text": "Alle Fahrzeuge fahren auf der linken Straßenseite, die Schilder sind entsprechend gedreht. In Europa gilt das sonst nur auf drei weiteren Inseln.",
     "confusions": [
       {
         "country": "ie",
@@ -59,7 +59,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Einfache oder doppelte gelbe Linien am Fahrbahnrand",
-    "text": "Vor allem in Städten und Ortschaften verlaufen am Bordstein entlang durchgezogene einfache oder doppelte gelbe Linien. Sie kennzeichnen Park- und Halteverbotszonen.",
+    "text": "Entlang des Bordsteins verlaufen in Orten durchgezogene einfache oder doppelte gelbe Streifen. Sie markieren Park- und Halteverbotszonen.",
     "confusions": [
       {
         "country": "ie",
@@ -81,7 +81,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Weiße Mittellinie aus langen Strichen mit Katzenaugen",
-    "text": "Auf vielen Land- und Hauptstraßen besteht die weiße Mittelmarkierung aus auffällig langen gestrichelten Linien. In den kurzen Lücken zwischen den Strichen sitzen reflektierende Katzenaugen im Asphalt.",
+    "text": "Auf Land- und Hauptstraßen sind die weißen Mittelstriche auffällig lang gestrichelt. In den kurzen Lücken sitzen reflektierende Katzenaugen im Asphalt.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Cats_Eyes_-_geograph.org.uk_-_693022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "J Scott",
@@ -97,7 +97,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Abgerundeter schwarzer Poller mit weißem Band",
-    "text": "Der häufigste Leitpfosten am Straßenrand ist rundlich geformt, oben und unten schwarz und in der Mitte weiß gebändert. Auf der Vorderseite sitzt ein roter, auf der Rückseite ein weißer Reflektor.",
+    "text": "Der Standard-Leitpfosten ist rundlich, oben und unten schwarz mit einem weißen Mittelband. Vorn leuchtet ein roter, hinten ein weißer Reflektor.",
     "mnemonic": "Schwarz-weißer Rumpf, roter Punkt nach vorn.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
@@ -109,7 +109,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Leuchtend gelber Poller auf Verkehrsinseln",
-    "text": "An Fußgängerinseln und Fahrbahnteilern stehen häufig breite, leuchtend gelbe Kunststoffpoller. Meist tragen sie ein blaues Pfeilschild, das den Verkehr links vorbeileitet.",
+    "text": "Auf Fußgängerinseln stehen breite, leuchtend gelbe Kunststoffpfosten. Meist tragen sie einen blauen Pfeil, der den Verkehr nach links leitet.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -120,7 +120,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Holzmasten mit seitlichen Metall-Steigeisen",
-    "text": "Telefon- und Stromleitungen verlaufen über runde Holzmasten. Sehr typisch sind dünne waagerechte Metallstifte, die wie eine kleine Leiter seitlich in den Mast geschraubt sind.",
+    "text": "Runde Holzmasten für Strom- und Telefonleitungen tragen seitlich eingeschraubte, dünne waagerechte Metallstifte. Sie bilden am Mast eine kleine Leiter.",
     "confusions": [
       {
         "country": "ie",
@@ -142,7 +142,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Metall-Querträger mit dreieckiger Stütze am Holzmast",
-    "text": "Nahe der Mastspitze sitzt bei manchen Überlandleitungen ein waagerechter Metall-Querträger. Zwei schräge Streben stützen ihn nach unten ab und bilden so ein markantes Dreieck.",
+    "text": "Oben an Überland-Holzmasten sitzt ein waagerechter Metallträger, den zwei schräge Streben nach unten abstützen. Die Konstruktion bildet ein markantes Dreieck.",
     "confusions": [
       {
         "country": "ie",
@@ -167,7 +167,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Gelber Mastaufkleber mit Blitz und getroffener Figur",
-    "text": "Auf gelben Hochspannungs-Warnaufklebern an Strommasten ist ein Mensch zu sehen, der von einem Blitz getroffen wird. Dieses Piktogramm trennt das Land zuverlässig vom Nachbarn auf der irischen Insel.",
+    "text": "Gelbe Warnschilder an Strommasten zeigen einen Menschen, der vom Blitz getroffen wird. Das Piktogramm trennt das Gebiet klar vom Nachbarstaat Irland.",
     "confusions": [
       {
         "country": "ie",
@@ -184,7 +184,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Schwarze Kurventafeln mit weißen Pfeilen",
-    "text": "In scharfen Kurven stehen schwarze Richtungstafeln mit klaren weißen Winkelpfeilen. Andere Pfeilfarben wie Gelb oder Blau kommen als Standard-Kurventafel nicht vor.",
+    "text": "In scharfen Kurven stehen rechteckige schwarze Tafeln mit klaren weißen Winkelpfeilen. Gelbe oder blaue Standard-Kurvenpfeile kommen nicht vor.",
     "confusions": [
       {
         "country": "ie",
@@ -210,7 +210,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Dreieckige Warnschilder mit rotem Rand",
-    "text": "Gefahrenzeichen sind wie im übrigen Europa weiße Dreiecke mit rotem Rand. Im Zusammenspiel mit Linksverkehr schließt das bereits fast alle Verwechslungskandidaten aus.",
+    "text": "Gefahrenschilder sind weiße Dreiecke mit rotem Rand. Zusammen mit dem Linksverkehr schließt das fast alle Verwechslungen außerhalb Europas aus.",
     "confusions": [
       {
         "country": "ie",
@@ -232,7 +232,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Blaue, grüne und weiße Wegweiser mit M, A oder B",
-    "text": "Autobahn-Wegweiser sind blau (M-Nummern), Hauptstraßen grün mit meist gelben A-Nummern und Nebenstraßen weiß mit schwarzem Rand (oft B-Nummern). Entfernungen stehen in Meilen und Yards.",
+    "text": "Wegweiser sind blau (M-Autobahnen), grün mit gelben A-Nummern oder weiß mit B-Nummern. Entfernungen werden in Meilen und Yards angegeben.",
     "confusions": [
       {
         "country": "ie",
@@ -254,7 +254,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Niedrige weiße Straßenschilder auf zwei Pföstchen",
-    "text": "Straßennamensschilder stehen meist hüfthoch auf zwei kurzen Pfosten oder hängen niedrig an Hauswänden. Sie sind überwiegend weiß mit schwarzer Schrift und zeigen in Vororten häufig ein Sackgassen-Symbol („T“-Balken).",
+    "text": "Straßenschilder sind weiß mit schwarzer Schrift und stehen hüfthoch auf zwei kurzen Pfosten oder hängen an Wänden. Vororte zeigen oft das T-Sackgassensymbol.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cul-de-sac_sign_-_geograph.org.uk_-_7769301.jpg/960px-Cul-de-sac_sign_-_geograph.org.uk_-_7769301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Jonathan Billinger",
@@ -270,7 +270,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Vorfahrt-achten-Dreieck mit Schriftzug „GIVE WAY“",
-    "text": "Das auf der Spitze stehende weiße Vorfahrtsdreieck mit rotem Rand trägt deutlich die Worte „GIVE WAY“. An Einmündungen weisen auch zwei weiße gestrichelte Querlinien auf die Wartepflicht hin.",
+    "text": "Das weiße Vorfahrtsdreieck mit rotem Rand trägt die Worte „GIVE WAY“. An Einmündungen liegen zudem zwei gestrichelte weiße Querlinien auf dem Asphalt.",
     "confusions": [
       {
         "country": "ie",
@@ -292,7 +292,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Schwarz-weiß gestreifte Pfosten mit gelber Leuchtkugel",
-    "text": "Statt blauer Fußgänger-Schilder stehen an Zebrastreifen schwarz-weiß gestreifte Masten mit einer leuchtend gelborangen Kugel (Belisha Beacon) an der Spitze. Zickzacklinien vor und nach dem Überweg ergänzen die Markierung.",
+    "text": "An Zebrastreifen stehen schwarz-weiß gestreifte Pfosten mit einer leuchtend gelborangen Kugel oben. Weiße Zickzacklinien davor und danach ergänzen den Überweg.",
     "confusions": [
       {
         "country": "ie",
@@ -314,7 +314,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Ländliche Metall-Weidetore mit eckigen Rahmen",
-    "text": "An Feldeinfahrten auf dem Land stehen meist verzinkte Metalltore mit klar rechtwinkligen, eckigen Rohrecken. In Nordirland kommen allerdings auch abgerundete Ecken häufiger vor.",
+    "text": "An Feldeinfahrten stehen verzinkte Metalltore mit klar rechtwinkligen Rohrecken. In einem Teilgebiet kommen allerdings auch abgerundete Ecken häufiger vor.",
     "confusions": [
       {
         "country": "ie",
@@ -336,7 +336,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Grünes Hügelland mit dichten Hecken und schmalen Straßen",
-    "text": "Schmale Landstraßen winden sich durch sattgrüne, sanft gewellte Landschaften und werden oft direkt von hohen Hecken oder Steinmauern gesäumt. Das Fehlen von Seitenstreifen macht die Straßen besonders eng.",
+    "text": "Enge Landstraßen ohne Seitenstreifen führen durch sattgrünes, gewelltes Land. Hohe Hecken oder Steinmauern stehen meist dicht am Fahrbahnrand.",
     "confusions": [
       {
         "country": "ie",
@@ -358,7 +358,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Dichte Reihenhäuser und baugleiche Doppelhäuser",
-    "text": "Städte und Vororte sind stark von langen Reihenhauszeilen (Terraced Houses) und spiegelbildlichen Doppelhäusern (Semi-Detached) geprägt. Ein Großteil der Bevölkerung lebt in diesen beiden Haustypen.",
+    "text": "Städte und Vororte bestehen stark aus langen Reihenhauszeilen und spiegelbildlichen Doppelhäusern. Beide Bauformen prägen die Wohnviertel fast flächendeckend.",
     "confusions": [
       {
         "country": "ie",
@@ -384,7 +384,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Wohnhäuser aus rotem Backstein",
-    "text": "Viele Wohnviertel bestehen aus unverputztem rotem Backstein, oft kombiniert mit Erkerfenstern (Bay Windows) und Schieferdächern. In Kombination mit Linksverkehr ist diese Bauweise schnell zuzuordnen.",
+    "text": "Viele Wohnhäuser sind aus unverputztem rotem Backstein gemauert, oft mit Erkerfenstern und Schieferdächern. Mit Linksverkehr grenzt das die Region stark ein.",
     "confusions": [
       {
         "country": "nl",
@@ -414,7 +414,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Geschwungene Vorortstraßen mit vielen Sackgassen",
-    "text": "Moderne Vorstadtsiedlungen bilden ein verschachteltes Netz aus gebogenen Straßen und zahlreichen Sackgassen. Daran stehen nahezu identische Doppelhäuser mit gepflegten Vorgärten und niedrigen Begrenzungsmauern.",
+    "text": "Verschachtelte Vorortstraßen und Sackgassen reihen fast gleiche Doppelhäuser mit Vorgärten und niedrigen Mauern aneinander. Das Straßennetz wirkt stark gewunden.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Semi-detached_houses_in_Buckerell_Avenue%2C_Exeter_-_geograph.org.uk_-_4509922.jpg/960px-Semi-detached_houses_in_Buckerell_Avenue%2C_Exeter_-_geograph.org.uk_-_4509922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "David Smith",
@@ -430,7 +430,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Reihen runder Ton-Schornsteintöpfe auf Dächern",
-    "text": "Auf vielen gemauerten Kaminen sitzen mehrere runde, ziegelrote Tonröhren (Chimney Pots) nebeneinander. Besonders über älteren Reihenhäusern stechen diese Schornsteingruppen deutlich hervor.",
+    "text": "Auf gemauerten Kaminen sitzen mehrere runde, ziegelrote Tonröhren dicht nebeneinander. Besonders über älteren Reihenhäusern fallen diese Gruppen sofort auf.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/A_row_of_chimney_pots_-_geograph.org.uk_-_7823909.jpg/960px-A_row_of_chimney_pots_-_geograph.org.uk_-_7823909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "David Lally",
@@ -446,7 +446,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Schwarz-weißes Fachwerk an historischen und neueren Häusern",
-    "text": "In vielen Dörfern und Kleinstädten fallen Gebäude mit kontrastreichem schwarzem Holzfachwerk auf weißem Putz auf. Sowohl echte historische Häuser als auch Nachbauten nutzen diesen Stil.",
+    "text": "In Dörfern und Kleinstädten stehen Häuser mit kontrastreichem schwarzem Holzfachwerk auf weißem Putz. Sowohl Altbauten als auch Nachbauten nutzen diesen Stil.",
     "confusions": [
       {
         "country": "ie",
@@ -468,7 +468,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Tief sitzende Kamera mit großem rundem Unschärfefleck",
-    "text": "Ein Teil der Generation-4-Aufnahmen stammt von einer niedriger montierten „Smallcam“. Sie hinterlässt am Boden einen relativ großen kreisförmigen Blur mit kleinem Fortsatz nach vorn, der manchmal auch fast transparent wirkt.",
+    "text": "Ein Teil der neueren Bilder zeigt unten einen großen runden Blur mit kleinem Fortsatz nach vorn. Der Fleck der niedrigen Gen-4-Kamera wirkt teils fast transparent.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -479,7 +479,7 @@
     "difficulty": "einsteiger",
     "reliability": "meistens",
     "title": "Vier verschiedene Landesflaggen an Gebäuden und Masten",
-    "text": "An Rathäusern, Pubs oder Masten weht oft eine der vier Teilgebiets-Flaggen: rotes Kreuz auf Weiß, weißes Andreaskreuz auf Blau, roter Drache auf Weiß-Grün oder der sechssternige Banner im Nordwesten.",
+    "text": "An Pubs und Rathäusern wehen vier Flaggen: rotes Kreuz auf Weiß, weißes Andreaskreuz auf Blau, roter Drache auf Weiß-Grün oder ein sechssterniges Banner.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -490,7 +490,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Erste Ziffer von A-, B- und M-Straßen folgt Sektorzonen",
-    "text": "Auf der Hauptinsel verrät die erste Ziffer von A-, B- und vielen M-Straßen die Himmelsrichtung: 3 steht etwa für den Südwesten, 1 für den Osten und 9 für den Nordosten. Vorsicht: In Nordirland wird dasselbe Ziffernsystem eigenständig ab 1 bis 8 genutzt.",
+    "text": "Die erste Ziffer von A-, B- und vielen M-Straßen folgt Sektoren: 3 im Südwesten, 1 im Osten, 9 im Nordosten. Auf der Nachbarinsel wird eigenständig von 1 bis 8 gezählt.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/United_Kingdom_A_road_zones.svg/960px-United_Kingdom_A_road_zones.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Liftarn",
@@ -506,7 +506,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Festnetznummern mit 0 plus neun oder zehn Ziffern",
-    "text": "Festnetznummern auf Firmenschildern und Lieferwagen haben nach der führenden 0 stets neun oder zehn Ziffern. Die meisten Vorwahlen sind geografisch ungeordnet, aber 020 steht eindeutig für die Hauptstadt und 028 gilt einheitlich in ganz Nordirland.",
+    "text": "Festnetznummern beginnen mit 0 plus neun oder zehn Ziffern. Die Vorwahl 020 steht für die Hauptstadt, 028 für den Landesteil auf der Nachbarinsel.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Map_of_the_Telephone_Dialling_Codes_in_the_United_Kingdom.png/960px-Map_of_the_Telephone_Dialling_Codes_in_the_United_Kingdom.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Maximilian Dörrbecker (Chumwa)",
@@ -522,7 +522,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Öffentliche Mülleimer mit aufgedrucktem Stadtnamen",
-    "text": "In Innenstädten und Wohnvierteln tragen Straßenmülleimer häufig den Namen oder das Wappen der jeweiligen Stadt bzw. des lokalen Councils. Ein kurzer Blick auf den Mülleimer spart langes Suchen nach Ortsschildern.",
+    "text": "Straßenmülleimer in Innenstädten und Wohnvierteln zeigen oft den Namen oder das Wappen des lokalen Councils. So lässt sich der Ort oft direkt ablesen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Council_notice_on_a_litter_bin%2C_The_Plain%2C_Thornbury_-_geograph.org.uk_-_6581860.jpg/960px-Council_notice_on_a_litter_bin%2C_The_Plain%2C_Thornbury_-_geograph.org.uk_-_6581860.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Jaggery",
@@ -538,7 +538,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Karge braun-gelbe Bergtäler mit kaum Bäumen",
-    "text": "Die nördlichen Bergregionen wirken baumarm, rau und weitläufig; viele Gen-4-Aufnahmen entstanden im Vorfrühling, sodass Gras und Heide bräunlich-gelb erscheinen. Gegenüber anderen Gebirgen im Land wirkt das Gestein etwas weniger schroff.",
+    "text": "Weitläufige, baumarme Bergtäler zeigen bräunlich-gelbe Gräser und Heide auf weniger schroffem Gestein. Diese raue Landschaft ist typisch für Schottland.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Forest_road_above_Glen_Mor_near_Shiel_Bridge%2C_Scottish_Highlands_-_geograph.org.uk_-_3973418.jpg/960px-Forest_road_above_Glen_Mor_near_Shiel_Bridge%2C_Scottish_Highlands_-_geograph.org.uk_-_3973418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "ian shiell",
@@ -554,7 +554,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Klobige rot-weiße Poller mit Rundum-Reflektor",
-    "text": "Im Norden stehen am Fahrbahnrand oft wuchtige, runde weiße Leitpfosten mit abgerundeter Kappe und einem rundumlaufenden rot-grauen Reflektorband. Vereinzelt tauchen sie auch weiter südlich auf.",
+    "text": "Am Straßenrand stehen wuchtige, runde weiße Poller mit runder Kappe und umlaufendem rot-grauem Reflektorband. Sie stehen meist in Schottland, selten weiter südlich.",
     "confusions": [
       {
         "country": "fr",
@@ -571,7 +571,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Weiße Rautenschilder mit Aufschrift „Passing Place“",
-    "text": "Auf einspurigen Landstraßen im Norden weisen weiße, auf der Spitze stehende Rautenschilder mit schwarzer Schrift „PASSING PLACE“ auf Ausweichbuchten hin. Sie gelten als eines der verlässlichsten Regionalmerkmale.",
+    "text": "An einspurigen Straßen stehen auf der Spitze stehende weiße Rauten mit schwarzem Text „PASSING PLACE“. Dieses verlässliche Schild gehört zu Schottland.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Passing_Place_-_geograph.org.uk_-_1445558.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Mick Garratt",
@@ -587,7 +587,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Zweisprachige Schilder mit häufigem „LL“, „W“ und „Y“",
-    "text": "Orts- und Verkehrsschilder sind durchgängig zweisprachig in einer keltischen Sprache und Englisch beschriftet. Typisch sind viele „D“, „W“ und „Y“ sowie das charakteristische Doppel-„LL“ in Ortsnamen wie Llanelli.",
+    "text": "Alle Schilder sind zweisprachig mit auffällig vielen D, W, Y und dem Doppel-LL wie in Llanelli. Diese keltischen Namen zeigen sicher Wales.",
     "confusions": [
       {
         "country": "ie",
@@ -609,7 +609,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Fahrbahnaufschrift „ARAF“ neben „SLOW“",
-    "text": "Auch Bodenmarkierungen auf dem Asphalt sind im Westen zweisprachig aufgebracht. Am häufigsten sieht man vor Kreuzungen und Kurven das Wort „ARAF“ (Langsam) direkt neben „SLOW“.",
+    "text": "Auf dem Asphalt steht vor Kurven und Kreuzungen das Wort „ARAF“ direkt neben „SLOW“. Diese zweisprachige Fahrbahnschrift findet sich in Wales.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Bilingual_SLOW-ARAF_on_the_A466%2C_Tintern_-_geograph.org.uk_-_5317475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Jaggery",
@@ -625,7 +625,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Zweisprachige Wegweiser mit grüner oder gelber Zweitschrift",
-    "text": "Im hohen Norden tragen Straßenschilder oft eine zweite Sprache mit Akzenten und Buchstabenfolgen wie „bh“, „dh“, „mh“, „ai“ oder „ui“. Anders als in den Nachbarregionen steht diese Zweitschrift häufig in grüner oder gelber Schriftfarbe.",
+    "text": "Wegweiser zeigen eine zweite Sprache mit Buchstabenfolgen wie „bh“, „dh“ oder „mh“ oft in grüner oder gelber Schrift. Sie stehen im Norden von Schottland.",
     "confusions": [
       {
         "country": "ie",
@@ -647,7 +647,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Wohnhäuser aus großen Granit- oder Sandsteinblöcken",
-    "text": "Statt Backstein bestehen viele städtische Wohnhäuser und Mietskasernen aus massivem Naturstein. Grauer Granit prägt den Nordosten, roter Sandstein den Westen und gelber Sandstein die Hauptstadt im Osten.",
+    "text": "Statt Backstein prägen Häuser aus grauem Granit im Nordosten, rotem Sandstein im Westen und gelbem im Osten das Stadtbild. Diese Steinbauweise steht in Schottland.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Granite_Tenements_on_Holland_Street%2C_Aberdeen_-_geograph.org.uk_-_249458.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Richard Slessor",
@@ -663,7 +663,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Palmenähnliche Keulenlilien an milden Küstenabschnitten",
-    "text": "Die schmalblättrigen Keulenlilien (Cordyline australis) sehen aus wie kleine Palmen und wachsen durch das milde Klima vor allem an der äußersten Südwestküste und auf der Kanalinsel Jersey. Vereinzelt kommen sie auch weiter nördlich entlang der Westküste vor.",
+    "text": "Schmalblättrige Keulenlilien wirken wie kleine Palmen entlang milder Straßen. Sie wachsen vor allem in Südwestengland und auf Jersey, selten weiter nördlich.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cabbage_Tree_in_St_Ives%2C_Cornwall.jpg/960px-Cabbage_Tree_in_St_Ives%2C_Cornwall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Gazamp",
@@ -679,7 +679,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Schwarze Aufkleber mit gelbem Text an Straßenlaternen",
-    "text": "An metallenen Laternenmasten kleben in dieser Region gelegentlich schmale schwarze Etiketten mit gelber Schrift. Sie helfen bei der schnellen Unterscheidung vom benachbarten Staat auf derselben Insel.",
+    "text": "An metallenen Laternenmasten kleben schmale schwarze Etiketten mit gelber Schrift. Sie kommen in Nordirland vor und fehlen im Nachbarstaat auf der Insel.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -690,7 +690,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Rundum gewickelte Warnaufkleber an Holzmasten",
-    "text": "Statt eines kleinen einzelnen Aufklebers ist das gelbe Warnschild hier wie eine Banderole komplett um den Umfang des Holz-Strommasts gewickelt. Dieses Detail tritt nur in diesem Landesteil auf.",
+    "text": "Ein gelbes Warnschild ist wie eine Banderole komplett um runde Holzmasten gewickelt. Das kommt ausschließlich in Nordirland vor.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -701,7 +701,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Steile felsige Hügel mit vielen Trockensteinmauern",
-    "text": "Die Berglandschaft ist stark zerklüftet, mit viel offenem grauem Fels an den Hängen und langen Trockensteinmauern entlang der Straßen. Im Vergleich zu den nördlicheren Gebirgen wirkt das Terrain spürbar felsiger.",
+    "text": "Zerklüftete Berghänge mit viel offenem grauem Fels und langen Trockensteinmauern säumen die Straßen. Dieses felsigere Gelände ist typisch für den Lake District.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Scandale_Pass_-_geograph.org.uk_-_741108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "David Brown",
@@ -717,7 +717,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Weiße Straßenschilder mit rotem Bezirk und Postleitzahl",
-    "text": "Die meisten Straßennamensschilder der Hauptstadt zeigen den Straßennamen in Schwarz, während der Postcode-Bezirk (etwa SW1, E9) und meist der Stadtbezirk darunter in Rot gedruckt sind.",
+    "text": "Weiße Straßenschilder zeigen den Namen schwarz, den Postcode-Bereich wie SW1 oder E9 sowie den Bezirk darunter aber in Rot. Das gilt für London.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -728,7 +728,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Schlichte blaue Straßenschilder mit weißer Schrift",
-    "text": "In dieser Grafschaft im Nordosten tragen Straßennamensschilder weiße Schrift auf einfachem blauem Hintergrund. Im Stadtzentrum selbst wechseln die Schilder jedoch auf ein schwarz-gelbes Design.",
+    "text": "Straßennamensschilder sind schlicht blau mit weißer Schrift, im Stadtzentrum hingegen schwarz-gelb. Dieses Design gehört zu Aberdeenshire im Nordosten.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -739,7 +739,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Straßenschilder mit grünem Townland-Text darunter",
-    "text": "Im westlichen Teil dieses Landesteils steht unter dem schwarzen Straßennamen oft ein grüner Zusatzname für das jeweilige Townland. Weiter nördlich trennt häufig eine schmale Metallleiste beide Zeilen.",
+    "text": "Unter dem schwarzen Straßennamen steht oft ein grüner Zusatzname für das Townland, im Norden mit Metallleiste dazwischen. Das tritt im Westen Nordirlands auf.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -750,7 +750,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Schwarze Straßenschilder mit weißem Rand und Serifenschrift",
-    "text": "Die Straßennamensschilder dieses Bezirks in Yorkshire sind überwiegend schwarz mit dünnem weißem Rahmen und weißer Schrift in einer markanten Slab-Serif-Type (Rockwell Nova).",
+    "text": "Schwarze Straßenschilder besitzen einen dünnen weißen Rahmen und weiße Slab-Serif-Schrift (Rockwell Nova). Diese Schilder stehen im Bezirk Wakefield.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -761,7 +761,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Weißes Elektroauto-Heck in Generation-4-Aufnahmen",
-    "text": "Einige Gen-4-Straßenzüge in der Hauptstadt wurden von einem weißen Elektrofahrzeug aus gefilmt, dessen markantes Heck im unteren Bildbereich sichtbar bleibt.",
+    "text": "Am unteren Bildrand bleibt das Heck eines weißen Elektroautos sichtbar. Solche Gen-4-Aufnahmen stammen aus einigen Straßenzügen in London.",
     "confusions": [
       {
         "country": "ie",
@@ -782,7 +782,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Gelbes Band oder gelbe Farbe um Masten und Schilderpfosten",
-    "text": "In dieser Großstadt sind nahezu alle Schilderpfosten und Masten mit einem gelben Klebeband oder gelber Farbe umwickelt. Auch die Straßenlaternen tragen meist denselben gelben Aufkleber.",
+    "text": "Fast alle Schilderpfosten, Masten und Laternen in Birmingham tragen ein gelbes Klebeband oder gelbe Farbe.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -793,7 +793,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Grün umrandete Temposchilder mit „Twenty's Plenty“",
-    "text": "In Wohngebieten dieser Metropole und ihrer Umgebung stehen häufig Temposchilder mit grünem Rand und der Aufschrift „Twenty's Plenty“ für Tempo-20-Meilen-Zonen.",
+    "text": "In Wohngebieten stehen grün umrandete Temposchilder für 20-Meilen-Zonen mit dem Spruch „Twenty’s Plenty“. Sie finden sich häufig in und um Glasgow.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -804,7 +804,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Reine Generation-2-Abdeckung auf den Kroninseln",
-    "text": "Beide Kronbesitzungen – die Insel in der Irischen See sowie die Kanalinsel vor der Normandie – besitzen ausschließlich ältere Gen-2-Bilder mit rundem Unschärfehalo. In Country Streaks zählen beide als Teil des Landes.",
+    "text": "Alle Straßenbilder besitzen einen runden Gen-2-Unschärfehalo ohne neuere Aufnahmen. Das trifft auf die Kroninseln Isle of Man und Jersey zu.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   },
@@ -815,7 +815,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Ferne Inseln und Territorien zählen in Country Streaks mit",
-    "text": "Auch abseits der Hauptinseln gelegene Gebiete – darunter Gibraltar, Bermuda, die Falklandinseln, Südgeorgien, Pitcairn und das Territorium im Indischen Ozean – zählen in GeoGuessr-Streaks als dasselbe Land.",
+    "text": "Ferne Überseegebiete wie Gibraltar, Bermuda, Falklandinseln, Südgeorgien oder Pitcairn zählen in Streaks zum Mutterland. Sie zeigen eigene lokale Merkmale.",
     "image": null,
     "source": "https://www.plonkit.net/united-kingdom"
   }

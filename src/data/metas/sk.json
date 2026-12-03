@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "EU-Kennzeichen „SK“ mit Wappen",
-  "text": "Weiß mit EU-Band „SK“. Zwischen den zwei Buchstaben des Bezirks und der Nummer steht das kleine slowakische Wappen (rotes Feld, weißes Doppelkreuz).",
+  "text": "Weiße Schilder mit blauem EU-Band „SK“ zeigen nach den zwei Bezirksbuchstaben ein kleines rotes Wappen mit weißem Doppelkreuz.",
   "confusions": [
    {
     "country": "cz",
@@ -27,7 +27,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Mittel- und Randlinien sind weiß.",
+  "text": "Sowohl die Mittelstreifen als auch die äußeren Straßenränder sind in Weiß aufgemalt.",
   "visual": {
    "type": "marking",
    "center": {
@@ -46,7 +46,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„ä“, „ô“, „ľ“",
-  "text": "Slowakisch hat ä, ô, ľ, ĺ und ŕ, die es im Tschechischen nicht gibt. Häufig: „ulica“, „obec“.",
+  "text": "Schilder nutzen die Buchstaben ä, ô, ľ, ĺ und ŕ, die Tschechien fehlen. Häufig stehen Wörter wie „ulica“ oder „obec“ darauf.",
   "confusions": [
    {
     "country": "cz",
@@ -60,7 +60,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Poller ähnlich wie in Tschechien",
-  "text": "Weiße Leitpfosten mit dunkler Kappe; die Unterschiede zu Tschechien sind gering.",
+  "text": "Am Straßenrand stehen weiße Leitpfosten mit dunkler Kappe. Sie ähneln denen in Tschechien stark und sind allein nicht sicher.",
   "confusions": [
    {
     "country": "cz",
@@ -74,6 +74,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Hohe Tatra und Hügelland",
-  "text": "Im Norden Gebirge (Tatra), im Süden flaches Ackerland an der Grenze zu Ungarn, wo Ortsschilder oft zweisprachig Slowakisch/Ungarisch sind."
+  "text": "Im Norden erhebt sich das Tatra-Gebirge, im Süden liegt flaches Ackerland. Nahe Ungarn stehen oft zweisprachige Ortsschilder mit ungarischem Text."
  }
 ]

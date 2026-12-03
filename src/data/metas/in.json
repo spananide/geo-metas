@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiß privat, gelb gewerblich",
-  "text": "Privat weiß mit schwarzer Schrift, Taxis gelb. Beginnt mit Bundesstaat (DL, MH, KA).",
+  "text": "Privatwagen tragen weiße Schilder mit schwarzer Schrift, Taxis gelbe. Vorn steht ein Kürzel für den Bundesstaat wie DL, MH oder KA.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Wenig Markierung, Linksverkehr",
-  "text": "Gefahren wird links. Markierungen oft weiß oder fehlend."
+  "text": "Auf den Straßen gilt Linksverkehr; Fahrbahnlinien sind oft weiß oder fehlen ganz."
  },
  {
   "id": "in-sprache",
@@ -27,7 +27,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Devanagari und viele Schriften",
-  "text": "Hindi in Devanagari mit durchgehender Oberlinie, dazu regionale Schriften und Englisch.",
+  "text": "Hindi nutzt die Devanagari-Schrift mit durchgehender Oberlinie, ergänzt durch regionale Schriften und Englisch.",
   "confusions": [
    {
     "country": "bd",
@@ -45,6 +45,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Autorikschas",
-  "text": "Gelb-grüne oder schwarz-gelbe Autorikschas, Kühe auf der Straße."
+  "text": "Gelb-grüne oder schwarz-gelbe dreirädrige Rikschas prägen den Verkehr, oft laufen auch Kühe auf der Straße."
  }
 ]

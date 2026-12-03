@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Weiß mit Hangul-Zeichen in der Mitte",
-  "text": "Weißes, langes Kennzeichen, Ziffern mit einem Hangul-Zeichen dazwischen (z. B. 12가 3456).",
+  "text": "Längliche weiße Nummernschilder kombinieren Ziffernblöcke mit einem einzelnen Silbenzeichen dazwischen, etwa „12가 3456“.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "Doppelte gelbe Mittellinien sind häufig.",
+  "text": "Die Fahrbahnmitte ist häufig mit einer doppelten gelben Linie markiert, die Ränder bleiben weiß.",
   "confusions": [
    {
     "country": "jp",
@@ -44,7 +44,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Hangul: Kreise und Striche",
-  "text": "Koreanische Schrift mit vielen Kreisen (ㅇ) in Silbenblöcken.",
+  "text": "Beschriftungen bilden kompakte rechteckige Silbenblöcke aus geraden Strichen und vielen kleinen Kreisen wie „ㅇ“.",
   "mnemonic": "Kreise in den Zeichen = Korea."
  },
  {
@@ -53,6 +53,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Oft ältere Aufnahmen",
-  "text": "Die Abdeckung ist eingeschränkt und oft älter."
+  "text": "Das Straßennetz ist nur lückenhaft erfasst und zeigt häufig ältere, weniger scharfe Kamerabilder."
  }
 ]

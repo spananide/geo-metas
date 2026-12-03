@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Kyrillisch mit „ө“ und „ү“",
-  "text": "Mongolisch kyrillisch mit ө und ү.",
+  "text": "Kyrillische Beschriftungen fallen durch die gerundeten Buchstaben „ө“ und „ү“ auf. Diese beiden Zeichen treten dort regelmäßig auf.",
   "confusions": [
    {
     "country": "kz",
@@ -23,7 +23,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Steppe und Jurten",
-  "text": "Weite, baumlose Steppe, weiße Jurten (Ger)."
+  "text": "Eine weite, völlig baumlose Steppe bildet die Kulisse für verstreute weiße Rundzelte („Ger“). Dieses Bild ist unverwechselbar."
  },
  {
   "id": "mn-markierungen",
@@ -31,7 +31,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Linien, viele Pisten",
-  "text": "Weiße Linien auf Asphalt; viel Abdeckung auf Schotterpisten."
+  "text": "Auf Asphaltstraßen verlaufen weiße Linien, doch ein Großteil der Aufnahmen zeigt unbefestigte Schotterpisten. Die Verlässlichkeit ist noch unbestätigt."
  },
  {
   "id": "mn-kennzeichen",
@@ -39,6 +39,6 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Weißes Kennzeichen",
-  "text": "Weißes Kennzeichen; Details nicht sicher geprüft."
+  "text": "Pkw tragen einheitlich weiß grundierte Nummernschilder. Genauere Gestaltungsdetails gelten bislang als unbestätigt."
  }
 ]

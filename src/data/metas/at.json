@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Rot-weiß-roter Rand",
-  "text": "Weiß mit EU-Band „A“ und je einem roten Streifen oben und unten. Zwischen Bezirkskürzel und Nummer sitzt das Landeswappen.",
+  "text": "Weiße Schilder tragen links ein blaues EU-Band mit „A“ sowie oben und unten je einen schmalen roten Streifen. Zwischen Kürzel und Zahl sitzt ein Wappen.",
   "mnemonic": "Die Flagge liegt als Rahmen ums Schild.",
   "confusions": [
    {
@@ -28,7 +28,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Mittel- und Randlinien weiß.",
+  "text": "Sowohl die Mittellinie als auch die äußeren Fahrbahnbegrenzungen sind in Weiß aufgemalt.",
   "visual": {
    "type": "marking",
    "center": {
@@ -47,7 +47,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Deutsch mit ß, „Gasse“ sehr häufig",
-  "text": "Österreich schreibt wie Deutschland „Straße“ mit ß. Typisch österreichisch: „Gasse“ als Straßenname, „Bundesstraße B 1“, „Gemeinde“, „Ortsteil“.",
+  "text": "Auf Schildern steht wie in Deutschland „Straße“ mit „ß“. Typisch sind zudem Namen mit „Gasse“, „Bundesstraße B 1“, „Gemeinde“ oder „Ortsteil“.",
   "confusions": [
    {
     "country": "ch",
@@ -65,7 +65,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Blaue Wegweiser, Autobahn grün",
-  "text": "Wegweiser auf Bundesstraßen sind meist blau, auf Autobahnen grün.",
+  "text": "Auf Bundesstraßen haben die Richtungsschilder meist einen blauen Grund, auf Autobahnen sind sie grün.",
   "confusions": [
    {
     "country": "de",
@@ -79,7 +79,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Leitpfosten mit schwarzem Band",
-  "text": "Weißer Leitpfosten mit schwarzem Band ähnlich wie in Deutschland; die Unterscheidung allein über den Poller ist schwierig.",
+  "text": "Die weißen Leitpfosten tragen ein schwarzes Band ähnlich wie in Deutschland. Allein anhand des Pfostens ist eine Unterscheidung schwer.",
   "confusions": [
    {
     "country": "de",
@@ -93,6 +93,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Alpen und Almen",
-  "text": "Im Westen und Süden Hochgebirge mit Almen und Holzbalkonen, im Osten flaches bis hügeliges Land mit Weinbau."
+  "text": "Im Westen und Süden prägen hohe Berge mit Almen und Häusern mit Holzbalkonen das Bild. Der Osten ist flacher bis hügelig mit viel Weinbau."
  }
 ]

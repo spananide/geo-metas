@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "EU-Kennzeichen „CZ“, beginnt mit einer Ziffer",
-  "text": "Weiß mit EU-Band „CZ“. Das Muster ist Ziffer, Buchstabe, Ziffer, Leerzeichen, vier Ziffern (z. B. 1A2 3456). Der Buchstabe steht für die Region.",
+  "text": "Weiße Nummernschilder tragen links ein blaues EU-Band mit „CZ“ und beginnen immer mit einer Ziffer. Der folgende Buchstabe nach der ersten Zahl nennt die Region.",
   "confusions": [
    {
     "country": "sk",
@@ -27,7 +27,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weißer Poller mit schwarzer Kappe und orangem Reflektor",
-  "text": "Der tschechische Leitpfosten ist weiß, oben schwarz, mit einem orangen Reflektor in der schwarzen Kappe.",
+  "text": "Leitpfosten sind weiß mit schwarzem Oberteil und tragen einen orangen Reflektor im dunklen Feld. Diese Kombination unterscheidet sie von vielen Nachbarn.",
   "confusions": [
    {
     "country": "sk",
@@ -48,7 +48,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Mittel- und Randlinien sind weiß.",
+  "text": "Sowohl die Mittelstreifen als auch die äußeren Fahrbahnbegrenzungen sind einheitlich weiß aufgemalt. Gelbe Linien fehlen im regulären Straßenbild.",
   "visual": {
    "type": "marking",
    "center": {
@@ -67,7 +67,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Warnschilder",
-  "text": "Warndreiecke weiß mit rotem Rand.",
+  "text": "Dreieckige Warnschilder haben einen weißen Hintergrund und einen roten Rahmen. Sie folgen damit dem mitteleuropäischen Standard.",
   "confusions": [
    {
     "country": "pl",
@@ -87,7 +87,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Blaue Wegweiser, grün auf Autobahnen",
-  "text": "Normale Wegweiser sind blau mit weißer Schrift, Autobahnen (dálnice) grün.",
+  "text": "Überlandwegweiser tragen weiße Schrift auf blauem Grund, während Autobahnen („dálnice“) grün beschildert sind. Die Farbverteilung gilt fast überall.",
   "confusions": [
    {
     "country": "ch",
@@ -101,7 +101,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„ř“ und „ů“",
-  "text": "Tschechisch hat ř und ů, beides kommt im Slowakischen nicht vor. Häufig: „ulice“, „náměstí“ (Platz), „obec“ (Gemeinde).",
+  "text": "Auf Schildern erscheinen die Zeichen „ř“ sowie „ů“ und Wörter wie „ulice“, „náměstí“ und „obec“. Beide Sonderzeichen fehlen in der Slowakei.",
   "mnemonic": "Kringel auf dem u = Tschechien.",
   "confusions": [
    {
@@ -116,6 +116,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Betonmasten mit Löchern",
-  "text": "Wie in Polen und der Slowakei: schlanke Betonmasten mit Löchern."
+  "text": "Entlang vieler Straßen stehen schlanke Betonmasten mit durchgehenden Löchern in der Mitte. Diese Bauform kommt genauso in Polen und der Slowakei vor."
  }
 ]

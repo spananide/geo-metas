@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "Gelbe Mittellinien, weiße Ränder.",
+  "text": "Die Fahrbahnen tragen gelbe Mittellinien und weiße Seitenstreifen am Rand. Diese Kombination ist im Land meistens anzutreffen.",
   "visual": {
    "type": "marking",
    "center": {
@@ -24,7 +24,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Weiß mit farbigem Streifen oben",
-  "text": "Kennzeichen weiß mit Streifen und „ECUADOR“ oben; Farbe zeigt die Fahrzeugart."
+  "text": "Weiße Schilder tragen oben den Landesnamen auf einem Balken, dessen Farbe die Fahrzeugart anzeigt."
  },
  {
   "id": "ec-sprache",
@@ -32,6 +32,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch, Anden und Küste",
-  "text": "Spanisch; Hochland mit Vulkanen, tropische Küste."
+  "text": "Schilder sind spanisch beschriftet, während die Landschaft vom Hochland mit Vulkanen bis zur tropischen Küste reicht. Die Sprache gilt sicher."
  }
 ]

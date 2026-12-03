@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Arabisch und Englisch",
-  "text": "Zweisprachige Schilder, Wüste und karge Berge."
+  "text": "Verkehrs- und Ortsschilder zeigen arabische neben englischer Schrift vor kargen Bergen und Wüste. Diese Kombination bestimmt fast jedes Straßenbild."
  },
  {
   "id": "om-sonstiges",
@@ -13,6 +13,6 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Abdeckung unsicher",
-  "text": "Ob und wo es offizielle Abdeckung gibt, ist hier nicht sicher geprüft."
+  "text": "Ob und wo hier offizielle Straßenaufnahmen vorliegen, ist bislang unklar. Der Gebietsumfang gilt als noch unbestätigt."
  }
 ]

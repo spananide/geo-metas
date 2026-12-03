@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Weiß mit grüner Schrift und Bundesstaat",
-  "text": "Weiß mit grüner Schrift, oben der Bundesstaat, unten ein Slogan."
+  "text": "Weiße Schilder tragen grüne Schrift mit dem Namen des Bundesstaates am oberen und einem kurzen Spruch am unteren Rand."
  },
  {
   "id": "ng-sprache",
@@ -13,7 +13,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch",
-  "text": "Englisch; sehr belebte Städte (Lagos)."
+  "text": "Geschäftsschilder und Wegweiser tragen englische Aufschriften inmitten dichter, lebhafter Städte wie Lagos."
  },
  {
   "id": "ng-markierungen",
@@ -21,6 +21,6 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Rechtsverkehr",
-  "text": "Rechtsverkehr, Markierungen oft verblasst."
+  "text": "Gefahren wird rechts, wobei aufgemalte Fahrbahnlinien häufig stark verblasst sind."
  }
 ]

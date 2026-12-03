@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Vier Buchstaben, zwei Ziffern",
-  "text": "Weiß mit schwarzer Schrift, Format AB CD 12, unten „CHILE“.",
+  "text": "Weiße Nummernschilder zeigen schwarze Schrift im Format AB CD 12 und ganz unten klein den Landesnamen. Diese Gestaltung gilt meistens.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -20,7 +20,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Linien",
-  "text": "Mittellinien meist weiß; hier nicht sicher geprüft.",
+  "text": "Die Mittellinien auf den Straßen sind meist weiß aufgemalt. Für sich allein ist das noch unsicher.",
   "visual": {
    "type": "marking",
    "center": {
@@ -39,7 +39,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch, „Ruta“",
-  "text": "Spanisch."
+  "text": "Alle Verkehrs- und Ortsschilder sind durchgängig auf Spanisch beschriftet. Fernstraßen tragen meist das Wort „Ruta“ im Namen."
  },
  {
   "id": "cl-landschaft",
@@ -47,7 +47,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Lang und schmal",
-  "text": "Wüste im Norden, Weinbau in der Mitte, Wald und Fjorde im Süden; die Anden immer im Osten.",
+  "text": "Die Landschaft wechselt von Wüste im Norden über Weinbau in der Mitte zu Wald und Fjorden im Süden. Die hohen Anden ragen dabei stets im Osten auf.",
   "confusions": [
    {
     "country": "ar",

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Je Provinz anders",
-  "text": "Muster und Endung je Provinz: GP (Gauteng), CA (Westkap), ZN (KwaZulu-Natal).",
+  "text": "Kennzeichen ändern Gestaltung und Endbuchstaben je nach Provinz, etwa „GP“ für Gauteng, „CA“ am Westkap oder „ZN“ in KwaZulu-Natal.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Randlinien",
-  "text": "Gefahren wird links. Mittellinien weiß, Randlinien gelb; der Seitenstreifen dient zum Ausweichen.",
+  "text": "Bei Linksverkehr sind die Mittellinien weiß und die äußeren Randlinien gelb markiert. Breite Seitenstreifen dienen häufig zum Ausweichen.",
   "mnemonic": "Gelber Rand + Linksverkehr = Südliches Afrika.",
   "confusions": [
    {
@@ -45,7 +45,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch und Afrikaans",
-  "text": "Viele Afrikaans-Wörter wie „straat“, „weg“, „winkel“; insgesamt elf Amtssprachen."
+  "text": "Auf Schildern mischen sich unter Englisch Wörter wie „straat“, „weg“ oder „winkel“, daneben stehen mehrere der elf Landessprachen."
  },
  {
   "id": "za-landschaft",
@@ -53,6 +53,6 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Trockenes Hochland, Townships",
-  "text": "Weites trockenes Grasland (Highveld), Wellblech-Siedlungen, Hochsicherheitsmauern um Häuser."
+  "text": "Trockenes, weites Grasland (Highveld) wechselt sich ab mit dichten Wellblechsiedlungen und Wohnhäusern hinter hohen Schutzmauern."
  }
 ]

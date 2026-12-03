@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Arabisch und Französisch",
-  "text": "Schilder Arabisch mit französischer Umschrift."
+  "text": "Schilder tragen arabische Schrift, meist ergänzt durch eine französische Umschrift."
  },
  {
   "id": "lb-sonstiges",
@@ -13,6 +13,6 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Abdeckung unsicher",
-  "text": "Ob und wo es offizielle Abdeckung gibt, ist hier nicht sicher geprüft."
+  "text": "Ob und in welchen Gebieten offizielle Straßenaufnahmen vorliegen, ist bisher noch nicht verlässlich geklärt."
  }
 ]

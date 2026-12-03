@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbes Kennzeichen mit Stadtname",
-  "text": "Vorn und hinten gelb mit schwarzer Schrift, darunter der Name der Stadt.",
+  "text": "Pkw tragen sowohl vorn als auch hinten gelbe Nummernschilder mit schwarzer Schrift. Unten steht jeweils der Stadtname aufgedruckt.",
   "mnemonic": "Gelb mit Stadt drunter = Kolumbien.",
   "confusions": [
    {
@@ -27,7 +27,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "Gelbe Mittellinien, weiße Ränder.",
+  "text": "Auf der Fahrbahn verlaufen in der Mitte gelbe Linien und an den Außenseiten weiße Streifen.",
   "visual": {
    "type": "marking",
    "center": {
@@ -46,7 +46,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Warnrauten",
-  "text": "Warnschilder gelbe Rauten wie in Amerika.",
+  "text": "Gefahrenzeichen haben wie in Nord- und Südamerika die Form auf der Spitze stehender gelber Rauten.",
   "visual": {
    "type": "sign",
    "shape": "raute",
@@ -60,7 +60,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch, „Carrera“ und „Calle“",
-  "text": "Städte haben nummerierte „Calle“ und „Carrera“."
+  "text": "Straßenschilder in Städten nutzen ein Raster aus nummerierten „Calle“- und „Carrera“-Bezeichnungen."
  },
  {
   "id": "co-landschaft",
@@ -68,6 +68,6 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Grüne Anden",
-  "text": "Steile, grüne Berge, Kaffee- und Bananenpflanzungen."
+  "text": "Steile, dicht begrünte Berghänge wechseln sich mit Kaffee- und Bananenpflanzungen ab."
  }
 ]

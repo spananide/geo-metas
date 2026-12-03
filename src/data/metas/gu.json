@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "US-Format",
-  "text": "Kennzeichen im US-Format.",
+  "text": "Fahrzeuge tragen kurze, rechteckige Nummernschilder im US-Format.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -20,7 +20,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "US-Markierungen.",
+  "text": "Auf den Straßen verlaufen Fahrbahnmarkierungen nach US-Vorbild.",
   "visual": {
    "type": "marking",
    "center": {
@@ -39,7 +39,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch und Chamorro",
-  "text": "US-Schilder, tropisch, Militärstützpunkte.",
+  "text": "Verkehrsschilder folgen dem US-Vorbild, umgeben von tropischer Landschaft und Militärstützpunkten.",
   "confusions": [
    {
     "country": "mp",

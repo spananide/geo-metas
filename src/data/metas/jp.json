@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Klein, weiß mit grüner Schrift oder gelb",
-  "text": "Privatwagen: weiß mit grüner Schrift. Kleinstwagen (Kei-Cars): gelb mit schwarzer Schrift. Oben Ortsname in japanischer Schrift.",
+  "text": "Normale Pkw fahren mit weißen Schildern und grüner Schrift, Kleinstwagen mit gelben Schildern und schwarzer Schrift. Oben steht ein Ortsname in Landesschrift.",
   "mnemonic": "Grüne Schrift auf Weiß = Japan.",
   "visual": {
    "type": "plate",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Mitte, gelb heißt Überholverbot",
-  "text": "Mittellinien weiß; gelbe Mittellinie = Überholverbot. Gefahren wird links.",
+  "text": "Der Verkehr fährt links. Die Mittellinien sind in der Regel weiß, während eine gelbe Linie ein Überholverbot markiert.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Warnrauten, Stopp als rotes Dreieck",
-  "text": "Warnschilder sind gelbe Rauten. Stoppschilder sind auf der Spitze stehende rote Dreiecke mit „止まれ“.",
+  "text": "Gefahrenschilder sind gelbe Rauten, Stoppschilder dagegen umgedrehte rote Dreiecke mit der Aufschrift „止まれ“. Beide Formen sind sehr eindeutig.",
   "mnemonic": "Rotes Dreieck nach unten = Japan.",
   "visual": {
    "type": "sign",
@@ -56,7 +56,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Betonmasten mit gelb-schwarzen Manschetten",
-  "text": "Viele Leitungen, Betonmasten mit gelb-schwarz gestreiftem Schutz unten."
+  "text": "Dichte Freileitungen hängen an Betonmasten, die im unteren Bereich eine gelb-schwarz gestreifte Schutzmanschette tragen."
  },
  {
   "id": "jp-sprache",
@@ -64,7 +64,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Kanji, Hiragana, Katakana",
-  "text": "Gemischte Schrift aus Kanji und runden Silbenzeichen (Hiragana), eckigen Katakana.",
+  "text": "Schilder mischen komplexe Schriftzeichen mit weich gerundeten und kantig-eckigen Silbenzeichen. Diese Dreierkombination ist einzigartig.",
   "confusions": [
    {
     "country": "tw",

@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Jedes Teilgebiet mit eigenen Kennzeichen",
-  "text": "Jedes Emirat hat eigene Kennzeichen; Dubai weiß mit Buchstabe und Nummer."
+  "text": "Jedes Teilgebiet nutzt ein eigenes Schilddesign; in Dubai etwa sind sie weiß mit einem einzelnen Buchstaben und Zahlen."
  },
  {
   "id": "ae-sprache",
@@ -13,7 +13,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Arabisch und Englisch",
-  "text": "Zweisprachige Schilder; Wüste, moderne Hochhäuser, breite Autobahnen."
+  "text": "Die Wegweiser sind zweisprachig in geschwungener Schrift und Lateinschrift. Umgeben sind sie von Wüste, modernen Hochhäusern und breiten Autobahnen."
  },
  {
   "id": "ae-markierungen",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Mitte, gelber Rand links",
-  "text": "Auf Schnellstraßen ist der linke Rand gelb; nicht sicher geprüft.",
+  "text": "Auf Schnellstraßen ist die linke Randlinie gelb statt weiß. Einzeln ist der Hinweis wenig verlässlich.",
   "visual": {
    "type": "marking",
    "center": {

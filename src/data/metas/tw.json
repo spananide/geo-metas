@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Weiß, Format ABC-1234",
-  "text": "Weiß mit schwarzer Schrift, Format ABC-1234, klein „TAIWAN“.",
+  "text": "Weiße Kennzeichen tragen schwarze Zeichen im Muster ABC-1234 sowie klein den Landesnamen. Diese Ausführung findet sich meistens.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Mitte",
-  "text": "Mittellinien meist gelb, viele Markierungen für Roller.",
+  "text": "Die Mittellinien sind überwiegend gelb gemalt, zudem gibt es am Asphalt zahlreiche eigene Felder für Roller. Das ist typisch für Städte und Landstraßen.",
   "visual": {
    "type": "marking",
    "center": {
@@ -38,7 +38,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Traditionelle chinesische Zeichen",
-  "text": "Nur chinesische Schriftzeichen, traditionelle Form; oft mit lateinischer Umschrift.",
+  "text": "Schilder verwenden traditionelle chinesische Schriftzeichen, oft ergänzt durch eine lateinische Umschrift.",
   "confusions": [
    {
     "country": "jp",
@@ -56,6 +56,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Sehr viele Roller",
-  "text": "Roller in Massen, eigene Wartezonen an Ampeln."
+  "text": "Auf den Straßen fahren Motorroller in großer Zahl und sammeln sich vor Ampeln in eigenen Wartezonen. Dieses Straßenbild ist sehr verlässlich."
  }
 ]

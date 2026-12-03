@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Schwarzes Kennzeichen",
-  "text": "Schwarz mit weißer Schrift, Format AB-12-34.",
+  "text": "Schwarze Nummernschilder mit weißer Schrift folgen dem Format AB-12-34.",
   "visual": {
    "type": "plate",
    "bg": "#111111",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Linksverkehr",
-  "text": "Gefahren wird links. Weiße Linien.",
+  "text": "Der Verkehr fährt auf der linken Spur, die Fahrbahnmarkierungen sind weiß.",
   "visual": {
    "type": "marking",
    "center": {
@@ -38,7 +38,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Chinesisch und Portugiesisch",
-  "text": "Schilder auf Chinesisch und Portugiesisch („Rua“, „Avenida“), portugiesisches Pflaster.",
+  "text": "Schilder sind zweisprachig mit chinesischen Zeichen und portugiesischem „Rua“ oder „Avenida“. Auch die Gehwege tragen portugiesisches Pflaster.",
   "confusions": [
    {
     "country": "hk",

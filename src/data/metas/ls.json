@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Hochgebirge, Rundhütten",
-  "text": "Ganz Lesotho liegt hoch, baumlose Berge, runde Steinhütten mit Strohdach.",
+  "text": "Die gesamte Gegend liegt sehr hoch mit baumlosen Bergketten und runden Steinhütten mit Strohdach. Diese Kombination ist im südlichen Afrika sicher.",
   "mnemonic": "Berge + Rundhütten + Linksverkehr = Lesotho."
  },
  {
@@ -14,7 +14,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Randlinien, Linksverkehr",
-  "text": "Gefahren wird links.",
+  "text": "Der Verkehr fährt auf der linken Straßenseite.",
   "visual": {
    "type": "marking",
    "center": {
@@ -33,7 +33,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Sesotho und Englisch",
-  "text": "Sesotho, Menschen in Wolldecken."
+  "text": "Auf Schildern stehen Englisch und Sesotho, während Passanten am Straßenrand oft traditionelle Wolldecken tragen. Dieses Bild ist landesweit sicher."
  },
  {
   "id": "ls-kennzeichen",
@@ -41,6 +41,6 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Eigene Kennzeichen",
-  "text": "Eigene Kennzeichen; Details nicht sicher geprüft."
+  "text": "Fahrzeuge tragen eigene Nummernschilder, deren genaue Farben bisher nicht sicher belegt sind."
  }
 ]

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Französisches Kennzeichen mit 974",
-  "text": "Französisches EU-Kennzeichen, rechts das Département 974.",
+  "text": "Fahrzeuge tragen französische EU-Kennzeichen, auf deren rechter Seite die Département-Nummer „974“ steht.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Französische Markierung",
-  "text": "Weiße Linien wie in Frankreich, aber tropisch.",
+  "text": "Die weißen Straßenlinien entsprechen der Bauart in Frankreich, liegen jedoch in tropischer Umgebung.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Französisch in den Tropen",
-  "text": "Französische Schilder, Vulkan, Zuckerrohr, steile Berge.",
+  "text": "Französische Straßenschilder stehen vor steilen Bergen, Zuckerrohrfeldern und vulkanischem Gelände.",
   "confusions": [
    {
     "country": "fr",

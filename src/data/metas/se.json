@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "EU-Kennzeichen „S“",
-  "text": "Weiß mit EU-Band „S“, drei Buchstaben und drei Zeichen (ABC 123 oder ABC 12D).",
+  "text": "Weiße Schilder tragen links ein blaues EU-Band mit „S“. Danach folgen drei Buchstaben und drei Zeichen wie ABC 123 oder ABC 12D.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Alle Linien weiß.",
+  "text": "Sowohl Rand- als auch Mittellinien auf der Straße sind weiß.",
   "confusions": [
    {
     "country": "no",
@@ -50,7 +50,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Warnschilder",
-  "text": "Warndreiecke gelb mit rotem Rand.",
+  "text": "Dreieckige Warnschilder sind gelb gefüllt und von einem roten Rand umgeben.",
   "visual": {
    "type": "sign",
    "shape": "dreieck",
@@ -64,7 +64,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„väg“, „gatan“, å, ä, ö",
-  "text": "Schwedisch mit å, ä, ö. Häufig: „gatan“, „vägen“.",
+  "text": "Auf Schildern stehen die Buchstaben å, ä und ö. Straßennamen enden sehr oft auf „gatan“ oder „vägen“.",
   "confusions": [
    {
     "country": "fi",
@@ -78,7 +78,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Falunrote Holzhäuser",
-  "text": "Rote Holzhäuser mit weißen Ecken."
+  "text": "Holzhäuser sind außen rot gestrichen und tragen auffällige weiße Ecken."
  },
  {
   "id": "se-poller",
@@ -86,6 +86,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Schwarzer Poller",
-  "text": "Schwarze Leitpfosten mit weißem Reflektor; Details hier nicht sicher geprüft."
+  "text": "Am Straßenrand stehen schwarze Leitpfosten mit weißem Reflektor. Weitere Details zu Varianten bleiben offen."
  }
 ]

@@ -5,7 +5,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Linksverkehr, kaum Markierung",
-  "text": "Gefahren wird links. Sehr schmale Straßen."
+  "text": "Der Verkehr fährt links auf sehr schmalen Straßen, meist ganz ohne Bodenlinien. Als alleiniger Hinweis ist das unsicher."
  },
  {
   "id": "cc-kennzeichen",
@@ -13,7 +13,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Wenige Autos",
-  "text": "Kaum Autos, eigene Kennzeichen; nicht sicher geprüft."
+  "text": "Auf den Straßen fahren nur wenige Autos mit eigenen Schildern, für sich allein kaum aussagekräftig."
  },
  {
   "id": "cc-sprache",
@@ -21,6 +21,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Englisch und Malaiisch",
-  "text": "Englisch, Kokos-Malaiisch; flaches Atoll mit Kokospalmen."
+  "text": "Auf Schildern stehen Englisch und ein örtlicher Dialekt auf einem völlig flachen Atoll voller Palmen."
  }
 ]

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbes Kennzeichen „L“",
-  "text": "Gelb mit EU-Band „L“, kurze Nummer aus zwei Buchstaben und vier Ziffern.",
+  "text": "Gelbe Nummernschilder tragen links ein blaues EU-Band mit „L“ sowie zwei Buchstaben und vier Ziffern. So heben sie sich klar von weißen EU-Schildern ab.",
   "confusions": [
    {
     "country": "nl",
@@ -27,7 +27,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Weiße Mittel- und Randlinien.",
+  "text": "Mittelstreifen und äußere Randmarkierungen sind einheitlich weiß aufgemalt. Diese Linienfarbe gilt landesweit.",
   "visual": {
    "type": "marking",
    "center": {
@@ -46,6 +46,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Französische Schilder, eigene Ortsnamen",
-  "text": "Straßenschilder meist Französisch („rue“, „route“), Ortsschilder zusätzlich auf Luxemburgisch."
+  "text": "Straßenschilder nutzen meist Französisch mit „rue“ oder „route“, während Ortstafeln zusätzlich die lokale Landessprache zeigen. Diese Zweisprachigkeit ist typisch."
  }
 ]

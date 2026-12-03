@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Niederländisch und Papiamentu",
-  "text": "Schilder auf Niederländisch, Werbung oft Papiamentu („bon bini“)."
+  "text": "Straßenschilder sind auf Niederländisch gehalten, während Werbung oft Papiamentu nutzt, etwa mit „bon bini“."
  },
  {
   "id": "cw-markierungen",
@@ -13,7 +13,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Linien",
-  "text": "Weiße Linien; nicht sicher geprüft."
+  "text": "Sowohl Mittel- als auch Randlinien sind weiß aufgemalt. Einzeln bleibt der Hinweis unsicher."
  },
  {
   "id": "cw-kennzeichen",
@@ -21,7 +21,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Kennzeichen „CUR“",
-  "text": "Kennzeichen mit Inselbezug; nicht sicher geprüft."
+  "text": "Nummernschilder zeigen einen Bezug zur Insel, Details sind aber noch nicht sicher bestätigt."
  },
  {
   "id": "cw-landschaft",
@@ -29,6 +29,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Trocken mit Kakteen, bunte Häuser",
-  "text": "Trockene Insel mit Säulenkakteen; Willemstad mit pastellfarbenen Häusern."
+  "text": "Die trockene Insellandschaft ist voller Säulenkakteen. In Willemstad stehen zudem auffällig pastellfarbene Häuser."
  }
 ]

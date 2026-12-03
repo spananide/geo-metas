@@ -6,7 +6,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Windige Steppe",
-  "text": "Flach, trocken, Gras und Büsche, sehr wenig Bäume."
+  "text": "Flache, trockene Ebenen sind nur spärlich mit niedrigem Gras und Büschen bewachsen, kaum ein Baum ist zu sehen. Diese weite Steppe prägt Patagonien."
  },
  {
   "id": "ar-landschaft-nordwesten",
@@ -15,7 +15,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Bunte Berge und Kakteen",
-  "text": "Jujuy und Salta: Anden, bunte Felsen, Kakteen."
+  "text": "Hohe Andenzüge zeigen auffällig mehrfarbige Felswände, gesäumt von großen Säulenkakteen. Diese Berglandschaft liegt im Nordwesten um Jujuy und Salta."
  },
  {
   "id": "ar-kennzeichen",
@@ -23,7 +23,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Mercosur-Schild oder altes schwarzes",
-  "text": "Neu: weiß mit blauem Band „ARGENTINA“ oben. Alt: schwarz mit weißer Schrift.",
+  "text": "Neue Kennzeichen sind weiß mit einem blauen Band und dem Landesnamen oben, ältere dagegen schwarz mit weißer Schrift. Beide Varianten sind weit verbreitet.",
   "mnemonic": "Schwarzes Schild in Südamerika = Argentinien.",
   "visual": {
    "type": "plate",
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße und gelbe Linien",
-  "text": "Mittellinien weiß oder gelb; nicht sicher geprüft."
+  "text": "Die Mittellinien auf den Straßen sind weiß oder gelb markiert. Für sich allein ist das wenig verlässlich."
  },
  {
   "id": "ar-sprache",
@@ -48,7 +48,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch, „Ruta Nacional“",
-  "text": "Spanisch; Fernstraßen heißen „Ruta“."
+  "text": "Schilder und Aufschriften sind spanisch, Fernstraßen heißen „Ruta“."
  },
  {
   "id": "ar-landschaft",
@@ -56,7 +56,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Pampa",
-  "text": "Weite, flache Pampa mit Rindern und Eukalyptus-Reihen.",
+  "text": "Weite, topfebene Graslandschaften bieten Platz für Rinderweiden und lange Reihen von Eukalyptusbäumen. Diese Ebene prägt das Landesinnere.",
   "confusions": [
    {
     "country": "uy",

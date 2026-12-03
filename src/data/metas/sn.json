@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Französisch",
-  "text": "Französische Schilder; Wolof in Werbung.",
+  "text": "Verkehrs- und Ladenschilder nutzen die französische Sprache, auf Plakaten erscheint oft Wolof.",
   "confusions": [
    {
     "country": "tn",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Sand und Baobabs",
-  "text": "Flach, sandig, Baobab-Bäume."
+  "text": "Weite, flache Sandböden werden von vereinzelten wuchtigen Baobab-Bäumen überragt."
  },
  {
   "id": "sn-markierungen",
@@ -27,7 +27,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Rechtsverkehr, weiße Linien.",
+  "text": "Der Verkehr fließt auf der rechten Seite, Straßenmarkierungen sind weiß.",
   "visual": {
    "type": "marking",
    "center": {
@@ -46,6 +46,6 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Weiß mit „SN“",
-  "text": "Weißes Kennzeichen; nicht sicher geprüft."
+  "text": "Nummernschilder sind weiß gehalten, allerdings noch nicht durchgängig sicher belegt."
  }
 ]

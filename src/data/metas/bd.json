@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Schrift mit Oberlinie, nicht Devanagari",
-  "text": "Bengalisch mit durchgehender Oberlinie, ähnlich Devanagari.",
+  "text": "Auf Schildern steht bengalische Schrift, deren Buchstaben an einer durchgehenden Oberlinie hängen. Auf den ersten Blick ähnelt sie Devanagari.",
   "confusions": [
    {
     "country": "in",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Linksverkehr",
-  "text": "Gefahren wird links. Wenig Markierung."
+  "text": "Der Straßenverkehr rollt auf der linken Seite. Auf den Fahrbahnen sind oft kaum aufgemalte Linien vorhanden."
  },
  {
   "id": "bd-kennzeichen",
@@ -27,7 +27,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Schrift mit Oberlinie, nicht Devanagari",
-  "text": "Kennzeichen in bengalischer Schrift."
+  "text": "Auch auf den Nummernschildern der Fahrzeuge stehen Buchstaben und Ziffern in bengalischer Schrift."
  },
  {
   "id": "bd-fahrzeuge",
@@ -35,6 +35,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Fahrradrikschas",
-  "text": "Sehr viele Fahrrad- und Autorikschas, dichtes Gedränge."
+  "text": "Dichtes Gedränge aus unzähligen bunten Fahrrad- und Autorikschas prägt fast jede Straße."
  }
 ]

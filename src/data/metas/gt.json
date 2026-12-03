@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Beginnt mit „P“",
-  "text": "Privatwagen haben Nummern, die mit „P“ beginnen.",
+  "text": "Auf Kennzeichen von Privatfahrzeugen steht an erster Stelle ein „P“. Dieses Anfangskürzel gilt für die meisten privaten Pkw.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -20,7 +20,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Gelbe Mitte",
-  "text": "Mittellinien meist gelb; nicht sicher geprüft.",
+  "text": "Die Fahrbahnmitte trägt vermutlich meist gelbe Linien. Wie durchgängig diese Markierung vorkommt, ist allerdings noch unsicher.",
   "visual": {
    "type": "marking",
    "center": {
@@ -39,7 +39,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch",
-  "text": "Spanisch, „ALTO“ auf Stoppschildern."
+  "text": "Schilder tragen spanische Texte, Stoppschilder zeigen das Wort „ALTO“."
  },
  {
   "id": "gt-fahrzeuge",
@@ -47,7 +47,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Bunte „Chicken Buses“",
-  "text": "Alte US-Schulbusse, knallbunt lackiert."
+  "text": "Im Straßenverkehr fallen alte US-Schulbusse auf, die knallbunt lackiert sind. Diese auffälligen Busse prägen das Straßenbild."
  },
  {
   "id": "gt-landschaft",
@@ -55,6 +55,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Vulkane und Hochland",
-  "text": "Grünes Hochland, Vulkankegel, Maisfelder an Hängen."
+  "text": "Steile Hänge mit Maisfeldern prägen ein sattgrünes Hochland, über dem einzelne Vulkankegel aufragen."
  }
 ]

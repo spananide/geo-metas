@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Linksverkehr mit US-Autos",
-  "text": "Gefahren wird links, die Autos haben aber das Lenkrad links wie in den USA. Gelbe Mittellinien.",
+  "text": "Bei gelben Mittellinien rollt der Verkehr links, obwohl die Wagen das Lenkrad wie in den USA links haben.",
   "mnemonic": "Links fahren, US-Schilder = Jungferninseln.",
   "visual": {
    "type": "marking",
@@ -25,7 +25,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "US-Format",
-  "text": "Kennzeichen im US-Format.",
+  "text": "Fahrzeuge tragen rechteckige Nummernschilder im kompakten US-Seitenverhältnis.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -40,6 +40,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch, Karibik",
-  "text": "Englisch, steile grüne Hügel, Meer."
+  "text": "Schilder sind auf Englisch gehalten, dahinter ragen steile grüne Küstenhügel über dem Meer auf."
  }
 ]

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Stufendächer",
-  "text": "Weiße, gestufte Kalksteindächer zum Regenwasser-Sammeln, Häuser in Pastell.",
+  "text": "Pastellfarbene Häuser tragen weiße, gestufte Kalksteindächer zum Sammeln von Regenwasser.",
   "mnemonic": "Weiße Treppendächer = Bermuda."
  },
  {
@@ -14,7 +14,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Linksverkehr, schmale Straßen",
-  "text": "Linksverkehr auf schmalen Straßen; Mittellinien teils doppelt.",
+  "text": "Auf den schmalen Straßen herrscht Linksverkehr, und die Mittellinien sind teils doppelt gezogen.",
   "visual": {
    "type": "marking",
    "center": {
@@ -33,7 +33,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Kurze Nummern",
-  "text": "Kurze Kennzeichen; kleine Autos und viele Roller."
+  "text": "Kleine Autos und viele Roller tragen auffallend kurze Kennzeichen. Genauere Schilddetails sind unklar."
  },
  {
   "id": "bm-sprache",
@@ -41,6 +41,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch",
-  "text": "Englisch, britisch geprägte Schilder."
+  "text": "Wegweiser und Schilder sind englischsprachig und folgen dem britischen Stil."
  }
 ]

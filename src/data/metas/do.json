@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Kennzeichen „REPÚBLICA DOMINICANA“",
-  "text": "Kennzeichen tragen den Landesnamen oben; viele Motorräder (Motoconchos)."
+  "text": "Auf Kfz-Schildern steht ganz oben der volle Landesname. Zudem fallen im Straßenverkehr sehr viele Motorrad-Taxis („Motoconchos“) auf."
  },
  {
   "id": "do-markierungen",
@@ -13,7 +13,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Gelbe und weiße Linien",
-  "text": "Linien teils gelb, teils weiß; nicht sicher geprüft."
+  "text": "Fahrbahnmarkierungen erscheinen teils in Gelb und teils in Weiß. Die Verlässlichkeit dieser Angabe ist noch unbestätigt."
  },
  {
   "id": "do-sprache",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch, Karibik",
-  "text": "Spanisch, Palmen, bunte Betonhäuser, viele Motorräder.",
+  "text": "Spanische Beschriftungen treffen auf Palmen, bunt gestrichene Betonhäuser und dichten Motorradverkehr. Das Umfeld wirkt deutlich tropisch.",
   "confusions": [
    {
     "country": "pr",

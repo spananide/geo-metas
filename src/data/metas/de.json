@@ -6,7 +6,7 @@
     "difficulty": "einsteiger",
     "reliability": "meistens",
     "title": "Weißes Schild mit blauem EU-Band „D“ und Plaketten",
-    "text": "Fahrzeuge tragen vorn und hinten weiße Kennzeichen mit schwarzer Schrift und einem blauen EU-Streifen links mit „D“. Nach dem ein- bis dreistelligen Ortskürzel folgen runde Siegel für Zulassung und Hauptuntersuchung. In Street View sind Kennzeichen meist verpixelt, Farbe und blauer Rand bleiben aber oft erkennbar.",
+    "text": "Vorn und hinten weiße Kennzeichen mit blauem „D“-Band links sowie runden Siegeln hinter dem Ortskürzel. Trotz Verpixelung bleiben Weiß und blauer Rand meist sichtbar.",
     "mnemonic": "Weiß mit blauem EU-Rand links und runden Siegeln nach dem Ortskürzel.",
     "confusions": [
       {
@@ -33,7 +33,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Schräger weißer Leitpfosten mit schwarzem Band",
-    "text": "Entlang von Landstraßen stehen etwa alle 50 Meter weiße, oben abgeschrägte Pfosten mit schwarzem Band. Rechts sitzt darin ein rechteckiger weißer bzw. hellgrauer Reflektor, links zwei runde; an Einmündungen wird der Reflektor orange, oft hängen zudem blaue Seitenreflektoren oder Nummerntafeln am Pfosten.",
+    "text": "Oben schräg abgeschnittene weiße Pfosten tragen ein schwarzes Band mit rechteckigem Reflektor rechts und zwei runden links. An Einmündungen ist der Reflektor orange.",
     "mnemonic": "Alle 50 m: rechts ein Balken, links zwei Punkte.",
     "confusions": [
       {
@@ -60,7 +60,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Weiße Fahrbahnmarkierung mit gestrichelter Mitte",
-    "text": "Dauerhafte Mittel- und Randlinien sind weiß; gelbe Markierungen gelten nur vorübergehend in Baustellen. Auf Landstraßen ist die Mittellinie meist gestrichelt, während der Fahrbahnrand durchgezogen oder unterbrochen verläuft.",
+    "text": "Dauerhafte Mittel- und Randlinien sind weiß, die Mitte außerorts meist gestrichelt. Gelbe Linien kommen nur vorübergehend in Baustellen vor.",
     "confusions": [
       {
         "country": "no",
@@ -82,7 +82,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Gelbe Wegweiser außerorts, blaue auf Autobahnen",
-    "text": "Richtungswegweiser an Bundes- und Landstraßen sind gelb mit schwarzer Schrift, auf Autobahnen hingegen blau mit weißer Schrift. Innerörtliche Zielwegweiser sind weiß; Bundesstraßennummern stehen schwarz auf einem kleinen gelben Rechteck.",
+    "text": "Wegweiser sind außerorts gelb mit schwarzer Schrift, auf Autobahnen blau mit weißer und innerorts weiß. Bundesstraßennummern stehen schwarz im gelben Rechteck.",
     "mnemonic": "Gelb auf dem Land, Blau auf der Autobahn, Weiß im Ort.",
     "confusions": [
       {
@@ -109,7 +109,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Gelbe Ortstafel mit schwarzer Schrift und Rahmen",
-    "text": "Ortseingangsschilder sind gelb mit schwarzer Schrift, schwarzem Rand und metallischem Rahmen. Oben steht der Ortsname, in der Mitte häufig die Gemeinde und unten der Landkreis.",
+    "text": "Ortseingangsschilder sind gelb mit schwarzem Rand, metallischer Einfassung und schwarzer Schrift. Oben steht der Ort, darunter oft Gemeinde und Landkreis.",
     "confusions": [
       {
         "country": "at",
@@ -135,7 +135,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Warnschild als weißes Dreieck mit rotem Rand",
-    "text": "Gefahrzeichen sind weiße Dreiecke mit rotem Rand und schwarzem Symbol. Dieses Grunddesign teilt das Land mit den meisten westeuropäischen Nachbarn, grenzt aber Staaten mit gelben Warnschildern sofort aus.",
+    "text": "Gefahrzeichen bilden weiße Dreiecke mit rotem Rand und schwarzem Symbol. Dieses Design gleicht westeuropäischen Nachbarn, schließt aber gelbe Warnschilder aus.",
     "confusions": [
       {
         "country": "pl",
@@ -169,7 +169,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Blauer Pfeil mit Aufschrift „Einbahnstraße“",
-    "text": "Das blaue Einbahnstraßenschild trägt im weißen Pfeil den ausgeschriebenen Schriftzug „Einbahnstraße“. Dieses eindeutige Wort auf dem Schild macht es zu einem der schnellsten Erkennungsmerkmale in Ortschaften.",
+    "text": "Auf dem blauen Hinweisschild steht im weißen Richtungspfeil das Wort „Einbahnstraße“. In Ortschaften liefert dieser Schriftzug einen sehr verlässlichen Hinweis.",
     "confusions": [
       {
         "country": "at",
@@ -191,7 +191,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Zebrastreifenschild mit fünf Streifen und Gürtel",
-    "text": "Auf dem blauen Fußgängerüberweg-Schild sind genau fünf weiße Streifen dargestellt. Die laufende Figur darauf besitzt einen Gürtel bzw. eine sichtbare Unterbrechung in der Körpermitte.",
+    "text": "Auf dem blauen Überwegsschild quert eine Figur mit Gürtelunterbrechung genau fünf weiße Streifen. Das Detail zeigt sich bei den meisten Überwegen.",
     "confusions": [
       {
         "country": "lu",
@@ -213,7 +213,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Halteverbotsschild mit weißen Pfeilen auf dem Schild",
-    "text": "Runde Halte- und Parkverbotsschilder tragen häufig weiße Richtungspfeile direkt auf dem blauen Innenfeld. Die Pfeile zeigen Beginn, Ende oder Fortdauer des Verbots entlang des Straßenrands an.",
+    "text": "Runde Park- und Halteverbotsschilder tragen oft schmale weiße Pfeile direkt im blauen Innenfeld. Sie markieren Beginn, Verlauf oder Ende des Verbots.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Hildegard-Hamm-Br%C3%BCcher-Stra%C3%9Fe_in_Freiham_03.jpg/960px-Hildegard-Hamm-Br%C3%BCcher-Stra%C3%9Fe_in_Freiham_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Kritzolina",
@@ -229,7 +229,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Schwarze Schildrückseite mit rotem Dreieck-Siegel",
-    "text": "Viele Verkehrsschilder haben schwarze oder dunkelgraue Rückseiten, was in Europa sonst kaum vorkommt. Meist klebt hinten zusätzlich ein Prüfaufkleber mit einem auf dem Kopf stehenden roten Dreieck auf schwarzem Rechteck.",
+    "text": "Schildrückseiten sind oft schwarz oder dunkelgrau und tragen ein schwarzes Rechteck mit umgedrehtem rotem Dreieck. In Europa kommt das kaum woanders vor.",
     "confusions": [
       {
         "country": "it",
@@ -259,7 +259,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Grünes „H“ auf gelbem Kreis an Bushaltestellen",
-    "text": "Auch wenn Bus-Haltestellenschilder regional ganz unterschiedlich gestaltet sind, zeigen fast alle das markante große grüne „H“ auf gelbem Grund mit grünem Ring.",
+    "text": "Haltestellenschilder für Busse zeigen fast landesweit ein großes grünes „H“ im gelben Kreis mit grünem Rand. Das übrige Mastdesign schwankt je nach Region stark.",
     "confusions": [
       {
         "country": "at",
@@ -281,7 +281,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Blaue Kilometertafeln auf der Autobahn, weiße sonst",
-    "text": "Autobahnen nutzen blaue rechteckige Kilometerschilder mit weißem Rand. Auf Bundes- und Landstraßen stehen weiße Tafeln mit schwarzem Rand, an kleineren Straßen auch dreieckige Stationspfosten.",
+    "text": "Kilometertafeln sind auf Autobahnen blau mit weißem Rand, auf anderen Straßen weiß mit schwarzem Rand. An Nebenstraßen stehen oft auch dreieckige Stationspfosten.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/A44_Heiligenhaus_Kilometerstein.jpg/960px-A44_Heiligenhaus_Kilometerstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Deutschereditor",
@@ -297,7 +297,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Sonderbuchstaben „ä“, „ö“, „ü“ und „ß“ auf Schildern",
-    "text": "Auf Straßen-, Orts- und Firmenschildern erscheinen neben den Umlauten ä, ö und ü regelmäßig Wörter mit „ß“ wie „Straße“ oder „Str.“. Das „ß“ unterscheidet sich direkt von der Schweiz und Liechtenstein, wo immer „ss“ geschrieben wird.",
+    "text": "Schilder zeigen neben ä, ö und ü häufig das „ß“ in Wörtern wie „Straße“. In der Schweiz und in Liechtenstein steht stattdessen immer „ss“.",
     "mnemonic": "„Straße“ mit ß statt „Strasse“ schließt die Schweiz aus.",
     "confusions": [
       {
@@ -328,7 +328,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Scharfe Gen-4-Aufnahmen mit einzelnen Pixelhäusern",
-    "text": "Nahezu alle Auto-Aufnahmen stammen aus der bundesweiten Generation-4-Abdeckung ab 2023 und sind entsprechend hochauflösend. Einzelne Häuser sind teils aus Datenschutzgründen verpixelt; ältere Gen-2- oder Gen-3-Bilder kommen fast nur bei Trekkern oder Grenzüberlappungen vor.",
+    "text": "Fast alle Straßenbilder sind scharfe Gen-4-Aufnahmen ab 2023, teils mit verpixelten Häusern. Ältere Bilder tauchen fast nur bei Trekkern oder Grenzen auf.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -339,7 +339,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Stahlschutzplanken auf Pfosten mit Sigma-Profil",
-    "text": "Verzinkte Stahlschutzplanken stehen verbreitet auf Pfosten mit Sigma-Profil (Σ) oder I-Profil. Das Detail kommt landesweit häufig vor, findet sich aber ähnlich auch in Nachbarländern.",
+    "text": "Verzinkte Leitplanken ruhen häufig auf Pfosten mit Sigma-Profil (Σ) oder I-Profil. Diese Bauart ist weit verbreitet, tritt ähnlich aber auch in Nachbarländern auf.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bauteile_Schutzplanke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Mailtosap",
@@ -355,7 +355,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Landesvorwahl +49, .de-Domains und 02–09-Ortsnetze",
-    "text": "Webadressen enden auf „.de“, internationale Nummern starten mit „+49“ und Festnetznummern mit „0“ plus Ortsvorwahl. Die ersten Ziffern (02–09) folgen festen Regionen: 02 Westen, 03 Osten/Berlin, 04 Norden, 05 Niedersachsen/Nordhessen, 06 Mitte-West, 07 Südwesten sowie 08 Süd- und 09 Nordbayern.",
+    "text": "Firmenschilder zeigen „.de“-Domains, „+49“ oder Festnetzvorwahlen von 02 bis 09 nach Region. Dabei stehen 02 im Westen, 03 im Osten, 04 im Norden und 07–09 im Süden.",
     "mnemonic": "03 Osten, 04 Küste, 07 Südwest, 08/09 Bayern.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Karte_Telefonvorwahlen_Deutschland.png/960px-Karte_Telefonvorwahlen_Deutschland.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -372,7 +372,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Holzmast mit weißem Rechteck-Aufkleber und Querträger",
-    "text": "Die meisten hölzernen Leitungsmasten tragen einen rechteckigen weißen Aufkleber bzw. ein weißes Schildchen. Zu den häufigsten Mastköpfen zählen waagerechte Querträger mit ungleichmäßigen Hängeisolatoren, Dreiecksköpfe sowie T-förmige Aufsätze.",
+    "text": "Hölzerne Leitungsmasten tragen meist ein kleines weißes Rechteck-Schildchen am Stamm. Oben sitzen oft waagerechte Querträger, Dreiecksköpfe oder T-Aufsätze.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -383,7 +383,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Leuchtend gelber Briefkasten mit schwarzem Posthorn",
-    "text": "Öffentliche Briefkästen sind leuchtend gelb und tragen ein schwarzes Posthorn-Logo. Sie stehen sowohl auf Pfosten am Gehweg als auch an Hausfassaden.",
+    "text": "Öffentliche Postkästen leuchten gelb und zeigen vorn ein schwarzes Posthorn. Sie hängen sowohl an Hauswänden als auch auf Pfosten am Gehweg.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/BRIEFKASTEN_DER_DEUTSCHEN_POST_in_BREITH%C3%9CLEN.JPG/960px-BRIEFKASTEN_DER_DEUTSCHEN_POST_in_BREITH%C3%9CLEN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Heini Woldschläger",
@@ -399,7 +399,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Grüne runde Plakette mit „4“ unten rechts an Scheiben",
-    "text": "An fast jedem Pkw klebt unten rechts in der Windschutzscheibe eine runde Umweltplakette – fast immer grün mit der Ziffer „4“. Seltener sieht man gelbe („3“) oder rote („2“) Varianten.",
+    "text": "In der Windschutzscheibe klebt unten rechts fast immer ein runder grüner Aufkleber mit einer „4“. Gelbe („3“) oder rote („2“) Plaketten sind deutlich seltener.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Dacia_Logan_MCV_auf_einer_Autobahnrastsaette_in_Italien_Autobahnvignette_Feinstaubplakette.JPG/960px-Dacia_Logan_MCV_auf_einer_Autobahnrastsaette_in_Italien_Autobahnvignette_Feinstaubplakette.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Usien",
@@ -415,7 +415,7 @@
     "difficulty": "einsteiger",
     "reliability": "meistens",
     "title": "Auffällig viele Windräder in offenen Agrarlandschaften",
-    "text": "Windkraftanlagen sind in offenen Ebenen und auf Höhenzügen deutlich häufiger zu sehen als in den meisten anderen europäischen Ländern. Oft erscheinen gleich mehrere Anlagen oder ganze Windparks am Horizont.",
+    "text": "Auf offenen Feldern und Höhenzügen stehen oft ganze Gruppen hoher weißer Windkraftanlagen am Horizont. Sie prägen das Bild häufiger als in den meisten Nachbarländern.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Niederrhein_Ruhrpott_Eifel_01_Rhein_29.jpg/960px-Niederrhein_Ruhrpott_Eifel_01_Rhein_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "LoTTasLeBeN",
@@ -431,7 +431,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Flachland, Mittelgebirge und Hochgebirge von Nord nach Süd",
-    "text": "Das Relief unterstützt die Nord-Süd-Einordnung: Der Norden und Nordwesten sind sehr flach, die Landesmitte ist hügelig und der äußerste Süden hochalpin. Dennoch bleiben auch weite Ebenen in Süddeutschland flach.",
+    "text": "Im Norden und Nordwesten ist das Land sehr flach, zur Mitte hin hügelig und ganz im Süden hochalpin. Doch auch im Süden gibt es weite ebene Flächen.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -442,7 +442,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Fünfstellige Postleitzahlen von 0 im Osten bis 9",
-    "text": "Fünfstellige Postleitzahlen auf Firmenschildern oder Plakaten sind gegen den Uhrzeigersinn nummeriert. Sie starten mit 0 rund um Sachsen und enden mit 9 in Nordbayern und Teilen Thüringens.",
+    "text": "Fünfstellige Postleitzahlen auf Plakaten oder Firmenschildern laufen gegen den Uhrzeigersinn durchs Land. Die 0 liegt im Raum Sachsen, die 9 in Nordbayern und Thüringen.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/German_postcode_information.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Stefan Kühn",
@@ -458,7 +458,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Landeswappen auf Behörden und unverpixelten Schildern",
-    "text": "Jedes Bundesland besitzt ein eigenes Landeswappen und eine Flagge. Während Flaggen eher selten zu sehen sind, verraten die Wappen auf öffentlichen Gebäuden oder unverpixelten Autokennzeichen direkt das Bundesland.",
+    "text": "Bunte Wappenschilde prangen oft an öffentlichen Gebäuden oder unverpixelten Kennzeichen. Jedes Bundesland führt ein eigenes Wappen, Flaggen hängen hingegen seltener.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2012-07-17_-_Bayerischer_Landtag_-_Landeswappen_im_Treppenhaus_-_6950.jpg/960px-2012-07-17_-_Bayerischer_Landtag_-_Landeswappen_im_Treppenhaus_-_6950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Sven Teschke, Büdingen",
@@ -474,7 +474,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Ortsnamen auf „-ow“/„-itz“ vs. „-weiler“/„-ach“",
-    "text": "Ortsnamen-Endungen liefern gute regionale Hinweise: Slawisch geprägte Endungen wie „-ow“ und „-itz“ treten hauptsächlich im Osten auf. Endungen wie „-weiler“ und „-ach“ liegen überwiegend in der Südhälfte.",
+    "text": "Ortsschilder mit den Endungen „-ow“ oder „-itz“ konzentrieren sich stark auf den Osten. Endungen wie „-weiler“ oder „-ach“ dominieren dagegen in der Südhälfte.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ortstafel_Rosenow_%28Boitzenburger_Land%29_2018.jpg/960px-Ortstafel_Rosenow_%28Boitzenburger_Land%29_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Hans G. Oberlack",
@@ -490,7 +490,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Eckiges B-Profil vs. welliges A-Profil bei Schutzplanken",
-    "text": "In weiten Teilen des Landes werden eckige Schutzplanken mit B-Profil verbaut. Das wellenförmige A-Profil ist dagegen im Nordwesten sowie in Rheinland-Pfalz und Teilen Bayerns verbreitet (vereinzelte Ausnahmen sind möglich).",
+    "text": "Schutzplanken haben meist ein kantiges B-Profil. Das wellenförmige A-Profil findet sich dagegen vor allem im Nordwesten, in Rheinland-Pfalz und Teilen Bayerns.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -501,7 +501,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Weiße Radwegweiser mit grüner, roter oder dunkelgrüner Schrift",
-    "text": "Fahrradwegweiser haben normalerweise einen weißen Hintergrund mit grüner Schrift. In Hamburg, Nordrhein-Westfalen und angrenzenden Teilen Niedersachsens ist die Schrift rot; im Saarland steht weiße Schrift auf dunkelgrünem Grund.",
+    "text": "Fahrradwegweiser sind meist weiß mit grüner Schrift. In Hamburg, Nordrhein-Westfalen und Teilen Niedersachsens ist die Schrift rot, im Saarland weiß auf Dunkelgrün.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Fahrradwegweiser_am_Marienplatz_in_Ravensburg_%282025%29.jpg/960px-Fahrradwegweiser_am_Marienplatz_in_Ravensburg_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "JoachimKohler-HB",
@@ -517,7 +517,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Gefaltete oder flache Rückseiten und T- bzw. Doppelhalter",
-    "text": "Für die regionale Eingrenzung lohnt der Blick hinter das Schild: Je nach Region sind die Kanten flach oder umgefaltet. Auch die Befestigungen variieren regional zwischen breiten Doppelhaltern (vor allem bei Dreiecksschildern) und T-förmigen Haltern.",
+    "text": "Auf Schildrückseiten sind die Blechränder je nach Region flach oder umgebogen. Auch die Halterung wechselt regional zwischen T-Stücken und breiten Doppelhaltern.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -528,7 +528,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Steile Hochgebirgsketten entlang der Südgrenze",
-    "text": "Die bayerischen Alpen sind die gebirgigste Region des Landes und verlaufen vor allem entlang der Grenze zu Österreich. Markante Alpengipfel zusammen mit gelben Ortstafeln grenzen die Position sofort auf den äußersten Süden ein.",
+    "text": "Schroffe Kalkgipfel und grüne Alpentäler prägen den äußersten Süden an der Grenze zu Österreich. Zusammen mit gelben Ortstafeln verortet das Bayern eindeutig.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/German_Alpen_Road.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Petrosyan. leon",
@@ -544,7 +544,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Kiefernwälder mit orange schimmernden Stämmen",
-    "text": "Waldkiefern (Pinus sylvestris) mit ihrer typisch orange schimmernden Rinde konzentrieren sich vor allem im Nordosten. Große sandige Kiefernwälder entlang der Straßen deuten stark auf diese Region.",
+    "text": "Hohe Waldkiefern zeigen im oberen Stammbereich auffällig orangefarbene Rinde auf sandigem Boden. Ausgedehnte Wälder dieser Art prägen vor allem Nordostdeutschland.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Waldkiefer_0068.jpg/960px-Waldkiefer_0068.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Rüdiger Kratz , St. Ingbert",
@@ -560,7 +560,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Weiß gestrichene untere Baumstämme am Straßenrand",
-    "text": "Im Nordosten sind Bäume entlang von Straßen häufig im unteren Stammbereich weiß angemalt. Außerhalb dieses Gebiets kommt dieser Anstrich nur sehr selten vor.",
+    "text": "Straßenbäume tragen am unteren Stamm oft einen leuchtend weißen Farbanstrich. Dieser Schutz findet sich fast ausschließlich in Nordostdeutschland.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -571,7 +571,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Flache Agrarebene mit sanftem Höhenzug am Horizont",
-    "text": "Die weite, flache Agrarebene südöstlich von Regensburg lässt sich an einer leichten Hügelkette erkennen, die oft im Nordosten am Horizont sichtbar ist. Die Ebene selbst ist auffallend flach und stark landwirtschaftlich geprägt.",
+    "text": "Südöstlich von Regensburg liegt eine weite, flache Ackerlandschaft mit einer sanften Hügelkette im Nordosten am Horizont. Die Ebene ist in Bayern sehr markant.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -582,7 +582,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Ausgedehnte Weinhänge an sonnigen Fluss- und Hanglagen",
-    "text": "Weinberge konzentrieren sich überwiegend auf den Südwesten des Landes. Daneben gibt es lediglich einige kleinere Weinanbaugebiete weiter östlich.",
+    "text": "Rebzeilen in dichten Reihen überziehen sonnige Hügel und Flusstäler. Solche Weinbaugebiete konzentrieren sich auf Südwestdeutschland, mit wenigen kleineren im Osten.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Weinberge_bei_Piesport_%28Vine-clad_Hills%29_-_geo.hlipp.de_-_14627.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Colin Smith on geo.hlipp.de",
@@ -598,7 +598,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Hohe Drahtgerüste mit Kletterpflanzen auf Hopfenfeldern",
-    "text": "Hopfenfelder mit ihren hohen, markanten Stangen- und Drahtgerüsten stehen häufig direkt nördlich von München sowie in wenigen anderen Anbaugebieten.",
+    "text": "Meterhohe Holzstangen und Drahtgerüste tragen rankende Kletterpflanzen in dichten Reihen. Solche Hopfenfelder häufen sich in Bayern nördlich von München.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Holledau_-_Hopfenfeld_-_Panorama.jpg/960px-Holledau_-_Hopfenfeld_-_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Guido Radig",
@@ -614,7 +614,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Häuser mit unverputzten roten Backsteinfassaden",
-    "text": "Unverputzte Backsteinhäuser sind vor allem im Nordwesten weit verbreitet. In Verbindung mit flachem Land liefern sie einen schnellen Anhaltspunkt für diese Region.",
+    "text": "Wohnhäuser zeigen unverputzte Fassaden aus rotem Backstein statt heller Putzwände. In flachem Gelände weist diese Bauweise verlässlich auf Nordwestdeutschland.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/GulfhofLammertsfehn.JPG/960px-GulfhofLammertsfehn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Frisia Orientalis",
@@ -630,7 +630,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Reetgedeckte Dächer und Feldsteinmauern an der Küste",
-    "text": "Reetdächer und niedrige Steinmauern sind typisch für die Nordfriesischen Inseln sowie das Festland Schleswig-Holsteins. Auch in Küsten- und Badeorten Mecklenburg-Vorpommerns taucht diese Bauweise häufig auf.",
+    "text": "Dicke, graubraune Reetdächer und niedrige Steinmauern säumen küstennahe Dörfer. Sie prägen Schleswig-Holstein sowie Badeorte in Mecklenburg-Vorpommern.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Reetdachhaus_auf_Sylt.jpg/960px-Reetdachhaus_auf_Sylt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Sebastian Martin Dicke",
@@ -646,7 +646,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Hauswände mit dunklen schuppenförmigen Schieferplatten",
-    "text": "Häuser mit schwarzen Schieferfassaden, deren Platten wie Fischschuppen angeordnet sind, kommen in einem großen Bereich der Landesmitte häufig vor.",
+    "text": "Ganze Giebel und Hauswände sind mit dunklen, schuppenartig überlappenden Schieferplatten verkleidet. Diese Fassaden treten geballt in Mitteldeutschland auf.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Mfd_Schieferfassade_%2811%29.jpg/960px-Mfd_Schieferfassade_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Motag2",
@@ -662,7 +662,7 @@
     "difficulty": "einsteiger",
     "reliability": "meistens",
     "title": "Große graue oder sanierte Wohnblocks in Plattenbauweise",
-    "text": "Große, funktionale Wohnblocks aus sozialistischer Bauzeit (Plattenbauten) sind im gesamten Gebiet der ehemaligen DDR weit verbreitet.",
+    "text": "Gleichförmige, mehrstöckige Wohnblocks aus Betonfertigteilen prägen ganze Stadtviertel. Diese Plattenbauten finden sich flächendeckend in Ostdeutschland.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Plattenbau_Gr%C3%BCnanlage_Rosenbecker_Stra%C3%9Fe_Berlin.jpg/960px-Plattenbau_Gr%C3%BCnanlage_Rosenbecker_Stra%C3%9Fe_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Singlespeedfahrer",
@@ -678,7 +678,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Fachwerkhäuser mit hölzernen Rundbögen im Erdgeschoss",
-    "text": "Eine besondere Form von Fachwerkhäusern mit hölzernen Rundbögen vor dem Erdgeschoss (Umgebindehäuser) ist in Teilen Sachsens sehr verbreitet.",
+    "text": "Vor dem Erdgeschoss dieser Fachwerkhäuser stehen stützende Holzsäulen mit geschwungenen Rundbögen. Solche Umgebindehäuser häufen sich in Teilen von Sachsen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ebersbach_%28Sachsen%29_-_Bachstra%C3%9Fe_24_-_Umgebindehaus_%281%29.jpg/960px-Ebersbach_%28Sachsen%29_-_Bachstra%C3%9Fe_24_-_Umgebindehaus_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Leopardengruen",
@@ -694,7 +694,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Sandige, von Heidebüschen bewachsene Küstendünen",
-    "text": "Die von Sträuchern und Sand geprägten Dünenhügel sind einzigartig für die Insel Sylt. Wie auf den übrigen Nordfriesischen Inseln finden sich dort außerdem Steinmauern, Backsteinhäuser und Reetdächer auf meist flachem Terrain.",
+    "text": "Sandige Dünen mit niedrigen Heidebüschen, Steinmauern und Reetdächern prägen die Küste. Diese Dünenlandschaft ist typisch für Sylt in Schleswig-Holstein.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/D%C3%BCnen_Braderuper_Heide.JPG/960px-D%C3%BCnen_Braderuper_Heide.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Wusel007",
@@ -710,7 +710,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Leitpfosten mit auffällig dunklen Reflektoren oder weißen Tafeln",
-    "text": "In bestimmten Regionen fallen Leitpfosten durch deutlich dunkler getönte graue Reflektoren auf als sonst üblich. Schlichte weiße Plaketten mit Straßennummern direkt auf dem Leitpfosten sind ebenfalls auf ausgewählte Bundesländer begrenzt.",
+    "text": "Manche Leitpfosten tragen sehr dunkelgraue Reflektoren oder schlichte weiße Nummernschilder am Schaft. Beide Merkmale sind auf wenige Bundesländer begrenzt.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/S165_Kirnitzschtalstr_Leitpfosten_20240714_141454.jpg/960px-S165_Kirnitzschtalstr_Leitpfosten_20240714_141454.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Rigorius",
@@ -726,7 +726,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Leitpfosten mit grüner Kappe oder „LVR“-Aufdruck",
-    "text": "Manche Leitpfosten in Nordrhein-Westfalen besitzen eine grüne (seltener andersfarbige) Kappe am oberen Ende. Zeigt die grüne Kappe zusätzlich den Schriftzug „LVR“ mit kleinem Wappen, liegt der Standort im südlichen Nordrhein-Westfalen.",
+    "text": "Am oberen Ende mancher Leitpfosten sitzt eine grüne Kappe, seltener eine andersfarbige. Solche Kappen gehören nach Nordrhein-Westfalen, mit „LVR“ in den Südteil.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -737,7 +737,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Runde Holzleitpfosten mit bemalter Spitze oder orange Pfähle",
-    "text": "Runde hölzerne Leitpfosten mit bemalter Spitze kommen in Bayern vor. Ebenso stehen schlichte orangefarbene Pfosten am Straßenrand am häufigsten in Bayern sowie in einzelnen weiteren Bundesländern.",
+    "text": "Runde Holzpfähle mit bemalter Spitze sowie schlichte orangefarbene Pfosten stehen am Straßenrand. Beide Formen kommen besonders häufig in Bayern vor.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -748,7 +748,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Ungewöhnliche Leitpfosten ohne weiße Verkleidung unten",
-    "text": "Auf K-Straßen in einer Region Niedersachsens fehlen den unregelmäßig geformten Leitpfosten die weiße Verkleidung im unteren Bereich. An K-Straßen dieses Gebiets findet man dann keinen anderen Leitpfosten-Typ.",
+    "text": "Unregelmäßig geformte Leitpfosten verzichten im unteren Abschnitt auf die weiße Verkleidung. Diese Bauart findet sich an K-Straßen in Teilen von Niedersachsen.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -759,7 +759,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Leitpfosten auf schwarzer Bodenscheibe oder mit roter Kappe",
-    "text": "Leitpfosten, die auf einer schwarzen runden Scheibe am Boden stehen, sind in ganz Ostdeutschland verbreitet. Weiße Pfosten mit roter Kappe kommen ebenfalls im gesamten ehemaligen DDR-Gebiet vor, am häufigsten in Sachsen-Anhalt.",
+    "text": "Manche weiße Leitpfosten stehen auf einer runden schwarzen Bodenscheibe oder tragen eine rote Kappe. Beide Merkmale kommen in ganz Ostdeutschland vor.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -770,7 +770,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Vollständig gelbe Pfosten oder gelb mit weißem Schild",
-    "text": "Komplett gelbe Pfosten am Straßenrand finden sich in Brandenburg. Gelbe Pfosten mit aufgesetzter weißer Tafel gehören dagegen nach Sachsen-Anhalt, wobei Exemplare mit nur einer Tafel leicht mit Brandenburg verwechselt werden können.",
+    "text": "Schmale, komplett gelbe Pfosten am Straßenrand weisen nach Brandenburg. Tragen die gelben Pfosten weiße Tafeln, liegt der Ort hingegen in Sachsen-Anhalt.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -781,7 +781,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Orange oder graue Nummerntafeln direkt am Leitpfosten",
-    "text": "Rheinland-Pfalz ist das einzige Bundesland, in dem die kleinen Schilder am Leitpfosten orange statt weiß sind. Umgekehrt ist Baden-Württemberg das einzige Bundesland mit grauen Tafeln am Leitpfosten.",
+    "text": "Kleine aufgeschraubte Nummernschildchen am Leitpfosten sind hier statt weiß entweder orange oder grau. Orange steht nur in Rheinland-Pfalz, Grau in Baden-Württemberg.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -792,7 +792,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Dreieckige Stationspfosten aus Stein, Weiß oder Grau",
-    "text": "Dreieckige Pfosten zeigen klare Landesunterschiede: Rheinland-Pfalz und Sachsen nutzen rohe steinartige Pfosten mit weißen Tafeln, Saarland und Thüringen hohe weiße Pfosten mit Tafeln, Baden-Württemberg kürzere weiße oder graue, und Nordrhein-Westfalen weiße Pfosten ohne Seitentafeln. In Hessen sind sie selten und uneinheitlich.",
+    "text": "Dreieckige Stationspfosten gibt es in Stein, hoch in Weiß oder kurz in Grau, je nach Bundesland mit oder ohne Seitentafel. Sie grenzen West- und Mitteldeutschland ein.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Nieder-Olm_-_Pariser_Stra%C3%9Fe%2C_alter_Stationszeichen.jpg/960px-Nieder-Olm_-_Pariser_Stra%C3%9Fe%2C_alter_Stationszeichen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "ManuelB701",
@@ -808,7 +808,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Dreigeteilte, abgerundete oder metallgerahmte Kilometertafeln",
-    "text": "Regionale Stationszeichen helfen bei der Eingrenzung: Bayern verwendet weiße Rechtecke mit schwarzen Trennlinien in drei Feldern (links die Straße), Niedersachsen schlichte Rechtecke mit abgerundeten Ecken. Tafeln mit Metallrand stehen in Schleswig-Holstein und Niedersachsen, wobei in Niedersachsen die Nachkommastellen meist kleiner sind.",
+    "text": "Weiße Kilometertafeln haben in Bayern drei Felder mit Trennstrichen und in Niedersachsen runde Ecken. Metallrahmen stehen dort sowie in Schleswig-Holstein.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -819,7 +819,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Winzige grüne Nummernschildchen an Alleebäumen",
-    "text": "An vielen Straßenbäumen in Brandenburg und Mecklenburg-Vorpommern sind winzige grüne Plaketten angebracht. Sehr vereinzelt kommen solche Bäume auch in Niedersachsen vor.",
+    "text": "Winzige grüne Plaketten sitzen direkt an den Stämmen vieler Straßenbäume. Sie finden sich vor allem in Brandenburg und Mecklenburg-Vorpommern.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -830,7 +830,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Runde Betonmasten und mittig verdickte Querträger",
-    "text": "Runde Betonmasten sind fast ausschließlich in den östlichen Bundesländern anzutreffen. Ebenso finden sich Mastköpfe, bei denen die Mitte des waagerechten Querträgers verdickt ist, in ganz Ostdeutschland.",
+    "text": "Glatte, runde Betonmasten sowie waagerechte Querträger mit verdickter Mitte prägen Überlandleitungen. Beide Mastformen sind typisch für Ostdeutschland.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Maststation_imgp7806.jpg/960px-Maststation_imgp7806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Smial at German Wikipedia",
@@ -846,7 +846,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Dreizack-, Dreiecks- oder gebogene Mastspitzen",
-    "text": "Dreizackförmige Mastspitzen stehen in Bayern, Sachsen-Anhalt und Baden-Württemberg, während Dreiecksaufsätze vor allem im Westen verbreitet sind. Selten gibt es in Bayern zudem Mastköpfe mit gebogenem Querträger.",
+    "text": "Strommasten tragen im Westen meist dreieckige Spitzen, in Süddeutschland und Sachsen-Anhalt oft Dreizack-Köpfe. Selten gibt es in Bayern gebogene Querträger.",
     "confusions": [
       {
         "country": "cz",
@@ -863,7 +863,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Typische Straßennamenschilder einzelner Großstädte",
-    "text": "Großstädte haben oft unverkennbare Straßenschilder: Berlin weiß mit grauem Rand, Nummernfeld und eigenem „ß“; München und Nürnberg blau mit eigener Schrift (München mit Zierrahmen); Stuttgart schwarz ohne Rand und Düsseldorf schwarz mit weißem Rand im Metallrahmen. Mainz nutzt neben blauen auch einzigartige rote Schilder, während Frankfurt, Dortmund, Essen, Dresden, Hannover und Wuppertal jeweils eigene Rahmen und Schriften zeigen.",
+    "text": "Großstädte nutzen eigene Straßenschild-Designs: Berlin weiß mit grauem Rand, München und Nürnberg blau, Stuttgart und Düsseldorf schwarz, Mainz teils einzigartig rot.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Franziska-Bilek-Weg_01.jpg/960px-Franziska-Bilek-Weg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Kritzolina",
@@ -879,7 +879,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Zweisprachige Schilder mit slawischen Ortsnamen",
-    "text": "Nahe der polnischen und tschechischen Grenze wird auf vielen Schildern zusätzlich das slawische Sorbisch verwendet. Zweisprachige Ortstafeln und Straßennamen machen die Lausitz sofort erkennbar.",
+    "text": "Gelbe Ortstafeln und Straßenschilder tragen unter dem üblichen Namen eine zweite Zeile mit slawischen Buchstaben. Das Sorbische verortet sicher in die Lausitz.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ortstafel_Kaschel.jpg/960px-Ortstafel_Kaschel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "DCB, Wikimedia Commons",
@@ -895,7 +895,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Gelbe Segmenttafeln, rote Masten mit Sechsecken oder rote Balken",
-    "text": "Die Stadtstaaten nutzen eigene Bushaltestellen-Designs: Berlin hat segmentierte Tafeln an gelben Masten, Hamburg rote Masten mit Liniennummern in Sechsecken (auch etwas außerhalb der Stadt). Bremen setzt den Namen in ein rotes Feld, Bremerhaven nutzt rote Schrift in einem gelben Feld mit grauer Rückseite.",
+    "text": "Haltestellenmasten zeigen in Berlin gelbe Segmenttafeln, in Hamburg rote Masten mit Sechsecken und in Bremen rote Namensfelder. Bremerhaven druckt Rot auf Gelb.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hamburg_Bushaltestelle_Wappen.jpg/960px-Hamburg_Bushaltestelle_Wappen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "GeorgHH",
@@ -911,7 +911,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Leuchtend orange, rote oder grün-graue Straßenmülleimer",
-    "text": "Stadtstaaten lassen sich auch an Straßenmülleimern erkennen: Berlin nutzt leuchtend orange Eimer mit weißer Schrift, Hamburg knallrote mit weißen Sprechblasen. Bremen verwendet grün-graue Behälter mit orangen Sprechblasen, Bremerhaven schlichte grüne Eimer mit schwarzem Logo.",
+    "text": "Straßenmülleimer sind in Berlin leuchtend orange, in Hamburg knallrot mit weißer Sprechblase und in Bremen grün-grau mit oranger. Bremerhaven nutzt grüne Eimer.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/20240614_BSR-M%C3%BClleimer_Tonnaldo.jpg/960px-20240614_BSR-M%C3%BClleimer_Tonnaldo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Anagoria",
@@ -927,7 +927,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Gelbe Ziffern auf schwarzer Plastiktafel an Laternen",
-    "text": "Straßenlaternen in Köln tragen oft leuchtend gelbe Ziffern auf einem schwarzen Kunststoffplättchen. Ähnliche Aufkleber kommen vereinzelt aber auch anderswo vor.",
+    "text": "Am Mast von Straßenlaternen sitzt ein kleines schwarzes Kunststoffplättchen mit leuchtend gelben Ziffern. Das Detail ist typisch für Köln, kommt aber selten woanders vor.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -938,7 +938,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Zwei verschiedene Logo-Varianten eines Discounters",
-    "text": "Der Discounter Aldi teilt das Land mit zwei eigenständigen Regionalgesellschaften auf: Aldi Nord im Norden und Aldi Süd im Süden. Beide lassen sich eindeutig an ihren unterschiedlichen Logos auseinanderhalten.",
+    "text": "Supermarktfassaden zeigen je nach Landesteil eines von zwei verschiedenen blauen „Aldi“-Logos. Sie trennen zuverlässig zwischen Nord- und Süddeutschland.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Aldi-Filiale_in_Rockenhausen.jpg/960px-Aldi-Filiale_in_Rockenhausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Andrè Bellingrodt",
@@ -954,7 +954,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Niedrige Kameraposition („Lowcam“) nahe der Südgrenze",
-    "text": "Rund um Singen und nahe der Schweizer Grenze existieren Aufnahmen mit auffällig niedriger Kameraposition („Lowcam“). Zusammen mit deutschen Schildern weist das direkt auf diesen Grenzraum.",
+    "text": "Die Kamera schwebt auffällig tief über der Fahrbahn, sodass Motorhauben und Schilder höher wirken. Mit gelben Ortstafeln weist das auf den Raum Singen nahe der Schweiz.",
     "image": null,
     "source": "https://www.plonkit.net/germany"
   },
@@ -965,7 +965,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Schwarz-weißes Gen-4-Auto, Safari-Gen-3 oder kurze Antenne",
-    "text": "Ein seltenes schwarz-weißes Gen-4-Auto fährt in Hamburg und rund um Frankfurt. Daneben gibt es ein Gen-3-Auto mit kurzer Antenne im Hamburger Zentrum sowie ein schwarzes Gen-3-Auto samt zebragestreiften Geländewagen in einem Safaripark südöstlich von Bielefeld.",
+    "text": "Ein seltenes schwarz-weißes Gen-4-Auto fährt in Hamburg und bei Frankfurt. In Hamburg gibt es zudem ein Gen-3-Auto mit Kurzantenne, bei Bielefeld ein Safari-Gen-3-Auto.",
     "confusions": [
       {
         "country": "gb",

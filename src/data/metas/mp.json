@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "US-Format",
-  "text": "Kennzeichen im US-Format.",
+  "text": "Die angebrachten Nummernschilder haben die kompakten Abmessungen des nordamerikanischen Standardmaßes. Dieses Kurzformat prägt das Straßenbild.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -20,7 +20,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "US-Markierungen.",
+  "text": "Die Fahrbahnmarkierungen entsprechen dem US-System mit gelber Trennlinie in der Mitte und weißen Rändern. Diese Linienführung ist dort Standard.",
   "visual": {
    "type": "marking",
    "center": {
@@ -39,7 +39,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch und Chamorro",
-  "text": "US-Schilder, kleine tropische Inseln (Saipan).",
+  "text": "Amerikanische Verkehrsschilder stehen in tropischer Inselumgebung etwa auf Saipan. Viele Orts- und Straßentafeln verbinden Englisch mit Chamorro.",
   "confusions": [
    {
     "country": "gu",

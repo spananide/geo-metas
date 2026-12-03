@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Kein EU-Band, Kantonskürzel",
-  "text": "Weiß ohne EU-Band. Vorn kleines Schild, hinten mit Schweizer Wappen und Kantonswappen. Beginnt mit dem Kanton, z. B. ZH, BE, GE.",
+  "text": "Weiße Nummernschilder ohne blaues EU-Band tragen vorn ein auffallend kleines Format. Hinten prangen Landes- und Kantonswappen neben Kürzeln wie ZH, BE oder GE.",
   "mnemonic": "Nicht in der EU, also kein blaues Band.",
   "visual": {
    "type": "plate",
@@ -20,7 +20,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Linien",
-  "text": "Weiße Mittel- und Randlinien.",
+  "text": "Sowohl die Mittelstreifen als auch die äußeren Fahrbahnränder sind durchgehend in Weiß aufgemalt.",
   "visual": {
    "type": "marking",
    "center": {
@@ -39,7 +39,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Blaue Wegweiser, Autobahn grün",
-  "text": "Hauptstraßen blau, Autobahnen grün, Nebenstraßen weiß. Gelbe Wanderwegweiser sind überall.",
+  "text": "Hauptstraßen nutzen blaue, Autobahnen grüne und Nebenstraßen weiße Richtungstafeln. Fast überall stehen zudem kleine gelbe Wanderwegweiser.",
   "confusions": [
    {
     "country": "it",
@@ -57,7 +57,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„Strasse“ ohne ß",
-  "text": "Die Schweiz schreibt Deutsch ohne ß. Viersprachig: im Westen Französisch, im Tessin Italienisch, in Graubünden auch Rätoromanisch.",
+  "text": "Deutsche Texte verzichten auf das „ß“ und schreiben etwa „Strasse“. Im Westen wird Französisch gesprochen, im Tessin Italienisch und in Graubünden auch Rätoromanisch.",
   "mnemonic": "Kein ß in der Schweiz.",
   "confusions": [
    {
@@ -76,6 +76,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Sehr gepflegte Alpen und Mittelland",
-  "text": "Saubere Straßen, Chalets, Kühe, Seen; außerhalb der Alpen hügeliges Mittelland mit Einzelhöfen."
+  "text": "Makellos saubere Straßen führen vorbei an Holzchalets, Seen und Kuhweiden. Außerhalb des Hochgebirges prägt ein hügeliges Mittelland mit Einzelhöfen das Bild."
  }
 ]

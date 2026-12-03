@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Gelbe Mitte",
-  "text": "Gelbe Mittellinien; nicht sicher geprüft.",
+  "text": "Die Mittellinien sind gelb aufgemalt. Genauere Details zur Verbreitung sind noch unsicher.",
   "visual": {
    "type": "marking",
    "center": {
@@ -24,7 +24,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Kennzeichen im US-Format",
-  "text": "Kennzeichen im US-Format; Details nicht sicher geprüft."
+  "text": "Fahrzeuge tragen Kennzeichen im kurzen US-Format. Genauere Merkmale dazu sind allerdings unsicher."
  },
  {
   "id": "pa-sprache",
@@ -32,6 +32,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch, tropisch",
-  "text": "Spanisch; tropisch-feuchtes Grün, Panama-Stadt mit Hochhäusern."
+  "text": "Auf Schildern steht Spanisch inmitten einer tropisch-feuchten, grünen Landschaft. Die Hauptstadt fällt durch Hochhäuser auf."
  }
 ]

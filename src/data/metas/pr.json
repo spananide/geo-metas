@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "US-Schilder auf Spanisch, „PARE“",
-  "text": "Schilder im US-Stil, aber spanisch: Stoppschild „PARE“. Entfernungen in Kilometern, Tempo in Meilen.",
+  "text": "Die Schilder folgen dem US-Stil auf Spanisch, etwa mit „PARE“ statt „STOP“. Entfernungen stehen in Kilometern, Tempolimits in Meilen.",
   "mnemonic": "PARE = Puerto Rico.",
   "confusions": [
    {
@@ -20,7 +20,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "US-Format",
-  "text": "Kennzeichen im US-Format mit „Puerto Rico“.",
+  "text": "Die Nummernschilder haben die kurze, rechteckige US-Bauform und tragen den Inselnamen als Schriftzug.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -35,7 +35,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "Wie in den USA.",
+  "text": "Die Fahrbahnmarkierungen entsprechen dem US-System mit gelber Mitte und weißen Rändern.",
   "visual": {
    "type": "marking",
    "center": {
@@ -54,6 +54,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch",
-  "text": "Werbung und Straßennamen auf Spanisch."
+  "text": "Sowohl Reklametafeln als auch Straßennamen sind in spanischer Sprache verfasst."
  }
 ]

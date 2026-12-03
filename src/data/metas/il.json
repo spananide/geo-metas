@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbes Kennzeichen „IL“",
-  "text": "Gelb mit schwarzer Schrift und blauem Band „IL“ links.",
+  "text": "Auffällig gelbe Autokennzeichen mit schwarzer Schrift tragen am linken Rand ein schmales blaues Band mit „IL“.",
   "mnemonic": "Gelb mit Band im Nahen Osten = Israel.",
   "visual": {
    "type": "plate",
@@ -22,7 +22,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Hebräisch, oft mit Arabisch und Englisch",
-  "text": "Hebräische Quadratschrift; Schilder dreisprachig.",
+  "text": "Wegweiser kombinieren meist drei Schriften untereinander: eckige hebräische Buchstaben, Arabisch und Englisch.",
   "confusions": [
    {
     "country": "ps",
@@ -36,7 +36,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Bunte Bordsteine",
-  "text": "Rot-weiß oder blau-weiß bemalte Bordsteine regeln das Parken."
+  "text": "In Orten sind die Bordsteine auffällig abwechselnd rot-weiß oder blau-weiß gestrichen, um Parkregeln anzuzeigen."
  },
  {
   "id": "il-markierungen",
@@ -44,7 +44,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Mitte, gelbe Ränder",
-  "text": "Mittellinien weiß, Randlinien oft gelb; nicht sicher geprüft.",
+  "text": "Die Mittellinie ist meist weiß, während die äußeren Fahrbahnränder oft gelb sind. Dieses Zeichen ist nicht ganz verlässlich.",
   "visual": {
    "type": "marking",
    "center": {

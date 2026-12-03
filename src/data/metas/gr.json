@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "EU-Kennzeichen „GR“",
-  "text": "Weiß mit EU-Band „GR“, drei Buchstaben und vier Ziffern. Nur griechische Buchstaben, die wie lateinische aussehen (A, B, E, H, K, M, N, P, T, X …).",
+  "text": "Weiße Schilder tragen links ein blaues EU-Band mit „GR“, drei Buchstaben und vier Ziffern. Verwendet werden nur Zeichen, die wie lateinische Buchstaben aussehen.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien, Ränder oft durchgezogen.",
+  "text": "Fahrbahnmarkierungen sind weiß, die äußeren Randlinien verlaufen dabei oft durchgezogen.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Warnschilder",
-  "text": "Warndreiecke mit gelbem Grund und rotem Rand.",
+  "text": "Dreieckige Gefahrenschilder besitzen einen gelben Hintergrund und einen roten Rand. Damit heben sie sich deutlich von vielen Ländern mit weißem Grund ab.",
   "visual": {
    "type": "sign",
    "shape": "dreieck",
@@ -54,7 +54,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Griechisches Alphabet",
-  "text": "Schilder in griechischer Schrift, Wegweiser meist mit lateinischer Umschrift darunter."
+  "text": "Schilder nutzen eine eigene, nicht-lateinische Schrift; Wegweiser tragen meist eine lateinische Umschrift darunter."
  },
  {
   "id": "gr-wegweiser",
@@ -62,7 +62,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Blaue Wegweiser zweizeilig",
-  "text": "Blaue Wegweiser, griechisch und darunter in Latein; Autobahnen grün."
+  "text": "Richtungswegweiser sind blau mit Landesschrift oben und lateinischer Umschrift darunter. Autobahnwegweiser dagegen haben einen grünen Hintergrund."
  },
  {
   "id": "gr-vegetation",
@@ -70,6 +70,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Olivenbäume und Macchia",
-  "text": "Trocken, Olivenhaine, Zypressen, karge Hügel; kleine Kapellen am Straßenrand."
+  "text": "Trockene, karge Hügel sind mit Olivenhainen und schlanken Zypressen bewachsen. Am Straßenrand stehen außerdem häufig kleine gemauerte Kapellen."
  }
 ]

@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Weiß mit weinrotem Teil",
-  "text": "Kennzeichen mit weinrotem Abschnitt und „QATAR“; nicht sicher geprüft.",
+  "text": "Nummernschilder tragen einen weinroten Abschnitt und den englischen Landesnamen. Als Hinweis noch unsicher.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Arabisch und Englisch",
-  "text": "Zweisprachige Schilder, flache Wüste, Doha mit Hochhäusern."
+  "text": "Wegweiser tragen zweisprachige Aufschriften in arabischer sowie englischer Schrift. Rundherum liegen flache Wüste und moderne Hochhäuser."
  },
  {
   "id": "qa-markierungen",
@@ -29,6 +29,6 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Linien",
-  "text": "Weiße Linien; nicht sicher geprüft."
+  "text": "Die Linien auf der Fahrbahn sind weiß aufgemalt. Als alleiniges Merkmal gilt das noch als unsicher."
  }
 ]

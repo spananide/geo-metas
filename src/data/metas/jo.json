@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Weiß mit Landesnamen, zweisprachig",
-  "text": "Weiß mit Ziffern und „JORDAN“ auf Englisch und Arabisch.",
+  "text": "Die weißen Nummernschilder tragen Ziffern sowie den Landesnamen in englischer und arabischer Schrift.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Arabisch und Englisch",
-  "text": "Zweisprachige Schilder."
+  "text": "Wegweiser und Ladenschilder sind zweisprachig in arabischer und englischer Schrift verfasst."
  },
  {
   "id": "jo-architektur",
@@ -27,7 +27,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Kalkstein-Würfelhäuser",
-  "text": "Helle, würfelförmige Häuser aus Kalkstein, Wüste."
+  "text": "In der kargen Wüstenlandschaft dominieren helle, würfelförmige Gebäude aus Kalkstein."
  },
  {
   "id": "jo-markierungen",
@@ -35,6 +35,6 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Linien",
-  "text": "Weiße Linien; nicht sicher geprüft."
+  "text": "Die Markierungen auf der Fahrbahn sind weiß gehalten. Dieser Hinweis gilt jedoch noch als unsicher."
  }
 ]

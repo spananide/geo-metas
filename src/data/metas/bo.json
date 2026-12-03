@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Altiplano",
-  "text": "Hochebene über 3500 m, karg und braun, Lehmziegelhäuser."
+  "text": "Eine weite, karge Hochebene in über 3500 Metern Höhe prägt das Bild mit brauner Landschaft und einfachen Häusern aus Lehmziegeln."
  },
  {
   "id": "bo-markierungen",
@@ -13,7 +13,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Gelbe Mitte",
-  "text": "Mittellinien meist gelb; nicht sicher geprüft.",
+  "text": "Die Trennlinien in der Fahrbahnmitte sind meist gelb aufgemalt. Für sich allein ist das wenig verlässlich.",
   "visual": {
    "type": "marking",
    "center": {
@@ -32,7 +32,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Weiß mit Landesnamen",
-  "text": "Weiße Kennzeichen mit Landesnamen; nicht sicher geprüft."
+  "text": "Die weißen Nummernschilder tragen oben den Landesnamen als Schriftzug. Auf Aufnahmen bleibt das Detail allerdings unsicher."
  },
  {
   "id": "bo-sprache",
@@ -40,6 +40,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch, auch Aymara und Quechua",
-  "text": "Spanisch, daneben indigene Sprachen."
+  "text": "Straßen- und Werbeschilder sind meist auf Spanisch verfasst, teils ergänzt durch indigene Sprachen."
  }
 ]

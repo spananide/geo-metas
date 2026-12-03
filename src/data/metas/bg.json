@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "EU-Kennzeichen „BG“",
-  "text": "Weiß mit EU-Band „BG“, beginnt mit dem Regionskürzel (z. B. CA/C für Sofia).",
+  "text": "Weiße Autokennzeichen tragen links das blaue EU-Band mit „BG“. Vorn steht das Regionskürzel wie CA oder C für die Hauptstadt Sofia.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Die Linien auf der Fahrbahn sind weiß.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Kyrillisch mit vielen „ъ“",
-  "text": "Bulgarisch nutzt ъ sehr oft mitten im Wort, kennt aber kein ы und э.",
+  "text": "Schilder nutzen kyrillische Schrift, in der das Zeichen „ъ“ auffallend oft mitten im Wort vorkommt. Die Buchstaben ы und э fehlen darin völlig.",
   "mnemonic": "ъ mitten im Wort = Bulgarien.",
   "confusions": [
    {

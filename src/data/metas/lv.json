@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "EU-Kennzeichen „LV“",
-  "text": "Weiß mit EU-Band „LV“, zwei Buchstaben, Bindestrich, Zahlen.",
+  "text": "Weiße Schilder zeigen links das blaue EU-Band „LV“, zwei Buchstaben, einen Bindestrich und Ziffern.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Mittel- und Randlinien auf den Straßen sind durchgehend weiß aufgemalt.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Striche über Vokalen: ā, ē, ī, ū",
-  "text": "Lettisch nutzt Längestriche (ā, ē, ī, ū) und ģ, ķ, ļ, ņ. „iela“ (Straße).",
+  "text": "Auf Schildern erscheinen lange Vokale mit Balken darüber (ā, ē, ī, ū) sowie ģ, ķ, ļ, ņ. Straßen heißen „iela“.",
   "mnemonic": "iela = Lettland.",
   "confusions": [
    {

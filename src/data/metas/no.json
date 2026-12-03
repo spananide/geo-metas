@@ -6,7 +6,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Weißes Schild, Flagge mit N, zwei Buchstaben, fünf Ziffern",
-    "text": "Normale Pkw tragen lange weiße Kennzeichen im Format zwei Buchstaben und fünf Ziffern (bei Motorrädern und Anhängern vier Ziffern). Links befindet sich ein blauer Streifen mit Nationalflagge und dem Länderkürzel „N“ statt des EU-Sternenkranzes.",
+    "text": "Normale Pkw tragen lange weiße Nummernschilder mit zwei Buchstaben, fünf Ziffern und blauem Seitenstreifen links. Darauf stehen Nationalflagge und „N“ ohne EU-Sterne.",
     "mnemonic": "Flagge + N statt EU-Sterne, dazu AB 12345.",
     "confusions": [
       { "country": "se", "hint": "Hat ein EU-Band mit S und nutzt das Format drei Buchstaben, zwei Ziffern und ein Zeichen (ABC 123 oder ABC 12A)." },
@@ -28,7 +28,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Grünes Kennzeichen mit schwarzer Schrift an Transportern",
-    "text": "Steuerbegünstigte Nutzfahrzeuge wie Lieferwagen und Kastenwagen tragen reflektierende grüne Kennzeichen mit schwarzer Schrift und dem blauen N-Streifen links. Im Street-View-Bild fallen diese Schilder besonders häufig an Transportern und Handwerkerfahrzeugen auf.",
+    "text": "Liefer- und Kastenwagen tragen reflektierende grüne Schilder mit schwarzer Schrift und blauem N-Streifen links. Sie kommen an Handwerkerfahrzeugen häufig vor.",
     "mnemonic": "Grün mit schwarzer Schrift = klassischer Lieferwagen im Norden.",
     "confusions": [
       { "country": "gb", "hint": "Hat hinten gelbe Schilder und nutzt nur einen schmalen grünen Streifen ganz links bei Elektroautos." },
@@ -49,7 +49,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Gelbe Mittellinie, weiße Ränder und gepunktete Farbe",
-    "text": "Größere Straßen haben eine gelbe Mittellinie mit leichtem Orangestich und durchgezogene weiße Randlinien. Auf kleineren Straßen sind die weißen Randlinien lang gestrichelt; zudem bestehen Fahrbahnlinien oft sichtbar aus vielen kleinen Farbpunkten.",
+    "text": "Größere Straßen haben eine leicht orange-gelbe Mittellinie, weiße Ränder und oft gepunktete Farblinien. Kleinere Straßen tragen lang gestrichelte weiße Randlinien.",
     "confusions": [
       { "country": "se", "hint": "Verwendet ausschließlich weiße Fahrbahnmarkierungen und kürzere Randstriche auf Landstraßen." },
       { "country": "fi", "hint": "Hat immer durchgezogene weiße Randlinien, während die Mittellinie weiß oder gelb sein kann." }
@@ -69,7 +69,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Schmaler weißer Poller mit schwarzem Parallelogramm",
-    "text": "Am Straßenrand stehen schmale, leicht gebogene weiße Leitpfosten mit rechteckigem Querschnitt. Im oberen Bereich sitzt ein weißer Reflektor innerhalb eines schrägen schwarzen Parallelogramms.",
+    "text": "Schmale, leicht gebogene weiße Leitpfosten tragen oben einen weißen Reflektor in einem schrägen schwarzen Feld. Der Querschnitt der Pfosten ist rechteckig.",
     "confusions": [
       { "country": "de", "hint": "Verwendet breitere weiße Pfosten mit geradem schwarzem Querband und orangefarbenem oder doppeltem Reflektor." },
       { "country": "at", "hint": "Hat rote statt weiße Reflektoren auf der rechten Straßenseite innerhalb eines schwarzen Bandes." }
@@ -89,7 +89,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Orange oder hölzerne Schneestangen mit weißem Reflektor",
-    "text": "Entlang von Straßen stehen meist orangefarbene Schneestangen mit einem recht schmalen weißen Reflektor etwa in der Mitte der Stange. Recht häufig sieht man auch dünne hölzerne Schneestangen mit aufgemaltem weißen Reflektor.",
+    "text": "Am Straßenrand stehen orangefarbene Stangen mit schmalem weißem Reflektor etwa in der Mitte. Häufig kommen auch dünne Holzstangen mit aufgemaltem weißem Ring vor.",
     "confusions": [
       { "country": "se", "hint": "Nutzt bei orangen Schneestangen ein breiteres Reflexband weiter oben; Holzstangen tragen dort meist keinen Reflektor." },
       { "country": "fi", "hint": "Bringt den weißen Reflektor ganz oben an der Spitze der Schneestange an." }
@@ -104,7 +104,7 @@
     "difficulty": "einsteiger",
     "reliability": "meistens",
     "title": "Leitplanken auf runden Holzpfosten",
-    "text": "Viele Metall-Leitplanken stehen auf runden oder kantigen Holzpfosten statt auf Stahlträgern. Dieses Detail taucht landesweit regelmäßig an Landstraßen und Gebirgsstrecken auf.",
+    "text": "Metall-Leitplanken sitzen oft auf runden oder kantigen Holzpfosten statt auf Stahlträgern. Das kommt landesweit an Landstraßen und Gebirgsstrecken regelmäßig vor.",
     "confusions": [
       { "country": "se", "hint": "Montiert Leitplanken fast immer auf Metallpfosten statt auf Holz." },
       { "country": "fi", "hint": "Setzt fast durchgehend auf Stahlpfosten für Leitplanken." }
@@ -119,7 +119,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Warnschilder mit weißem Hintergrund und rotem Rand",
-    "text": "Dauerhafte Gefahren- und Verkehrsschilder besitzen einen weißen Hintergrund mit rotem Rand und schwarzen Symbolen. Damit grenzen sie sich sofort von den gelben Warnschildern der östlichen Nachbarländer ab.",
+    "text": "Dauerhafte Warnschilder sind weiß mit rotem Rand und schwarzen Symbolen. Sie unterscheiden sich klar von den gelben Schildern der östlichen Nachbarländer.",
     "confusions": [
       { "country": "se", "hint": "Verwendet für reguläre Warn- und Verbotsschilder einen gelben Hintergrund mit rotem Rand." },
       { "country": "fi", "hint": "Nutzt ebenfalls einen gelben Hintergrund für permanente Warnschilder." }
@@ -139,7 +139,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Leuchtend gelbe Warnschilder an Baustellen",
-    "text": "Temporäre Baustellen- und Hinweisschilder fallen durch einen leuchtend gelben Hintergrund mit rotem Rand oder schwarzer Schrift auf. Sie unterscheiden sich farblich deutlich von den weißen regulären Verkehrsschildern.",
+    "text": "Temporäre Baustellenschilder haben einen leuchtend gelben Grund mit rotem Rand oder schwarzer Schrift. Damit heben sie sich klar von regulären weißen Schildern ab.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/A_construction_sign_in_Stavanger%2C_Norway.jpg/960px-A_construction_sign_in_Stavanger%2C_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "QueenBarenziah",
@@ -155,7 +155,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Fußgängerschild mit meist vier Streifen und Strichfigur",
-    "text": "Auf dem blauen Fußgängerüberweg-Schild sind meist vier weiße Zebrastreifen und eine schlicht gezeichnete Strichfigur zu sehen. Seltener trifft man auf Varianten mit fünf Streifen oder auf ältere Schilder vor 2006, bei denen die Figur einen Hut trägt.",
+    "text": "Blaue Zebrastreifenschilder zeigen meist vier weiße Streifen und eine schlichte Strichfigur. Selten haben sie fünf Streifen oder ältere Figuren mit Hut.",
     "confusions": [
       { "country": "se", "hint": "Zeigt ebenfalls vier Streifen, aber eine detailliertere Figur mit erkennbarer Kleidung ohne Hut." },
       { "country": "fi", "hint": "Stellt den Überweg standardmäßig mit fünf Zebrastreifen dar." }
@@ -175,7 +175,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Blaues Schild mit großem weißen M an schmalen Straßen",
-    "text": "An engen, einspurigen Landstraßen weisen kleine blaue Rechteckschilder mit großem weißen „M“ auf Ausweichbuchten (Møteplass) hin. Anders als bei ähnlichen Schildern im Nachbarland reicht die mittlere Spitze des M bis ganz nach unten.",
+    "text": "An einspurigen Landstraßen markieren kleine blaue Rechtecke mit weißem „M“ Ausweichbuchten. Die mittlere Spitze des M reicht anders als im Nachbarland bis ganz unten.",
     "confusions": [
       { "country": "se", "hint": "Nutzt eine andere Schriftart, bei der die mittlere Spitze des M nicht bis zur Grundlinie herunterreicht." }
     ],
@@ -194,7 +194,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Kleines blaues Schild mit weißem Bus-Symbol",
-    "text": "Bushaltestellen sind landesweit einheitlich durch ein kleines blaues Schild mit einer schlichten weißen Bus-Silhouette von vorne gekennzeichnet. Die Gestaltung bleibt im ganzen Land weitgehend gleich.",
+    "text": "Haltestellenschilder sind kleine blaue Tafeln mit einer schlichten weißen Bus-Frontansicht. Das Design bleibt im gesamten Land weitgehend einheitlich.",
     "confusions": [
       { "country": "se", "hint": "Verwendet je nach Region viele verschiedene Haltestellenschilder, meist mit großem weißen „H“ oder Text." }
     ],
@@ -213,7 +213,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Weißes Rechteckschild mit Aufschrift „Sone“ und Tempo",
-    "text": "In Wohngebieten und Städten stehen häufig hochformatige weiße Schilder mit dem Wort „Sone“ unter oder über einem Tempolimit-Kreis. Das Wort „Sone“ (mit S) ist ein schneller Hinweis auf Ortschaften.",
+    "text": "In Orten stehen hochformatige weiße Schilder mit dem Wort „Sone“ über oder unter einem Tempokreis. Diese Schreibweise mit S weist zuverlässig auf Wohngebiete hin.",
     "confusions": [
       { "country": "dk", "hint": "Schreibt „Zone“ mit Z statt „Sone“." },
       { "country": "se", "hint": "Schreibt „Zon“ mit Z statt „Sone“." }
@@ -233,7 +233,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Kleine Verkehrsschilder mit vier sichtbaren Bolzen",
-    "text": "Kleinere Verkehrszeichen sind meist mit vier deutlich sichtbaren Schrauben beziehungsweise Bolzen in Form eines hohen Rechtecks befestigt. In Städten kommen allerdings gelegentlich auch gerahmte Schilder ohne offene Bolzen vor.",
+    "text": "Kleinere Schilder sind meist mit vier sichtbaren Bolzen im hohen Rechteck auf dem Pfosten verschraubt. In Städten gibt es gelegentlich gerahmte Tafeln ohne Bolzen.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -244,7 +244,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Gelbe Wegweiser mit schwarzem Rand und grünen oder weißen Boxen",
-    "text": "Richtungswegweiser sind gelb mit schwarzem Rand und schwarzer Schrift. Europastraßen und Nationalstraßen stehen darin in grünen Kästchen mit weißer Nummer, kleinere Provinzstraßen in weißen Kästchen mit schwarzer Nummer.",
+    "text": "Wegweiser sind gelb mit schwarzem Rand und schwarzer Schrift. Hauptstraßen stehen in grünen Boxen mit weißer Zahl, kleinere Straßen in weißen mit schwarzer Zahl.",
     "confusions": [
       { "country": "se", "hint": "Verwendet überwiegend blaue oder weiße Wegweiser mit gelber oder schwarzer Schrift statt gelber Tafeln mit schwarzem Rahmen." },
       { "country": "dk", "hint": "Nutzt auf Landstraßen überwiegend weiße Wegweiser mit rotem Rand oder blauer Schrift." }
@@ -264,7 +264,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Straßenschilder mittig oben auf dem Pfosten montiert",
-    "text": "Weiße Straßennamensschilder sitzen meist genau zentriert oben auf der Spitze ihres eigenen Metallpfostens. Sie ragen also nach links und rechts gleich weit über den Mast hinaus.",
+    "text": "Weiße Straßennamensschilder sitzen meist genau mittig auf der Spitze ihres Metallpfostens. Beide Seiten ragen gleich weit über den schmalen Mast hinaus.",
     "confusions": [
       { "country": "se", "hint": "Befestigt Straßenschilder gewöhnlich seitlich versetzt an Schildermasten oder Straßenlaternen." }
     ],
@@ -278,7 +278,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Kleine weiße Ortstafeln mit Straßennummer R oder F",
-    "text": "An mittelgroßen Straßen stehen kleine weiße quadratische Schilder, die oben die Straßennummer mit vorangestelltem „R“ oder „F“ und darunter die Entfernung zum nächsten Ort zeigen. Ein „F“ entspricht auf der Karte einem „Fv“-Weg (schwerer zu finden), während „R“-Straßen auf der Karte nur als Zahl erscheinen.",
+    "text": "Kleine weiße Quadratschilder zeigen oben eine Nummer mit „R“ oder „F“ und darunter die Ortsentfernung. „F“ steht auf Karten für Fv-Wege, „R“ erscheint nur als Zahl.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -289,7 +289,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Erste Ziffer der Straßennummer steigt von Süd nach Nord",
-    "text": "Bei ein- bis dreistelligen National- und Hauptprovinzstraßen wächst die erste Ziffer grob von Südosten nach Norden (1–3 rund um den Südosten und Süden, 4 im äußersten Süden, 5 im Westen, 6–7 in der Mitte, 8 im hohen Norden). Ausnahmen gibt es bei einzelnen Straßen mit der Ziffer 9 (etwa Rv 9 nördlich von Kristiansand sowie einige zweistellige 90er-Straßen im äußersten Norden); vierstellige Fv-Straßen folgen diesem Muster nicht.",
+    "text": "Bei ein- bis dreistelligen Straßennummern steigt die erste Ziffer von Südost (1–3) über Süd (4) und West (5) bis Nord (8). Einzelne 9er und vierstellige weichen ab.",
     "mnemonic": "1–3 Südosten, 4–5 Süd/West, 6–7 Mitte, 8 Norden.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
@@ -301,7 +301,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Gelbe Richtungspfeile auf schwarzem Grund in Kurven",
-    "text": "Scharfe Kurven werden durch rechteckige Tafeln mit leuchtend gelben Winkelpfeilen auf schwarzem Hintergrund markiert. Diese Farbkombination unterscheidet die Kurvenzeichen klar von den meisten Nachbarländern.",
+    "text": "Scharfe Kurven tragen rechteckige schwarze Tafeln mit leuchtend gelben Winkelpfeilen. Diese Farbkombination trennt sie deutlich von den meisten Nachbarländern.",
     "confusions": [
       { "country": "se", "hint": "Nutzt gelbe Pfeile auf blauem Hintergrund." },
       { "country": "fi", "hint": "Verwendet ebenfalls gelbe Pfeile auf schwarzem Grund, zeigt aber häufig auch weiße Kreuze oder andere Schilderformen." }
@@ -321,7 +321,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Holzmasten mit schwarzer Metallkappe und Einzelbolzen-Lampe",
-    "text": "Strom- und Telefonmasten bestehen normalerweise aus Holz und tragen oben oft eine kleine schwarze Metallkappe gegen Witterung. Sind Straßenlaternen direkt an solchen Holzmasten angebracht, erfolgt die Befestigung meist mit einem einzigen dicken Bolzen.",
+    "text": "Strommasten sind aus Holz und tragen oben oft eine kleine schwarze Metallkappe. Direkte Straßenlaternen sind daran meist mit nur einem dicken Bolzen befestigt.",
     "confusions": [
       { "country": "se", "hint": "Hat oft die gleiche schwarze Metallkappe auf Holzmasten, verschraubt Laternen jedoch meist mit zwei Bolzen." },
       { "country": "fi", "hint": "Verwendet ebenfalls häufig schwarze Mastkappen, befestigt Straßenlampen aber überwiegend mit Doppelbolzen." }
@@ -336,7 +336,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Buchstaben Æ, Ø und Å sowie „kk“ statt „ck“",
-    "text": "In Texten und auf Schildern kommen die drei Sonderbuchstaben Æ, Ø und Å vor. Im Gegensatz zu Texten aus dem östlichen Nachbarland enthält die Sprache häufiger den Vokal E statt A sowie „kk“ statt „ck“.",
+    "text": "Auf Schildern tauchen die Sonderzeichen Æ, Ø und Å auf. Im Gegensatz zum östlichen Nachbarland finden sich häufiger ein E statt A und „kk“ statt „ck“.",
     "confusions": [
       { "country": "se", "hint": "Nutzt Ä und Ö statt Æ und Ø (verwendet nur Å gemeinsam) sowie „ck“ statt „kk“." },
       { "country": "dk", "hint": "Verwendet ebenfalls Æ, Ø und Å; dort fehlen aber steile Gebirge und häufig steht „vej“/„gade“ statt „vei“/„gate“." },
@@ -352,7 +352,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Straßennamen mit „vei“/„-veien“, „veg“/„-vegen“ oder „gate“",
-    "text": "Straßen enden sehr oft auf „vei“ bzw. zusammengeschrieben „-veien“ (in Nynorsk-Gebieten vor allem im Westen auch „veg“/„-vegen“) oder auf „gate“ bzw. zusammengeschrieben „-gata“/„-gate“. Anders als in Nachbarländern werden diese Endungen in der Regel direkt an den Straßennamen angehängt.",
+    "text": "Straßen heißen meist „-veien“ oder „-gata“, im Westen oft „-vegen“. Anders als in Nachbarländern werden die Endungen direkt an den Namen angehängt.",
     "confusions": [
       { "country": "se", "hint": "Verwendet „väg“/„vägen“ sowie „gata“/„gatan“, wobei „gata“ dort immer als eigenes Wort getrennt steht." },
       { "country": "dk", "hint": "Schreibt „vej“ und „gade“ mit j beziehungsweise d." }
@@ -372,7 +372,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Holzhäuser in Rot, Weiß und auffallend oft in Schwarz",
-    "text": "Nahezu alle Wohnhäuser – auch in Vororten und nahe den Ortszentren – bestehen aus Holz. Neben traditionellem Rot sind vor allem weiße und recht oft auch schwarz gestrichene Holzhäuser verbreitet.",
+    "text": "Fast alle Wohnhäuser sind aus Holz gebaut, auch nahe den Ortszentren. Neben rotem Anstrich fallen vor allem weiße und recht oft auch schwarze Fassaden auf.",
     "confusions": [
       { "country": "se", "hint": "Zeigt meist mehr rote und gelbe Holzhäuser und deutlich mehr Backsteinbauten in Städten und Vororten." },
       { "country": "fi", "hint": "Baut häufiger mit Backstein in größeren Orten und nutzt auf dem Land eher Rot und Gelb als Schwarz." }
@@ -392,7 +392,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Traditionelle Holzhäuser mit grasbewachsenen Dächern",
-    "text": "Ältere Höfe, Hütten und traditionelle Nebengebäude tragen regelmäßig begrünte Torf- und Grasdächer. In den übrigen skandinavischen Ländern sind solche Dächer deutlich seltener zu sehen.",
+    "text": "Ältere Höfe, Hütten und Nebengebäude tragen regelmäßig dicht begrünte Torf- und Grasdächer. In den übrigen skandinavischen Ländern sind solche Dächer viel seltener.",
     "confusions": [
       { "country": "fo", "hint": "Nutzt ebenfalls häufig Grasdächer, besitzt aber keine dichten Wälder, kaum Leitplanken mit Holzpfosten und schreibt mit ð statt ø." },
       { "country": "is", "hint": "Hat vereinzelte Torfhäuser, aber kaum Baumbewuchs und gelbe/orange Poller." }
@@ -412,7 +412,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Steile Küstenfjorde und hohe Bergketten",
-    "text": "Das Land ist stark gebirgig und wird entlang fast der gesamten Küste von tief eingeschnittenen Fjorden durchzogen. Sobald steile Felswände direkt ins Meer abfallen, lässt sich das Relief klar von den flacheren Nachbarländern abgrenzen.",
+    "text": "Steile Felswände und tief eingeschnittene Meeresarme prägen fast die gesamte Küste. Das stark gebirgige Relief grenzt sich klar von den flacheren Nachbarn ab.",
     "confusions": [
       { "country": "fi", "hint": "Ist fast durchgehend flach ohne tiefe Küstenfjorde." },
       { "country": "dk", "hint": "Besteht ausschließlich aus flachem bis leicht welligem Tiefland ohne Gebirge." },
@@ -433,7 +433,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Niedrige Gen-4-Kamera mit großem rundem Fahrzeug-Blur",
-    "text": "Ein großer Teil der aktuellen Aufnahmen stammt von der niedriger montierten Generation-4-„Smallcam“. Typisch ist ein verhältnismäßig großer runder Blur mit kleinem Fortsatz nach vorn, der gelegentlich auch völlig transparent ausfällt.",
+    "text": "Viele aktuelle Aufnahmen zeigen unten einen großen runden Blur mit kleinem Fortsatz nach vorn. Der Fleck der niedrigen Gen-4-Kamera wirkt teils fast transparent.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -444,7 +444,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Zweisprachige Ortsschilder mit Á, Đ und Vokalketten",
-    "text": "In mehreren nördlichen Landesteilen stehen zweisprachige Schilder auf Samisch und der Mehrheitssprache, auch wenn nicht jedes Schild zweisprachig ist. Samische Namen erkennt man leicht an den Zeichen Á und Đ sowie an mehreren Vokalen direkt hintereinander.",
+    "text": "Orts- und Wegweiser zeigen oft zweisprachige Namen mit den Zeichen Á, Đ und mehreren Vokalen hintereinander. Solche samischen Schilder stehen in Nordnorwegen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Road_sign_Karasjok.jpg/960px-Road_sign_Karasjok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Kommunikasjonsavdelingen NTFK",
@@ -460,7 +460,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Hoher Adlerfarn mit breit verzweigten Wedeln am Straßenrand",
-    "text": "Der großwüchsige Adlerfarn (Pteridium aquilinum) mit hohem Stiel und breit ausladenden Blättern wächst vorwiegend im Süden des Landes. Weiter nördlich kommen zwar andere, meist kleinere Farnarten vor, Adlerfarn selbst ist dort aber unüblich.",
+    "text": "Am Straßenrand wächst großwüchsiger Adlerfarn mit hohem Stiel und breiten, verzweigten Blättern. Dieser Farn tritt vorwiegend in Südnorwegen auf.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Common_Bracken_%28Pteridium_aquilinum%29_-_Kristiansand%2C_Norway_2021-08-11.jpg/960px-Common_Bracken_%28Pteridium_aquilinum%29_-_Kristiansand%2C_Norway_2021-08-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Ryan Hodnett",
@@ -476,7 +476,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Dichte Fichten- und Kiefernwälder im Binnenland und an Küsten",
-    "text": "Fichtenwälder dominieren hauptsächlich in der südlichen Landeshälfte, insbesondere im Südosten und rund um Trondheim. Kiefern sind ebenfalls in der Südhälfte stark verbreitet, vor allem an den Küsten sowie weit im Binnenland.",
+    "text": "Dichte Fichtenwälder stehen im Südosten und um Trondheim, Kiefern an den Küsten und im Binnenland. Beide Nadelbaumarten prägen vor allem die Südhälfte.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Norway_Spruce_%28Picea_abies%29_forest_-_Kvinnherad%2C_Norway_2021-07-29.jpg/960px-Norway_Spruce_%28Picea_abies%29_forest_-_Kvinnherad%2C_Norway_2021-07-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Ryan Hodnett",
@@ -492,7 +492,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Laubbäume wie Eichen und Ahorne entlang von Feldern",
-    "text": "Eichen wachsen fast ausschließlich im äußersten Süden des Landes. Auch Ahornbäume konzentrieren sich auf den Süden, vor allem entlang der offenen Agrarflächen im Großraum Oslo.",
+    "text": "Eichen und Ahornbäume wachsen oft entlang offener Felder und Straßenränder. Diese Laubbäume beschränken sich fast völlig auf Südnorwegen bis in den Raum Oslo.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Norway_Maple_%28Acer_platanoides%29_-_Oslo%2C_Norway_2020-10-05.jpg/960px-Norway_Maple_%28Acer_platanoides%29_-_Oslo%2C_Norway_2020-10-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Ryan Hodnett",
@@ -508,7 +508,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Auffällig leuchtendes Moos in felsigem Gelände",
-    "text": "Zwischen Lillehammer und Oppdal fällt am Straßenrand und auf Felsen häufig ungewöhnlich intensiv gefärbtes, leuchtendes Moos auf. Dieses Detail hilft bei der Eingrenzung des zentralen Gebirgskorridors.",
+    "text": "Auf Felsen und am Straßenrand leuchtet ungewöhnlich helles Moos. Das tritt vor allem im Gebirgskorridor Lillehammer–Oppdal auf.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -519,7 +519,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Weite Getreidefelder und sanfte bewaldete Hügel",
-    "text": "Das größte der drei großen Agrargebiete liegt im Südosten rund um Oslo. Das Gelände ist dort deutlich flacher als im Rest des Landes, oft mit sanft geschwungenen Äckern und runden, bewaldeten Hügeln am Horizont.",
+    "text": "Flache bis sanft geschwungene Getreidefelder treffen am Horizont auf runde, bewaldete Hügel. Dieses größte Agrargebiet liegt im Südosten rund um Oslo.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Romerike_landskapsvernomr%C3%A5de.jpg/960px-Romerike_landskapsvernomr%C3%A5de.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "kallerna",
@@ -535,7 +535,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Stark hügeliges Ackerland mit steileren, unruhigen Hängen",
-    "text": "Im zweiten großen Landwirtschaftsgebiet rund um Trondheim sind die Felder deutlich hügeliger als im Südosten. Die Hänge wirken spürbar steiler und unebener geformt.",
+    "text": "Die Ackerflächen sind uneben geformt mit spürbar steileren und unruhigen Hängen als im Südosten. Dieses Agrargebiet liegt in Trøndelag rund um Trondheim.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Verdal1-2007.jpg/960px-Verdal1-2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Orcaborealis",
@@ -551,7 +551,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Flache, weite Grasfelder mit Mauern aus großen runden Steinen",
-    "text": "Die Ebene südlich von Stavanger bildet das dritte große Agrargebiet und wirkt noch offener und weitläufiger als der Südosten. Typisch sind Weideflächen mit Gras statt Getreide sowie viele Feldmauern aus großen, abgerundeten Steinen.",
+    "text": "Weite, offene Grasweiden werden von niedrigen Mauern aus großen, runden Steinen durchzogen. Diese flache Küstenebene liegt in Jæren südlich von Stavanger.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -562,7 +562,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Besonders tiefe Fjorde zwischen sehr hohen Steilwänden",
-    "text": "Zwar gibt es Fjorde an fast der gesamten Küste, doch die tiefsten Einschnitte mit den höchsten umgebenden Bergen konzentrieren sich zwischen Bergen und Trondheim.",
+    "text": "Zwischen sehr hohen, steilen Bergwänden schneiden besonders tiefe Meeresarme weit ins Land ein. Am stärksten ausgeprägt ist das in Westnorwegen (Bergen–Trondheim).",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/0_%C3%98rnevegen_M%C3%B8llsbygda_Geirangerfjord.jpg/960px-0_%C3%98rnevegen_M%C3%B8llsbygda_Geirangerfjord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Herbert wie",
@@ -578,7 +578,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Scharfe, zackige Felsgipfel direkt am Meer mit kaum Bäumen",
-    "text": "Auf dieser nördlichen Inselgruppe ragen unverwechselbare, messerscharfe und nackte Felsgipfel steil aus dem Wasser auf. Baumbewuchs ist an den Berghängen und Tälern nur sehr spärlich vorhanden.",
+    "text": "Messerscharfe, nackte Felsgipfel ragen steil direkt aus dem Meer auf, fast ohne Bäume an den Hängen. Diese Inselgruppe heißt Lofoten.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Moskenes_Reinebringen_lub_2025-07-21_img07_Aussicht.jpg/960px-Moskenes_Reinebringen_lub_2025-07-21_img07_Aussicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Lukas Beck",
@@ -594,7 +594,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Sanft wellige Landschaft mit Zwergbirken und Grasflecken",
-    "text": "Im Nordosten dominieren statt schroffer Hochgebirge eher sanft wellige Hochebenen. Die Vegetation besteht dort vor allem aus sehr kleinen, knorrigen Birken zwischen fleckigen Gras- und Heideflächen.",
+    "text": "Sanft wellige Hochebenen tragen sehr kleine, knorrige Birken zwischen fleckigen Gras- und Heideflächen. Statt schroffer Gipfel prägt das Bild Nordostnorwegen.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -605,7 +605,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Baumloses, karges Hochland mit Felshängen an der Straße",
-    "text": "Karge Hochebenen völlig ohne Bäume und Büsche, oft begleitet von felsigen Bergflanken direkt neben der Fahrbahn, treten überwiegend im Südwesten des Landes auf.",
+    "text": "Völlig baumlose, karge Hochebenen werden direkt neben der Fahrbahn von felsigen Bergflanken begleitet. Solches Hochland liegt überwiegend in Südwestnorwegen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bilveg_ved_Halnefjorden.JPG/960px-Bilveg_ved_Halnefjorden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Christoffer H. Støle",
@@ -621,7 +621,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Glatter, kahler Küstenfels mit einzelnen kleinen Kiefern",
-    "text": "Entlang der Südküste tritt vielerorts blanker, geschliffener Fels zutage, der nur locker von kleinen Küstenkiefern und niedrigen Büschen bewachsen ist.",
+    "text": "Blanker, glatt geschliffener Fels liegt offen da, nur locker bewachsen mit kleinen Kiefern und niedrigen Büschen. Typisch ist das entlang der Südküste.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/End_of_the_World_Verdens_Ende_Tj%C3%B8me_Vestfold_Norway_Viewpoint.JPG/960px-End_of_the_World_Verdens_Ende_Tj%C3%B8me_Vestfold_Norway_Viewpoint.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Miszczkurde",
@@ -637,7 +637,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Kahle Küstenwiesen mit niedrigen Höhenzügen am Horizont",
-    "text": "An den Küstenstraßen ganz im Norden erstrecken sich baumlose Küstengrasflächen mit kaum weiterer Vegetation. In der Ferne zeichnen sich meist nur vergleichsweise niedrige Bergzüge ab.",
+    "text": "Entlang der Straße erstrecken sich baumlose Grasflächen mit kaum weiterer Vegetation vor niedrigen Bergzügen am Horizont. Das prägt die Finnmark-Küste ganz im Norden.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tundra_Road_%28Fv888%29_-_Somewhere_between_Kjollefjord_%26_Hopseidet%2C_Norway_-_July_1989_01.jpg/960px-Tundra_Road_%28Fv888%29_-_Somewhere_between_Kjollefjord_%26_Hopseidet%2C_Norway_-_July_1989_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Giorgio Galeotti",
@@ -653,7 +653,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Ganze Dörfer aus komplett weiß gestrichenen Holzhäusern",
-    "text": "Obwohl weiß gestrichene Holzhäuser überall im Land vorkommen, prägen sie besonders die Südküste. Dort bestehen ganze Küstenorte fast geschlossen aus weißen Holzgebäuden.",
+    "text": "Ganze Küstenorte bestehen fast geschlossen aus weiß gestrichenen Holzhäusern. Zwar gibt es einzelne weiße Häuser überall, doch diese Dichte prägt die Südküste.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lillesand_2009.jpg/960px-Lillesand_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Espen Seng",
@@ -669,7 +669,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Schwarze Schneestangen am Straßenrand",
-    "text": "Statt der sonst üblichen orangen oder hölzernen Schneestangen stehen zwischen Bergen und Trondheim besonders häufig schwarze Schneestangen am Fahrbahnrand.",
+    "text": "Entlang des Fahrbahnrands stehen schwarze statt orangefarbener oder hölzerner Schneestangen. Sie konzentrieren sich auf Westnorwegen zwischen Bergen und Trondheim.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -680,7 +680,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Schwarze oder rote Kennzeichenschilder an Holzmasten",
-    "text": "Im Südosten tragen Holzmasten oft kleine, breite schwarze Plaketten mit einer einzeiligen Buchstaben-Ziffern-Folge. Direkt im Raum der Hauptstadt finden sich außerdem deutlich größere schwarze oder rote Mastenschilder.",
+    "text": "Holzmasten tragen kleine, breite schwarze Plaketten mit einzeiliger Nummer oder im Raum Oslo größere schwarze und rote Tafeln. Das kommt in Südostnorwegen vor.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -691,7 +691,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Stark verrostete Leitplanken entlang von Küstenstraßen",
-    "text": "Durchgehend braun angerostete Leitplanken kommen fast nur an der Küste vor und konzentrieren sich besonders stark auf die südliche Hälfte der Westküste.",
+    "text": "Die Metall-Leitplanken sind durchgängig braun angerostet. Sie treten fast nur am Meer auf und häufen sich an der südlichen Westküste.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -702,7 +702,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Zwei rote Streifen rund um Straßenlaternen",
-    "text": "Laternenmasten in dieser westlichen Küstenstadt sind auffällig oft rundherum mit zwei schmalen roten Ringen beziehungsweise Streifen markiert.",
+    "text": "Laternenmasten sind rundherum auffällig oft mit zwei schmalen roten Ringen markiert. Dieses Detail findet sich in der Küstenstadt Stavanger.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -713,7 +713,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Spezielle grüne Überflurhydranten am Straßenrand",
-    "text": "In dieser westlichen Hafenstadt fallen am Gehweg oder Straßenrand Hydranten in einer markanten, einheitlich grünen Bauform auf.",
+    "text": "Am Gehweg oder Straßenrand stehen einheitlich grün lackierte Hydranten in markanter Bauform. Sie sind ein Hinweis auf die Hafenstadt Bergen.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -724,7 +724,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Feuchte, grünliche Straße bei Nebel mit niedrigen Birken",
-    "text": "Entlang der östlichen Staatsgrenze wirken die Straßen sichtbar feucht und grünlich, oft unter stark bewölktem oder nebligem Himmel. Der Bewuchs besteht dort aus relativ niedrigen, dünnen Birken und Kiefern.",
+    "text": "Die Straße wirkt feucht und grünlich unter oft trübem Himmel, gesäumt von niedrigen, dünnen Birken und Kiefern. So zeigt sich die Ost-Finnmark nahe der Grenze.",
     "image": null,
     "source": "https://www.plonkit.net/norway"
   },
@@ -735,7 +735,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Zweisprachige Wegweiser mit kyrillischer Schrift",
-    "text": "Nahe der östlichen Landesgrenze zeigen einzelne Wegweiser – vor allem entlang der E6 und E105 bei Kirkenes – neben der lateinischen Ortsangabe auch russische Schrift in Kyrillisch (etwa Richtung Murmansk).",
+    "text": "Einzelne Wegweiser zeigen neben lateinischen Ortsnamen auch kyrillische Schrift Richtung Murmansk. Solche Tafeln stehen an E6 und E105 im Raum Kirkenes.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Road_sign_in_Kirkenes_near_the_border_to_Russia.jpg/960px-Road_sign_in_Kirkenes_near_the_border_to_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "JIP",
@@ -751,7 +751,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Dicht gebaute, historische Holzhäuser einer Bergbaustadt",
-    "text": "Die alte Bergbaustadt im östlichen Gebirgsland lässt sich leicht an ihren sehr dicht aneinandergereihten, dunklen und farbigen traditionellen Holzhäusern entlang schmaler Gassen erkennen.",
+    "text": "Dunkle und farbige traditionelle Holzhäuser stehen eng aneinander gereiht entlang schmaler Gassen. Diese alte Bergbaustadt heißt Røros.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Bakg%C3%A5rd_ved_Kjerkgata_24%2C_R%C3%B8ros.jpg/960px-Bakg%C3%A5rd_ved_Kjerkgata_24%2C_R%C3%B8ros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Ssu",
@@ -767,7 +767,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Arktische Inselgruppe mit schwarzen Eisbär-Warnschildern",
-    "text": "Der arktische Archipel weit nördlich des Festlands gehört zum Königreich, besitzt jedoch eine eigene, karge Polarlandschaft sowie markante weiße Eisbär-Symbole auf schwarzem Warndreieck und schwarze Nummernschilder mit gelber Schrift.",
+    "text": "Schwarze Warndreiecke mit weißem Eisbären und schwarze Kennzeichen mit gelber Schrift prägen diese karge Polarlandschaft. Es handelt sich um Spitzbergen.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Polar_bear_warning_sign_at_north_eastern_perimeter_of_Longyearbyen_Svalbard_on_May_23_2025.jpg/960px-Polar_bear_warning_sign_at_north_eastern_perimeter_of_Longyearbyen_Svalbard_on_May_23_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "R. Henrik Nilsson",

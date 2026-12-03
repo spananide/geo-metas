@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Schwarz, beginnt mit S",
-  "text": "Schwarz mit weißer Schrift, Nummern beginnen mit S (z. B. SBA 1234 A).",
+  "text": "Schwarze Kennzeichen tragen weiße Schrift und beginnen mit dem Buchstaben S, etwa SBA 1234 A. Dieses Format ist meistens zu sehen.",
   "visual": {
    "type": "plate",
    "bg": "#111111",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Linksverkehr, sehr sauber",
-  "text": "Gefahren wird links. Weiße Linien, gepflegte Grünstreifen.",
+  "text": "Fahrzeuge fahren links auf Straßen mit weißen Linien und sehr gepflegten Grünstreifen. Diese Ordnung prägt das Stadtbild meistens.",
   "visual": {
    "type": "marking",
    "center": {
@@ -38,6 +38,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch als Hauptsprache",
-  "text": "Schilder auf Englisch, Hochhaussiedlungen (HDB)."
+  "text": "Verkehrsschilder sind überwiegend englisch beschriftet, daneben ragen große Hochhaussiedlungen (HDB) auf. Dieses Bild gilt sicher."
  }
 ]

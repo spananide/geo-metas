@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Vorn weiß, hinten gelb, „U“",
-  "text": "Beginnt mit U (UAB 123C).",
+  "text": "Nummernschilder starten immer mit einem „U“ nach dem Muster UAB 123C. Vorn sind sie weiß und am Heck gelb gehalten.",
   "confusions": [
    {
     "country": "ke",
@@ -26,7 +26,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Linksverkehr",
-  "text": "Gefahren wird links. Viele unbefestigte rote Straßen.",
+  "text": "Der Verkehr rollt auf der linken Seite, und viele Wege bestehen aus unbefestigter roter Erde. Diese Kombination ist außerhalb von Städten häufig.",
   "visual": {
    "type": "marking",
    "center": {
@@ -45,7 +45,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch",
-  "text": "Englische Schilder, Luganda in Werbung."
+  "text": "Offizielle Schilder sind auf Englisch gehalten, während Werbetafeln oft zusätzlich eine lokale Sprache nutzen. Diese Mischung begegnet vor allem in Ortschaften."
  },
  {
   "id": "ug-fahrzeuge",
@@ -53,6 +53,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Boda-Bodas",
-  "text": "Sehr viele Motorrad-Taxis (Boda-Boda), rote Erde, Bananenstauden."
+  "text": "Unzählige Motorrad-Taxis („Boda-Boda“) fahren auf roter Erde entlang dichter Bananenstauden. Dieses Straßenbild ist im Alltag allgegenwärtig."
  }
 ]

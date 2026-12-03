@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Kennzeichen mit Wappen, „RSM“",
-  "text": "Weiß mit blauer Schrift und dem Wappen San Marinos.",
+  "text": "Weiße Autokennzeichen tragen blaue Schrift und ein eigenes Landeswappen.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien wie in Italien.",
+  "text": "Auf der Fahrbahn sind die Mittel- und Randlinien weiß wie im umliegenden Italien.",
   "visual": {
    "type": "marking",
    "center": {
@@ -38,7 +38,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Italienisch, Berg mit Festung",
-  "text": "Italienisch; der Monte Titano mit Festungstürmen prägt die Landschaft.",
+  "text": "Alle Schilder sind italienisch beschriftet, überragt vom markanten Monte Titano mit seinen alten Festungstürmen.",
   "confusions": [
    {
     "country": "it",

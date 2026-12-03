@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "EU-Kennzeichen „M“",
-  "text": "Weiß mit EU-Band „M“, drei Buchstaben und drei Ziffern.",
+  "text": "Weiße Nummernschilder zeigen links ein blaues EU-Band mit „M“, gefolgt von drei Buchstaben und drei Ziffern.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien, Linksverkehr",
-  "text": "Weiße Linien, gefahren wird links.",
+  "text": "Fahrzeuge fahren auf der linken Straßenseite zwischen weißen Fahrbahnmarkierungen.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„ħ“, „ġ“, „ż“ und „Triq“",
-  "text": "Maltesisch nutzt ħ, ġ, ċ und ż; „Triq“ heißt Straße. Daneben Englisch.",
+  "text": "Auf Schildern stehen neben Englisch die Sonderzeichen ħ, ġ, ċ und ż sowie häufig das Wort „Triq“ für Straße.",
   "mnemonic": "Triq = Straße = Malta."
  },
  {
@@ -49,6 +49,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Kalkstein und bunte Holzbalkone",
-  "text": "Fast alles aus hellem, gelblichem Kalkstein, mit bunten geschlossenen Holzbalkonen."
+  "text": "Gebäude und Mauern bestehen fast durchweg aus hellem, gelblichem Kalkstein und tragen oft farbig gestrichene, geschlossene Holzbalkone."
  }
 ]

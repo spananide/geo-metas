@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Blaues Band „SRB“ mit Wappen",
-  "text": "Weiß mit blauem Band „SRB“, Städtekürzel, Wappen, dann Nummer.",
+  "text": "Weiße Nummernschilder zeigen links ein blaues Band mit „SRB“, gefolgt von Städtekürzel, kleinem Wappen und Zahlen. Dieses Layout ist weit verbreitet.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Mittel- und Randmarkierungen auf den Straßen sind einheitlich weiß aufgetragen. Dieses Muster gilt im gesamten Netz.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Kyrillisch mit „ђ“ und „ћ“",
-  "text": "Serbisch wird kyrillisch und lateinisch geschrieben. ђ, ћ, љ, њ, џ, ј sind typisch.",
+  "text": "Schilder wechseln zwischen kyrillischer und lateinischer Schrift. Typische Sonderzeichen der kyrillischen Variante sind ђ, ћ, љ, њ, џ und ј.",
   "confusions": [
    {
     "country": "mk",

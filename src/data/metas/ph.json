@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Weiß mit „PILIPINAS“",
-  "text": "Weiß mit schwarzer oder grüner Schrift und „PILIPINAS“.",
+  "text": "Kennzeichen haben weißen Grund mit schwarzer oder grüner Schrift und dem Landesnamen „PILIPINAS“.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße und gelbe Linien",
-  "text": "Rechtsverkehr; Mittellinien weiß, gelb bei Überholverbot; nicht sicher geprüft."
+  "text": "Bei Rechtsverkehr sind Mittellinien meist weiß und bei Überholverbot gelb gezeichnet. Wie konsequent das gilt, bleibt unsicher."
  },
  {
   "id": "ph-fahrzeuge",
@@ -27,7 +27,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Jeepneys und Tricycles",
-  "text": "Bunte Jeepneys und Motorräder mit Beiwagen."
+  "text": "Bunte Jeepneys und Motorräder mit Beiwagen prägen den Straßenverkehr."
  },
  {
   "id": "ph-sprache",
@@ -35,6 +35,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch und Filipino",
-  "text": "Schilder meist Englisch, Werbung Filipino; Basketballkörbe überall."
+  "text": "Verkehrsschilder sind meist englisch, Werbung steht auf Filipino. Zudem stehen überall Basketballkörbe."
  }
 ]

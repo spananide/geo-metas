@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "EU-Kennzeichen „RO“ mit Kreiskürzel",
-  "text": "Weiß mit EU-Band „RO“. Format: Kreis (z. B. B, CJ), zwei Ziffern, drei Buchstaben.",
+  "text": "Weiße Kennzeichen tragen links das blaue EU-Band mit „RO“. Danach folgen ein Kreiskürzel wie B oder CJ, zwei Ziffern und drei Buchstaben.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Die Markierungen auf dem Asphalt sind weiß.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„ș“, „ț“, „ă“",
-  "text": "Rumänisch mit ș, ț, ă, â, î. Häufig: „Strada“, „Primăria“ (Rathaus)."
+  "text": "Schilder nutzen Buchstaben mit Unterkomma und Häkchen wie ș, ț, ă, â und î. Häufige Wörter sind „Strada“ oder „Primăria“ für das Rathaus."
  },
  {
   "id": "ro-masten",
@@ -48,6 +48,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Betonmasten mit Löchern",
-  "text": "Betonmasten mit Löchern, oft mit Straßenlampe daran."
+  "text": "Entlang der Straßen stehen auffällige Betonmasten mit durchgehenden Löchern im Schaft. Sehr häufig sitzt daran zugleich eine Straßenlampe."
  }
 ]

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Schachbrett-Wappen auf dem Kennzeichen",
-  "text": "Weiß mit EU-Band „HR“. Zwischen Städtekürzel und Nummer steht das rot-weiße Schachbrett-Wappen.",
+  "text": "Weiße Nummernschilder zeigen links ein blaues „HR“-Band und zwischen Städtekürzel und Ziffern ein kleines rot-weißes Wappen.",
   "mnemonic": "Schachbrett = Kroatien.",
   "visual": {
    "type": "plate",
@@ -22,7 +22,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Die Mittel- und Randmarkierungen auf der Fahrbahn sind weiß gehalten.",
   "visual": {
    "type": "marking",
    "center": {
@@ -41,7 +41,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„č“, „ć“, „đ“ und „trg“",
-  "text": "Kroatisch in Lateinschrift. „ulica“, „trg“ (Platz). Häufig Karstlandschaft an der Küste.",
+  "text": "Lateinische Schilder zeigen Begriffe wie „ulica“ oder „trg“ (Platz) mit Häkchenbuchstaben. An der Küste prägt heller Karstfels die Landschaft.",
   "confusions": [
    {
     "country": "si",

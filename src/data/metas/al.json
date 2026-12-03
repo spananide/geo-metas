@@ -6,7 +6,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Weißes Kennzeichen mit zwei blauen Bändern",
-    "text": "Aktuelle Pkw-Schilder (seit 2011) tragen sowohl links als auch rechts ein blaues Band und folgen meist dem Muster AA 123 BB. Auf dem linken Band stehen oben der weiße Doppeladler und darunter das Kürzel „AL“.",
+    "text": "Aktuelle Nummernschilder seit 2011 haben links und rechts je ein blaues Band im Format AA 123 BB. Links stehen ein weißer Doppeladler und darunter „AL“.",
     "mnemonic": "Blau links UND blau rechts am langen weißen Schild.",
     "confusions": [
       {
@@ -29,7 +29,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Älteres Kennzeichen mit rotem Band links",
-    "text": "Ältere Fahrzeuge der Serie von 1995 bis 2011 tragen ein weißes Kennzeichen mit einem einzelnen roten Streifen am linken Rand (Bezirkskürzel, vier Ziffern und ein Buchstabe). Kein anderes europäisches Land besitzt ein rotes Band links auf Normalschildern.",
+    "text": "Ältere weiße Nummernschilder von 1995 bis 2011 tragen am linken Rand einen einzelnen roten Streifen. Kein anderes europäisches Land hat diese Farbe links.",
     "mnemonic": "Rot-links am Nummernschild ist in Europa einmalig.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/1993%E2%80%932011_Albania_license_plate_%28Durr%C3%ABs_District%29.jpg/960px-1993%E2%80%932011_Albania_license_plate_%28Durr%C3%ABs_District%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -46,7 +46,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Weißer Poller mit schwarzem Kopf und rotem Reflektor",
-    "text": "Leitpfosten entlang der Straßen haben unten einen weißen Schaft und oben eine schwarze Kappe. Auf dem schwarzen Bereich sitzen ein roter sowie ein grauer bzw. weißer Reflektor.",
+    "text": "Leitpfosten am Straßenrand haben einen weißen Schaft und eine schwarze Kappe. Im schwarzen Kopfbereich sitzen ein roter sowie ein weißer oder grauer Reflektor.",
     "confusions": [
       {
         "country": "it",
@@ -63,7 +63,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Weiße Kurvenpfeile auf schwarzem Grund",
-    "text": "In scharfen Kurven stehen schwarze Richtungstafeln mit weißen Winkelpfeilen. Im direkten Nachbarland im Nordwesten findet man stattdessen schwarz-weiße (schwarze Pfeile auf Weiß) oder rot-gelbe Tafeln.",
+    "text": "Kurventafeln sind schwarz mit weißen Winkelpfeilen. Im direkten Nachbarland im Nordwesten sind sie umgekehrt weiß mit schwarzen Pfeilen oder rot-gelb.",
     "confusions": [
       {
         "country": "it",
@@ -92,7 +92,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Strommast mit umgedrehtem Dreieck an der Spitze",
-    "text": "Viele Beton- und Freileitungsmasten tragen ganz oben einen metallischen Aufsatz in Form eines auf dem Kopf stehenden Dreiecks. Diese Mastspitze ist entlang von Landstraßen ein häufiger Hinweis.",
+    "text": "Viele Beton-Strommasten tragen ganz oben einen Metallaufsatz in Form eines umgedrehten Dreiecks. Entlang von Landstraßen tritt diese Spitze häufig auf.",
     "confusions": [
       {
         "country": "rs",
@@ -121,7 +121,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Schlichte Strommasten mit waagerechten Querbalken",
-    "text": "Einfachere Strommasten haben an der Spitze oft schlichte horizontale Querbalken. Bei Unsicherheit entlang der nordwestlichen Adriagrenze sprechen diese Masten deutlich für das südlichere Land.",
+    "text": "Einfache Strommasten tragen oben oft nur schlichte waagerechte Querbalken. An der nordwestlichen Adriagrenze sprechen sie eher für das südlichere Land.",
     "confusions": [
       {
         "country": "me",
@@ -138,7 +138,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Schwarz lackierte Rückseiten von Verkehrsschildern",
-    "text": "Die Rückseiten von Verkehrsschildern sind sehr häufig schwarz gestrichen statt unlackiert grau.",
+    "text": "Die Rückseiten vieler Verkehrsschilder sind schwarz lackiert statt unlackiert grau. Dieser Anstrich taucht regelmäßig auf.",
     "confusions": [
       {
         "country": "it",
@@ -159,7 +159,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Auffälliges „S“ auf Stoppschildern und Wegweisern",
-    "text": "Beim Schriftzug auf Stoppschildern und manchen Wegweisern sind die Enden des „S“ sehr kurz und schräg angesetzt – sie folgen dem Winkel des Mittelstrichs, statt senkrecht abzuschließen.",
+    "text": "Auf Stoppschildern und manchen Wegweisern enden die Spitzen des „S“ sehr kurz und schräg. Sie folgen dem Mittelstrich, statt senkrecht abzuschließen.",
     "confusions": [
       {
         "country": "it",
@@ -176,7 +176,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Tempolimitschilder mit auffällig fetten Ziffern",
-    "text": "Die Zahlen auf Tempolimitschildern sind in einer sehr kräftigen, fetten Schriftart gedruckt. Das hilft bei der schnellen Abgrenzung zum nördlichen Nachbarland.",
+    "text": "Tempolimits zeigen Ziffern in einer sehr kräftigen, fetten Schriftart. Vom nördlichen Nachbarland grenzt das meist zuverlässig ab.",
     "confusions": [
       {
         "country": "me",
@@ -193,7 +193,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Grüne Autobahn- und blaue Schnellstraßenschilder",
-    "text": "Wegweiser auf Autobahnen (A-Nummern) zeigen weiße Schrift auf grünem Hintergrund. Schnell- und Nationalstraßen (SH-Kürzel) nutzen weiße Schrift auf blauem Grund.",
+    "text": "Autobahn-Wegweiser (A-Nummern) sind grün mit weißer Schrift, Nationalstraßen (SH) dagegen blau mit weißer Schrift. Beide Farben folgen fest dem Straßentyp.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/A1_directional_signs_%28OSCAL19_trip%29.jpg/960px-A1_directional_signs_%28OSCAL19_trip%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "albinfo",
@@ -209,7 +209,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Flache, breite und abgebogene Leitplanken-Enden",
-    "text": "An den Enden vieler Schutzplanken laufen breite, flache Metallstücke aus, die sichtbar von der Fahrbahn wegbiegen.",
+    "text": "Schutzplanken laufen oft in breiten, flachen Metallstücken aus, die sichtbar von der Fahrbahn wegbiegen. Dieses Ende ist entlang von Landstraßen häufig.",
     "confusions": [
       {
         "country": "it",
@@ -226,7 +226,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "„ë“, „ç“, „Rruga“ und „Bashkia“",
-    "text": "Die Sprache wirkt im europäischen Vergleich eigenständig und verwendet sehr häufig „ë“ (Ë) sowie gelegentlich „ç“ (Ç). Typische Wörter auf Schildern sind „Rruga“ (Straße) und „Bashkia“ (Gemeinde).",
+    "text": "Texte nutzen sehr häufig „ë“ sowie gelegentlich „ç“. Typische Wörter auf Schildern sind „Rruga“ für Straße und „Bashkia“ für Gemeinde.",
     "mnemonic": "Viele „ë“ und „ç“ plus „Rruga“ verraten das Land sofort.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Rruga_Teuta_%28Plazh_Durres%29.jpg/960px-Rruga_Teuta_%28Plazh_Durres%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -243,7 +243,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Domain „.al“ und Telefonvorwahl „+355“",
-    "text": "Auf Geschäftsschildern und Fahrzeugen stehen Webadressen mit der Länderendung „.al“. Telefonnummern beginnen international mit „+355“, im Inland meist mit „0“ vor der achtstelligen Nummer (z. B. 04 in der Hauptstadt).",
+    "text": "Webadressen auf Schildern enden auf „.al“, internationale Rufnummern beginnen mit „+355“. Im Inland steht eine „0“ vor acht Ziffern, etwa 04 in der Hauptstadt.",
     "image": null,
     "source": "https://en.wikipedia.org/wiki/.al"
   },
@@ -254,7 +254,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Tiefe Gen-4-Kamera mit rundem Boden-Blur",
-    "text": "Alle Gen-4-Aufnahmen stammen von einer tiefer montierten „Smallcam“-Kamera. Sie erzeugt am Bildboden eine relativ große runde Unschärfe mit kleinem Vorsprung nach vorn, die teils auch ganz transparent sein kann.",
+    "text": "Sämtliche Gen-4-Aufnahmen nutzen eine tief montierte Kamera mit großem rundem Blur am Boden und kleinem Vorsprung vorn. Die Unschärfe wirkt teils fast transparent.",
     "confusions": [
       {
         "country": "me",
@@ -275,7 +275,7 @@
     "difficulty": "profi",
     "reliability": "unsicher",
     "title": "Horizontale Bildrisse (Rifts) am Himmel bei Gen 3",
-    "text": "In älteren Gen-3-Aufnahmen treten durch unsaubere Bildübergänge selten markante horizontale Risse im Himmel auf. Sie kommen nur in Regionen mit der langen Fahrzeugantenne vor.",
+    "text": "Manche ältere Gen-3-Bilder zeigen waagerechte Bildrisse im Himmel. Sie entstehen selten und treten nur zusammen mit der langen Fahrzeugantenne auf.",
     "confusions": [
       {
         "country": "me",
@@ -292,7 +292,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Gen-3-Kamerawagen mit langer oder kurzer Antenne",
-    "text": "Bei Gen-3-Strecken gibt es zwei Kamera-Fahrzeug-Kombinationen: Entweder sieht man am Kamerawagen eine lange Antenne samt Himmelsrissen oder eine kurze Antenne ohne Risse. Beide Typen decken jeweils unterschiedliche Landesteile ab.",
+    "text": "Bei Gen-3-Wagen ist entweder eine lange Antenne samt Himmelsrissen oder eine kurze Antenne ohne Risse montiert. Beide Varianten decken eigene Landesteile ab.",
     "image": null,
     "source": "https://www.plonkit.net/albania"
   },
@@ -303,7 +303,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Zylindrische Wassertanks auf Hausdächern",
-    "text": "Auf Wohn- und Geschäftsgebäuden stehen sehr häufig zylindrische Wassertanks. Sie sind meist schwarz oder metallisch silbern und stehen oft im Freien auf Flach- oder Schrägdächern.",
+    "text": "Auf Flach- und Schrägdächern vieler Gebäude stehen offen schwarze oder silberne Wassertanks in Zylinderform. Im Ortsbild sind sie fast überall zu sehen.",
     "confusions": [
       {
         "country": "me",
@@ -329,7 +329,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Blockhafte Pastellbauten mit orangefarbenen Ziegeldächern",
-    "text": "Viele Gebäude besitzen einen mediterran wirkenden Baustil: kastenförmige Wohnhäuser in Pastelltönen mit zahlreichen Balkonen und orangefarbenen Ziegeldächern.",
+    "text": "Kastenförmige Wohnhäuser tragen oft Pastellfarben, viele Balkone und orange Ziegeldächer. Dieser mediterrane Baustil prägt zahlreiche Städte und Dörfer.",
     "confusions": [
       {
         "country": "it",
@@ -351,7 +351,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Auffallend viele ältere Mercedes-Limousinen",
-    "text": "Mercedes-Benz ist mit großem Abstand die häufigste Automarke im Straßenbild. Besonders ältere Limousinen aus den 1990er- und 2000er-Jahren begegnen einem fast an jeder Ecke.",
+    "text": "Ältere Limousinen der Marke Mercedes-Benz aus den 1990er- und 2000er-Jahren dominieren den Verkehr. Keine andere Automarke fährt hier so oft.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/0678_July_2017_in_Tirana.jpg/960px-0678_July_2017_in_Tirana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Rakoon",
@@ -367,7 +367,7 @@
     "difficulty": "einsteiger",
     "reliability": "meistens",
     "title": "Kleine pilzförmige Betonbunker in der Landschaft",
-    "text": "Zwischen Feldern, Küsten und Hängen stehen verstreut kleine runde Betonbunker aus den Jahren 1967 bis 1986. Landesweit entstanden über 170.000 dieser Schutzbauten, von denen viele bis heute sichtbar sind.",
+    "text": "Auf Feldern, Hängen und an Küsten stehen verstreut kleine runde Betonbunker aus den Jahren 1967 bis 1986. Viele dieser über 170.000 Bauten sind bis heute erhalten.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bunkers_in_the_Drino_valley%2C_Albania%2C_September_2022_01.jpg/960px-Bunkers_in_the_Drino_valley%2C_Albania%2C_September_2022_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Calistemon",
@@ -383,7 +383,7 @@
     "difficulty": "einsteiger",
     "reliability": "sicher",
     "title": "Grüne Mittelmeer-Berge mit landwirtschaftlichen Tälern",
-    "text": "Das Relief ist überwiegend bergig mit mediterranem Klima und entsprechender Vegetation. Zwischen grünen Berghängen mit gelegentlichen offenen Felsstellen liegen flachere, landwirtschaftlich geprägte Täler.",
+    "text": "Zwischen grünen Mittelmeer-Bergen mit einzelnen Felsstellen liegen flachere, landwirtschaftlich genutzte Täler. Das Land ist insgesamt überwiegend bergig.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Albanian_landscape_%2827836968449%29.jpg/960px-Albanian_landscape_%2827836968449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Carole Raddato from FRANKFURT, Germany",
@@ -399,7 +399,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "meistens",
     "title": "Auffallend rote Erde am Straßenrand",
-    "text": "Direkt neben den Fahrbahnen tritt sehr oft rötlicher, eisenhaltiger Boden zutage. Dieses Merkmal hilft besonders bei der Abgrenzung zum nördlichen Nachbarn.",
+    "text": "Direkt neben dem Asphalt liegt oft rötlicher, eisenhaltiger Boden frei. Dieses Detail grenzt die Landschaft gut vom nördlichen Nachbarland ab.",
     "confusions": [
       {
         "country": "me",
@@ -425,7 +425,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Flaches Agrarland im Westen und Hochebene im Südosten",
-    "text": "Weite Agrarebenen und niedrige Hügel konzentrieren sich im Westen rund um Shkodër, Tirana und Vlorë, doch auch das Hochplateau um Korçë im Südosten ist sehr eben. Die höchsten, fast alpinen Gebirgszüge liegen ganz im Norden und ganz im Süden.",
+    "text": "Flache Agrarflächen liegen im Westen bei Shkodër, Tirana und Vlorë sowie auf dem Hochplateau um Korçë im Südosten. Hohe Gebirge ragen ganz im Norden und Süden auf.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kor%C3%A7%C3%AB_plain.jpg/960px-Kor%C3%A7%C3%AB_plain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Clemens Schmillen",
@@ -441,7 +441,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Hohe, zerklüftete Gipfel mit kahlen Felsflanken",
-    "text": "Die Zufahrtsstraße in den Nationalpark Theth im hohen Norden führt zwischen mächtigen, stark zerklüfteten Bergzügen mit weitgehend kahlen, felsigen Flanken hindurch.",
+    "text": "Die Zufahrt zum Nationalpark Theth bei Shkodër führt durch mächtige, zerklüftete Bergzüge mit kahlen Felsflanken. Diese Gebirgsstraße liegt ganz im hohen Norden.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2024-10-14_Theth_National_Park_17.jpg/960px-2024-10-14_Theth_National_Park_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Alexkom000",
@@ -457,7 +457,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Talstraße direkt unter steilen, kahlen Felswänden",
-    "text": "Die Straße nahe dem östlichen Abschnitt der Grenze zu Montenegro (Kelmend) verläuft durch ein Tal mit hohen, völlig unbewachsenen Felswänden direkt am Straßenrand.",
+    "text": "Im Tal von Kelmend in der Region Shkodër stehen hohe, völlig kahle Felswände direkt am Straßenrand. Die Strecke liegt nahe der östlichen Grenze zu Montenegro.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/SH20_in_Kelmend.jpg/960px-SH20_in_Kelmend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Albinfo",
@@ -473,7 +473,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Massiver Bergzug mit fast senkrechter Gipfelwand",
-    "text": "Die Maja e Papingut im Süden ist ein wuchtiges Bergmassiv mit einer nahezu senkrechten Steilwand kurz unter dem Gipfel. Der markante Kamm ist von mehreren umliegenden Straßen aus zu sehen.",
+    "text": "Bei Gjirokastër ragt die Maja e Papingut mit einer fast senkrechten Steilwand direkt unter dem Gipfel auf. Der wuchtige Kamm ist von mehreren Straßen sichtbar.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/SouthernViewNemercke.jpg/960px-SouthernViewNemercke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Spyenson",
@@ -489,7 +489,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Breites, fast ausgetrocknetes Flusstal (SO–NW)",
-    "text": "Entlang der SH71 zwischen Pishaj und Kokël begleitet die Straße ein auffallend breites, fast trockenes Flussbett (Lumi i Devollit), das von Südost nach Nordwest verläuft.",
+    "text": "Entlang der SH71 in Elbasan verläuft zwischen Pishaj und Kokël ein breites, fast trockenes Flussbett von Südost nach Nordwest. Es gehört zum Lumi i Devollit.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Devoll_valley_in_Gramsh_district_-_Mapillary_%28gA54JiQ1NjlOwWNJXuurpQ%29.jpg/960px-Devoll_valley_in_Gramsh_district_-_Mapillary_%28gA54JiQ1NjlOwWNJXuurpQ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "malenki @ Mapillary.com",
@@ -505,7 +505,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Große Meeresbucht mit Halbinsel und kleiner Insel",
-    "text": "Auf vielen Abschnitten der SH4 zwischen Vlorë und Orikum blickt man über die weite Bucht: Vom Süden ragt die Halbinsel Karaburun ins Meer, direkt nördlich davor liegt die kleine Insel Sazan.",
+    "text": "Von der SH4 zwischen Vlorë und Orikum blickt man über eine weite Bucht auf die Halbinsel Karaburun im Süden. Nördlich davor liegt die kleine Insel Sazan.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Karaburun_Peninsula%2C_Albania_2016_08.jpg/960px-Karaburun_Peninsula%2C_Albania_2016_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Pasztilla aka Attila Terbócs",
@@ -521,7 +521,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Küstennahe Aleppokiefern-Wälder an Nebenstraßen",
-    "text": "Einige schmale Nebenstraßen nordwestlich von Vlorë (rund um die Narta-Lagune und Zvërnec) fallen durch ihren küstennahen Wald aus Aleppokiefern auf.",
+    "text": "Schmale Nebenstraßen nordwestlich von Vlorë rund um die Narta-Lagune und Zvërnec führen durch dichte Aleppokiefern-Wälder direkt nahe der Küste.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Zv%C3%ABrnec_Monastery_in_Vlor%C3%AB%2C_Albania.jpg/960px-Zv%C3%ABrnec_Monastery_in_Vlor%C3%AB%2C_Albania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Marina Lamaj",
@@ -537,7 +537,7 @@
     "difficulty": "profi",
     "reliability": "meistens",
     "title": "Doppelte äußere Fahrbahnlinien mit breitem Abstand",
-    "text": "Auf der SH4 zwischen Levan und Tepelenë sowie direkt am südlichen Grenzübergang zu Griechenland verlaufen außen zwei weiße Randlinien mit ungewöhnlich großem Zwischenraum.",
+    "text": "Zwei weiße Randlinien mit ungewöhnlich breitem Zwischenraum säumen die SH4 zwischen Levan und Tepelenë in Fier/Gjirokastër sowie an der griechischen Grenze.",
     "image": null,
     "source": "https://www.plonkit.net/albania"
   },
@@ -548,7 +548,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Dreifache Mittelleitplanke auf geteilter Autobahn",
-    "text": "Die A1 zwischen Fushë-Milot und Thumanë lässt sich eindeutig an ihrer dreifachen Mittelleitplanke erkennen – sie ist die einzige geteilte Schnellstraße im Land mit dieser Bauform.",
+    "text": "Zwischen Lezhë und Durrës trennt auf der A1 von Fushë-Milot nach Thumanë eine dreifache Mittelleitplanke die Spuren. Landesweit ist diese Bauform einmalig.",
     "image": null,
     "source": "https://www.plonkit.net/albania"
   },
@@ -559,7 +559,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Einfache Betonleitwände ohne Grünstreifen in der Mitte",
-    "text": "Die SH2 zwischen Durrës und Tirana sowie der Abschnitt der SH4 zwischen Lushnjë und Rrogozhinë werden jeweils durch schlichte Betonblöcke ohne Bepflanzung getrennt.",
+    "text": "Schlichte Betonblöcke ohne Bepflanzung trennen die Spuren der SH2 zwischen Durrës und Tirana sowie der SH4 zwischen Lushnjë und Rrogozhinë Richtung Fier.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Autostrada_rrogozhine_lushnje-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Yllsen",
@@ -575,7 +575,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Betonblöcke mit Gras und Grünstreifen in der Mitte",
-    "text": "In Tirana und Durrës sowie auf der A3 und SH3 südlich der Hauptstadt trennen Betonblöcke mit dazwischen wachsendem Gras und Grünzeug die Fahrbahnen.",
+    "text": "In der Mitte zwischen den Fahrbahnen stehen Betonblöcke mit dazwischen wachsendem Gras. Das gilt für Tirana, Durrës sowie die A3 und SH3 Richtung Elbasan.",
     "image": null,
     "source": "https://www.plonkit.net/albania"
   },
@@ -586,7 +586,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Einfache Doppelleitplanke in flacher Umgebung",
-    "text": "Der Großteil der SH4 zwischen Durrës und Fier wird durch eine einfache doppelte Metallleitplanke getrennt. Charakteristisch ist zudem, dass die Strecke komplett durch flaches Gelände ohne Berge führt.",
+    "text": "Eine einfache doppelte Metallleitplanke trennt die SH4 zwischen Durrës und Fier. Die Strecke verläuft durch völlig flaches Gelände ohne Berge.",
     "image": null,
     "source": "https://www.plonkit.net/albania"
   },
@@ -597,7 +597,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Einfache Doppelleitplanke direkt durch Hochgebirge",
-    "text": "Die E851 (A1) ist die einzige geteilte Straße mit einfacher Doppelleitplanke, die unmittelbar durch steile Berge verläuft. Auf der gebirgigen A3 stehen dagegen Betonblöcke oder ein Zaun auf der doppelten Leitplanke.",
+    "text": "Eine einfache Doppelleitplanke inmitten steiler Berge gibt es nur auf der E851 zwischen Lezhë und Kukës. Die bergige A3 hat dort zusätzlich Beton oder einen Zaun.",
     "image": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Autostrada_Durr%C3%ABs-Morina-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Zsoni",
@@ -613,7 +613,7 @@
     "difficulty": "profi",
     "reliability": "sicher",
     "title": "Doppelleitplanke mit extra hohem Zaun im Flachland",
-    "text": "Die A2 nördlich von Vlorë kombiniert eine recht flache Umgebung mit einer doppelten Mittelleitplanke, auf der ein auffallend hoher Zaun angebracht ist.",
+    "text": "Auf der A2 nördlich von Vlorë Richtung Fier sitzt ein auffallend hoher Zaun auf der doppelten Mittelleitplanke. Die Umgebung bleibt dort recht flach.",
     "image": null,
     "source": "https://www.plonkit.net/albania"
   },
@@ -624,7 +624,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Alte Burgruine auf einem hohen Hügel über der Stadt",
-    "text": "Die Stadt Lezhë im Nordwesten lässt sich häufig anhand ihrer historischen Festungsruine erkennen, die hoch oben auf dem Gipfel eines steilen Hügels über den Häusern thront.",
+    "text": "Hoch über den Häusern von Lezhë thront auf dem Gipfel eines steilen Hügels eine historische Festungsruine. Die alte Anlage überragt weite Teile der Stadt.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/1._Kalaja_e_Lezhes.jpg/960px-1._Kalaja_e_Lezhes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Sali Jonuzi",
@@ -640,7 +640,7 @@
     "difficulty": "fortgeschritten",
     "reliability": "sicher",
     "title": "Stadt am Westhang eines breiten Tals",
-    "text": "Gjirokastër liegt unverwechselbar am westlichen Berghang eines weiten, offenen Flusstals im Süden des Landes.",
+    "text": "Die Häuser von Gjirokastër ziehen sich am westlichen Berghang eines weiten, offenen Flusstals hoch. Diese Lage im Süden ist markant.",
     "image": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Gjirokaster_panorama.jpg/960px-Gjirokaster_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Inkey",

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "Gelbe Mittellinien, weiße Ränder.",
+  "text": "Die Fahrbahn trägt gelbe Linien in der Mitte und weiße Streifen an den Außenseiten.",
   "visual": {
    "type": "marking",
    "center": {
@@ -24,7 +24,7 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Weiß mit Landesnamen",
-  "text": "Weiß mit blauer Schrift und Landesnamen; nicht sicher geprüft."
+  "text": "Weiße Nummernschilder tragen blaue Schrift und den Landesnamen. Als einzelner Hinweis noch unsicher."
  },
  {
   "id": "cr-sprache",
@@ -32,6 +32,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch, Regenwald",
-  "text": "Spanisch; sehr grün, tropische Vegetation, Häuser mit Wellblechdach."
+  "text": "Schilder sind spanisch, umgeben von sehr grünem Regenwald und einfachen Häusern mit Wellblechdach."
  }
 ]

@@ -6,7 +6,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Wüste mit Säulenkakteen am Meer",
-  "text": "Trocken, Säulenkakteen, Meer nah."
+  "text": "Hohe Säulenkakteen wachsen auf trockenem Wüstenboden nahe dem Meer. Diese Landschaft prägt die Halbinsel Baja California."
  },
  {
   "id": "mx-landschaft-yucatan",
@@ -15,7 +15,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Flach, Kalkstein, niedriger Wald",
-  "text": "Völlig flach, dichter niedriger Wald, Kalkstein."
+  "text": "Völlig flaches Gelände wird von dichtem, niedrigem Wald auf hellem Kalkstein bedeckt. Dieses Bild ist typisch für Yucatán."
  },
  {
   "id": "mx-kennzeichen",
@@ -23,7 +23,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Je Bundesstaat anders",
-  "text": "Format ähnlich den USA, Motive pro Bundesstaat, oft mit „MÉXICO“.",
+  "text": "Die Kennzeichen haben ein US-ähnliches Format mit eigenen Motiven je Bundesstaat. Häufig steht zudem das Wort „MÉXICO“ darauf.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -38,7 +38,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "Mittellinien meist gelb, Randlinien weiß.",
+  "text": "Die Fahrbahnmitte ist meist gelb markiert, während die äußeren Ränder weiße Linien tragen.",
   "visual": {
    "type": "marking",
    "center": {
@@ -57,7 +57,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Stoppschild „ALTO“",
-  "text": "Stoppschilder sagen „ALTO“. Viele Bodenschwellen („topes“).",
+  "text": "Auf Stoppschildern steht das Wort „ALTO“. Zudem queren vielerorts markante Bodenschwellen, sogenannte „topes“, die Fahrbahn.",
   "confusions": [
    {
     "country": "pr",
@@ -75,7 +75,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch, „Calle“, „Av.“",
-  "text": "Spanisch, viel bunte handgemalte Werbung an Hauswänden."
+  "text": "Schilder sind spanisch und nutzen Straßenzusätze wie „Calle“. Typisch ist vor allem bunte, direkt auf Hauswände gemalte Werbung."
  },
  {
   "id": "mx-architektur",
@@ -83,6 +83,6 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Flachdächer, Bewehrungsstäbe",
-  "text": "Flachdachhäuser aus Beton, oft unfertig mit herausstehenden Eisenstäben, bunt gestrichen."
+  "text": "Bunt gestrichene Betonhäuser besitzen Flachdächer, aus denen oft noch rohe Eisenstäbe ragen. Diese unfertig wirkende Bauweise ist weit verbreitet."
  }
 ]

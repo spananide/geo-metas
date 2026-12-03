@@ -6,7 +6,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Stobie-Masten",
-  "text": "Masten aus zwei Stahlträgern mit Beton dazwischen.",
+  "text": "Strommasten bestehen aus zwei parallelen Stahlträgern mit Beton dazwischen. Diese spezielle Bauform ist typisch für South Australia.",
   "mnemonic": "Stahl-Beton-Mast = South Australia."
  },
  {
@@ -16,7 +16,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Sehr rote Erde",
-  "text": "Sehr rote Erde, weite Busch- und Wüstenlandschaft."
+  "text": "Tiefrote Erde prägt den Boden in einer weiten Busch- und Wüstenlandschaft. Diese Färbung ist typisch für Western Australia."
  },
  {
   "id": "au-landschaft-tasmanien",
@@ -25,7 +25,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Grün und kühl im Süden",
-  "text": "Grün, hügelig, kühles Klima, Wald."
+  "text": "Grüne Hügel und Wälder prägen eine Landschaft mit kühlem Klima. Dieses Bild ist typisch für Tasmanien."
  },
  {
   "id": "au-kennzeichen",
@@ -33,7 +33,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Je Bundesstaat anders",
-  "text": "Format wie in Europa lang, Farbe und Slogan je Staat (NSW gelb oder weiß, Victoria weiß mit blau).",
+  "text": "Kennzeichen haben ein langes Format wie in Europa, mit eigenen Farben und Slogans je Bundesstaat. NSW ist gelb oder weiß, Victoria weiß mit blau.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -47,7 +47,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Mittellinien",
-  "text": "Gefahren wird links. Alle Linien weiß.",
+  "text": "Auf den Straßen gilt Linksverkehr, und alle Fahrbahnlinien sind weiß.",
   "confusions": [
    {
     "country": "nz",
@@ -76,7 +76,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Warnrauten",
-  "text": "Warnschilder gelbe Rauten, Tempo in km/h im roten Kreis.",
+  "text": "Warnschilder haben die Form gelber Rauten, während Tempolimits in km/h in einem roten Kreis stehen.",
   "visual": {
    "type": "sign",
    "shape": "raute",
@@ -90,7 +90,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Weißer Pfosten mit rotem Reflektor",
-  "text": "Weiße Leitpfosten mit schwarzem Kopf und rotem Reflektor auf der linken Straßenseite.",
+  "text": "Weiße Leitpfosten stehen auf der linken Straßenseite und tragen einen schwarzen Kopf samt rotem Reflektor.",
   "visual": {
    "type": "bollard",
    "body": "#f4f4f4",
@@ -105,7 +105,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Rote Erde und Eukalyptus",
-  "text": "Rote Erde im Outback, Eukalyptusbäume, sehr weite Landschaft."
+  "text": "Rote Erde im Outback und lockere Eukalyptusbäume prägen eine weite, offene Landschaft."
  },
  {
   "id": "au-sprache",
@@ -113,7 +113,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Englisch, viele Ortsnamen aus Aborigine-Sprachen",
-  "text": "Englisch; viele Orte tragen Namen aus Aborigine-Sprachen (Wagga Wagga, Woolloomooloo, Toowoomba).",
+  "text": "Beschilderungen sind auf Englisch, während Ortsnamen oft aus Aborigine-Sprachen stammen. Beispiele sind Wagga Wagga, Woolloomooloo oder Toowoomba.",
   "confusions": [
    {
     "country": "nz",

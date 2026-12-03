@@ -6,7 +6,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Trockener Busch (Caatinga)",
-  "text": "Trockener Busch (Caatinga), sehr heiß."
+  "text": "Graugrünes, trockenes Buschland (Caatinga) prägt weite Strecken im Nordosten. Die Landschaft wirkt dort sehr heiß und karg."
  },
  {
   "id": "br-vegetation-suden",
@@ -15,7 +15,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Araukarien",
-  "text": "Araukarien (Schirmtannen), europäisch geprägte Orte, kühler."
+  "text": "Markante Schirmtannen mit flachen Kronen wachsen oft in den kühleren Orten im Süden. Viele Städte wirken dort europäisch geprägt."
  },
  {
   "id": "br-landschaft-amazonas",
@@ -24,7 +24,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Regenwald und breite Flüsse",
-  "text": "Dichter Regenwald, breite Flüsse, rote Pisten."
+  "text": "Im Amazonas-Gebiet säumen dichter Regenwald, sehr breite Flüsse und rote Erdstraßen den Weg. Diese Kombination ist dort typisch."
  },
  {
   "id": "br-kennzeichen",
@@ -32,7 +32,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Mercosur-Schild, alt grau",
-  "text": "Neu: weiß mit blauem Band oben, dort „BRASIL“ und (auf Portugiesisch) „MERCOSUL“. Alt: grau mit Stadtname.",
+  "text": "Neue Kennzeichen sind weiß mit blauem Band oben und portugiesischem „MERCOSUL“, ältere dagegen grau mit dem Stadtnamen.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -48,7 +48,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "Doppelte gelbe Mittellinien sind häufig.",
+  "text": "Auf den Straßen verlaufen häufig doppelte gelbe Linien in der Fahrbahnmitte.",
   "visual": {
    "type": "marking",
    "center": {
@@ -67,7 +67,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Portugiesisch: „Rua“, „ã“, „ç“",
-  "text": "Portugiesisch, „Rua“, „Avenida“, „-ção“.",
+  "text": "Läden und Wegweiser sind auf Portugiesisch beschriftet, typisch sind „Avenida“ und Endungen auf „-ção“.",
   "confusions": [
    {
     "country": "pt",
@@ -81,7 +81,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Zweistellige Vorwahl in Klammern",
-  "text": "Telefonnummern auf Werbung mit Ortsvorwahl in Klammern, z. B. (11) für São Paulo."
+  "text": "Auf Werbung und Schildern stehen Telefonnummern mit der Ortsvorwahl in Klammern davor, zum Beispiel (11) für São Paulo."
  },
  {
   "id": "br-landschaft",
@@ -89,7 +89,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Roter Boden",
-  "text": "Rote Erde, viel Grün, Bananen und Zuckerrohr."
+  "text": "Auffällig rote Erde trifft oft auf sattes Grün, Bananenstauden und Zuckerrohrfelder. Dieser Kontrast prägt weite Landstriche."
  },
  {
   "id": "br-masten",
@@ -97,6 +97,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Betonmasten mit eckigem Querschnitt",
-  "text": "Betonmasten, oft mit Kreuzprofil oder rechteckig."
+  "text": "Die Strommasten bestehen aus Beton und zeigen meist ein rechteckiges oder kreuzförmiges Profil."
  }
 ]

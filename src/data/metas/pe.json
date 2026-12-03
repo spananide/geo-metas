@@ -5,7 +5,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Weiß mit Landesnamen im Band oben",
-  "text": "Weiß mit schwarzer Schrift und „PERÚ“ in einem Band oben.",
+  "text": "Nummernschilder sind weiß mit schwarzer Schrift und tragen ein schmales oberes Band mit dem Landesnamen. Diese Gestaltung findet sich an den meisten Pkw.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Gelbe Mitte",
-  "text": "Mittellinien meist gelb.",
+  "text": "Die Fahrbahnmitte ist auf Überlandstraßen überwiegend gelb markiert. Diese Farbgebung grenzt das Land gut von weißen Systemen ab.",
   "visual": {
    "type": "marking",
    "center": {
@@ -40,7 +40,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Küstenwüste und Hochanden",
-  "text": "Die Küste ist Wüste mit Sand und Lehmziegeln, das Hochland karg und hoch.",
+  "text": "Entlang der Küste erstreckt sich trockene Sandwüste mit Lehmziegeln, während das Hochland karg und hoch gelegen ist. Beide Naturräume prägen das Bild.",
   "confusions": [
    {
     "country": "cl",
@@ -54,7 +54,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Mototaxis",
-  "text": "Dreirädrige Mototaxis sind überall."
+  "text": "Dreirädrige, überdachte „Mototaxi“-Gefährte sind fast überall auf den Straßen unterwegs. Sie gehören zum gewohnten Alltagsbild in vielen Orten."
  },
  {
   "id": "pe-sprache",
@@ -62,6 +62,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch",
-  "text": "Spanisch, Wahlwerbung auf Mauern gemalt."
+  "text": "Texte und Schilder sind auf Spanisch gehalten, zudem fallen oft direkt auf Hausmauern gemalte Wahlparolen auf. Dieses Detail taucht sehr regelmäßig auf."
  }
 ]

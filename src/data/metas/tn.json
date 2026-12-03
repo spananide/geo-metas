@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Schwarz mit arabischem „تونس“",
-  "text": "Schwarz mit weißer Schrift, in der Mitte das Wort für Tunesien.",
+  "text": "Schwarze Nummernschilder tragen weiße Schrift und mittig den arabischen Landesnamen „تونس“.",
   "visual": {
    "type": "plate",
    "bg": "#111111",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Arabisch und Französisch",
-  "text": "Schilder zweisprachig Arabisch und Französisch."
+  "text": "Wegweiser und Straßenschilder tragen zweisprachige Texte in arabischer sowie französischer Schrift."
  },
  {
   "id": "tn-architektur",
@@ -27,7 +27,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiß mit blauen Türen",
-  "text": "Weiße Häuser mit blauen Fenstern und Türen, Olivenhaine."
+  "text": "Weiß getünchte Häuser mit blauen Türen und Fensterläden säumen Straßen zwischen Olivenhainen."
  },
  {
   "id": "tn-markierungen",
@@ -35,7 +35,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Auf den Straßen sind die Markierungslinien weiß aufgemalt.",
   "visual": {
    "type": "marking",
    "center": {

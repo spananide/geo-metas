@@ -6,7 +6,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "„Yours to Discover“ mit Krone",
-  "text": "Weiß mit blauer Schrift und Krone."
+  "text": "In Ontario sind die Nummernschilder weiß mit blauer Schrift und einer kleinen Krone."
  },
  {
   "id": "ca-kennzeichen-britishcolumbia",
@@ -15,7 +15,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Kennzeichen mit Sonne und blauer Schrift",
-  "text": "Weiß mit blauer Schrift und Sonne."
+  "text": "Weiße Nummernschilder in British Columbia tragen blaue Schrift und eine Sonne."
  },
  {
   "id": "ca-landschaft-prarie",
@@ -24,7 +24,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Flach, Weizen und Getreidesilos",
-  "text": "Saskatchewan, Manitoba, Alberta-Osten: völlig flach, Weizen, Getreidesilos."
+  "text": "Die Prärie in Saskatchewan, Manitoba und Ost-Alberta ist bretteben und geprägt von Weizenfeldern und hohen Getreidesilos."
  },
  {
   "id": "ca-kennzeichen",
@@ -32,7 +32,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Je Provinz anders",
-  "text": "Ontario: weiß-blau, Québec: nur hinten mit „Je me souviens“, Alberta: nur hinten. Viele Provinzen ohne Frontkennzeichen.",
+  "text": "Farben und Motive wechseln nach Provinz, etwa weiß-blau in Ontario. In vielen Gebieten wie Québec („Je me souviens“) oder Alberta fehlt vorn das Schild.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -47,7 +47,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbe Mitte, weiße Ränder",
-  "text": "Wie in den USA.",
+  "text": "Gelbe Linien trennen die Gegenfahrbahnen, während weiße Streifen den Fahrbahnrand markieren – genau wie beim südlichen Nachbarn.",
   "confusions": [
    {
     "country": "us",
@@ -72,7 +72,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "km/h und „MAXIMUM“",
-  "text": "Tempolimits in km/h, oft mit dem Wort „MAXIMUM“. In Québec Stoppschilder „ARRÊT“.",
+  "text": "Weiße Temposchilder zeigen Werte in km/h unter dem Wort „MAXIMUM“. In Québec steht auf roten Stoppschildern meist „ARRÊT“.",
   "mnemonic": "Kilometer + gelbe Rauten = Kanada.",
   "confusions": [
    {
@@ -87,7 +87,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Französisch auf Schildern in Amerika",
-  "text": "Québec und Teile von New Brunswick beschriften Französisch, sonst Englisch.",
+  "text": "Landesweit überwiegt Englisch, doch in Québec und Teilen von New Brunswick stehen Verkehrs- und Ladenschilder auf Französisch.",
   "confusions": [
    {
     "country": "fr",
@@ -101,6 +101,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Holzmasten",
-  "text": "Holzmasten wie in den USA."
+  "text": "Entlang der Straßen stehen schlichte Masten aus Holz genau wie in den USA."
  }
 ]

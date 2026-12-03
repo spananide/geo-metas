@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Schnorchel am Google-Auto",
-  "text": "Auf vielen Bildern ist ein Schnorchel (Luftansaugrohr) am Auto zu sehen.",
+  "text": "Am Kamerafahrzeug ist auf vielen Bildern ein deutliches Luftansaugrohr (Schnorchel) sichtbar. Dieses Fahrzeugmerkmal ist ein sehr sicheres Zeichen.",
   "mnemonic": "Schnorchel = Kenia."
  },
  {
@@ -14,7 +14,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Vorn weiß, hinten gelb, „K“",
-  "text": "Wie in Großbritannien: vorn weiß, hinten gelb, beginnt mit K (KAB 123A).",
+  "text": "Fahrzeuge tragen vorn ein weißes und hinten ein gelbes Kennzeichen, die Kombination beginnt meist mit K (etwa KAB 123A). Die Farbteilung ähnelt Großbritannien.",
   "confusions": [
    {
     "country": "ug",
@@ -35,7 +35,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Linksverkehr",
-  "text": "Gefahren wird links. Weiße Linien, Ränder oft gelb.",
+  "text": "Der Verkehr fährt auf der linken Straßenseite. Die Markierungen sind meist weiß, während die Straßenränder häufig gelb gestrichen sind.",
   "visual": {
    "type": "marking",
    "center": {
@@ -54,7 +54,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Swahili und Englisch",
-  "text": "Englische Schilder, Werbung auf Swahili."
+  "text": "Verkehrsschilder sind auf Englisch beschriftet, während Plakate und Ladenwerbung oft Swahili zeigen. Diese Mischung gilt landesweit sicher."
  },
  {
   "id": "ke-landschaft",
@@ -62,6 +62,6 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Rote Erde",
-  "text": "Rote Erde, Akazien, Matatus (Minibusse)."
+  "text": "Rötliche Erde und Akazienbäume prägen die Umgebung der Straßen. Im Verkehr fallen außerdem häufig kleine Minibusse (Matatus) auf."
  }
 ]

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Schwarz oder weiß, Regionsbuchstabe",
-  "text": "Alt schwarz mit weißer Schrift, seit 2022 weiß mit schwarzer Schrift. Beginnt mit Regionskürzel (B = Jakarta).",
+  "text": "Kennzeichen sind älter schwarz mit weißer Schrift oder seit 2022 weiß mit schwarzer Schrift. Vorne steht jeweils ein kurzes Regionskürzel wie „B“ für Jakarta.",
   "visual": {
    "type": "plate",
    "bg": "#111111",
@@ -19,7 +19,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien, Linksverkehr",
-  "text": "Gefahren wird links. Weiße Linien.",
+  "text": "Auf den Straßen herrscht Linksverkehr, während Mittel- und Randmarkierungen weiß sind.",
   "visual": {
    "type": "marking",
    "center": {
@@ -38,7 +38,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„Jl.“ als Straßenkürzel",
-  "text": "Indonesisch in Lateinschrift, Straßen „Jl.“ (Jalan), „Desa“ (Dorf).",
+  "text": "Auf lateinisch geschriebenen Schildern stehen häufig das Kürzel „Jl.“ (Jalan) für Straße und „Desa“ für Dorf.",
   "confusions": [
    {
     "country": "my",
@@ -52,6 +52,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Sehr viele Mopeds",
-  "text": "Mopeds überall, Moscheen, Reisterrassen."
+  "text": "Dicht befahrene Straßen wimmeln vor Mopeds, während im Hintergrund oft Moscheen oder grüne Reisterrassen erscheinen."
  }
 ]

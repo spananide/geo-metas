@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Mercosur-Schild, drei Buchstaben",
-  "text": "Weiß mit blauem Band oben.",
+  "text": "Weiße Nummernschilder tragen über die gesamte Breite ein blaues Band am oberen Rand. Dieses schlichte Farbschema prägt die Fahrzeuge.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "unsicher",
   "title": "Weiße Linien",
-  "text": "Mittellinien meist weiß; nicht sicher geprüft."
+  "text": "Die Mittellinien auf den Straßen sind meist weiß aufgemalt. Dieser Hinweis ist allerdings noch unbestätigt."
  },
  {
   "id": "uy-sprache",
@@ -29,6 +29,6 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Spanisch, flaches Grasland",
-  "text": "Spanisch; flach bis hügelig, Weideland."
+  "text": "Spanische Beschriftungen begegnen inmitten einer flachen bis leicht hügeligen Weidelandschaft. Dieses offene Grasland prägt große Teile."
  }
 ]

@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "EU-ähnlich mit „TR“",
-  "text": "Weiß mit blauem Band „TR“, beginnt mit der Provinznummer (34 = Istanbul).",
+  "text": "Weiße Kennzeichen tragen links ein blaues Band mit „TR“. Am Anfang steht eine Provinznummer wie 34 für Istanbul.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
@@ -21,7 +21,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Punktloses „ı“, „ğ“, „ş“",
-  "text": "Türkisch mit punktlosem ı, ğ und ş. „Caddesi“, „Sokak“."
+  "text": "Texte enthalten die typischen Buchstaben ı ohne Punkt sowie ğ und ş. Auf Straßenschildern stehen oft Wörter wie „Caddesi“ und „Sokak“."
  },
  {
   "id": "tr-markierungen",
@@ -29,7 +29,7 @@
   "difficulty": "einsteiger",
   "reliability": "meistens",
   "title": "Weiße Linien",
-  "text": "Weiße Linien.",
+  "text": "Auf der Straße verlaufen weiße Fahrbahnlinien.",
   "visual": {
    "type": "marking",
    "center": {

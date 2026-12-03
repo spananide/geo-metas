@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Gelbes Kennzeichen „NL“",
-  "text": "Vorn und hinten gelb mit EU-Band „NL“ und Bindestrichen (z. B. AB-123-C).",
+  "text": "Vorn und hinten leuchten gelbe Nummernschilder mit schwarzer Schrift, Bindestrichen und blauem „NL“-Band links. Das Muster folgt Gruppen wie AB-123-C.",
   "mnemonic": "Gelb vorn und hinten: Niederlande oder Luxemburg.",
   "confusions": [
    {
@@ -32,7 +32,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Weiße Haifischzähne und gestrichelte Ränder",
-  "text": "Weiße Linien. Schmale Straßen haben oft keine Mittellinie, dafür gestrichelte Randlinien. Vorfahrt wird mit weißen Dreiecken („Haifischzähnen“) markiert.",
+  "text": "Die Linien sind weiß, schmale Straßen tragen gestrichelte Randstreifen ohne Mittellinie. Vorfahrtsstellen zeigen aufgemalte weiße Dreiecke („Haifischzähne“).",
   "visual": {
    "type": "marking",
    "center": {
@@ -51,7 +51,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Rote Radwege",
-  "text": "Radwege sind mit rotem Asphalt belegt, getrennt von der Fahrbahn. Viele Straßen aus Klinker.",
+  "text": "Getrennte Radwege neben der Fahrbahn sind durchgehend mit rotem Asphalt belegt. Viele Ortsstraßen bestehen zudem aus verlegtem Klinkerpflaster.",
   "mnemonic": "Roter Radweg = Niederlande."
  },
  {
@@ -60,7 +60,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Flach, Kanäle, Deiche",
-  "text": "Völlig flach, Wassergräben neben den Feldern, Deiche, Windmühlen, Reihen von Pappeln."
+  "text": "Das Gelände ist völlig eben mit geraden Wassergräben neben Feldern, Deichen und Pappelreihen. Gelegentlich ragen auch Windmühlen aus der Landschaft."
  },
  {
   "id": "nl-architektur",
@@ -68,7 +68,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Backsteinhäuser mit großen Fenstern",
-  "text": "Dunkler Backstein, große Fenster ohne Vorhänge, Reihenhäuser."
+  "text": "Schmale Reihenhäuser bestehen aus dunklem Backstein mit auffällig großen Fenstern ohne Gardinen. Diese Bauweise prägt nahezu jede Ortschaft."
  },
  {
   "id": "nl-masten",
@@ -76,7 +76,7 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Kaum Strommasten",
-  "text": "Stromleitungen liegen fast überall unter der Erde.",
+  "text": "Entlang von Straßen und Häusern fehlen oberirdische Strommasten fast vollständig. Fast das gesamte Leitungsnetz verläuft unter der Erde.",
   "confusions": [
    {
     "country": "be",
@@ -90,7 +90,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "„ij“, „straat“, „weg“",
-  "text": "Niederländisch: „ij“ als Buchstabenpaar, viele Doppelvokale (aa, ee, oo). Häufig: „straat“, „weg“, „laan“, „dorp“.",
+  "text": "Auf Schildern häufen sich Doppelvokale (aa, ee, oo) sowie das Buchstabenpaar „ij“. Typische Straßen- und Ortswörter sind „straat“, „weg“, „laan“ und „dorp“.",
   "confusions": [
    {
     "country": "be",
@@ -104,6 +104,6 @@
   "difficulty": "fortgeschritten",
   "reliability": "sicher",
   "title": "Blaue Wegweiser",
-  "text": "Wegweiser auf allen Straßen sind blau mit weißer Schrift; Radwegweiser weiß mit roter Schrift."
+  "text": "Autostraßen zeigen weiße Schrift auf blauen Richtungstafeln. Radwegweiser sind hingegen weiß mit roter Beschriftung."
  }
 ]

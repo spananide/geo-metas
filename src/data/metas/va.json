@@ -5,7 +5,7 @@
   "difficulty": "einsteiger",
   "reliability": "sicher",
   "title": "Nur Fußaufnahmen",
-  "text": "Street View gibt es nur zu Fuß bzw. per Trekker (Petersplatz, Museen, Gärten)."
+  "text": "Aufnahmen stammen ausschließlich von Fußwegen per Trekker-Kamera, etwa auf dem Petersplatz, in Museen und Gärten."
  },
  {
   "id": "va-kennzeichen",
@@ -13,7 +13,7 @@
   "difficulty": "profi",
   "reliability": "meistens",
   "title": "Kennzeichen „SCV“",
-  "text": "Vatikanische Autos tragen „SCV“ in roter Schrift.",
+  "text": "Dienstfahrzeuge tragen Nummernschilder mit den Buchstaben „SCV“ in auffälliger roter Schrift.",
   "visual": {
    "type": "plate",
    "bg": "#ffffff",
