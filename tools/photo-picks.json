@@ -1,0 +1,268 @@
+{
+ "de-architektur-backstein": [],
+ "de-architektur-plattenbau": [],
+ "de-architektur-reetdach": [],
+ "de-architektur-schiefer": [],
+ "de-architektur-umgebinde": [],
+ "de-fahrzeuge-umweltplakette": [],
+ "de-kennzeichen-eu-plaketten": [],
+ "de-landschaft-alpen": [],
+ "de-landschaft-hoehenprofil": [],
+ "de-landschaft-regensburg-ebene": [],
+ "de-landschaft-sylt": [],
+ "de-landschaft-windraeder": [],
+ "de-leitplanken-profil-ab": [
+  {
+   "n": 1,
+   "box": [
+    0.49,
+    0.56,
+    1,
+    0.81
+   ],
+   "why": "Clear angular B-profile guardrail right"
+  }
+ ],
+ "de-leitplanken-sigma": [],
+ "de-markierungen-weiss": [
+  {
+   "n": 3,
+   "box": [
+    0.05,
+    0.5,
+    0.86,
+    1
+   ],
+   "why": "White edge and dashed center"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.22,
+    0.54,
+    1,
+    0.92
+   ],
+   "why": "White dashed center and edge"
+  }
+ ],
+ "de-masten-koeln-aufkleber": [],
+ "de-masten-ost-beton": [
+  {
+   "n": 3,
+   "box": [
+    0.28,
+    0.17,
+    0.39,
+    0.47
+   ],
+   "why": "Round concrete mast with crossarm"
+  }
+ ],
+ "de-masten-spitzen-regional": [],
+ "de-masten-weisser-aufkleber": [],
+ "de-poller-bayern-holz": [],
+ "de-poller-brandenburg-sachsen-anhalt-gelb": [],
+ "de-poller-dreieck-pfosten": [],
+ "de-poller-dunkle-reflektoren": [],
+ "de-poller-leitpfosten": [
+  {
+   "n": 8,
+   "box": [
+    0.66,
+    0.65,
+    0.69,
+    0.78
+   ],
+   "why": "Slanted white post black band"
+  }
+ ],
+ "de-poller-niedersachsen-kstrasse": [],
+ "de-poller-nrw-kappe": [],
+ "de-poller-ost-scheibe-rotkappe": [],
+ "de-poller-rlp-bw-plaketten": [],
+ "de-schilder-baum-gruen": [],
+ "de-schilder-bushaltestelle-h": [
+  {
+   "n": 4,
+   "box": [
+    0.85,
+    0.2,
+    0.95,
+    0.35
+   ],
+   "why": "large sharp green H sign"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.73,
+    0.44,
+    0.79,
+    0.54
+   ],
+   "why": "clear green H on yellow"
+  }
+ ],
+ "de-schilder-einbahnstrasse": [
+  {
+   "n": 4,
+   "box": [
+    0.81,
+    0.38,
+    0.88,
+    0.42
+   ],
+   "why": "sharp readable Einbahnstrasse arrow sign"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.71,
+    0.5,
+    0.77,
+    0.54
+   ],
+   "why": "clear blue Einbahnstrasse arrow sign"
+  }
+ ],
+ "de-schilder-fussgaenger": [
+  {
+   "n": 3,
+   "box": [
+    0.83,
+    0.38,
+    0.92,
+    0.49
+   ],
+   "why": "large sharp five-stripe crosswalk sign"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.15,
+    0.18,
+    0.21,
+    0.27
+   ],
+   "why": "clear five-stripe crosswalk sign"
+  }
+ ],
+ "de-schilder-grossstadt-strassen": [],
+ "de-schilder-halteverbot-pfeile": [
+  {
+   "n": 7,
+   "box": [
+    0.83,
+    0.25,
+    0.91,
+    0.35
+   ],
+   "why": "no-stopping sign with white arrows"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.9,
+    0.25,
+    0.96,
+    0.37
+   ],
+   "why": "no-parking sign with white arrow"
+  }
+ ],
+ "de-schilder-kilometerschilder": [],
+ "de-schilder-km-regional": [],
+ "de-schilder-ortstafel": [],
+ "de-schilder-rueckseite-halterung": [],
+ "de-schilder-rueckseite-ral": [],
+ "de-schilder-stadtstaaten-bus": [
+  {
+   "n": 5,
+   "box": [
+    0.69,
+    0.13,
+    0.78,
+    0.67
+   ],
+   "why": "Yellow Berlin bus stop pole"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.69,
+    0.25,
+    0.78,
+    0.77
+   ],
+   "why": "Yellow Berlin bus stop pole"
+  }
+ ],
+ "de-schilder-warndreieck": [
+  {
+   "n": 2,
+   "box": [
+    0.67,
+    0,
+    0.78,
+    0.14
+   ],
+   "why": "White triangle red border sign"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.71,
+    0.38,
+    0.76,
+    0.47
+   ],
+   "why": "White triangle red border sign"
+  }
+ ],
+ "de-sonstiges-aldi": [],
+ "de-sonstiges-briefkasten": [
+  {
+   "n": 4,
+   "box": [
+    0.71,
+    0.52,
+    0.77,
+    0.61
+   ],
+   "why": "Yellow mailbox with black posthorn"
+  }
+ ],
+ "de-sonstiges-landeswappen": [],
+ "de-sonstiges-stadtstaaten-muell": [],
+ "de-sprache-ortsnamen-endungen": [],
+ "de-sprache-sorbisch": [],
+ "de-sprache-umlaute-sz": [],
+ "de-vegetation-hopfen": [],
+ "de-vegetation-kiefern-ost": [],
+ "de-vegetation-weinberge": [],
+ "de-vegetation-weisse-baumbasen": [],
+ "de-wegweiser-fahrrad": [],
+ "de-wegweiser-gelb-blau": [
+  {
+   "n": 7,
+   "box": [
+    0.71,
+    0.28,
+    0.84,
+    0.45
+   ],
+   "why": "Clear yellow directional road sign"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.7,
+    0.09,
+    0.87,
+    0.3
+   ],
+   "why": "Large yellow directional road sign"
+  }
+ ]
+}

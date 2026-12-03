@@ -1,0 +1,266 @@
+{
+  "de-leitplanken-profil-ab": [
+    {
+      "src": "photos/de-leitplanken-profil-ab-1.webp",
+      "clue": [
+        0.32,
+        0.56,
+        1,
+        0.81
+      ],
+      "credit": "curtisnewton",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=361909612103814"
+    }
+  ],
+  "de-markierungen-weiss": [
+    {
+      "src": "photos/de-markierungen-weiss-1.webp",
+      "clue": [
+        0.05,
+        0.5,
+        0.86,
+        1
+      ],
+      "credit": "kopra",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2020679498119408"
+    },
+    {
+      "src": "photos/de-markierungen-weiss-2.webp",
+      "clue": [
+        0,
+        0.54,
+        1,
+        0.92
+      ],
+      "credit": "SandStorm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1801373837453088"
+    }
+  ],
+  "de-masten-ost-beton": [
+    {
+      "src": "photos/de-masten-ost-beton-1.webp",
+      "clue": [
+        0.311,
+        0.189,
+        0.433,
+        0.522
+      ],
+      "credit": "zoegglmeyr1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=386396489696201"
+    }
+  ],
+  "de-poller-leitpfosten": [
+    {
+      "src": "photos/de-poller-leitpfosten-1.webp",
+      "clue": [
+        0.461,
+        0.333,
+        0.538,
+        0.666
+      ],
+      "credit": "descilla",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=960519894700042"
+    }
+  ],
+  "de-schilder-bushaltestelle-h": [
+    {
+      "src": "photos/de-schilder-bushaltestelle-h-1.webp",
+      "clue": [
+        0.667,
+        0.334,
+        0.889,
+        0.667
+      ],
+      "credit": "avataryt",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=249786060263188"
+    },
+    {
+      "src": "photos/de-schilder-bushaltestelle-h-2.webp",
+      "clue": [
+        0.401,
+        0.375,
+        0.601,
+        0.625
+      ],
+      "credit": "wegavision",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=308503437321569"
+    }
+  ],
+  "de-schilder-einbahnstrasse": [
+    {
+      "src": "photos/de-schilder-einbahnstrasse-1.webp",
+      "clue": [
+        0.383,
+        0.44,
+        0.616,
+        0.558
+      ],
+      "credit": "wolf748494",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3871368022947748"
+    },
+    {
+      "src": "photos/de-schilder-einbahnstrasse-2.webp",
+      "clue": [
+        0.399,
+        0.441,
+        0.599,
+        0.56
+      ],
+      "credit": "pantherszs",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3010907755808734"
+    }
+  ],
+  "de-schilder-fussgaenger": [
+    {
+      "src": "photos/de-schilder-fussgaenger-1.webp",
+      "clue": [
+        0.485,
+        0.333,
+        0.758,
+        0.666
+      ],
+      "credit": "chuck",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1374619066241679"
+    },
+    {
+      "src": "photos/de-schilder-fussgaenger-2.webp",
+      "clue": [
+        0.399,
+        0.35,
+        0.599,
+        0.65
+      ],
+      "credit": "troher15",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=234513079320809"
+    }
+  ],
+  "de-schilder-halteverbot-pfeile": [
+    {
+      "src": "photos/de-schilder-halteverbot-pfeile-1.webp",
+      "clue": [
+        0.433,
+        0.333,
+        0.7,
+        0.666
+      ],
+      "credit": "hotteliene",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1590221615910808"
+    },
+    {
+      "src": "photos/de-schilder-halteverbot-pfeile-2.webp",
+      "clue": [
+        0.667,
+        0.35,
+        0.867,
+        0.65
+      ],
+      "credit": "greenger",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1328254708061958"
+    }
+  ],
+  "de-schilder-stadtstaaten-bus": [
+    {
+      "src": "photos/de-schilder-stadtstaaten-bus-1.webp",
+      "clue": [
+        0.69,
+        0.13,
+        0.78,
+        0.67
+      ],
+      "credit": "eserte",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=532054774629691"
+    },
+    {
+      "src": "photos/de-schilder-stadtstaaten-bus-2.webp",
+      "clue": [
+        0.69,
+        0.25,
+        0.78,
+        0.77
+      ],
+      "credit": "carlheinz",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=285085146624829"
+    }
+  ],
+  "de-schilder-warndreieck": [
+    {
+      "src": "photos/de-schilder-warndreieck-1.webp",
+      "clue": [
+        0.333,
+        0,
+        0.666,
+        0.318
+      ],
+      "credit": "teddy73",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1084251076682328"
+    },
+    {
+      "src": "photos/de-schilder-warndreieck-2.webp",
+      "clue": [
+        0.417,
+        0.351,
+        0.584,
+        0.651
+      ],
+      "credit": "dsmm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1495713841209293"
+    }
+  ],
+  "de-sonstiges-briefkasten": [
+    {
+      "src": "photos/de-sonstiges-briefkasten-1.webp",
+      "clue": [
+        0.399,
+        0.351,
+        0.599,
+        0.651
+      ],
+      "credit": "saschahaberkorn",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=391529675743361"
+    }
+  ],
+  "de-wegweiser-gelb-blau": [
+    {
+      "src": "photos/de-wegweiser-gelb-blau-1.webp",
+      "clue": [
+        0.333,
+        0.336,
+        0.666,
+        0.663
+      ],
+      "credit": "Schmarvis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=954344875468144"
+    },
+    {
+      "src": "photos/de-wegweiser-gelb-blau-2.webp",
+      "clue": [
+        0.411,
+        0.132,
+        0.745,
+        0.441
+      ],
+      "credit": "zuse",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=4699838503376006"
+    }
+  ]
+}

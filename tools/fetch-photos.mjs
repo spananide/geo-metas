@@ -27,7 +27,9 @@ const MAX_CANDIDATES = 8;
 const MAX_BOXES = 60;
 const BOX_SIZE = 0.09; // 0.09 x 0.09 = 0.0081 sq deg (strictly < 0.01 limit)
 const MIN_DET_WIDTH = 0.03;
-const CONCURRENCY = 6;
+const CONCURRENCY = 24;
+const PARALLEL_METAS = 8;
+const PARALLEL_BOXES = 4; // map_features takes 1.5-7 s per call
 const TILE_W = 480;
 const TILE_H = 360;
 const HEADER_H = 60;
@@ -266,8 +268,9 @@ function loadGeoLookups() {
   return { countryById, getRegions };
 }
 
-function areaGeometries(cc, meta, geo) {
-  const parts = new Set(regionParts(meta.region).map((p) => p.toLowerCase()));
+// query.regions (outline names) wins over the free-text meta.region, e.g. "Nordwestdeutschland"
+function areaGeometries(cc, meta, geo, query) {
+  const parts = new Set((query?.regions ?? regionParts(meta.region)).map((p) => p.toLowerCase()));
   if (parts.size > 0) {
     const matched = geo.getRegions(cc).filter((f) => {
       const de = String(f.properties?.de ?? '').toLowerCase();
@@ -379,12 +382,16 @@ async function collectFeatureCandidates(api, geometries, bounds, values) {
   const seenImages = new Set();
   const seenSequences = new Set();
   let boxesTried = 0;
+  const pending = [];
 
   while (candidates.length < MAX_CANDIDATES && boxesTried < MAX_BOXES) {
-    const bbox = randomBoxInArea(geometries, bounds);
-    if (!bbox) break;
-    boxesTried++;
-    const res = await api.mapFeatures(bbox, values).catch(() => ({}));
+    if (pending.length === 0) {
+      const bboxes = Array.from({ length: PARALLEL_BOXES }, () => randomBoxInArea(geometries, bounds)).filter(Boolean);
+      if (bboxes.length === 0) break;
+      boxesTried += bboxes.length;
+      pending.push(...(await Promise.all(bboxes.map((b) => api.mapFeatures(b, values).catch(() => ({}))))));
+    }
+    const res = pending.shift();
     for (const feature of res.data ?? []) {
       if (candidates.length >= MAX_CANDIDATES) break;
       const pick = await pickFeatureCandidate(api, feature, seenImages, seenSequences);
@@ -403,13 +410,17 @@ async function collectSceneCandidates(api, geometries, bounds) {
   const seenImages = new Set();
   const seenSequences = new Set();
   let boxesTried = 0;
+  const pending = [];
 
   while (candidates.length < MAX_CANDIDATES && boxesTried < MAX_BOXES) {
-    const bbox = randomBoxInArea(geometries, bounds);
-    if (!bbox) break;
-    boxesTried++;
     // only photos that see a road object, so no ski lifts, hikes or indoor shots
-    const res = await api.mapFeatures(bbox, ROAD_OBJECTS).catch(() => ({}));
+    if (pending.length === 0) {
+      const bboxes = Array.from({ length: PARALLEL_BOXES }, () => randomBoxInArea(geometries, bounds)).filter(Boolean);
+      if (bboxes.length === 0) break;
+      boxesTried += bboxes.length;
+      pending.push(...(await Promise.all(bboxes.map((b) => api.mapFeatures(b, ROAD_OBJECTS).catch(() => ({}))))));
+    }
+    const res = pending.shift();
     const sorted = (res.data ?? []).flatMap((f) => f.images?.data ?? [])
       .sort(() => Math.random() - 0.5)
       .slice(0, 5)
@@ -507,20 +518,24 @@ async function runCandidates(args) {
 
   let done = 0;
   let empty = 0;
+  const jobs = [];
   for (const cc of countries) {
     const metaFile = join(METAS_DIR, `${cc}.json`);
     if (!existsSync(metaFile)) throw new Error(`Unknown country code: ${cc}`);
     const metas = JSON.parse(readFileSync(metaFile, 'utf8'));
 
-    for (const meta of metas) {
-      if (SKIP_CATEGORIES.has(meta.category)) continue;
+    for (const meta of metas) jobs.push([cc, meta]);
+  }
+  const work = async ([cc, meta]) => {
+    {
+      if (SKIP_CATEGORIES.has(meta.category)) return;
       const metaCacheDir = join(CACHE_DIR, meta.id);
       const candPath = join(metaCacheDir, 'candidates.json');
-      if (!redo && existsSync(candPath)) continue;
+      if (!redo && existsSync(candPath)) return;
       const query = customQueries[meta.id];
-      if (query?.skip) continue;
+      if (query?.skip) return;
 
-      const geometries = areaGeometries(cc, meta, geo);
+      const geometries = areaGeometries(cc, meta, geo, query);
       if (geometries.length === 0) throw new Error(`No search area geometry for ${meta.id}`);
       const bounds = geometryBounds(geometries);
       const values = query ? (query.values ?? []) : (defaults[meta.category] ?? []);
@@ -546,7 +561,15 @@ async function runCandidates(args) {
       done++;
       if (records.length === 0) empty++;
     }
-  }
+  };
+  await Promise.all(
+    Array.from({ length: PARALLEL_METAS }, async () => {
+      while (jobs.length) {
+        const job = jobs.shift();
+        await work(job).catch((err) => console.log(`${job[1].id} failed: ${err.message}`));
+      }
+    }),
+  );
   console.log(`Done: ${done} metas processed, ${empty} with 0 candidates.`);
 }
 
