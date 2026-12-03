@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Mapillary candidate cache (re-creatable)
+.photo-cache
