@@ -1,0 +1,4335 @@
+{
+ "ad-kennzeichen-orangener-punkt": {
+  "scene": true
+ },
+ "ad-vegetation-herbstlaub-oktober": {
+  "scene": true
+ },
+ "ad-architektur-steinhaeuser": {
+  "scene": true
+ },
+ "ad-poller-hoelzerne-schneestangen": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "ad-poller-leitpfosten-orange": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "ad-sprache-katalanisch": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ad-schilder-carrer-strassenschilder": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ad-schilder-kilometersteine-cg-cs": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--front"
+  ]
+ },
+ "ad-leitplanken-gelbe-reflektoren": {
+  "scene": true
+ },
+ "ad-sonstiges-leitkegel-gelb-tuerkis": {
+  "values": [
+   "object--traffic-cone"
+  ]
+ },
+ "ad-schilder-fussgaenger-8-streifen": {
+  "values": [
+   "warning--pedestrians-crossing--g1",
+   "warning--pedestrians-crossing--g4",
+   "warning--pedestrians-crossing--g5",
+   "warning--pedestrians-crossing--g9",
+   "warning--pedestrians-crossing--g10"
+  ]
+ },
+ "ad-markierungen-weisse-linien": {
+  "scene": true
+ },
+ "ad-landschaft-pyrenaeen-taeler-ski": {
+  "scene": true
+ },
+ "ad-telefon-domain-vorwahl-domain": {
+  "skip": true
+ },
+ "ad-landschaft-hauptstadt-gebirgskessel": {
+  "scene": true
+ },
+ "ad-architektur-caldea-turm-riesenrad": {
+  "scene": true
+ },
+ "ad-landschaft-grenzort-ohne-baeume": {
+  "scene": true
+ },
+ "ae-kennzeichen": {
+  "scene": true
+ },
+ "ae-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ae-markierungen": {
+  "scene": true
+ },
+ "al-kennzeichen-doppelblau": {
+  "scene": true
+ },
+ "al-kennzeichen-rot": {
+  "scene": true
+ },
+ "al-poller-schwarz-rot": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "al-chevrons-schwarz-weiss": {
+  "values": [
+   "complementary--chevron-left--g1",
+   "complementary--chevron-right--g1",
+   "complementary--chevron-left--g5",
+   "complementary--chevron-right--g5"
+  ]
+ },
+ "al-masten-dreieck": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "al-masten-querbalken": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "al-schilder-rueckseite": {
+  "values": [
+   "object--traffic-sign--back",
+   "object--traffic-sign--direction-back"
+  ]
+ },
+ "al-schilder-stop-s": {
+  "values": [
+   "regulatory--stop--g1",
+   "regulatory--stop--g2",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "al-schilder-tempo-fett": {
+  "values": [
+   "regulatory--maximum-speed-limit-30--g1",
+   "regulatory--maximum-speed-limit-40--g1",
+   "regulatory--maximum-speed-limit-50--g1",
+   "regulatory--maximum-speed-limit-60--g1",
+   "regulatory--maximum-speed-limit-80--g1"
+  ]
+ },
+ "al-wegweiser-autobahn-schnellstrasse": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "al-leitplanken-flach-ende": {
+  "scene": true
+ },
+ "al-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "al-telefon-domain-al-355": {
+  "skip": true
+ },
+ "al-architektur-wassertanks": {
+  "scene": true
+ },
+ "al-architektur-italienisch": {
+  "scene": true
+ },
+ "al-fahrzeuge-mercedes": {
+  "scene": true
+ },
+ "al-sonstiges-bunker": {
+  "scene": true
+ },
+ "al-landschaft-mediterran-berge": {
+  "scene": true
+ },
+ "al-landschaft-rote-erde": {
+  "scene": true
+ },
+ "al-landschaft-relief-ebenen": {
+  "scene": true
+ },
+ "al-landschaft-theth-gipfel": {
+  "scene": true
+ },
+ "al-landschaft-kelmend-felswand": {
+  "scene": true
+ },
+ "al-landschaft-papingut-steilkante": {
+  "scene": true
+ },
+ "al-landschaft-devoll-flussbett": {
+  "scene": true
+ },
+ "al-landschaft-bucht-halbinsel-insel": {
+  "scene": true
+ },
+ "al-vegetation-kuesten-kiefernwald": {
+  "scene": true
+ },
+ "al-markierungen-doppelte-aussenlinie": {
+  "scene": true
+ },
+ "al-leitplanken-dreifach": {
+  "scene": true
+ },
+ "al-leitplanken-betonbloecke": {
+  "scene": true
+ },
+ "al-leitplanken-beton-gruen": {
+  "scene": true
+ },
+ "al-leitplanken-doppel-flach": {
+  "scene": true
+ },
+ "al-leitplanken-doppel-gebirge": {
+  "scene": true
+ },
+ "al-leitplanken-doppel-zaun": {
+  "scene": true
+ },
+ "al-architektur-burg-huegel": {
+  "scene": true
+ },
+ "al-landschaft-stadt-westhang": {
+  "scene": true
+ },
+ "ar-landschaft-patagonien": {
+  "scene": true
+ },
+ "ar-landschaft-nordwesten": {
+  "scene": true
+ },
+ "ar-kennzeichen": {
+  "scene": true
+ },
+ "ar-markierungen": {
+  "scene": true
+ },
+ "ar-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ar-landschaft": {
+  "scene": true
+ },
+ "as-architektur": {
+  "scene": true
+ },
+ "as-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "as-kennzeichen": {
+  "scene": true
+ },
+ "as-markierungen": {
+  "scene": true
+ },
+ "at-kennzeichen": {
+  "scene": true
+ },
+ "at-markierungen": {
+  "scene": true
+ },
+ "at-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "at-wegweiser": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "at-poller": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "at-landschaft": {
+  "scene": true
+ },
+ "au-masten-southaustralia": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "au-landschaft-westernaustralia": {
+  "scene": true
+ },
+ "au-landschaft-tasmanien": {
+  "scene": true
+ },
+ "au-kennzeichen": {
+  "scene": true
+ },
+ "au-markierungen": {
+  "scene": true
+ },
+ "au-schilder": {
+  "values": [
+   "warning--curve-left--g2",
+   "warning--curve-right--g2",
+   "warning--turn-left--g2",
+   "warning--children--g2",
+   "warning--road-narrows--g2",
+   "regulatory--maximum-speed-limit-50--g1",
+   "regulatory--maximum-speed-limit-60--g1",
+   "regulatory--maximum-speed-limit-80--g1"
+  ]
+ },
+ "au-poller": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "au-landschaft": {
+  "scene": true
+ },
+ "au-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ba-kennzeichen": {
+  "scene": true
+ },
+ "ba-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ba-sonstiges": {
+  "skip": true
+ },
+ "bd-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "bd-markierungen": {
+  "scene": true
+ },
+ "bd-kennzeichen": {
+  "scene": true
+ },
+ "bd-fahrzeuge": {
+  "scene": true
+ },
+ "be-kennzeichen": {
+  "scene": true
+ },
+ "be-markierungen": {
+  "scene": true
+ },
+ "be-strassen": {
+  "scene": true
+ },
+ "be-architektur": {
+  "scene": true
+ },
+ "be-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "bg-kennzeichen": {
+  "scene": true
+ },
+ "bg-markierungen": {
+  "scene": true
+ },
+ "bg-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "bm-architektur": {
+  "scene": true
+ },
+ "bm-markierungen": {
+  "scene": true
+ },
+ "bm-kennzeichen": {
+  "scene": true
+ },
+ "bm-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "bo-landschaft": {
+  "scene": true
+ },
+ "bo-markierungen": {
+  "scene": true
+ },
+ "bo-kennzeichen": {
+  "scene": true
+ },
+ "bo-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "br-landschaft-nordosten": {
+  "scene": true
+ },
+ "br-vegetation-suden": {
+  "scene": true
+ },
+ "br-landschaft-amazonas": {
+  "scene": true
+ },
+ "br-kennzeichen": {
+  "scene": true
+ },
+ "br-markierungen": {
+  "scene": true
+ },
+ "br-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "br-telefon-domain": {
+  "skip": true
+ },
+ "br-landschaft": {
+  "scene": true
+ },
+ "br-masten": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "bt-architektur": {
+  "scene": true
+ },
+ "bt-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "bt-markierungen": {
+  "scene": true
+ },
+ "bt-kennzeichen": {
+  "scene": true
+ },
+ "bw-markierungen": {
+  "scene": true
+ },
+ "bw-kennzeichen": {
+  "scene": true
+ },
+ "bw-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "bw-landschaft": {
+  "scene": true
+ },
+ "ca-kennzeichen-ontario": {
+  "scene": true
+ },
+ "ca-kennzeichen-britishcolumbia": {
+  "scene": true
+ },
+ "ca-landschaft-prarie": {
+  "scene": true
+ },
+ "ca-kennzeichen": {
+  "scene": true
+ },
+ "ca-markierungen": {
+  "scene": true
+ },
+ "ca-schilder": {
+  "values": [
+   "regulatory--stop--g1",
+   "regulatory--stop--g2",
+   "regulatory--maximum-speed-limit-50--g1",
+   "regulatory--maximum-speed-limit-60--g1",
+   "regulatory--maximum-speed-limit-80--g1",
+   "regulatory--maximum-speed-limit-90--g1",
+   "regulatory--maximum-speed-limit-30--g3",
+   "regulatory--maximum-speed-limit-40--g3"
+  ]
+ },
+ "ca-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ca-masten": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "cc-markierungen": {
+  "scene": true
+ },
+ "cc-kennzeichen": {
+  "scene": true
+ },
+ "cc-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ch-kennzeichen": {
+  "scene": true
+ },
+ "ch-markierungen": {
+  "scene": true
+ },
+ "ch-wegweiser": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "ch-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ch-landschaft": {
+  "scene": true
+ },
+ "cl-kennzeichen": {
+  "scene": true
+ },
+ "cl-markierungen": {
+  "scene": true
+ },
+ "cl-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "cl-landschaft": {
+  "scene": true
+ },
+ "co-kennzeichen": {
+  "scene": true
+ },
+ "co-markierungen": {
+  "scene": true
+ },
+ "co-schilder": {
+  "values": [
+   "warning--curve-left--g2",
+   "warning--curve-right--g2",
+   "warning--turn-left--g2",
+   "warning--children--g2",
+   "warning--road-narrows--g2",
+   "warning--roundabout--g2",
+   "warning--traffic-merges-right--g2",
+   "warning--pedestrians-crossing--g4"
+  ]
+ },
+ "co-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "co-landschaft": {
+  "scene": true
+ },
+ "cr-markierungen": {
+  "scene": true
+ },
+ "cr-kennzeichen": {
+  "scene": true
+ },
+ "cr-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "cw-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "cw-markierungen": {
+  "scene": true
+ },
+ "cw-kennzeichen": {
+  "scene": true
+ },
+ "cw-landschaft": {
+  "scene": true
+ },
+ "cx-markierungen": {
+  "scene": true
+ },
+ "cx-kennzeichen": {
+  "scene": true
+ },
+ "cx-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "cz-kennzeichen": {
+  "scene": true
+ },
+ "cz-poller": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "cz-markierungen": {
+  "scene": true
+ },
+ "cz-schilder": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--curve-right--g1",
+   "warning--crossroads--g1",
+   "warning--pedestrians-crossing--g1",
+   "warning--children--g1",
+   "warning--other-danger--g1",
+   "warning--roadworks--g1",
+   "warning--roundabout--g1"
+  ]
+ },
+ "cz-wegweiser": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "cz-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "cz-masten": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "de-kennzeichen-eu-plaketten": {
+  "scene": true
+ },
+ "de-poller-leitpfosten": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "de-markierungen-weiss": {
+  "scene": true
+ },
+ "de-wegweiser-gelb-blau": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "de-schilder-ortstafel": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "de-schilder-warndreieck": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--curve-right--g1",
+   "warning--crossroads--g1",
+   "warning--pedestrians-crossing--g1",
+   "warning--children--g1",
+   "warning--other-danger--g1",
+   "warning--roadworks--g1",
+   "warning--roundabout--g1"
+  ]
+ },
+ "de-schilder-einbahnstrasse": {
+  "values": [
+   "regulatory--one-way-left--g1",
+   "regulatory--one-way-left--g2",
+   "regulatory--one-way-left--g3",
+   "regulatory--one-way-right--g1",
+   "regulatory--one-way-right--g2",
+   "regulatory--one-way-right--g3",
+   "regulatory--one-way-straight--g1"
+  ]
+ },
+ "de-schilder-fussgaenger": {
+  "values": [
+   "information--pedestrians-crossing--g1"
+  ]
+ },
+ "de-schilder-halteverbot-pfeile": {
+  "values": [
+   "regulatory--no-parking--g1",
+   "regulatory--no-parking--g2",
+   "regulatory--no-stopping--g1",
+   "regulatory--no-stopping--g2",
+   "regulatory--no-parking-or-no-stopping--g1"
+  ]
+ },
+ "de-schilder-rueckseite-ral": {
+  "values": [
+   "object--traffic-sign--back",
+   "object--traffic-sign--direction-back"
+  ]
+ },
+ "de-schilder-bushaltestelle-h": {
+  "values": [
+   "information--bus-stop--g1"
+  ]
+ },
+ "de-schilder-kilometerschilder": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--front"
+  ]
+ },
+ "de-sprache-umlaute-sz": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "de-leitplanken-sigma": {
+  "scene": true
+ },
+ "de-telefon-domain-vorwahlen": {
+  "skip": true
+ },
+ "de-masten-weisser-aufkleber": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "de-sonstiges-briefkasten": {
+  "values": [
+   "object--mailbox"
+  ]
+ },
+ "de-fahrzeuge-umweltplakette": {
+  "scene": true
+ },
+ "de-landschaft-windraeder": {
+  "scene": true
+ },
+ "de-landschaft-hoehenprofil": {
+  "scene": true
+ },
+ "de-sonstiges-postleitzahlen": {
+  "skip": true
+ },
+ "de-sonstiges-landeswappen": {
+  "scene": true
+ },
+ "de-sprache-ortsnamen-endungen": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "de-leitplanken-profil-ab": {
+  "scene": true
+ },
+ "de-wegweiser-fahrrad": {
+  "values": [
+   "complementary--bike-route--g1",
+   "object--traffic-sign--direction-front",
+   "object--sign--information"
+  ]
+ },
+ "de-schilder-rueckseite-halterung": {
+  "values": [
+   "object--traffic-sign--back",
+   "object--traffic-sign--direction-back",
+   "object--support--traffic-sign-frame"
+  ]
+ },
+ "de-landschaft-alpen": {
+  "scene": true
+ },
+ "de-vegetation-kiefern-ost": {
+  "scene": true
+ },
+ "de-vegetation-weisse-baumbasen": {
+  "scene": true
+ },
+ "de-landschaft-regensburg-ebene": {
+  "scene": true
+ },
+ "de-vegetation-weinberge": {
+  "scene": true
+ },
+ "de-vegetation-hopfen": {
+  "scene": true
+ },
+ "de-architektur-backstein": {
+  "scene": true
+ },
+ "de-architektur-reetdach": {
+  "scene": true
+ },
+ "de-architektur-schiefer": {
+  "scene": true
+ },
+ "de-architektur-plattenbau": {
+  "scene": true
+ },
+ "de-architektur-umgebinde": {
+  "scene": true
+ },
+ "de-landschaft-sylt": {
+  "scene": true
+ },
+ "de-poller-dunkle-reflektoren": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "de-poller-nrw-kappe": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "de-poller-bayern-holz": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "de-poller-niedersachsen-kstrasse": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "de-poller-ost-scheibe-rotkappe": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "de-poller-brandenburg-sachsen-anhalt-gelb": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "de-poller-rlp-bw-plaketten": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "de-poller-dreieck-pfosten": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "de-schilder-km-regional": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--front"
+  ]
+ },
+ "de-schilder-baum-gruen": {
+  "scene": true
+ },
+ "de-masten-ost-beton": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "de-masten-spitzen-regional": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "de-schilder-grossstadt-strassen": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "de-sprache-sorbisch": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "de-schilder-stadtstaaten-bus": {
+  "values": [
+   "information--bus-stop--g1"
+  ]
+ },
+ "de-sonstiges-stadtstaaten-muell": {
+  "values": [
+   "object--trash-can"
+  ]
+ },
+ "de-masten-koeln-aufkleber": {
+  "values": [
+   "object--street-light"
+  ]
+ },
+ "de-sonstiges-aldi": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement"
+  ]
+ },
+ "dk-kennzeichen": {
+  "scene": true
+ },
+ "dk-markierungen": {
+  "scene": true
+ },
+ "dk-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "dk-landschaft": {
+  "scene": true
+ },
+ "do-kennzeichen": {
+  "scene": true
+ },
+ "do-markierungen": {
+  "scene": true
+ },
+ "do-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ec-markierungen": {
+  "scene": true
+ },
+ "ec-kennzeichen": {
+  "scene": true
+ },
+ "ec-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ee-kennzeichen": {
+  "scene": true
+ },
+ "ee-markierungen": {
+  "scene": true
+ },
+ "ee-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "eg-sonstiges": {
+  "skip": true
+ },
+ "eg-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "es-kennzeichen-eu-e": {
+  "scene": true
+ },
+ "es-poller-gelb-orange": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "es-leitplanken-gelb": {
+  "scene": true
+ },
+ "es-schilder-zebrastreifen-8": {
+  "values": [
+   "information--pedestrians-crossing--g1"
+  ]
+ },
+ "es-schilder-stopp-klein": {
+  "values": [
+   "regulatory--stop--g1",
+   "regulatory--stop--g2"
+  ]
+ },
+ "es-schilder-roter-rand-flach": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--crossroads--g1",
+   "warning--other-danger--g1",
+   "regulatory--maximum-speed-limit-50--g1",
+   "regulatory--maximum-speed-limit-80--g1",
+   "regulatory--no-overtaking--g1",
+   "regulatory--no-entry--g1",
+   "regulatory--yield--g1"
+  ]
+ },
+ "es-chevrons-schwarz-blau": {
+  "values": [
+   "complementary--chevron-left--g1",
+   "complementary--chevron-right--g1",
+   "complementary--chevron-left--g5",
+   "complementary--chevron-right--g5"
+  ]
+ },
+ "es-wegweiser-blau-weiss": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "es-schilder-kilometersteine": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--front"
+  ]
+ },
+ "es-schilder-kilometersteine-formen": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--front"
+  ]
+ },
+ "es-schilder-jagd-caza": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--front"
+  ]
+ },
+ "es-schilder-vado-permanente": {
+  "values": [
+   "regulatory--no-parking--g1",
+   "regulatory--no-parking--g2",
+   "regulatory--no-parking--g5",
+   "object--sign--information"
+  ]
+ },
+ "es-markierungen-gestrichelt": {
+  "scene": true
+ },
+ "es-masten-leiter-franzoesisch": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "es-sprache-spanisch-calle": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "es-telefon-domain-vorwahlen": {
+  "skip": true
+ },
+ "es-landschaft-mediterran-ueberblick": {
+  "scene": true
+ },
+ "es-schilder-jakobsweg": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "object--sign--information"
+  ]
+ },
+ "es-sonstiges-regionalflaggen": {
+  "scene": true
+ },
+ "es-sprache-katalanisch": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "es-sprache-baskisch": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information",
+   "object--sign--store"
+  ]
+ },
+ "es-sprache-galicisch": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information",
+   "object--sign--store"
+  ]
+ },
+ "es-landschaft-gruener-norden": {
+  "scene": true
+ },
+ "es-architektur-schiefer-horreos": {
+  "scene": true
+ },
+ "es-landschaft-pyrenaeen": {
+  "scene": true
+ },
+ "es-landschaft-kastilien-ebenen": {
+  "scene": true
+ },
+ "es-landschaft-aragon-rioja": {
+  "scene": true
+ },
+ "es-landschaft-extremadura-dehesa": {
+  "scene": true
+ },
+ "es-vegetation-oliven-orangen": {
+  "scene": true
+ },
+ "es-vegetation-eukalyptus-kiefern": {
+  "scene": true
+ },
+ "es-landschaft-murcia-alicante": {
+  "scene": true
+ },
+ "es-landschaft-andalusien-spezial": {
+  "scene": true
+ },
+ "es-sonstiges-asturien-spezial": {
+  "values": [
+   "information--bus-stop--g1",
+   "object--trash-can"
+  ]
+ },
+ "es-landschaft-katalonien-ebro-masias": {
+  "scene": true
+ },
+ "es-fahrzeuge-taxis-barcelona": {
+  "scene": true
+ },
+ "es-fahrzeuge-busse-madrid": {
+  "scene": true
+ },
+ "es-schilder-strassenschild-bilbao": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "es-poller-ap15-navarra": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "es-landschaft-balearen": {
+  "scene": true
+ },
+ "es-landschaft-kanaren-vulkan": {
+  "scene": true
+ },
+ "es-poller-kanaren-las-palmas": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "es-architektur-ceuta-melilla": {
+  "scene": true
+ },
+ "fi-kennzeichen-eu-band-fin": {
+  "scene": true
+ },
+ "fi-markierungen-durchgezogene-randlinie": {
+  "scene": true
+ },
+ "fi-markierungen-mittellinien-weiss-gelb": {
+  "scene": true
+ },
+ "fi-poller-schwarz-weiss-reflektor": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "fi-poller-orange-schneestange": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "fi-sprache-doppelbuchstaben-ae-oe": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fi-schilder-strassenschilder-tie-katu": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fi-schilder-gelber-hintergrund": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--curve-right--g1",
+   "warning--crossroads--g1",
+   "warning--other-danger--g1",
+   "regulatory--yield--g1",
+   "regulatory--no-entry--g1",
+   "regulatory--maximum-speed-limit-50--g1",
+   "regulatory--maximum-speed-limit-80--g1"
+  ]
+ },
+ "fi-schilder-gelber-aussenrand": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--crossroads--g1",
+   "warning--other-danger--g1",
+   "regulatory--maximum-speed-limit-50--g1",
+   "regulatory--maximum-speed-limit-80--g1",
+   "regulatory--no-overtaking--g1",
+   "regulatory--no-entry--g1",
+   "regulatory--yield--g1"
+  ]
+ },
+ "fi-schilder-fussgaenger-fuenf-streifen": {
+  "values": [
+   "information--pedestrians-crossing--g1"
+  ]
+ },
+ "fi-wegweiser-blaue-richtungsschilder": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1"
+  ]
+ },
+ "fi-chevrons-schwarz-gelb": {
+  "values": [
+   "complementary--chevron-left--g1",
+   "complementary--chevron-right--g1",
+   "complementary--chevron-left--g5",
+   "complementary--chevron-right--g5"
+  ]
+ },
+ "fi-masten-holzmasten": {
+  "values": [
+   "object--support--utility-pole",
+   "object--street-light"
+  ]
+ },
+ "fi-masten-lampe-mastspitze": {
+  "values": [
+   "object--street-light",
+   "object--support--utility-pole"
+  ]
+ },
+ "fi-schilder-blau-weisse-pfosten": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "fi-vegetation-birken-kiefern": {
+  "scene": true
+ },
+ "fi-landschaft-viele-seen": {
+  "scene": true
+ },
+ "fi-architektur-modern-falunrot": {
+  "scene": true
+ },
+ "fi-schilder-bushaltestellen": {
+  "values": [
+   "information--bus-stop--g1"
+  ]
+ },
+ "fi-sonstiges-supermaerkte-k-s": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement"
+  ]
+ },
+ "fi-wegweiser-strassennummern-regionen": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1"
+  ]
+ },
+ "fi-poller-schneestangen-zwei-reflektoren": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "fi-landschaft-ackerland-kueste": {
+  "scene": true
+ },
+ "fi-landschaft-windraeder-kueste": {
+  "scene": true
+ },
+ "fi-vegetation-verkruemmte-birken": {
+  "scene": true
+ },
+ "fi-sprache-zweisprachig-schwedisch": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "fi-sprache-samisch-zweisprachig": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "fi-sprache-einsprachig-schwedisch": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fi-strassen-roter-asphalt-randlinien": {
+  "scene": true
+ },
+ "fi-kennzeichen-weisse-schilder-blaue-schrift": {
+  "scene": true
+ },
+ "fi-schilder-fussgaenger-vier-streifen": {
+  "values": [
+   "information--pedestrians-crossing--g1"
+  ]
+ },
+ "fi-schilder-bushaltestellen-vierstellig": {
+  "values": [
+   "information--bus-stop--g1"
+  ]
+ },
+ "fi-landschaft-flusstal-grenzstrasse": {
+  "scene": true
+ },
+ "fi-landschaft-gebirge-tundra": {
+  "scene": true
+ },
+ "fi-fahrzeuge-strassenbahnen-gruen-gelb": {
+  "scene": true
+ },
+ "fi-fahrzeuge-strassenbahnen-rot": {
+  "scene": true
+ },
+ "fi-fahrzeuge-busse-blau-weiss-vertikal": {
+  "scene": true
+ },
+ "fi-fahrzeuge-busse-blau-weiss-nysse": {
+  "scene": true
+ },
+ "fi-fahrzeuge-busse-gelb-weisses-heck": {
+  "scene": true
+ },
+ "fi-fahrzeuge-busse-gruen": {
+  "scene": true
+ },
+ "fi-fahrzeuge-busse-rosa-front": {
+  "scene": true
+ },
+ "fi-sonstiges-rote-metallplaketten": {
+  "scene": true
+ },
+ "fi-schilder-blaue-strassenschilder": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fi-schilder-schwarzer-rahmen-grossbuchstaben": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fi-schilder-wappen-blau-gelb": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fi-schilder-wappen-blau-grau-stadtteil": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fo-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fo-kennzeichen": {
+  "scene": true
+ },
+ "fo-markierungen": {
+  "scene": true
+ },
+ "fo-landschaft": {
+  "scene": true
+ },
+ "fr-kennzeichen-blaue-baender": {
+  "scene": true
+ },
+ "fr-sprache-akzente-rue": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-poller-spitz-weiss": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "fr-poller-zwei-ringe": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "fr-poller-keilform": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "fr-poller-rot-weiss-rot": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "fr-masten-leitermast": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "fr-masten-holz-metall": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "fr-masten-blaue-plakette": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "fr-masten-rautenaufsatz": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "fr-wegweiser-d-nummer": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "fr-wegweiser-farben-pfeile": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "fr-schilder-ortseingang": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "fr-schilder-roter-rand": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--crossroads--g1",
+   "warning--other-danger--g1",
+   "regulatory--maximum-speed-limit-50--g1",
+   "regulatory--maximum-speed-limit-80--g1",
+   "regulatory--no-overtaking--g1",
+   "regulatory--no-entry--g1",
+   "regulatory--yield--g1"
+  ]
+ },
+ "fr-schilder-flache-pfosten": {
+  "values": [
+   "object--support--pole",
+   "object--traffic-sign--back"
+  ]
+ },
+ "fr-chevrons-blau": {
+  "values": [
+   "complementary--chevron-left--g1",
+   "complementary--chevron-right--g1",
+   "complementary--chevron-left--g5",
+   "complementary--chevron-right--g5"
+  ]
+ },
+ "fr-schilder-fussgaenger": {
+  "values": [
+   "information--pedestrians-crossing--g1"
+  ]
+ },
+ "fr-sonstiges-kilometerstein": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--front"
+  ]
+ },
+ "fr-markierungen-randlinien": {
+  "scene": true
+ },
+ "fr-markierungen-doppelblock": {
+  "scene": true
+ },
+ "fr-markierungen-lange-striche": {
+  "scene": true
+ },
+ "fr-markierungen-pfeile": {
+  "values": [
+   "marking--discrete--arrow--other"
+  ]
+ },
+ "fr-leitplanken-a-typ": {
+  "scene": true
+ },
+ "fr-architektur-steinhaeuser": {
+  "scene": true
+ },
+ "fr-sonstiges-hausnummern": {
+  "scene": true
+ },
+ "fr-fahrzeuge-automarken": {
+  "scene": true
+ },
+ "fr-telefon-domain-postleitzahl": {
+  "skip": true
+ },
+ "fr-telefon-domain-vorwahl": {
+  "skip": true
+ },
+ "fr-sonstiges-logos": {
+  "values": [
+   "information--bus-stop--g1",
+   "object--traffic-sign--direction-front",
+   "object--traffic-sign--back",
+   "object--sign--information"
+  ]
+ },
+ "fr-sonstiges-senyera": {
+  "scene": true
+ },
+ "fr-strassen-burgunderrot": {
+  "scene": true
+ },
+ "fr-schilder-dunkelgruen": {
+  "values": [
+   "object--traffic-sign--back",
+   "object--traffic-sign--direction-back",
+   "object--support--pole"
+  ]
+ },
+ "fr-schilder-eure-et-loir": {
+  "values": [
+   "object--traffic-sign--back",
+   "object--traffic-sign--direction-back",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-schilder-graugruen": {
+  "values": [
+   "object--traffic-sign--back",
+   "object--traffic-sign--direction-back",
+   "object--support--pole"
+  ]
+ },
+ "fr-schilder-tuerkisgruen": {
+  "values": [
+   "object--traffic-sign--back",
+   "object--traffic-sign--direction-back",
+   "object--support--pole"
+  ]
+ },
+ "fr-schilder-braun": {
+  "values": [
+   "object--traffic-sign--back",
+   "object--traffic-sign--direction-back",
+   "object--support--pole"
+  ]
+ },
+ "fr-wegweiser-weinrot-halterung": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1"
+  ]
+ },
+ "fr-schilder-ortsschild-block": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "fr-wegweiser-vorortnamen": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-leitplanken-naturstein-quader": {
+  "scene": true
+ },
+ "fr-landschaft-topografie": {
+  "scene": true
+ },
+ "fr-vegetation-hecken-hohlwege": {
+  "scene": true
+ },
+ "fr-vegetation-schirmpinien": {
+  "scene": true
+ },
+ "fr-vegetation-strandkiefern-flachland": {
+  "scene": true
+ },
+ "fr-vegetation-weinberge": {
+  "scene": true
+ },
+ "fr-vegetation-sonnenblumen": {
+  "scene": true
+ },
+ "fr-landschaft-windraeder": {
+  "scene": true
+ },
+ "fr-architektur-schieferdaecher": {
+  "scene": true
+ },
+ "fr-architektur-kamine-steinrahmen": {
+  "scene": true
+ },
+ "fr-architektur-sued-ziegel": {
+  "scene": true
+ },
+ "fr-architektur-nord-backstein": {
+  "scene": true
+ },
+ "fr-architektur-orange-backstein": {
+  "scene": true
+ },
+ "fr-architektur-meuliere-stein": {
+  "scene": true
+ },
+ "fr-architektur-riviera-balkone": {
+  "scene": true
+ },
+ "fr-architektur-baskisch-fachwerk": {
+  "scene": true
+ },
+ "fr-architektur-alpen-holz": {
+  "scene": true
+ },
+ "fr-architektur-fachwerk-walmdach": {
+  "scene": true
+ },
+ "fr-sprache-keltisch-straed": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "fr-sprache-gasse-strasse": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-sprache-carriera-carriero": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-sprache-karrika-duenn": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "fr-sprache-endung-u-iu": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "fr-sprache-carrer-cedille": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "fr-sprache-toponymie-fluesse": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "fr-sonstiges-uebersee": {
+  "skip": true
+ },
+ "fr-architektur-mansarddaecher": {
+  "scene": true
+ },
+ "fr-architektur-bunte-gen2-insel": {
+  "scene": true
+ },
+ "fr-vegetation-lavendel": {
+  "scene": true
+ },
+ "fr-landschaft-salzgaerten": {
+  "scene": true
+ },
+ "fr-wegweiser-gruen-blau-bogen": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-wegweiser-kerben-eckbolzen": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-wegweiser-kreuz-unterbrochen": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-wegweiser-zusatz-arrt": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-wegweiser-blaues-m": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-wegweiser-rote-lilie": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "fr-schilder-weinrote-pfosten": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "fr-schilder-azurblau-pfosten": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "fr-leitplanken-duenn-b": {
+  "scene": true
+ },
+ "gb-kennzeichen-weiss-gelb": {
+  "scene": true
+ },
+ "gb-strassen-linksverkehr": {
+  "scene": true
+ },
+ "gb-markierungen-gelbe-randlinien": {
+  "scene": true
+ },
+ "gb-markierungen-lange-striche-katzenaugen": {
+  "scene": true
+ },
+ "gb-poller-schwarz-weiss-rot": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "gb-poller-gelb-verkehrsinsel": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "gb-masten-holzmasten-steigbuegel": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "gb-masten-dreieck-quertraeger": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "gb-masten-gelbe-warnaufkleber": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "gb-chevrons-weiss-auf-schwarz": {
+  "values": [
+   "complementary--chevron-left--g1",
+   "complementary--chevron-right--g1",
+   "complementary--chevron-left--g5",
+   "complementary--chevron-right--g5"
+  ]
+ },
+ "gb-schilder-dreieck-warnschilder": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--curve-right--g1",
+   "warning--crossroads--g1",
+   "warning--pedestrians-crossing--g1",
+   "warning--children--g1",
+   "warning--other-danger--g1",
+   "warning--roadworks--g1",
+   "warning--roundabout--g1"
+  ]
+ },
+ "gb-wegweiser-farben-nummern": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "gb-schilder-niedrige-strassenschilder": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "gb-schilder-give-way": {
+  "values": [
+   "regulatory--yield--g1"
+  ]
+ },
+ "gb-schilder-belisha-leuchten": {
+  "scene": true
+ },
+ "gb-landschaft-eckige-metalltore": {
+  "scene": true
+ },
+ "gb-landschaft-gruene-hecken": {
+  "scene": true
+ },
+ "gb-architektur-reihen-doppelhaeuser": {
+  "scene": true
+ },
+ "gb-architektur-roter-backstein": {
+  "scene": true
+ },
+ "gb-strassen-vorort-sackgassen": {
+  "scene": true
+ },
+ "gb-architektur-schornsteintoepfe": {
+  "scene": true
+ },
+ "gb-architektur-schwarzweiss-fachwerk": {
+  "scene": true
+ },
+ "gb-sonstiges-landesteil-flaggen": {
+  "scene": true
+ },
+ "gb-wegweiser-strassennummern-zonen": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "gb-telefon-domain-vorwahlen": {
+  "skip": true
+ },
+ "gb-sonstiges-muelleimer-stadtnamen": {
+  "values": [
+   "object--trash-can"
+  ]
+ },
+ "gb-landschaft-karge-berge-norden": {
+  "scene": true
+ },
+ "gb-poller-rot-weiss-rund": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "gb-schilder-passing-place-raute": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--front"
+  ]
+ },
+ "gb-sprache-keltisch-ll-w": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "gb-markierungen-araf-fahrbahn": {
+  "values": [
+   "marking--discrete--text--slow",
+   "marking--discrete--text",
+   "marking--discrete--text--other"
+  ]
+ },
+ "gb-sprache-gaelisch-gruen-gelb": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "gb-architektur-granit-sandstein": {
+  "scene": true
+ },
+ "gb-vegetation-keulenlilien-kueste": {
+  "scene": true
+ },
+ "gb-masten-schwarze-aufkleber-gelb": {
+  "values": [
+   "object--street-light"
+  ]
+ },
+ "gb-masten-rundum-warnaufkleber": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "gb-landschaft-felsige-huegel-mauern": {
+  "scene": true
+ },
+ "gb-schilder-roter-bezirk-postleitzahl": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "gb-schilder-blaue-strassenschilder": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "gb-schilder-gruener-zusatztext": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "gb-schilder-schwarz-weisse-schrift": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "gb-masten-gelbes-klebeband-farbe": {
+  "values": [
+   "object--street-light",
+   "object--support--pole",
+   "object--support--utility-pole"
+  ]
+ },
+ "gb-schilder-twentys-plenty-gruen": {
+  "values": [
+   "regulatory--maximum-speed-limit-20--g1",
+   "regulatory--speed-limit-zone--g1"
+  ]
+ },
+ "gb-sonstiges-ueberseegebiete-streaks": {
+  "skip": true
+ },
+ "gh-kennzeichen": {
+  "scene": true
+ },
+ "gh-markierungen": {
+  "scene": true
+ },
+ "gh-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "gh-landschaft": {
+  "scene": true
+ },
+ "gi-kennzeichen": {
+  "scene": true
+ },
+ "gi-markierungen": {
+  "scene": true
+ },
+ "gi-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--phone-booth"
+  ]
+ },
+ "gl-architektur": {
+  "scene": true
+ },
+ "gl-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "gl-sonstiges": {
+  "skip": true
+ },
+ "gr-kennzeichen": {
+  "scene": true
+ },
+ "gr-markierungen": {
+  "scene": true
+ },
+ "gr-schilder": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--curve-right--g1",
+   "warning--crossroads--g1",
+   "warning--pedestrians-crossing--g1",
+   "warning--children--g1",
+   "warning--other-danger--g1",
+   "warning--roadworks--g1",
+   "warning--roundabout--g1"
+  ]
+ },
+ "gr-sprache": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information",
+   "object--sign--store",
+   "object--sign--advertisement"
+  ]
+ },
+ "gr-wegweiser": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "gr-vegetation": {
+  "scene": true
+ },
+ "gt-kennzeichen": {
+  "scene": true
+ },
+ "gt-markierungen": {
+  "scene": true
+ },
+ "gt-sprache": {
+  "values": [
+   "regulatory--stop--g1",
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information"
+  ]
+ },
+ "gt-fahrzeuge": {
+  "scene": true
+ },
+ "gt-landschaft": {
+  "scene": true
+ },
+ "gu-kennzeichen": {
+  "scene": true
+ },
+ "gu-markierungen": {
+  "scene": true
+ },
+ "gu-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "hk-kennzeichen": {
+  "scene": true
+ },
+ "hk-markierungen": {
+  "scene": true
+ },
+ "hk-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "hr-kennzeichen": {
+  "scene": true
+ },
+ "hr-markierungen": {
+  "scene": true
+ },
+ "hr-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "hu-kennzeichen": {
+  "scene": true
+ },
+ "hu-markierungen": {
+  "scene": true
+ },
+ "hu-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "hu-masten": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "hu-landschaft": {
+  "scene": true
+ },
+ "id-kennzeichen": {
+  "scene": true
+ },
+ "id-markierungen": {
+  "scene": true
+ },
+ "id-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "id-fahrzeuge": {
+  "scene": true
+ },
+ "ie-kennzeichen": {
+  "scene": true
+ },
+ "ie-markierungen": {
+  "scene": true
+ },
+ "ie-schilder": {
+  "values": [
+   "warning--curve-left--g2",
+   "warning--curve-right--g2",
+   "warning--turn-left--g2",
+   "warning--children--g2",
+   "warning--road-narrows--g2",
+   "warning--roundabout--g2",
+   "warning--traffic-merges-right--g2",
+   "warning--pedestrians-crossing--g4"
+  ]
+ },
+ "ie-wegweiser": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1"
+  ]
+ },
+ "ie-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "il-kennzeichen": {
+  "scene": true
+ },
+ "il-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "il-strassen": {
+  "scene": true
+ },
+ "il-markierungen": {
+  "scene": true
+ },
+ "im-kennzeichen": {
+  "scene": true
+ },
+ "im-markierungen": {
+  "scene": true
+ },
+ "im-sprache": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "in-kennzeichen": {
+  "scene": true
+ },
+ "in-markierungen": {
+  "scene": true
+ },
+ "in-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "in-fahrzeuge": {
+  "scene": true
+ },
+ "is-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "is-kennzeichen": {
+  "scene": true
+ },
+ "is-markierungen": {
+  "scene": true
+ },
+ "is-schilder": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--curve-right--g1",
+   "warning--crossroads--g1",
+   "warning--pedestrians-crossing--g1",
+   "warning--children--g1",
+   "warning--other-danger--g1",
+   "warning--roadworks--g1",
+   "warning--roundabout--g1"
+  ]
+ },
+ "is-landschaft": {
+  "scene": true
+ },
+ "it-kennzeichen": {
+  "scene": true
+ },
+ "it-poller-dreieck-schwarz": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "it-markierungen": {
+  "scene": true
+ },
+ "it-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "it-landschaft-huegel-taeler": {
+  "scene": true
+ },
+ "it-architektur": {
+  "scene": true
+ },
+ "it-masten-rundbeton": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "it-masten-holz-aufkleber": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "it-masten-dreizack-beton": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "it-leitplanken-doppelt": {
+  "scene": true
+ },
+ "it-leitplanken-roter-reflektor": {
+  "scene": true
+ },
+ "it-leitplanken-flaches-ende": {
+  "scene": true
+ },
+ "it-schilder-rueckseite-schwarz": {
+  "values": [
+   "object--traffic-sign--back",
+   "object--traffic-sign--direction-back"
+  ]
+ },
+ "it-wegweiser": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "it-schilder-kilometerstein": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--front"
+  ]
+ },
+ "it-schilder-strassennummern": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "it-chevrons-weiss-schwarz": {
+  "values": [
+   "complementary--chevron-left--g1",
+   "complementary--chevron-right--g1",
+   "complementary--chevron-left--g5",
+   "complementary--chevron-right--g5"
+  ]
+ },
+ "it-schilder-strassennamen-blauer-rand": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "it-schilder-fussgaenger-fuenf-streifen": {
+  "values": [
+   "information--pedestrians-crossing--g1"
+  ]
+ },
+ "it-schilder-passo-carrabile": {
+  "values": [
+   "regulatory--no-parking--g1",
+   "regulatory--no-parking--g2",
+   "regulatory--no-parking--g5",
+   "object--sign--information"
+  ]
+ },
+ "it-telefon-vorwahlen": {
+  "skip": true
+ },
+ "it-sonstiges-regionalflaggen": {
+  "scene": true
+ },
+ "it-sprache-zweisprachig-deutsch": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "it-sprache-zweisprachig-franzoesisch": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "it-landschaft-flache-ebene-dunst": {
+  "scene": true
+ },
+ "it-landschaft-oliven-rote-erde": {
+  "scene": true
+ },
+ "it-landschaft-hohes-gebirge-taeler": {
+  "scene": true
+ },
+ "it-landschaft-trocken-huegelig-felsen": {
+  "scene": true
+ },
+ "it-landschaft-graue-granitfelsen": {
+  "scene": true
+ },
+ "it-vegetation-kakteen-sueden": {
+  "scene": true
+ },
+ "it-vegetation-zitrusplantagen": {
+  "scene": true
+ },
+ "it-vegetation-reisfelder": {
+  "scene": true
+ },
+ "it-architektur-unverputzter-backstein": {
+  "scene": true
+ },
+ "it-architektur-weiss-holz-gebirge": {
+  "scene": true
+ },
+ "it-architektur-grauer-bruchstein": {
+  "scene": true
+ },
+ "it-architektur-geschlossene-holzlaeden": {
+  "scene": true
+ },
+ "it-architektur-helle-flachdachhaeuser": {
+  "scene": true
+ },
+ "it-architektur-kegeldaecher-stein": {
+  "scene": true
+ },
+ "it-sprache-zweisprachig-slowenisch": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "it-landschaft-grosser-vulkan-osten": {
+  "scene": true
+ },
+ "it-landschaft-vulkan-kuestenebene": {
+  "scene": true
+ },
+ "it-architektur-kanaele-statt-strassen": {
+  "scene": true
+ },
+ "it-landschaft-bergumrahmte-ebene-raster": {
+  "scene": true
+ },
+ "it-landschaft-schwarze-vulkanmauern-flechten": {
+  "scene": true
+ },
+ "it-landschaft-vulkaninseln-weisse-villen": {
+  "scene": true
+ },
+ "it-landschaft-zwillingsvulkane-tal": {
+  "scene": true
+ },
+ "it-landschaft-weisser-streifen-vulkanhang": {
+  "scene": true
+ },
+ "it-landschaft-nichtvulkanische-insel-felskamm": {
+  "scene": true
+ },
+ "je-kennzeichen": {
+  "scene": true
+ },
+ "je-markierungen": {
+  "scene": true
+ },
+ "je-sprache": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "jo-kennzeichen": {
+  "scene": true
+ },
+ "jo-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "jo-architektur": {
+  "scene": true
+ },
+ "jo-markierungen": {
+  "scene": true
+ },
+ "jp-kennzeichen": {
+  "scene": true
+ },
+ "jp-markierungen": {
+  "scene": true
+ },
+ "jp-schilder": {
+  "values": [
+   "regulatory--stop--g2",
+   "regulatory--stop--g1",
+   "warning--curve-left--g2",
+   "warning--curve-right--g2",
+   "warning--children--g2",
+   "warning--pedestrians-crossing--g4",
+   "warning--other-danger--g1"
+  ]
+ },
+ "jp-masten": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "jp-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ke-kennzeichen": {
+  "scene": true
+ },
+ "ke-markierungen": {
+  "scene": true
+ },
+ "ke-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ke-landschaft": {
+  "scene": true
+ },
+ "kg-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "kg-markierungen": {
+  "scene": true
+ },
+ "kg-kennzeichen": {
+  "scene": true
+ },
+ "kg-landschaft": {
+  "scene": true
+ },
+ "kh-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "kh-markierungen": {
+  "scene": true
+ },
+ "kh-kennzeichen": {
+  "scene": true
+ },
+ "kh-landschaft": {
+  "scene": true
+ },
+ "kr-kennzeichen": {
+  "scene": true
+ },
+ "kr-markierungen": {
+  "scene": true
+ },
+ "kr-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "kz-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "kz-kennzeichen": {
+  "scene": true
+ },
+ "kz-markierungen": {
+  "scene": true
+ },
+ "kz-landschaft": {
+  "scene": true
+ },
+ "la-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "la-markierungen": {
+  "scene": true
+ },
+ "la-kennzeichen": {
+  "scene": true
+ },
+ "la-landschaft": {
+  "scene": true
+ },
+ "lb-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "lb-sonstiges": {
+  "skip": true
+ },
+ "li-kennzeichen": {
+  "scene": true
+ },
+ "li-markierungen": {
+  "scene": true
+ },
+ "li-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "lk-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "lk-kennzeichen": {
+  "scene": true
+ },
+ "lk-markierungen": {
+  "scene": true
+ },
+ "lk-fahrzeuge": {
+  "scene": true
+ },
+ "ls-landschaft": {
+  "scene": true
+ },
+ "ls-markierungen": {
+  "scene": true
+ },
+ "ls-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ls-kennzeichen": {
+  "scene": true
+ },
+ "lt-kennzeichen": {
+  "scene": true
+ },
+ "lt-markierungen": {
+  "scene": true
+ },
+ "lt-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "lu-kennzeichen": {
+  "scene": true
+ },
+ "lu-markierungen": {
+  "scene": true
+ },
+ "lu-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "lv-kennzeichen": {
+  "scene": true
+ },
+ "lv-markierungen": {
+  "scene": true
+ },
+ "lv-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "mc-kennzeichen": {
+  "scene": true
+ },
+ "mc-markierungen": {
+  "scene": true
+ },
+ "mc-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "me-kennzeichen": {
+  "scene": true
+ },
+ "me-markierungen": {
+  "scene": true
+ },
+ "me-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "mg-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "mg-sonstiges": {
+  "skip": true
+ },
+ "mk-kennzeichen": {
+  "scene": true
+ },
+ "mk-markierungen": {
+  "scene": true
+ },
+ "mk-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "mn-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "mn-landschaft": {
+  "scene": true
+ },
+ "mn-markierungen": {
+  "scene": true
+ },
+ "mn-kennzeichen": {
+  "scene": true
+ },
+ "mo-kennzeichen": {
+  "scene": true
+ },
+ "mo-markierungen": {
+  "scene": true
+ },
+ "mo-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "mp-kennzeichen": {
+  "scene": true
+ },
+ "mp-markierungen": {
+  "scene": true
+ },
+ "mp-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "mt-kennzeichen": {
+  "scene": true
+ },
+ "mt-markierungen": {
+  "scene": true
+ },
+ "mt-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "mt-architektur": {
+  "scene": true
+ },
+ "mx-landschaft-bajacalifornia": {
+  "scene": true
+ },
+ "mx-landschaft-yucatan": {
+  "scene": true
+ },
+ "mx-kennzeichen": {
+  "scene": true
+ },
+ "mx-markierungen": {
+  "scene": true
+ },
+ "mx-schilder": {
+  "values": [
+   "regulatory--stop--g1",
+   "regulatory--stop--g2",
+   "warning--road-bump--g1",
+   "warning--road-bump--g2"
+  ]
+ },
+ "mx-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "mx-architektur": {
+  "scene": true
+ },
+ "my-kennzeichen": {
+  "scene": true
+ },
+ "my-markierungen": {
+  "scene": true
+ },
+ "my-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "my-vegetation": {
+  "scene": true
+ },
+ "ng-kennzeichen": {
+  "scene": true
+ },
+ "ng-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ng-markierungen": {
+  "scene": true
+ },
+ "nl-kennzeichen": {
+  "scene": true
+ },
+ "nl-markierungen": {
+  "values": [
+   "marking--discrete--give-way-row",
+   "marking--discrete--give-way-single"
+  ]
+ },
+ "nl-strassen": {
+  "scene": true
+ },
+ "nl-landschaft": {
+  "scene": true
+ },
+ "nl-architektur": {
+  "scene": true
+ },
+ "nl-masten": {
+  "scene": true
+ },
+ "nl-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "nl-wegweiser": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1",
+   "complementary--bike-route--g1"
+  ]
+ },
+ "no-kennzeichen-weiss-flagge": {
+  "scene": true
+ },
+ "no-kennzeichen-gruen-nutzfahrzeuge": {
+  "scene": true
+ },
+ "no-markierungen-gelb-weiss-punkte": {
+  "scene": true
+ },
+ "no-poller-weiss-schwarzes-band": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "no-poller-schneestangen": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "no-leitplanken-holzpfosten": {
+  "scene": true
+ },
+ "no-schilder-weiss-roter-rand": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--curve-right--g1",
+   "warning--crossroads--g1",
+   "warning--pedestrians-crossing--g1",
+   "warning--children--g1",
+   "warning--other-danger--g1",
+   "warning--roadworks--g1",
+   "warning--roundabout--g1"
+  ]
+ },
+ "no-schilder-baustelle-gelb": {
+  "values": [
+   "warning--roadworks--g1",
+   "warning--roadworks--g3",
+   "warning--detour-or-construction-ahead--g1",
+   "object--traffic-sign--temporary-front"
+  ]
+ },
+ "no-schilder-fussgaenger": {
+  "values": [
+   "information--pedestrians-crossing--g1"
+  ]
+ },
+ "no-schilder-ausweichstelle-m": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--front"
+  ]
+ },
+ "no-schilder-bushaltestelle": {
+  "values": [
+   "information--bus-stop--g1"
+  ]
+ },
+ "no-schilder-sone-tempolimit": {
+  "values": [
+   "regulatory--speed-limit-zone--g1",
+   "regulatory--maximum-speed-limit-30--g1",
+   "regulatory--maximum-speed-limit-40--g1",
+   "regulatory--end-of-speed-limit-zone--g1"
+  ]
+ },
+ "no-schilder-vier-bolzen": {
+  "values": [
+   "information--pedestrians-crossing--g1",
+   "information--parking--g1",
+   "regulatory--one-way-straight--g1",
+   "object--traffic-sign--front",
+   "object--sign--information"
+  ]
+ },
+ "no-wegweiser-gelb-schwarz": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1"
+  ]
+ },
+ "no-wegweiser-strassenschild-mittig": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "no-wegweiser-entfernung-r-f": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "no-wegweiser-nummern-nord-sued": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1"
+  ]
+ },
+ "no-chevrons-gelb-schwarz": {
+  "values": [
+   "complementary--chevron-left--g1",
+   "complementary--chevron-right--g1",
+   "complementary--chevron-left--g5",
+   "complementary--chevron-right--g5"
+  ]
+ },
+ "no-masten-holz-kappe-bolzen": {
+  "values": [
+   "object--support--utility-pole",
+   "object--street-light"
+  ]
+ },
+ "no-sprache-sonderzeichen": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "no-sprache-strassennamen": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "no-architektur-holzhaeuser": {
+  "scene": true
+ },
+ "no-architektur-grasdaecher": {
+  "scene": true
+ },
+ "no-landschaft-fjorde-berge": {
+  "scene": true
+ },
+ "no-sprache-samisch-zweisprachig": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "no-vegetation-adlerfarn": {
+  "scene": true
+ },
+ "no-vegetation-fichten-kiefern": {
+  "scene": true
+ },
+ "no-vegetation-eichen-ahorne": {
+  "scene": true
+ },
+ "no-vegetation-leuchtendes-moos": {
+  "scene": true
+ },
+ "no-landschaft-ackerland-suedosten": {
+  "scene": true
+ },
+ "no-landschaft-ackerland-trondheim": {
+  "scene": true
+ },
+ "no-landschaft-ackerland-jaeren": {
+  "scene": true
+ },
+ "no-landschaft-tiefe-fjorde": {
+  "scene": true
+ },
+ "no-landschaft-gipfel-inseln": {
+  "scene": true
+ },
+ "no-landschaft-birken-hochebene": {
+  "scene": true
+ },
+ "no-landschaft-karges-hochland": {
+  "scene": true
+ },
+ "no-landschaft-felskueste-kiefern": {
+  "scene": true
+ },
+ "no-landschaft-norden-kuestengras": {
+  "scene": true
+ },
+ "no-architektur-weisse-holzhaeuser": {
+  "scene": true
+ },
+ "no-poller-schwarze-schneestangen": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "no-masten-polplatten-suedosten": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "no-leitplanken-rostig-kueste": {
+  "scene": true
+ },
+ "no-masten-rote-streifen-laterne": {
+  "values": [
+   "object--street-light"
+  ]
+ },
+ "no-sonstiges-gruene-hydranten": {
+  "values": [
+   "object--fire-hydrant"
+  ]
+ },
+ "no-landschaft-feucht-neblig-birken": {
+  "scene": true
+ },
+ "no-sprache-kyrillisch-grenze": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1"
+  ]
+ },
+ "no-architektur-dichte-holzstadt": {
+  "scene": true
+ },
+ "no-sonstiges-eisbaer-inseln": {
+  "values": [
+   "warning--other-danger--g1",
+   "object--traffic-sign--front"
+  ]
+ },
+ "nz-kennzeichen": {
+  "scene": true
+ },
+ "nz-markierungen": {
+  "scene": true
+ },
+ "nz-schilder": {
+  "values": [
+   "warning--curve-left--g2",
+   "warning--curve-right--g2",
+   "warning--turn-left--g2",
+   "warning--children--g2",
+   "warning--road-narrows--g2",
+   "warning--roundabout--g2",
+   "warning--traffic-merges-right--g2",
+   "warning--pedestrians-crossing--g4"
+  ]
+ },
+ "nz-poller": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "nz-landschaft": {
+  "scene": true
+ },
+ "nz-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "om-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "om-sonstiges": {
+  "skip": true
+ },
+ "pa-markierungen": {
+  "scene": true
+ },
+ "pa-kennzeichen": {
+  "scene": true
+ },
+ "pa-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "pe-kennzeichen": {
+  "scene": true
+ },
+ "pe-markierungen": {
+  "scene": true
+ },
+ "pe-landschaft": {
+  "scene": true
+ },
+ "pe-fahrzeuge": {
+  "scene": true
+ },
+ "pe-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ph-kennzeichen": {
+  "scene": true
+ },
+ "ph-markierungen": {
+  "scene": true
+ },
+ "ph-fahrzeuge": {
+  "scene": true
+ },
+ "ph-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "pl-kennzeichen": {
+  "scene": true
+ },
+ "pl-poller": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "pl-masten-loecher": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "pl-markierungen": {
+  "scene": true
+ },
+ "pl-leitplanken": {
+  "scene": true
+ },
+ "pl-schilder": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--curve-right--g1",
+   "warning--crossroads--g1",
+   "warning--pedestrians-crossing--g1",
+   "warning--children--g1",
+   "warning--other-danger--g1",
+   "warning--roadworks--g1",
+   "warning--roundabout--g1"
+  ]
+ },
+ "pl-schilder-verbot": {
+  "values": [
+   "regulatory--no-entry--g1",
+   "regulatory--no-overtaking--g1",
+   "regulatory--no-parking--g1",
+   "regulatory--no-stopping--g1",
+   "regulatory--maximum-speed-limit-50--g1",
+   "regulatory--maximum-speed-limit-70--g1",
+   "regulatory--no-heavy-goods-vehicles--g1",
+   "regulatory--no-turns--g1"
+  ]
+ },
+ "pl-schilder-fussgaenger": {
+  "values": [
+   "information--pedestrians-crossing--g1"
+  ]
+ },
+ "pl-wegweiser-gruen": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "pl-wegweiser": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "pl-schilder-ortsschild": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "pl-chevrons": {
+  "values": [
+   "complementary--chevron-left--g1",
+   "complementary--chevron-right--g1",
+   "complementary--chevron-left--g5",
+   "complementary--chevron-right--g5"
+  ]
+ },
+ "pl-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "pl-landschaft-flach": {
+  "scene": true
+ },
+ "pl-strassen-baumalleen": {
+  "scene": true
+ },
+ "pl-strassen-gehwege": {
+  "scene": true
+ },
+ "pl-architektur": {
+  "scene": true
+ },
+ "pl-sonstiges-bildstoecke": {
+  "scene": true
+ },
+ "pl-wegweiser-dreistellig": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1"
+  ]
+ },
+ "pl-telefon-vorwahlen": {
+  "skip": true
+ },
+ "pl-sprache-ortsnamen": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "pl-schilder-zweisprachig": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--end-of-built-up-area--g3",
+   "object--sign--information"
+  ]
+ },
+ "pl-landschaft-sueden": {
+  "scene": true
+ },
+ "pl-architektur-holzhaeuser": {
+  "scene": true
+ },
+ "pl-vegetation-obstgaerten": {
+  "scene": true
+ },
+ "pl-masten-gelb": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "pl-masten-schwarz": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "pl-masten-weiss": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "pl-masten-laternen": {
+  "values": [
+   "object--street-light",
+   "object--support--utility-pole"
+  ]
+ },
+ "pl-landschaft-tatra": {
+  "scene": true
+ },
+ "pl-architektur-danzig": {
+  "scene": true
+ },
+ "pl-strassen-hel": {
+  "scene": true
+ },
+ "pl-schilder-bialystok": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "pl-schilder-szczecin": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "pl-schilder-poznan": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "pr-schilder": {
+  "values": [
+   "regulatory--stop--g1",
+   "regulatory--stop--g2",
+   "warning--curve-left--g2",
+   "warning--curve-right--g2",
+   "regulatory--maximum-speed-limit-35--g2"
+  ]
+ },
+ "pr-kennzeichen": {
+  "scene": true
+ },
+ "pr-markierungen": {
+  "scene": true
+ },
+ "pr-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ps-kennzeichen": {
+  "scene": true
+ },
+ "ps-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ps-markierungen": {
+  "scene": true
+ },
+ "pt-kennzeichen": {
+  "scene": true
+ },
+ "pt-markierungen": {
+  "scene": true
+ },
+ "pt-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "pt-vegetation": {
+  "scene": true
+ },
+ "pt-strassen": {
+  "scene": true
+ },
+ "qa-kennzeichen": {
+  "scene": true
+ },
+ "qa-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "qa-markierungen": {
+  "scene": true
+ },
+ "re-kennzeichen": {
+  "scene": true
+ },
+ "re-markierungen": {
+  "scene": true
+ },
+ "re-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ro-kennzeichen": {
+  "scene": true
+ },
+ "ro-markierungen": {
+  "scene": true
+ },
+ "ro-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ro-masten": {
+  "values": [
+   "object--support--utility-pole",
+   "object--street-light"
+  ]
+ },
+ "rs-kennzeichen": {
+  "scene": true
+ },
+ "rs-markierungen": {
+  "scene": true
+ },
+ "rs-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ru-kennzeichen-weiss": {
+  "scene": true
+ },
+ "ru-kennzeichen-regionscodes": {
+  "scene": true
+ },
+ "ru-sprache-kyrillisch": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ru-sprache-ulitsa-gorod": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front",
+   "object--sign--store"
+  ]
+ },
+ "ru-poller-drei-typen": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "ru-poller-duenn-osten": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "ru-poller-kreuzungen": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "ru-strassen-breite-kreuzungen": {
+  "scene": true
+ },
+ "ru-schilder-schwarzer-fuss": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "ru-masten-beton-viereckig": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "ru-masten-stuetzbloecke": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "ru-masten-streifen-schilder": {
+  "values": [
+   "object--support--utility-pole",
+   "object--support--pole"
+  ]
+ },
+ "ru-schilder-fussgaenger": {
+  "values": [
+   "information--pedestrians-crossing--g1"
+  ]
+ },
+ "ru-markierungen-zebrastreifen": {
+  "values": [
+   "marking--discrete--crosswalk-zebra"
+  ]
+ },
+ "ru-leitplanken-schwarz-weiss": {
+  "scene": true
+ },
+ "ru-architektur-plattenbau": {
+  "scene": true
+ },
+ "ru-architektur-holzhaeuser": {
+  "scene": true
+ },
+ "ru-architektur-fensterrahmen": {
+  "scene": true
+ },
+ "ru-sonstiges-oberirdische-rohre": {
+  "scene": true
+ },
+ "ru-vegetation-birken": {
+  "scene": true
+ },
+ "ru-landschaft-taiga": {
+  "scene": true
+ },
+ "ru-vegetation-riesenpestwurz": {
+  "scene": true
+ },
+ "ru-vegetation-baerenklau": {
+  "scene": true
+ },
+ "ru-vegetation-weidenroeschen": {
+  "scene": true
+ },
+ "ru-vegetation-sonnenblumen": {
+  "scene": true
+ },
+ "ru-vegetation-lupinen": {
+  "scene": true
+ },
+ "ru-vegetation-grenzbaeume": {
+  "scene": true
+ },
+ "ru-vegetation-eichenallee": {
+  "scene": true
+ },
+ "ru-vegetation-laerchen-allee": {
+  "scene": true
+ },
+ "ru-vegetation-palmen": {
+  "scene": true
+ },
+ "ru-landschaft-sand-und-roter-boden": {
+  "scene": true
+ },
+ "ru-landschaft-kamtschatka": {
+  "scene": true
+ },
+ "ru-landschaft-jakutien-kolyma": {
+  "scene": true
+ },
+ "ru-landschaft-primorje": {
+  "scene": true
+ },
+ "ru-landschaft-burjatien-baikal": {
+  "scene": true
+ },
+ "ru-landschaft-altai-tuwa": {
+  "scene": true
+ },
+ "ru-landschaft-tundra-und-felsen": {
+  "scene": true
+ },
+ "ru-landschaft-omsk": {
+  "scene": true
+ },
+ "ru-landschaft-kaspische-steppe": {
+  "scene": true
+ },
+ "ru-landschaft-kaukasus": {
+  "scene": true
+ },
+ "ru-telefon-domain-vorwahlen": {
+  "skip": true
+ },
+ "ru-sonstiges-bushaltestellen": {
+  "scene": true
+ },
+ "ru-fahrzeuge-fernerosten": {
+  "scene": true
+ },
+ "ru-schilder-schwarzer-sockel-sueden": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "ru-schilder-kantenclips": {
+  "values": [
+   "object--traffic-sign--front",
+   "object--traffic-sign--back",
+   "information--pedestrians-crossing--g1",
+   "regulatory--stop--g1",
+   "warning--other-danger--g1"
+  ]
+ },
+ "ru-markierungen-randlinien-gestrichelt": {
+  "scene": true
+ },
+ "ru-strassen-betonplatten": {
+  "scene": true
+ },
+ "ru-sprache-minderheiten": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "ru-wegweiser-latein-und-braun": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "ru-wegweiser-staedteschilder": {
+  "values": [
+   "object--sign--information",
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1"
+  ]
+ },
+ "ru-architektur-backstein-und-kalkstein": {
+  "scene": true
+ },
+ "ru-architektur-moscheen": {
+  "scene": true
+ },
+ "ru-architektur-gruene-daecher": {
+  "scene": true
+ },
+ "ru-architektur-nordische-fundamente": {
+  "scene": true
+ },
+ "ru-strassen-kopfsteinpflaster": {
+  "scene": true
+ },
+ "ru-masten-regionale-farben": {
+  "values": [
+   "object--support--utility-pole",
+   "object--street-light"
+  ]
+ },
+ "ru-masten-ausleger-und-gitter": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "ru-poller-graues-rechteck": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "ru-schilder-regionale-halterungen": {
+  "values": [
+   "information--pedestrians-crossing--g1",
+   "object--support--traffic-sign-frame",
+   "object--traffic-sign--front"
+  ]
+ },
+ "ru-leitplanken-regionale-zaeune": {
+  "scene": true
+ },
+ "rw-markierungen": {
+  "scene": true
+ },
+ "rw-kennzeichen": {
+  "scene": true
+ },
+ "rw-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "rw-landschaft": {
+  "scene": true
+ },
+ "se-kennzeichen": {
+  "scene": true
+ },
+ "se-markierungen": {
+  "scene": true
+ },
+ "se-schilder": {
+  "values": [
+   "warning--curve-left--g1",
+   "warning--curve-right--g1",
+   "warning--crossroads--g1",
+   "warning--pedestrians-crossing--g1",
+   "warning--children--g1",
+   "warning--other-danger--g1",
+   "warning--roadworks--g1",
+   "warning--roundabout--g1"
+  ]
+ },
+ "se-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "se-architektur": {
+  "scene": true
+ },
+ "se-poller": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "sg-kennzeichen": {
+  "scene": true
+ },
+ "sg-markierungen": {
+  "scene": true
+ },
+ "sg-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "si-kennzeichen": {
+  "scene": true
+ },
+ "si-markierungen": {
+  "scene": true
+ },
+ "si-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "sk-kennzeichen": {
+  "scene": true
+ },
+ "sk-markierungen": {
+  "scene": true
+ },
+ "sk-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "sk-poller": {
+  "values": [
+   "object--support--pole"
+  ]
+ },
+ "sk-landschaft": {
+  "scene": true
+ },
+ "sm-kennzeichen": {
+  "scene": true
+ },
+ "sm-markierungen": {
+  "scene": true
+ },
+ "sm-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "sn-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "sn-landschaft": {
+  "scene": true
+ },
+ "sn-markierungen": {
+  "scene": true
+ },
+ "sn-kennzeichen": {
+  "scene": true
+ },
+ "st-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "st-sonstiges": {
+  "skip": true
+ },
+ "sz-landschaft": {
+  "scene": true
+ },
+ "sz-markierungen": {
+  "scene": true
+ },
+ "sz-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "sz-kennzeichen": {
+  "scene": true
+ },
+ "th-kennzeichen": {
+  "scene": true
+ },
+ "th-markierungen": {
+  "scene": true
+ },
+ "th-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "th-masten": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "tn-kennzeichen": {
+  "scene": true
+ },
+ "tn-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "tn-architektur": {
+  "scene": true
+ },
+ "tn-markierungen": {
+  "scene": true
+ },
+ "tr-kennzeichen": {
+  "scene": true
+ },
+ "tr-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "tr-markierungen": {
+  "scene": true
+ },
+ "tw-kennzeichen": {
+  "scene": true
+ },
+ "tw-markierungen": {
+  "scene": true
+ },
+ "tw-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "tw-fahrzeuge": {
+  "scene": true
+ },
+ "ua-kennzeichen": {
+  "scene": true
+ },
+ "ua-markierungen": {
+  "scene": true
+ },
+ "ua-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ug-kennzeichen": {
+  "scene": true
+ },
+ "ug-markierungen": {
+  "scene": true
+ },
+ "ug-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "ug-fahrzeuge": {
+  "scene": true
+ },
+ "us-kennzeichen-kalifornien": {
+  "scene": true
+ },
+ "us-markierungen-kalifornien": {
+  "scene": true
+ },
+ "us-wegweiser-texas": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "object--sign--information"
+  ]
+ },
+ "us-kennzeichen-newyork": {
+  "scene": true
+ },
+ "us-kennzeichen-florida": {
+  "scene": true
+ },
+ "us-landschaft-sudwesten": {
+  "scene": true
+ },
+ "us-landschaft-mittlererwesten": {
+  "scene": true
+ },
+ "us-landschaft-hawaii": {
+  "scene": true
+ },
+ "us-kennzeichen": {
+  "scene": true
+ },
+ "us-markierungen": {
+  "scene": true
+ },
+ "us-schilder": {
+  "values": [
+   "warning--curve-left--g2",
+   "warning--curve-right--g2",
+   "warning--turn-left--g2",
+   "warning--children--g2",
+   "regulatory--maximum-speed-limit-25--g2",
+   "regulatory--maximum-speed-limit-35--g2",
+   "regulatory--maximum-speed-limit-30--g3",
+   "regulatory--maximum-speed-limit-40--g3"
+  ]
+ },
+ "us-wegweiser": {
+  "values": [
+   "object--traffic-sign--direction-front",
+   "information--general-directions--g1",
+   "information--highway-exit--g1",
+   "information--highway-interchange--g1"
+  ]
+ },
+ "us-masten": {
+  "values": [
+   "object--support--utility-pole"
+  ]
+ },
+ "us-chevrons": {
+  "values": [
+   "complementary--chevron-left--g1",
+   "complementary--chevron-right--g1",
+   "complementary--chevron-left--g5",
+   "complementary--chevron-right--g5"
+  ]
+ },
+ "us-sprache": {
+  "values": [
+   "object--sign--advertisement",
+   "object--sign--store"
+  ]
+ },
+ "uy-kennzeichen": {
+  "scene": true
+ },
+ "uy-markierungen": {
+  "scene": true
+ },
+ "uy-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "va-sonstiges": {
+  "skip": true
+ },
+ "va-kennzeichen": {
+  "scene": true
+ },
+ "vi-markierungen": {
+  "scene": true
+ },
+ "vi-kennzeichen": {
+  "scene": true
+ },
+ "vi-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "vn-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "vn-fahrzeuge": {
+  "scene": true
+ },
+ "vn-sonstiges": {
+  "skip": true
+ },
+ "za-kennzeichen": {
+  "scene": true
+ },
+ "za-markierungen": {
+  "scene": true
+ },
+ "za-sprache": {
+  "values": [
+   "object--sign--store",
+   "object--sign--advertisement",
+   "object--sign--information",
+   "object--traffic-sign--direction-front"
+  ]
+ },
+ "za-landschaft": {
+  "scene": true
+ }
+}
