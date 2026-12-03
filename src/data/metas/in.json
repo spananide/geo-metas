@@ -11,6 +11,12 @@
    "bg": "#ffffff",
    "text": "#111111",
    "sample": "MH 12 AB 1234"
+  },
+  "image": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/India_license_plate_of_an_Auto_Rickshaw_at_Nizampet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Adityamadhav83",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:India_license_plate_of_an_Auto_Rickshaw_at_Nizampet.jpg"
   }
  },
  {

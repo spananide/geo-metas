@@ -40,6 +40,12 @@
    "sample": "ABC1D23",
    "top": "#003399",
    "topText": "MERCOSUL"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/License_plate_of_Brazil_04.jpg/960px-License_plate_of_Brazil_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Dickelbers",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:License_plate_of_Brazil_04.jpg"
   }
  },
  {

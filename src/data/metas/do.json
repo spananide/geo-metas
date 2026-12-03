@@ -5,7 +5,13 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Kennzeichen „REPÚBLICA DOMINICANA“",
-  "text": "Auf Kfz-Schildern steht ganz oben der volle Landesname. Zudem fallen im Straßenverkehr sehr viele Motorrad-Taxis („Motoconchos“) auf."
+  "text": "Auf Kfz-Schildern steht ganz oben der volle Landesname. Zudem fallen im Straßenverkehr sehr viele Motorrad-Taxis („Motoconchos“) auf.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/License_plates_of_the_Dominican_Republic_1793.jpg/960px-License_plates_of_the_Dominican_Republic_1793.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "19petra",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:License_plates_of_the_Dominican_Republic_1793.jpg"
+  }
  },
  {
   "id": "do-markierungen",

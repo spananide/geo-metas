@@ -27,6 +27,12 @@
    "text": "#111111",
    "sample": "KAB 123A",
    "rearBg": "#f7c600"
+  },
+  "image": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/New_Kenyan_license_plates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "kenyanmagazine",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Kenyan_license_plates.jpg"
   }
  },
  {

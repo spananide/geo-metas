@@ -41,6 +41,12 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Eigene Kennzeichen",
-  "text": "Fahrzeuge tragen eigene Nummernschilder, deren genaue Farben bisher nicht sicher belegt sind."
+  "text": "Fahrzeuge tragen eigene Nummernschilder, deren genaue Farben bisher nicht sicher belegt sind.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lesotho_plate_%281%29.JPG/960px-Lesotho_plate_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Dickelbers",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lesotho_plate_(1).JPG"
+  }
  }
 ]

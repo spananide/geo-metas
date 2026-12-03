@@ -14,6 +14,12 @@
    "band": "eu",
    "code": "B",
    "sample": "1-ABC-123"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Belgium_plate_XA-25RMK.jpg/960px-Belgium_plate_XA-25RMK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Jetam2",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Belgium_plate_XA-25RMK.jpg"
   }
  },
  {

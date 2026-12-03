@@ -11,6 +11,12 @@
    "bg": "#ffffff",
    "text": "#111111",
    "sample": "ABC-1234"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Taiwan_Province_License_Plate_1994-2008.jpg/960px-Taiwan_Province_License_Plate_1994-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Jiang",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Province_License_Plate_1994-2008.jpg"
   }
  },
  {

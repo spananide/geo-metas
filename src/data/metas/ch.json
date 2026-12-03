@@ -12,6 +12,12 @@
    "bg": "#ffffff",
    "text": "#111111",
    "sample": "ZH 123456"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Old-style_swiss_license_plate_Graub%C3%BCnden.jpg/960px-Old-style_swiss_license_plate_Graub%C3%BCnden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Walser.FL",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old-style_swiss_license_plate_Graub%C3%BCnden.jpg"
   }
  },
  {

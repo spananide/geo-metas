@@ -19,6 +19,12 @@
    "bg": "#ffffff",
    "text": "#d0021b",
    "sample": "SCV 123"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Targa_automobilistica_Citt%C3%A0_del_Vaticano_2018_SCV_01177.jpg/960px-Targa_automobilistica_Citt%C3%A0_del_Vaticano_2018_SCV_01177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Unpodizucchero",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Targa_automobilistica_Citt%C3%A0_del_Vaticano_2018_SCV_01177.jpg"
   }
  }
 ]

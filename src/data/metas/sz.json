@@ -40,6 +40,12 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Eigene Kennzeichen",
-  "text": "Fahrzeuge verwenden ein landeseigenes Nummernschild-Format. Genauere Merkmale dieses Designs sind bislang unbestätigt."
+  "text": "Fahrzeuge verwenden ein landeseigenes Nummernschild-Format. Genauere Merkmale dieses Designs sind bislang unbestätigt.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Swaziland_license_plate_HSD_205_AH_back.jpg/960px-Swaziland_license_plate_HSD_205_AH_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Dickelbers",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Swaziland_license_plate_HSD_205_AH_back.jpg"
+  }
  }
 ]

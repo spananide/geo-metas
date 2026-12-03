@@ -11,6 +11,12 @@
    "bg": "#ffffff",
    "text": "#111111",
    "sample": "CA 123-456"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/South_Africa_License_Plate_of_Durban_Taxi_2.jpg/960px-South_Africa_License_Plate_of_Durban_Taxi_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Khethuthukuthula Mhlongo",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:South_Africa_License_Plate_of_Durban_Taxi_2.jpg"
   }
  },
  {

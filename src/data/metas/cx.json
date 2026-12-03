@@ -24,7 +24,13 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Eigene Kennzeichen",
-  "text": "Fahrzeuge tragen vermutlich eigene lokale Nummernschilder. Genaueres zu Farbe und Gestaltung ist allerdings noch unsicher."
+  "text": "Fahrzeuge tragen vermutlich eigene lokale Nummernschilder. Genaueres zu Farbe und Gestaltung ist allerdings noch unsicher.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/1972_Christmas_Island_registration_plate_850_Flickr_-_woody1778a.jpg/960px-1972_Christmas_Island_registration_plate_850_Flickr_-_woody1778a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Jerry \"Woody\" from Edmonton, Canada",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:1972_Christmas_Island_registration_plate_850_Flickr_-_woody1778a.jpg"
+  }
  },
  {
   "id": "cx-sprache",

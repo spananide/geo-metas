@@ -5,7 +5,13 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Jedes Teilgebiet mit eigenen Kennzeichen",
-  "text": "Jedes Teilgebiet nutzt ein eigenes Schilddesign; in Dubai etwa sind sie weiß mit einem einzelnen Buchstaben und Zahlen."
+  "text": "Jedes Teilgebiet nutzt ein eigenes Schilddesign; in Dubai etwa sind sie weiß mit einem einzelnen Buchstaben und Zahlen.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/License_plates_of_the_United_Arab_Emirates_1413.jpg/960px-License_plates_of_the_United_Arab_Emirates_1413.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "19petra",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:License_plates_of_the_United_Arab_Emirates_1413.jpg"
+  }
  },
  {
   "id": "ae-sprache",

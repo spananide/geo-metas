@@ -21,6 +21,12 @@
    "bg": "#111111",
    "text": "#ffffff",
    "sample": "WXY 1234"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sandakan_Sabah_Darjah-Paduka-Mahkota-Palembang-01.jpg/960px-Sandakan_Sabah_Darjah-Paduka-Mahkota-Palembang-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandakan_Sabah_Darjah-Paduka-Mahkota-Palembang-01.jpg"
   }
  },
  {

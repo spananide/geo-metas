@@ -5,7 +5,13 @@
   "difficulty": "fortgeschritten",
   "reliability": "meistens",
   "title": "Weiß mit grüner Schrift und Bundesstaat",
-  "text": "Weiße Schilder tragen grüne Schrift mit dem Namen des Bundesstaates am oberen und einem kurzen Spruch am unteren Rand."
+  "text": "Weiße Schilder tragen grüne Schrift mit dem Namen des Bundesstaates am oberen und einem kurzen Spruch am unteren Rand.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Nigerian_number_plate_Plateau.jpg/960px-Nigerian_number_plate_Plateau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Niegodzisie",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigerian_number_plate_Plateau.jpg"
+  }
  },
  {
   "id": "ng-sprache",

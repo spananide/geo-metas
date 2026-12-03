@@ -18,6 +18,12 @@
    "text": "#111111",
    "sample": "AB 1234",
    "rearBg": "#f7c600"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hong_Kong_car_with_three_license_plates.jpg/960px-Hong_Kong_car_with_three_license_plates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Anthony Ivanoff",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_car_with_three_license_plates.jpg"
   }
  },
  {

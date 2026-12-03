@@ -24,7 +24,13 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Kennzeichen im US-Format",
-  "text": "Fahrzeuge tragen Kennzeichen im kurzen US-Format. Genauere Merkmale dazu sind allerdings unsicher."
+  "text": "Fahrzeuge tragen Kennzeichen im kurzen US-Format. Genauere Merkmale dazu sind allerdings unsicher.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2016_Panama_License_Plate.jpg/960px-2016_Panama_License_Plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "A.Domino.Dot",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Panama_License_Plate.jpg"
+  }
  },
  {
   "id": "pa-sprache",

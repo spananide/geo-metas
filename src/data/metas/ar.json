@@ -32,6 +32,12 @@
    "sample": "AB 123 CD",
    "top": "#003399",
    "topText": "MERCOSUR"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/License_plate_of_Argentina_03.jpg/960px-License_plate_of_Argentina_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Dickelbers",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:License_plate_of_Argentina_03.jpg"
   }
  },
  {

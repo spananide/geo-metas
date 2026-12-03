@@ -13,6 +13,12 @@
    "band": "eu",
    "code": "S",
    "sample": "ABC 12D"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/License_plate_of_Sweden_NCH13R.jpg/960px-License_plate_of_Sweden_NCH13R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Matej Grochal",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:License_plate_of_Sweden_NCH13R.jpg"
   }
  },
  {

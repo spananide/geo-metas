@@ -11,6 +11,12 @@
    "bg": "#ffffff",
    "text": "#111111",
    "sample": "12-34567"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/License_plate_of_Jordan.jpg/960px-License_plate_of_Jordan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:License_plate_of_Jordan.jpg"
   }
  },
  {

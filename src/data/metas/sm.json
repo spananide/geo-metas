@@ -11,6 +11,12 @@
    "bg": "#ffffff",
    "text": "#1f4fa0",
    "sample": "A1234"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Motorcycle_license_plate_of_San_Marino.jpg/960px-Motorcycle_license_plate_of_San_Marino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Андрей Романенко",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Motorcycle_license_plate_of_San_Marino.jpg"
   }
  },
  {

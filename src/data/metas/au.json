@@ -39,6 +39,12 @@
    "bg": "#ffffff",
    "text": "#1f4fa0",
    "sample": "ABC 123"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2009_South_Australia_registration_plate_S441%E2%99%A6BDY.jpg/960px-2009_South_Australia_registration_plate_S441%E2%99%A6BDY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Jeremy from Sydney, Australia",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2009_South_Australia_registration_plate_S441%E2%99%A6BDY.jpg"
   }
  },
  {

@@ -5,7 +5,13 @@
   "difficulty": "fortgeschritten",
   "reliability": "unsicher",
   "title": "Weiß mit grüner Schrift",
-  "text": "Einheimische Nummernschilder zeigen grüne Schrift auf weißem Grund mit einem „P“, daneben fahren oft gelbe israelische Wagen. Daher unsicher."
+  "text": "Einheimische Nummernschilder zeigen grüne Schrift auf weißem Grund mit einem „P“, daneben fahren oft gelbe israelische Wagen. Daher unsicher.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Palestinian_license_plate_size2.jpg/960px-Palestinian_license_plate_size2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Abutoum",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Palestinian_license_plate_size2.jpg"
+  }
  },
  {
   "id": "ps-sprache",

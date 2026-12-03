@@ -11,6 +11,12 @@
    "bg": "#ffffff",
    "text": "#111111",
    "sample": "GR 1234-20"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ghana_License_Plate.jpg/960px-Ghana_License_Plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Joshua Doubek",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ghana_License_Plate.jpg"
   }
  },
  {

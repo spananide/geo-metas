@@ -19,7 +19,13 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Kennzeichen mit Flagge",
-  "text": "Die Autokennzeichen tragen am linken Rand eine kleine eigene Flagge. Da dieses Detail nicht umfassend geprüft ist, bleibt es unsicher."
+  "text": "Die Autokennzeichen tragen am linken Rand eine kleine eigene Flagge. Da dieses Detail nicht umfassend geprüft ist, bleibt es unsicher.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Faroe_Islands_motorbike_license_plate.jpg/960px-Faroe_Islands_motorbike_license_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Walser.FL",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Faroe_Islands_motorbike_license_plate.jpg"
+  }
  },
  {
   "id": "fo-markierungen",

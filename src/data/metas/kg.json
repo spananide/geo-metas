@@ -38,7 +38,13 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Weiß mit Flagge und „KG“",
-  "text": "Autokennzeichen sind weiß und tragen links eine kleine Flagge samt Kürzel „KG“. Weitere Details zur genauen Gestaltung sind allerdings unsicher."
+  "text": "Autokennzeichen sind weiß und tragen links eine kleine Flagge samt Kürzel „KG“. Weitere Details zur genauen Gestaltung sind allerdings unsicher.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/License_plate_Kyrgyzstan_02.jpg/960px-License_plate_Kyrgyzstan_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Dickelbers",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:License_plate_Kyrgyzstan_02.jpg"
+  }
  },
  {
   "id": "kg-landschaft",

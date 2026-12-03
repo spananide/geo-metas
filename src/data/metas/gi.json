@@ -5,7 +5,13 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Kennzeichen mit „G“",
-  "text": "Einheimische Schilder beginnen mit „G“, allerdings fahren auch viele spanische Wagen vorbei."
+  "text": "Einheimische Schilder beginnen mit „G“, allerdings fahren auch viele spanische Wagen vorbei.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Gibralter_license_plate_GBZ_02_EU.jpg/960px-Gibralter_license_plate_GBZ_02_EU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Nxr-at",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gibralter_license_plate_GBZ_02_EU.jpg"
+  }
  },
  {
   "id": "gi-markierungen",

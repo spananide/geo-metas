@@ -13,6 +13,12 @@
    "band": "eu",
    "code": "M",
    "sample": "ABC 123"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Vehicle_license_plate_Malta-_Diplomatic_Corps.jpg/960px-Vehicle_license_plate_Malta-_Diplomatic_Corps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Thomas M. Rösner",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vehicle_license_plate_Malta-_Diplomatic_Corps.jpg"
   }
  },
  {

@@ -29,6 +29,12 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Rote Kennzeichen",
-  "text": "Privatwagen tragen rote Nummernschilder, allerdings ist die Verbreitung noch unsicher."
+  "text": "Privatwagen tragen rote Nummernschilder, allerdings ist die Verbreitung noch unsicher.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/License_plate_of_Bhutan.jpg/960px-License_plate_of_Bhutan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:License_plate_of_Bhutan.jpg"
+  }
  }
 ]

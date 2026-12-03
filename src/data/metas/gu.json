@@ -12,6 +12,12 @@
    "text": "#111111",
    "sample": "ABC 123",
    "shape": "us"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/GUAM_1999_COMMERCIAL_TRUCK_license_plate_Flickr_-_woody1778a.jpg/960px-GUAM_1999_COMMERCIAL_TRUCK_license_plate_Flickr_-_woody1778a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Jerry \"Woody\" from Edmonton, Canada",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:GUAM_1999_COMMERCIAL_TRUCK_license_plate_Flickr_-_woody1778a.jpg"
   }
  },
  {

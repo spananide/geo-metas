@@ -32,7 +32,13 @@
   "difficulty": "profi",
   "reliability": "unsicher",
   "title": "Weiß mit Landesnamen",
-  "text": "Die weißen Nummernschilder tragen oben den Landesnamen als Schriftzug. Auf Aufnahmen bleibt das Detail allerdings unsicher."
+  "text": "Die weißen Nummernschilder tragen oben den Landesnamen als Schriftzug. Auf Aufnahmen bleibt das Detail allerdings unsicher.",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Matr%C3%ADcula_automovil%C3%ADstica_Bolivia_1971_5-35113.jpg/960px-Matr%C3%ADcula_automovil%C3%ADstica_Bolivia_1971_5-35113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Jerry \"Woody\"",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Matr%C3%ADcula_automovil%C3%ADstica_Bolivia_1971_5-35113.jpg"
+  }
  },
  {
   "id": "bo-sprache",

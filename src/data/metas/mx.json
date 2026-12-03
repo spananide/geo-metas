@@ -30,6 +30,12 @@
    "text": "#111111",
    "sample": "ABC-123-D",
    "shape": "us"
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/License_plates_of_Mexico_0058.jpg/960px-License_plates_of_Mexico_0058.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "19petra",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:License_plates_of_Mexico_0058.jpg"
   }
  },
  {
