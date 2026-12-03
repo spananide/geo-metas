@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
-import { cropWindow, pointInGeometry, regionParts } from './fetch-photos.mjs';
+import { cropWindow, lngLatToTile, pointInGeometry, randomBoxInArea, regionParts } from './fetch-photos.mjs';
 
 describe('cropWindow', () => {
   it('centers a 4:3 window around a small middle box and computes clue', () => {
@@ -90,5 +90,41 @@ describe('pointInGeometry', () => {
     assert.equal(pointInGeometry(multi, 1, 1), true);
     assert.equal(pointInGeometry(multi, 11, 11), true);
     assert.equal(pointInGeometry(multi, 5, 5), false);
+  });
+});
+
+describe('lngLatToTile', () => {
+  it('converts lng/lat/z to slippy-map tile coordinates', () => {
+    assert.deepEqual(lngLatToTile(0, 0, 1), { x: 1, y: 1 });
+    assert.deepEqual(lngLatToTile(13.4, 52.5, 7), { x: 68, y: 41 });
+  });
+
+  it('clamps extreme coordinates to valid tile bounds', () => {
+    assert.deepEqual(lngLatToTile(180, 90, 7), { x: 127, y: 0 });
+    assert.deepEqual(lngLatToTile(-180, -90, 7), { x: 0, y: 127 });
+  });
+});
+
+describe('randomBoxInArea', () => {
+  it('centers a 0.09x0.09 box on a seed point and clamps to +/-180 and +/-90', () => {
+    const box = randomBoxInArea([], [0, 0, 1, 1], [[20, 41]]);
+    assert.equal(box, '19.955000,40.955000,20.045000,41.045000');
+
+    const clamped = randomBoxInArea([], [0, 0, 1, 1], [[-179.98, 89.98]]);
+    assert.equal(clamped, '-180.000000,89.935000,-179.935000,90.000000');
+  });
+
+  it('falls back to outline sampling with SW corner when seeds are empty', () => {
+    const square = {
+      type: 'Polygon',
+      coordinates: [[[10, 40], [11, 40], [11, 41], [10, 41], [10, 40]]],
+    };
+    const box = randomBoxInArea([square], [10, 40, 11, 41], []);
+    assert.ok(box);
+    const [w, s, e, n] = box.split(',').map(Number);
+    assert.equal(w >= 10 && w <= 11, true);
+    assert.equal(s >= 40 && s <= 41, true);
+    assert.ok(Math.abs(e - w - 0.09) < 1e-5);
+    assert.ok(Math.abs(n - s - 0.09) < 1e-5);
   });
 });

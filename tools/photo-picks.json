@@ -1,4 +1,1394 @@
 {
+ "ad-architektur-caldea-turm-riesenrad": [],
+ "ad-architektur-steinhaeuser": [
+  {
+   "n": 7,
+   "box": [
+    0.5,
+    0.31,
+    0.85,
+    0.82
+   ],
+   "why": "Dunkles Steinhaus mit Schieferdach"
+  }
+ ],
+ "ad-kennzeichen-orangener-punkt": [],
+ "ad-landschaft-grenzort-ohne-baeume": [],
+ "ad-landschaft-hauptstadt-gebirgskessel": [
+  {
+   "n": 8,
+   "box": [
+    0,
+    0,
+    1,
+    0.72
+   ],
+   "why": "Dicht bebaute Stadt im Gebirgskessel"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0,
+    1,
+    0.65
+   ],
+   "why": "Talstadt eingerahmt von steilen Berghängen"
+  }
+ ],
+ "ad-landschaft-pyrenaeen-taeler-ski": [
+  {
+   "n": 5,
+   "box": [
+    0,
+    0,
+    1,
+    0.65
+   ],
+   "why": "Enges Pyrenäental mit Skiort"
+  }
+ ],
+ "ad-leitplanken-gelbe-reflektoren": [],
+ "ad-markierungen-weisse-linien": [
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.45,
+    1,
+    1
+   ],
+   "why": "Weiße Linien in engem Gebirgstal"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.7,
+    0.8,
+    1
+   ],
+   "why": "Weiße Rand- und Mittellinien im Tal"
+  }
+ ],
+ "ad-poller-hoelzerne-schneestangen": [],
+ "ad-poller-leitpfosten-orange": [],
+ "ad-schilder-carrer-strassenschilder": [],
+ "ad-schilder-fussgaenger-8-streifen": [
+  {
+   "n": 7,
+   "box": [
+    0.805,
+    0.325,
+    0.908,
+    0.468
+   ],
+   "why": "Dreieckiges Fußgängerschild mit Zebrastreifen"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.777,
+    0.398,
+    0.838,
+    0.507
+   ],
+   "why": "Fußgänger-Warnschild rechts am Straßenrand"
+  }
+ ],
+ "ad-schilder-kilometersteine-cg-cs": [],
+ "ad-sonstiges-leitkegel-gelb-tuerkis": [],
+ "ad-sprache-katalanisch": [
+  {
+   "n": 4,
+   "box": [
+    0.64,
+    0.36,
+    0.78,
+    0.56
+   ],
+   "why": "Catalan shop sign Supermercat"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.59,
+    0.51,
+    0.99,
+    0.67
+   ],
+   "why": "Catalan storefront musical andorra"
+  }
+ ],
+ "ad-telefon-domain-vorwahl-domain": [
+  {
+   "n": 4,
+   "box": [
+    0.71,
+    0.5,
+    0.81,
+    0.65
+   ],
+   "why": "Banner showing +376 six-digit phone"
+  }
+ ],
+ "ad-vegetation-herbstlaub-oktober": [],
+ "ae-kennzeichen": [],
+ "ae-markierungen": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.71,
+    0.52,
+    0.96
+   ],
+   "why": "Yellow left edge, white center"
+  },
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.23,
+    0.56,
+    0.82
+   ],
+   "why": "Yellow left edge, white center"
+  }
+ ],
+ "ae-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0.84,
+    0.67,
+    0.97,
+    0.75
+   ],
+   "why": "Bilingual Arabic English road sign"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.58,
+    0.6,
+    0.69,
+    0.69
+   ],
+   "why": "Bilingual Arabic English highway gantry"
+  }
+ ],
+ "al-architektur-burg-huegel": [],
+ "al-architektur-italienisch": [],
+ "al-architektur-wassertanks": [],
+ "al-chevrons-schwarz-weiss": [],
+ "al-fahrzeuge-mercedes": [],
+ "al-kennzeichen-doppelblau": [],
+ "al-kennzeichen-rot": [],
+ "al-landschaft-bucht-halbinsel-insel": [
+  {
+   "n": 8,
+   "box": [
+    0.49,
+    0.42,
+    1,
+    0.72
+   ],
+   "why": "Sea bay with mountainous peninsula"
+  }
+ ],
+ "al-landschaft-devoll-flussbett": [],
+ "al-landschaft-kelmend-felswand": [],
+ "al-landschaft-mediterran-berge": [],
+ "al-landschaft-papingut-steilkante": [],
+ "al-landschaft-relief-ebenen": [],
+ "al-landschaft-rote-erde": [],
+ "al-landschaft-stadt-westhang": [],
+ "al-landschaft-theth-gipfel": [],
+ "al-leitplanken-beton-gruen": [],
+ "al-leitplanken-betonbloecke": [],
+ "al-leitplanken-doppel-flach": [],
+ "al-leitplanken-doppel-gebirge": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.54,
+    0.44,
+    0.69
+   ],
+   "why": "double guardrail in steep mountains"
+  }
+ ],
+ "al-leitplanken-doppel-zaun": [],
+ "al-leitplanken-dreifach": [],
+ "al-leitplanken-flach-ende": [],
+ "al-markierungen-doppelte-aussenlinie": [
+  {
+   "n": 1,
+   "box": [
+    0.43,
+    0.51,
+    0.8,
+    0.93
+   ],
+   "why": "wide-spaced double white outer lines"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.44,
+    0.51,
+    0.79,
+    0.93
+   ],
+   "why": "double white outer road lines"
+  }
+ ],
+ "al-masten-dreieck": [
+  {
+   "n": 5,
+   "box": [
+    0.145,
+    0.24,
+    0.195,
+    0.35
+   ],
+   "why": "concrete pole with inverted triangle"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.73,
+    0.16,
+    0.77,
+    0.24
+   ],
+   "why": "pole top with inverted triangle"
+  }
+ ],
+ "al-masten-querbalken": [
+  {
+   "n": 8,
+   "box": [
+    0.47,
+    0.38,
+    0.54,
+    0.48
+   ],
+   "why": "pole top with horizontal crossbar"
+  }
+ ],
+ "al-poller-schwarz-rot": [],
+ "al-schilder-rueckseite": [
+  {
+   "n": 8,
+   "box": [
+    0.125,
+    0.35,
+    0.18,
+    0.44
+   ],
+   "why": "black painted back of sign"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.23,
+    0.48,
+    0.285,
+    0.57
+   ],
+   "why": "black back of warning sign"
+  }
+ ],
+ "al-schilder-stop-s": [
+  {
+   "n": 3,
+   "box": [
+    0.65,
+    0.175,
+    0.785,
+    0.415
+   ],
+   "why": "directional sign with slanted S"
+  }
+ ],
+ "al-schilder-tempo-fett": [
+  {
+   "n": 1,
+   "box": [
+    0.84,
+    0.32,
+    0.95,
+    0.455
+   ],
+   "why": "speed limit 40 bold digits"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.065,
+    0.25,
+    0.128,
+    0.37
+   ],
+   "why": "speed limit 30 bold digits"
+  }
+ ],
+ "al-sonstiges-bunker": [],
+ "al-sprache": [],
+ "al-vegetation-kuesten-kiefernwald": [],
+ "al-wegweiser-autobahn-schnellstrasse": [],
+ "ar-kennzeichen": [],
+ "ar-landschaft": [],
+ "ar-landschaft-nordwesten": [],
+ "ar-landschaft-patagonien": [],
+ "ar-markierungen": [],
+ "ar-sprache": [
+  {
+   "n": 3,
+   "box": [
+    0.67,
+    0.4,
+    0.77,
+    0.45
+   ],
+   "why": "Spanish sign Complejo La Torre"
+  }
+ ],
+ "as-architektur": [],
+ "as-kennzeichen": [],
+ "as-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0.49,
+    0.67,
+    0.72,
+    1
+   ],
+   "why": "Clear double yellow center line"
+  }
+ ],
+ "as-sprache": [
+  {
+   "n": 1,
+   "box": [
+    0.8,
+    0.48,
+    0.96,
+    0.65
+   ],
+   "why": "Samoan and English center sign"
+  }
+ ],
+ "at-kennzeichen": [],
+ "at-landschaft": [
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.2,
+    0.65,
+    0.55
+   ],
+   "why": "Alpine mountains and traditional houses"
+  },
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.35,
+    1,
+    0.65
+   ],
+   "why": "Green alpine pasture and barn"
+  }
+ ],
+ "at-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.64,
+    0.72,
+    0.85
+   ],
+   "why": "White center and edge lines"
+  },
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.57,
+    0.72,
+    0.87
+   ],
+   "why": "White lane and edge lines"
+  }
+ ],
+ "at-poller": [
+  {
+   "n": 4,
+   "box": [
+    0.78,
+    0.66,
+    0.81,
+    0.83
+   ],
+   "why": "White delineator post black top"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.95,
+    0.73,
+    0.99,
+    0.97
+   ],
+   "why": "White delineator post black band"
+  }
+ ],
+ "at-sprache": [],
+ "at-wegweiser": [],
+ "au-kennzeichen": [],
+ "au-landschaft": [],
+ "au-landschaft-tasmanien": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.15,
+    1,
+    0.85
+   ],
+   "why": "green hills, trees, cool sky"
+  },
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.12,
+    1,
+    0.78
+   ],
+   "why": "dense green temperate bushland"
+  }
+ ],
+ "au-landschaft-westernaustralia": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.5,
+    1,
+    0.93
+   ],
+   "why": "deep red earth wide desert"
+  },
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.45,
+    1,
+    0.9
+   ],
+   "why": "red earth shoulders and bush"
+  }
+ ],
+ "au-markierungen": [],
+ "au-masten-southaustralia": [
+  {
+   "n": 7,
+   "box": [
+    0.74,
+    0.18,
+    0.83,
+    0.61
+   ],
+   "why": "well-lit Stobie pole with crossarm"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.84,
+    0.04,
+    0.93,
+    0.73
+   ],
+   "why": "tall Stobie pole on right"
+  }
+ ],
+ "au-poller": [],
+ "au-schilder": [],
+ "au-sprache": [],
+ "ba-kennzeichen": [],
+ "ba-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0.5,
+    0.42,
+    0.63,
+    0.56
+   ],
+   "why": "Latin clinic sign in Bosnia"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.04,
+    0.25,
+    0.17,
+    0.34
+   ],
+   "why": "Latin billboard text on left"
+  }
+ ],
+ "bd-fahrzeuge": [
+  {
+   "n": 7,
+   "box": [
+    0.22,
+    0.69,
+    0.35,
+    0.92
+   ],
+   "why": "Colorful bicycle rickshaw in alley"
+  }
+ ],
+ "bd-kennzeichen": [],
+ "bd-markierungen": [
+  {
+   "n": 5,
+   "box": [
+    0.25,
+    0.46,
+    0.99,
+    0.99
+   ],
+   "why": "Cyclist riding on left side"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.23,
+    0.43,
+    0.8,
+    0.99
+   ],
+   "why": "Oncoming rickshaws on right side"
+  }
+ ],
+ "bd-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0.75,
+    0.5,
+    0.8,
+    0.58
+   ],
+   "why": "Red sign with Bengali script"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.85,
+    0.36,
+    1,
+    0.55
+   ],
+   "why": "Yellow banner with Bengali text"
+  }
+ ],
+ "be-architektur": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0,
+    0.46,
+    0.64
+   ],
+   "why": "Narrow brick row houses garages"
+  },
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.25,
+    0.46,
+    0.62
+   ],
+   "why": "Varying narrow brick row houses"
+  }
+ ],
+ "be-kennzeichen": [],
+ "be-markierungen": [
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.54,
+    0.7,
+    0.81
+   ],
+   "why": "White edge and center lines"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.08,
+    0.53,
+    0.99,
+    0.79
+   ],
+   "why": "White lane and edge markings"
+  }
+ ],
+ "be-sprache": [
+  {
+   "n": 5,
+   "box": [
+    0.73,
+    0.28,
+    0.77,
+    0.45
+   ],
+   "why": "Dutch Slagerij shop sign"
+  }
+ ],
+ "be-strassen": [
+  {
+   "n": 1,
+   "box": [
+    0.24,
+    0.16,
+    0.99,
+    0.99
+   ],
+   "why": "Concrete slabs with transverse joints"
+  },
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.52,
+    0.99,
+    0.99
+   ],
+   "why": "Concrete road slabs with joints"
+  }
+ ],
+ "bg-kennzeichen": [],
+ "bg-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.45,
+    0.84,
+    0.99
+   ],
+   "why": "White edge and chevron lines"
+  },
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.46,
+    0.94,
+    0.96
+   ],
+   "why": "White lane and edge lines"
+  }
+ ],
+ "bg-sprache": [],
+ "bm-architektur": [
+  {
+   "n": 3,
+   "box": [
+    0.1,
+    0.28,
+    0.85,
+    0.48
+   ],
+   "why": "Pastel houses with white stepped roofs"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.02,
+    0.21,
+    0.71,
+    0.47
+   ],
+   "why": "White stepped roofs on pastel buildings"
+  }
+ ],
+ "bm-kennzeichen": [],
+ "bm-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.48,
+    0.62,
+    0.82
+   ],
+   "why": "Van on left of narrow road"
+  }
+ ],
+ "bm-sprache": [
+  {
+   "n": 2,
+   "box": [
+    0.31,
+    0.16,
+    0.85,
+    0.35
+   ],
+   "why": "Clear English apothecary shop sign"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.36,
+    0.26,
+    0.61,
+    0.31
+   ],
+   "why": "English building products sign"
+  }
+ ],
+ "bo-kennzeichen": [],
+ "bo-landschaft": [
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.46,
+    1,
+    0.76
+   ],
+   "why": "Wide barren brown Altiplano plateau"
+  }
+ ],
+ "bo-markierungen": [],
+ "bo-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0.73,
+    0.8,
+    0.82,
+    1
+   ],
+   "why": "Clear Spanish Prohibido Estacionar sign"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.41,
+    0.56,
+    0.5,
+    0.63
+   ],
+   "why": "Spanish Letreros shop sign"
+  }
+ ],
+ "br-kennzeichen": [],
+ "br-landschaft": [
+  {
+   "n": 3,
+   "box": [
+    0.55,
+    0,
+    1,
+    0.5
+   ],
+   "why": "Red earth slope with green trees"
+  }
+ ],
+ "br-landschaft-amazonas": [],
+ "br-landschaft-nordosten": [],
+ "br-markierungen": [
+  {
+   "n": 7,
+   "box": [
+    0.04,
+    0.65,
+    0.77,
+    1
+   ],
+   "why": "double yellow center, white edge"
+  }
+ ],
+ "br-masten": [
+  {
+   "n": 2,
+   "box": [
+    0.14,
+    0,
+    0.31,
+    0.69
+   ],
+   "why": "rectangular concrete pole on left"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.61,
+    0,
+    0.69,
+    0.84
+   ],
+   "why": "rectangular concrete pole in foreground"
+  }
+ ],
+ "br-sprache": [],
+ "br-vegetation-suden": [
+  {
+   "n": 6,
+   "box": [
+    0.21,
+    0.52,
+    0.31,
+    0.62
+   ],
+   "why": "flat-crowned araucaria tree on left"
+  }
+ ],
+ "bt-architektur": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0,
+    0.42,
+    0.64
+   ],
+   "why": "painted wooden window frames, flat roof"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.03,
+    0.47,
+    0.36,
+    0.68
+   ],
+   "why": "traditional painted wooden window frames"
+  }
+ ],
+ "bt-kennzeichen": [],
+ "bt-markierungen": [],
+ "bt-sprache": [],
+ "bw-kennzeichen": [],
+ "bw-landschaft": [
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.45,
+    1,
+    0.77
+   ],
+   "why": "flat dry sandy thornbush landscape"
+  },
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.48,
+    0.35,
+    0.88
+   ],
+   "why": "dry sandy ground with thornbushes"
+  }
+ ],
+ "bw-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0.38,
+    0.57,
+    0.79,
+    0.82
+   ],
+   "why": "yellow outer line, left-hand traffic"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.38,
+    0.68,
+    0.99,
+    0.94
+   ],
+   "why": "yellow outer lines, left-hand road"
+  }
+ ],
+ "bw-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0.3,
+    0.5,
+    0.39,
+    0.57
+   ],
+   "why": "English filling station road sign"
+  }
+ ],
+ "ca-kennzeichen": [],
+ "ca-kennzeichen-britishcolumbia": [],
+ "ca-kennzeichen-ontario": [],
+ "ca-landschaft-prarie": [
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.5,
+    1,
+    0.78
+   ],
+   "why": "Flat prairie with wheat fields"
+  }
+ ],
+ "ca-markierungen": [
+  {
+   "n": 7,
+   "box": [
+    0.01,
+    0.67,
+    0.69,
+    0.87
+   ],
+   "why": "Yellow center, white edge lines"
+  }
+ ],
+ "ca-masten": [
+  {
+   "n": 8,
+   "box": [
+    0.67,
+    0,
+    0.75,
+    0.48
+   ],
+   "why": "Wooden utility pole with crossarm"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.16,
+    0,
+    0.23,
+    0.49
+   ],
+   "why": "Simple wooden roadside utility pole"
+  }
+ ],
+ "ca-schilder": [
+  {
+   "n": 8,
+   "box": [
+    0.89,
+    0.13,
+    0.98,
+    0.28
+   ],
+   "why": "Red Quebec ARRET stop sign"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.67,
+    0.31,
+    0.72,
+    0.39
+   ],
+   "why": "Red ARRET stop sign ahead"
+  }
+ ],
+ "ca-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0.78,
+    0.37,
+    0.86,
+    0.48
+   ],
+   "why": "French Accueil La Loutre sign"
+  },
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.25,
+    0.08,
+    0.32
+   ],
+   "why": "French Accueil La Loutre sign"
+  }
+ ],
+ "cc-kennzeichen": [],
+ "cc-markierungen": [],
+ "cc-sprache": [],
+ "ch-kennzeichen": [],
+ "ch-landschaft": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.15,
+    1,
+    0.99
+   ],
+   "why": "Clean road in alpine valley"
+  },
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.25,
+    1,
+    0.99
+   ],
+   "why": "Green pastures and forest hills"
+  }
+ ],
+ "ch-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.43,
+    0.7,
+    1
+   ],
+   "why": "White center and edge lines"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.38,
+    0.63,
+    0.96,
+    0.76
+   ],
+   "why": "White highway lane and edges"
+  }
+ ],
+ "ch-sprache": [],
+ "ch-wegweiser": [
+  {
+   "n": 7,
+   "box": [
+    0.59,
+    0.48,
+    0.68,
+    0.57
+   ],
+   "why": "Blue Swiss directional sign"
+  }
+ ],
+ "cl-kennzeichen": [],
+ "cl-landschaft": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.12,
+    1,
+    0.99
+   ],
+   "why": "Dry hills and distant Andes"
+  }
+ ],
+ "cl-markierungen": [
+  {
+   "n": 6,
+   "box": [
+    0.01,
+    0.7,
+    0.69,
+    0.99
+   ],
+   "why": "White dashed center and edges"
+  },
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.53,
+    0.48,
+    0.99
+   ],
+   "why": "White highway lane and edges"
+  }
+ ],
+ "cl-sprache": [],
+ "co-kennzeichen": [],
+ "co-landschaft": [
+  {
+   "n": 7,
+   "box": [
+    0.15,
+    0.02,
+    0.99,
+    0.58
+   ],
+   "why": "Steep lush green Andean hillside"
+  }
+ ],
+ "co-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0.15,
+    0.64,
+    0.66,
+    0.86
+   ],
+   "why": "Double yellow center, white edge"
+  }
+ ],
+ "co-schilder": [
+  {
+   "n": 2,
+   "box": [
+    0.427,
+    0.138,
+    0.487,
+    0.219
+   ],
+   "why": "Gelbe Warnraute klar erkennbar"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.751,
+    0.221,
+    0.812,
+    0.354
+   ],
+   "why": "Gelbe Fußgänger-Warnraute rechts"
+  }
+ ],
+ "co-sprache": [],
+ "cr-kennzeichen": [],
+ "cr-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.01,
+    0.56,
+    0.78,
+    0.91
+   ],
+   "why": "Gelbe Mitte, weiße Ränder"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.15,
+    0.73,
+    0.67,
+    0.93
+   ],
+   "why": "Gelbe Doppellinie, weißer Rand"
+  }
+ ],
+ "cr-sprache": [
+  {
+   "n": 8,
+   "box": [
+    0.02,
+    0.14,
+    0.96,
+    0.78
+   ],
+   "why": "ALTO-Schild, Wellblechdach, Regenwald"
+  }
+ ],
+ "cw-kennzeichen": [],
+ "cw-landschaft": [
+  {
+   "n": 3,
+   "box": [
+    0.82,
+    0,
+    1,
+    0.55
+   ],
+   "why": "Große Säulenkakteen rechts"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.42,
+    0.25,
+    0.78
+   ],
+   "why": "Säulenkakteen in trockener Landschaft"
+  }
+ ],
+ "cw-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0.02,
+    0.65,
+    0.66,
+    0.85
+   ],
+   "why": "Weiße Mittel- und Randlinien"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.18,
+    0.65,
+    0.63,
+    0.87
+   ],
+   "why": "Weiße Fahrbahnmarkierungen deutlich"
+  }
+ ],
+ "cw-sprache": [
+  {
+   "n": 1,
+   "box": [
+    0.638,
+    0.451,
+    0.731,
+    0.573
+   ],
+   "why": "Niederländischer Wegweiser nach Westpunt"
+  }
+ ],
+ "cx-kennzeichen": [],
+ "cx-markierungen": [
+  {
+   "n": 7,
+   "box": [
+    0.214,
+    0.332,
+    0.283,
+    0.471
+   ],
+   "why": "Australisches Tempolimit-Schild links"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.16,
+    0.49,
+    0.96,
+    0.86
+   ],
+   "why": "Linksverkehr mit gelber Raute"
+  }
+ ],
+ "cx-sprache": [
+  {
+   "n": 1,
+   "box": [
+    0.253,
+    0.427,
+    0.476,
+    0.627
+   ],
+   "why": "Englische Warnschilder vor Regenwald"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.211,
+    0.345,
+    0.264,
+    0.436
+   ],
+   "why": "Englisches STOP-Schild im Grünen"
+  }
+ ],
+ "cz-kennzeichen": [],
+ "cz-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0.06,
+    0.62,
+    0.8,
+    0.89
+   ],
+   "why": "Weiße Mittel- und Randlinien sichtbar"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.08,
+    0.72,
+    0.72,
+    1
+   ],
+   "why": "Weiße Fahrbahn- und Randlinien erkennbar"
+  }
+ ],
+ "cz-masten": [],
+ "cz-poller": [],
+ "cz-schilder": [
+  {
+   "n": 5,
+   "box": [
+    0.73,
+    0.45,
+    0.81,
+    0.57
+   ],
+   "why": "Weißes Warnschild mit rotem Rahmen"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.72,
+    0.42,
+    0.78,
+    0.49
+   ],
+   "why": "Dreieckiges weißes Warnschild rechts erkennbar"
+  }
+ ],
+ "cz-sprache": [],
+ "cz-wegweiser": [
+  {
+   "n": 7,
+   "box": [
+    0.42,
+    0.35,
+    0.58,
+    0.49
+   ],
+   "why": "Grüner Autobahnwegweiser mit blauem Einsatz"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.85,
+    0.76,
+    1,
+    0.94
+   ],
+   "why": "Grüner Autobahnwegweiser mit weißer Schrift"
+  }
+ ],
  "de-architektur-backstein": [],
  "de-architektur-plattenbau": [],
  "de-architektur-reetdach": [],
@@ -263,6 +1653,5369 @@
     0.3
    ],
    "why": "Large yellow directional road sign"
+  }
+ ],
+ "dk-kennzeichen": [],
+ "dk-landschaft": [
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.65,
+    1,
+    0.88
+   ],
+   "why": "Flache Felder und Bauernhof sichtbar"
+  }
+ ],
+ "dk-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.51,
+    0.54,
+    1
+   ],
+   "why": "Weiße Mittel- und Randlinien sichtbar"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.03,
+    0.62,
+    0.47,
+    0.89
+   ],
+   "why": "Weiße doppelte Mittellinie deutlich sichtbar"
+  }
+ ],
+ "dk-sprache": [],
+ "do-kennzeichen": [],
+ "do-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.82,
+    0.56,
+    1
+   ],
+   "why": "Yellow and white road lines"
+  },
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.67,
+    0.61,
+    0.88
+   ],
+   "why": "Yellow curb and white dashes"
+  }
+ ],
+ "do-sprache": [
+  {
+   "n": 3,
+   "box": [
+    0.57,
+    0.24,
+    1,
+    0.82
+   ],
+   "why": "Spanish signs on colorful building"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.17,
+    0.66,
+    0.25,
+    0.74
+   ],
+   "why": "Spanish bar sign, tropical street"
+  }
+ ],
+ "ec-kennzeichen": [],
+ "ec-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.35,
+    0.9,
+    0.64,
+    0.99
+   ],
+   "why": "Yellow center, white edge line"
+  }
+ ],
+ "ec-sprache": [
+  {
+   "n": 8,
+   "box": [
+    0.72,
+    0.64,
+    0.98,
+    0.88
+   ],
+   "why": "Large Spanish sign in coast"
+  }
+ ],
+ "ee-kennzeichen": [],
+ "ee-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.72,
+    0.72,
+    0.99
+   ],
+   "why": "Clear white road markings"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.13,
+    0.68,
+    0.72,
+    0.95
+   ],
+   "why": "White lane lines and hatching"
+  }
+ ],
+ "ee-sprache": [],
+ "eg-sprache": [
+  {
+   "n": 5,
+   "box": [
+    0.61,
+    0.26,
+    0.73,
+    0.49
+   ],
+   "why": "Large Arabic billboard on road"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.64,
+    0.35,
+    0.68,
+    0.44
+   ],
+   "why": "Clear Arabic street sign"
+  }
+ ],
+ "es-architektur-ceuta-melilla": [
+  {
+   "n": 6,
+   "box": [
+    0.71,
+    0.59,
+    1,
+    0.92
+   ],
+   "why": "Unique black-and-white guardrail in Ceuta"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.01,
+    0,
+    0.99,
+    0.65
+   ],
+   "why": "Pale-reddish flat-roofed houses with European sign"
+  }
+ ],
+ "es-architektur-schiefer-horreos": [],
+ "es-chevrons-schwarz-blau": [],
+ "es-fahrzeuge-busse-madrid": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.4,
+    0.11,
+    0.74
+   ],
+   "why": "Blue Madrid EMT city bus"
+  }
+ ],
+ "es-fahrzeuge-taxis-barcelona": [],
+ "es-kennzeichen-eu-e": [],
+ "es-landschaft-andalusien-spezial": [],
+ "es-landschaft-aragon-rioja": [],
+ "es-landschaft-balearen": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0,
+    1,
+    0.65
+   ],
+   "why": "Trockenmauer, Aleppokiefern und Flachdach-Häuser"
+  }
+ ],
+ "es-landschaft-extremadura-dehesa": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.58,
+    0.75,
+    0.86
+   ],
+   "why": "Steineichen-Weide mit grünem Leitpfosten"
+  }
+ ],
+ "es-landschaft-gruener-norden": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.45,
+    1,
+    0.85
+   ],
+   "why": "Grüne Weiden, Hecken und Bäume"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.45,
+    1,
+    0.75
+   ],
+   "why": "Sattgrüne bewaldete Hügel"
+  }
+ ],
+ "es-landschaft-kanaren-vulkan": [
+  {
+   "n": 1,
+   "box": [
+    0.2,
+    0.03,
+    1,
+    0.75
+   ],
+   "why": "Dunkler Vulkanfels und spanische Schilder"
+  },
+  {
+   "n": 5,
+   "box": [
+    0,
+    0,
+    0.98,
+    0.78
+   ],
+   "why": "Vulkanischer Hang und kahle Berge"
+  }
+ ],
+ "es-landschaft-kastilien-ebenen": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.35,
+    1,
+    0.72
+   ],
+   "why": "Flache trockene Getreideebene"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.52,
+    0.56,
+    1,
+    0.76
+   ],
+   "why": "Tellerebene goldene Getreidefelder"
+  }
+ ],
+ "es-landschaft-katalonien-ebro-masias": [],
+ "es-landschaft-mediterran-ueberblick": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.44,
+    1,
+    0.76
+   ],
+   "why": "Ockerfarbene Hochebene vor Gebirgszug"
+  }
+ ],
+ "es-landschaft-murcia-alicante": [
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.28,
+    0.75,
+    0.49
+   ],
+   "why": "Rechteckige Gittermasten und trockene Berge"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.32,
+    0.46,
+    0.5
+   ],
+   "why": "Dunstige kahle Berge"
+  }
+ ],
+ "es-landschaft-pyrenaeen": [],
+ "es-leitplanken-gelb": [],
+ "es-markierungen-gestrichelt": [],
+ "es-masten-leiter-franzoesisch": [
+  {
+   "n": 6,
+   "box": [
+    0.35,
+    0.28,
+    0.42,
+    0.52
+   ],
+   "why": "High-voltage lattice tower clearly visible"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.59,
+    0.07,
+    0.69,
+    0.5
+   ],
+   "why": "Lattice utility pole with transformer"
+  }
+ ],
+ "es-poller-ap15-navarra": [],
+ "es-poller-gelb-orange": [
+  {
+   "n": 3,
+   "box": [
+    0.848,
+    0.708,
+    0.883,
+    0.87
+   ],
+   "why": "White bollard with yellow-orange reflector"
+  }
+ ],
+ "es-poller-kanaren-las-palmas": [],
+ "es-schilder-jagd-caza": [],
+ "es-schilder-jakobsweg": [],
+ "es-schilder-kilometersteine": [],
+ "es-schilder-kilometersteine-formen": [],
+ "es-schilder-roter-rand-flach": [
+  {
+   "n": 3,
+   "box": [
+    0.583,
+    0.432,
+    0.651,
+    0.692
+   ],
+   "why": "Borderless red rim on flat post"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.766,
+    0.464,
+    0.846,
+    0.69
+   ],
+   "why": "Yield sign red edge flat post"
+  }
+ ],
+ "es-schilder-stopp-klein": [
+  {
+   "n": 7,
+   "box": [
+    0.87,
+    0.36,
+    0.98,
+    0.54
+   ],
+   "why": "Sharp STOP sign with small narrow lettering"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.83,
+    0.38,
+    0.92,
+    0.49
+   ],
+   "why": "Clear STOP sign showing narrow font"
+  }
+ ],
+ "es-schilder-strassenschild-bilbao": [],
+ "es-schilder-vado-permanente": [],
+ "es-schilder-zebrastreifen-8": [
+  {
+   "n": 8,
+   "box": [
+    0.813,
+    0.301,
+    0.884,
+    0.438
+   ],
+   "why": "Clear pedestrian sign eight stripes"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.751,
+    0.258,
+    0.818,
+    0.382
+   ],
+   "why": "Large pedestrian sign eight stripes"
+  }
+ ],
+ "es-sonstiges-asturien-spezial": [],
+ "es-sonstiges-regionalflaggen": [],
+ "es-sprache-baskisch": [
+  {
+   "n": 4,
+   "box": [
+    0.64,
+    0.3,
+    0.78,
+    0.46
+   ],
+   "why": "Basque directional sign with k/z"
+  }
+ ],
+ "es-sprache-galicisch": [],
+ "es-sprache-katalanisch": [
+  {
+   "n": 6,
+   "box": [
+    0.59,
+    0.41,
+    0.72,
+    0.63
+   ],
+   "why": "Catalan sign with grave accents"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.63,
+    0.36,
+    0.78,
+    0.52
+   ],
+   "why": "Catalan sign with grave accents"
+  }
+ ],
+ "es-sprache-spanisch-calle": [],
+ "es-vegetation-eukalyptus-kiefern": [],
+ "es-vegetation-oliven-orangen": [],
+ "es-wegweiser-blau-weiss": [
+  {
+   "n": 7,
+   "box": [
+    0.46,
+    0.16,
+    0.6,
+    0.3
+   ],
+   "why": "Blue Spanish highway exit sign"
+  }
+ ],
+ "fi-architektur-modern-falunrot": [],
+ "fi-chevrons-schwarz-gelb": [
+  {
+   "n": 2,
+   "box": [
+    0.21,
+    0.65,
+    0.26,
+    0.69
+   ],
+   "why": "Clear black chevron with yellow arrows"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.91,
+    0.39,
+    1,
+    0.46
+   ],
+   "why": "Black-yellow chevron on forested road"
+  }
+ ],
+ "fi-fahrzeuge-busse-blau-weiss-nysse": [],
+ "fi-fahrzeuge-busse-blau-weiss-vertikal": [],
+ "fi-fahrzeuge-busse-gelb-weisses-heck": [],
+ "fi-fahrzeuge-busse-gruen": [],
+ "fi-fahrzeuge-busse-rosa-front": [],
+ "fi-fahrzeuge-strassenbahnen-gruen-gelb": [],
+ "fi-fahrzeuge-strassenbahnen-rot": [],
+ "fi-kennzeichen-eu-band-fin": [],
+ "fi-kennzeichen-weisse-schilder-blaue-schrift": [],
+ "fi-landschaft-ackerland-kueste": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.72,
+    1,
+    0.96
+   ],
+   "why": "Flat open fields beside road"
+  }
+ ],
+ "fi-landschaft-flusstal-grenzstrasse": [],
+ "fi-landschaft-gebirge-tundra": [],
+ "fi-landschaft-viele-seen": [],
+ "fi-landschaft-windraeder-kueste": [],
+ "fi-markierungen-durchgezogene-randlinie": [
+  {
+   "n": 5,
+   "box": [
+    0.5,
+    0.64,
+    0.78,
+    1
+   ],
+   "why": "Solid white edge line"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.55,
+    0.63,
+    0.77,
+    0.99
+   ],
+   "why": "Solid white edge line"
+  }
+ ],
+ "fi-markierungen-mittellinien-weiss-gelb": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.48,
+    0.46,
+    0.78
+   ],
+   "why": "Yellow center line on road"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.15,
+    0.65,
+    0.46,
+    0.85
+   ],
+   "why": "Double white center road lines"
+  }
+ ],
+ "fi-masten-holzmasten": [
+  {
+   "n": 6,
+   "box": [
+    0.02,
+    0.22,
+    0.11,
+    0.61
+   ],
+   "why": "Round wooden roadside utility pole"
+  }
+ ],
+ "fi-masten-lampe-mastspitze": [],
+ "fi-poller-orange-schneestange": [],
+ "fi-poller-schneestangen-zwei-reflektoren": [],
+ "fi-poller-schwarz-weiss-reflektor": [],
+ "fi-schilder-blau-weisse-pfosten": [],
+ "fi-schilder-blaue-strassenschilder": [],
+ "fi-schilder-bushaltestellen": [],
+ "fi-schilder-bushaltestellen-vierstellig": [],
+ "fi-schilder-fussgaenger-fuenf-streifen": [
+  {
+   "n": 4,
+   "box": [
+    0.74,
+    0.33,
+    0.8,
+    0.42
+   ],
+   "why": "Scharfes Schild mit fünf Streifen"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.86,
+    0.22,
+    0.93,
+    0.31
+   ],
+   "why": "Großes Fußgängerschild mit fünf Streifen"
+  }
+ ],
+ "fi-schilder-fussgaenger-vier-streifen": [],
+ "fi-schilder-gelber-aussenrand": [
+  {
+   "n": 4,
+   "box": [
+    0.1,
+    0.27,
+    0.14,
+    0.34
+   ],
+   "why": "Temposchild mit gelbem Außenrand"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.55,
+    0.17,
+    0.62,
+    0.38
+   ],
+   "why": "Vorfahrts- und Temposchild mit Kontur"
+  }
+ ],
+ "fi-schilder-gelber-hintergrund": [
+  {
+   "n": 2,
+   "box": [
+    0.65,
+    0.26,
+    0.75,
+    0.37
+   ],
+   "why": "Großes Vorfahrtsschild mit gelbem Grund"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.8,
+    0.46,
+    0.91,
+    0.58
+   ],
+   "why": "Klares Vorfahrtsschild mit gelbem Grund"
+  }
+ ],
+ "fi-schilder-schwarzer-rahmen-grossbuchstaben": [],
+ "fi-schilder-strassenschilder-tie-katu": [],
+ "fi-schilder-wappen-blau-gelb": [],
+ "fi-schilder-wappen-blau-grau-stadtteil": [],
+ "fi-sonstiges-rote-metallplaketten": [],
+ "fi-sonstiges-supermaerkte-k-s": [],
+ "fi-sprache-doppelbuchstaben-ae-oe": [
+  {
+   "n": 8,
+   "box": [
+    0.65,
+    0.6,
+    0.73,
+    0.72
+   ],
+   "why": "Schild mit Doppelkonsonant und Ä"
+  }
+ ],
+ "fi-sprache-einsprachig-schwedisch": [],
+ "fi-sprache-samisch-zweisprachig": [],
+ "fi-sprache-zweisprachig-schwedisch": [
+  {
+   "n": 7,
+   "box": [
+    0.88,
+    0.26,
+    1,
+    0.45
+   ],
+   "why": "Klares zweisprachiges finnisch-schwedisches Ortsschild"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.75,
+    0.25,
+    0.93,
+    0.38
+   ],
+   "why": "Deutliche Doppelnamen auf Finnisch Schwedisch"
+  }
+ ],
+ "fi-strassen-roter-asphalt-randlinien": [],
+ "fi-vegetation-birken-kiefern": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0,
+    0.54,
+    0.73
+   ],
+   "why": "Dense pines and white-barked birches"
+  }
+ ],
+ "fi-vegetation-verkruemmte-birken": [],
+ "fi-wegweiser-blaue-richtungsschilder": [
+  {
+   "n": 6,
+   "box": [
+    0.61,
+    0.58,
+    0.68,
+    0.7
+   ],
+   "why": "Blauer Wegweiser mit weißem Pfeil"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.51,
+    0.44,
+    0.57,
+    0.53
+   ],
+   "why": "Blaues Richtungsschild mit weißer Schrift"
+  }
+ ],
+ "fi-wegweiser-strassennummern-regionen": [],
+ "fo-kennzeichen": [],
+ "fo-landschaft": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.12,
+    1,
+    0.56
+   ],
+   "why": "steep green treeless mountain slope"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.14,
+    1,
+    0.62
+   ],
+   "why": "steep green treeless valley slopes"
+  }
+ ],
+ "fo-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.5,
+    1,
+    1
+   ],
+   "why": "white road lines toward tunnel"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.08,
+    0.45,
+    1,
+    0.88
+   ],
+   "why": "clear white road lane markings"
+  }
+ ],
+ "fo-sprache": [],
+ "fr-architektur-alpen-holz": [],
+ "fr-architektur-baskisch-fachwerk": [],
+ "fr-architektur-bunte-gen2-insel": [],
+ "fr-architektur-fachwerk-walmdach": [],
+ "fr-architektur-kamine-steinrahmen": [
+  {
+   "n": 2,
+   "box": [
+    0.24,
+    0.15,
+    0.44,
+    0.28
+   ],
+   "why": "stone house with gable chimneys"
+  },
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.3,
+    0.15,
+    0.67
+   ],
+   "why": "stone house with framed windows"
+  }
+ ],
+ "fr-architektur-mansarddaecher": [],
+ "fr-architektur-meuliere-stein": [],
+ "fr-architektur-nord-backstein": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.07,
+    1,
+    0.68
+   ],
+   "why": "dark red brick house rows"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.3,
+    0.43,
+    0.69
+   ],
+   "why": "red brick houses with mortar"
+  }
+ ],
+ "fr-architektur-orange-backstein": [],
+ "fr-architektur-riviera-balkone": [],
+ "fr-architektur-schieferdaecher": [
+  {
+   "n": 8,
+   "box": [
+    0.61,
+    0,
+    0.99,
+    0.27
+   ],
+   "why": "Dark slate roofs on houses"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.19,
+    0.29,
+    0.36,
+    0.43
+   ],
+   "why": "Dark slate roof on house"
+  }
+ ],
+ "fr-architektur-steinhaeuser": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.53,
+    0.19,
+    0.68
+   ],
+   "why": "Stone houses in continuous row"
+  }
+ ],
+ "fr-architektur-sued-ziegel": [],
+ "fr-chevrons-blau": [],
+ "fr-fahrzeuge-automarken": [
+  {
+   "n": 6,
+   "box": [
+    0.48,
+    0.8,
+    0.81,
+    0.97
+   ],
+   "why": "Two Renault vehicles on street"
+  }
+ ],
+ "fr-kennzeichen-blaue-baender": [],
+ "fr-landschaft-salzgaerten": [],
+ "fr-landschaft-topografie": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.36,
+    0.78,
+    0.68
+   ],
+   "why": "Hills rising behind valley road"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.55,
+    1,
+    0.8
+   ],
+   "why": "Gently rolling open countryside"
+  }
+ ],
+ "fr-landschaft-windraeder": [],
+ "fr-leitplanken-a-typ": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.48,
+    0.45,
+    0.63
+   ],
+   "why": "A-profile guardrail without reflectors"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.57,
+    0.46,
+    1,
+    0.66
+   ],
+   "why": "A-profile guardrail on roadside"
+  }
+ ],
+ "fr-leitplanken-duenn-b": [],
+ "fr-leitplanken-naturstein-quader": [],
+ "fr-markierungen-doppelblock": [],
+ "fr-markierungen-lange-striche": [],
+ "fr-markierungen-pfeile": [],
+ "fr-markierungen-randlinien": [
+  {
+   "n": 6,
+   "box": [
+    0.05,
+    0.63,
+    0.68,
+    1
+   ],
+   "why": "Weiße Straße mit gestricheltem Rand"
+  }
+ ],
+ "fr-masten-blaue-plakette": [],
+ "fr-masten-holz-metall": [
+  {
+   "n": 6,
+   "box": [
+    0.65,
+    0,
+    0.69,
+    0.73
+   ],
+   "why": "Holzmast trägt Kabel im Dorf"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.18,
+    0.17,
+    0.22,
+    0.53
+   ],
+   "why": "Schlichter Holzmast auf dem Land"
+  }
+ ],
+ "fr-masten-leitermast": [
+  {
+   "n": 1,
+   "box": [
+    0.7,
+    0,
+    0.74,
+    0.41
+   ],
+   "why": "Grauer Betonmast mit Leiterlöchern rechts"
+  }
+ ],
+ "fr-masten-rautenaufsatz": [],
+ "fr-poller-keilform": [],
+ "fr-poller-rot-weiss-rot": [],
+ "fr-poller-spitz-weiss": [],
+ "fr-poller-zwei-ringe": [
+  {
+   "n": 1,
+   "box": [
+    0.948,
+    0.775,
+    0.985,
+    0.855
+   ],
+   "why": "White bollard with two rings"
+  }
+ ],
+ "fr-schilder-azurblau-pfosten": [],
+ "fr-schilder-braun": [],
+ "fr-schilder-dunkelgruen": [],
+ "fr-schilder-eure-et-loir": [],
+ "fr-schilder-flache-pfosten": [
+  {
+   "n": 2,
+   "box": [
+    0.078,
+    0.555,
+    0.152,
+    0.802
+   ],
+   "why": "Sign low on flat post"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.326,
+    0.462,
+    0.384,
+    0.658
+   ],
+   "why": "Triangle sign on low post"
+  }
+ ],
+ "fr-schilder-fussgaenger": [
+  {
+   "n": 3,
+   "box": [
+    0.785,
+    0,
+    0.904,
+    0.186
+   ],
+   "why": "Pedestrian sign with five stripes"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.774,
+    0.189,
+    0.863,
+    0.34
+   ],
+   "why": "Pedestrian sign with loose head"
+  }
+ ],
+ "fr-schilder-graugruen": [],
+ "fr-schilder-ortseingang": [],
+ "fr-schilder-ortsschild-block": [],
+ "fr-schilder-roter-rand": [
+  {
+   "n": 5,
+   "box": [
+    0.714,
+    0.36,
+    0.797,
+    0.496
+   ],
+   "why": "Red border with white rim"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.918,
+    0.7,
+    0.999,
+    0.826
+   ],
+   "why": "Yield sign with white edge"
+  }
+ ],
+ "fr-schilder-tuerkisgruen": [],
+ "fr-schilder-weinrote-pfosten": [],
+ "fr-sonstiges-hausnummern": [],
+ "fr-sonstiges-kilometerstein": [],
+ "fr-sonstiges-logos": [],
+ "fr-sonstiges-senyera": [],
+ "fr-sprache-akzente-rue": [],
+ "fr-sprache-carrer-cedille": [],
+ "fr-sprache-carriera-carriero": [],
+ "fr-sprache-endung-u-iu": [
+  {
+   "n": 6,
+   "box": [
+    0.546,
+    0.576,
+    0.612,
+    0.666
+   ],
+   "why": "Bilingual Corsican sign shows Aiacciu"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.448,
+    0.606,
+    0.494,
+    0.662
+   ],
+   "why": "Bilingual sign shows Porti Vecchju"
+  }
+ ],
+ "fr-sprache-gasse-strasse": [],
+ "fr-sprache-karrika-duenn": [],
+ "fr-sprache-keltisch-straed": [],
+ "fr-sprache-toponymie-fluesse": [],
+ "fr-strassen-burgunderrot": [],
+ "fr-vegetation-hecken-hohlwege": [],
+ "fr-vegetation-lavendel": [],
+ "fr-vegetation-schirmpinien": [],
+ "fr-vegetation-sonnenblumen": [],
+ "fr-vegetation-strandkiefern-flachland": [],
+ "fr-vegetation-weinberge": [],
+ "fr-wegweiser-blaues-m": [],
+ "fr-wegweiser-d-nummer": [
+  {
+   "n": 1,
+   "box": [
+    0.72,
+    0.21,
+    0.91,
+    0.45
+   ],
+   "why": "Yellow D-plates atop white arrows"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.87,
+    0.2,
+    1,
+    0.3
+   ],
+   "why": "Yellow D107 plate atop arrow"
+  }
+ ],
+ "fr-wegweiser-farben-pfeile": [
+  {
+   "n": 5,
+   "box": [
+    0.77,
+    0.17,
+    1,
+    0.58
+   ],
+   "why": "White arrows, thickened tip border"
+  }
+ ],
+ "fr-wegweiser-gruen-blau-bogen": [],
+ "fr-wegweiser-kerben-eckbolzen": [],
+ "fr-wegweiser-kreuz-unterbrochen": [],
+ "fr-wegweiser-rote-lilie": [],
+ "fr-wegweiser-vorortnamen": [],
+ "fr-wegweiser-weinrot-halterung": [],
+ "fr-wegweiser-zusatz-arrt": [],
+ "gb-architektur-granit-sandstein": [],
+ "gb-architektur-reihen-doppelhaeuser": [],
+ "gb-architektur-roter-backstein": [
+  {
+   "n": 4,
+   "box": [
+    0.23,
+    0.14,
+    1,
+    0.77
+   ],
+   "why": "red brick houses bay windows"
+  }
+ ],
+ "gb-architektur-schornsteintoepfe": [],
+ "gb-architektur-schwarzweiss-fachwerk": [],
+ "gb-chevrons-weiss-auf-schwarz": [],
+ "gb-kennzeichen-weiss-gelb": [],
+ "gb-landschaft-eckige-metalltore": [],
+ "gb-landschaft-felsige-huegel-mauern": [
+  {
+   "n": 6,
+   "box": [
+    0.05,
+    0.25,
+    1,
+    0.7
+   ],
+   "why": "Steep hills with dry stone walls"
+  },
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.04,
+    1,
+    0.56
+   ],
+   "why": "Steep rocky slopes flanking valley road"
+  }
+ ],
+ "gb-landschaft-gruene-hecken": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.37,
+    1,
+    0.98
+   ],
+   "why": "Narrow lane beside wall green hills"
+  },
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.34,
+    1,
+    0.98
+   ],
+   "why": "Narrow rural road with dense hedges"
+  }
+ ],
+ "gb-landschaft-karge-berge-norden": [],
+ "gb-markierungen-araf-fahrbahn": [
+  {
+   "n": 5,
+   "box": [
+    0.1,
+    0.68,
+    0.36,
+    0.79
+   ],
+   "why": "Bilingual ARAF SLOW painted on asphalt"
+  }
+ ],
+ "gb-markierungen-gelbe-randlinien": [],
+ "gb-markierungen-lange-striche-katzenaugen": [
+  {
+   "n": 8,
+   "box": [
+    0.24,
+    0.58,
+    0.45,
+    0.87
+   ],
+   "why": "Long white center dashes short gaps"
+  }
+ ],
+ "gb-masten-dreieck-quertraeger": [],
+ "gb-masten-gelbe-warnaufkleber": [],
+ "gb-masten-gelbes-klebeband-farbe": [
+  {
+   "n": 1,
+   "box": [
+    0.25,
+    0.67,
+    0.28,
+    0.73
+   ],
+   "why": "Yellow tape band around black lamppost"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.21,
+    0.68,
+    0.24,
+    0.73
+   ],
+   "why": "Yellow band wrapped around streetlamp post"
+  }
+ ],
+ "gb-masten-holzmasten-steigbuegel": [
+  {
+   "n": 7,
+   "box": [
+    0.93,
+    0,
+    0.98,
+    0.28
+   ],
+   "why": "Wooden pole with horizontal climbing pegs"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.29,
+    0.04,
+    0.34,
+    0.32
+   ],
+   "why": "Metal climbing steps on wooden pole"
+  }
+ ],
+ "gb-masten-rundum-warnaufkleber": [],
+ "gb-masten-schwarze-aufkleber-gelb": [],
+ "gb-poller-gelb-verkehrsinsel": [],
+ "gb-poller-rot-weiss-rund": [],
+ "gb-poller-schwarz-weiss-rot": [
+  {
+   "n": 7,
+   "box": [
+    0.067,
+    0.455,
+    0.141,
+    1
+   ],
+   "why": "Rounded black bollard white band"
+  }
+ ],
+ "gb-schilder-belisha-leuchten": [],
+ "gb-schilder-blaue-strassenschilder": [],
+ "gb-schilder-dreieck-warnschilder": [
+  {
+   "n": 2,
+   "box": [
+    0.273,
+    0.533,
+    0.335,
+    0.613
+   ],
+   "why": "White triangular red-bordered warning sign"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.369,
+    0.494,
+    0.404,
+    0.557
+   ],
+   "why": "Triangular warning sign on left"
+  }
+ ],
+ "gb-schilder-give-way": [
+  {
+   "n": 8,
+   "box": [
+    0.26,
+    0.242,
+    0.326,
+    0.354
+   ],
+   "why": "Clear red-white GIVE WAY triangle"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.219,
+    0.506,
+    0.252,
+    0.573
+   ],
+   "why": "GIVE WAY triangle at junction"
+  }
+ ],
+ "gb-schilder-gruener-zusatztext": [],
+ "gb-schilder-niedrige-strassenschilder": [],
+ "gb-schilder-passing-place-raute": [],
+ "gb-schilder-roter-bezirk-postleitzahl": [],
+ "gb-schilder-schwarz-weisse-schrift": [
+  {
+   "n": 1,
+   "box": [
+    0.787,
+    0.541,
+    0.854,
+    0.595
+   ],
+   "why": "Black street sign white border"
+  }
+ ],
+ "gb-schilder-twentys-plenty-gruen": [],
+ "gb-sonstiges-landesteil-flaggen": [],
+ "gb-sonstiges-muelleimer-stadtnamen": [],
+ "gb-sprache-gaelisch-gruen-gelb": [],
+ "gb-sprache-keltisch-ll-w": [
+  {
+   "n": 7,
+   "box": [
+    0.23,
+    0.178,
+    0.428,
+    0.475
+   ],
+   "why": "Bilingual Welsh sign Casnewydd A467"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.268,
+    0.551,
+    0.391,
+    0.629
+   ],
+   "why": "Bilingual sign Yr Eglwys Lwyd"
+  }
+ ],
+ "gb-strassen-linksverkehr": [
+  {
+   "n": 7,
+   "box": [
+    0.12,
+    0.48,
+    0.7,
+    0.87
+   ],
+   "why": "Car driving on left lane"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.24,
+    0.4,
+    0.8,
+    0.68
+   ],
+   "why": "Traffic keeping left on motorway"
+  }
+ ],
+ "gb-strassen-vorort-sackgassen": [],
+ "gb-vegetation-keulenlilien-kueste": [],
+ "gb-wegweiser-farben-nummern": [
+  {
+   "n": 2,
+   "box": [
+    0.025,
+    0,
+    0.207,
+    0.208
+   ],
+   "why": "White sign M62 A645 miles"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.226,
+    0.305,
+    0.303,
+    0.5
+   ],
+   "why": "White directional sign with A689"
+  }
+ ],
+ "gb-wegweiser-strassennummern-zonen": [],
+ "gh-kennzeichen": [],
+ "gh-landschaft": [
+  {
+   "n": 6,
+   "box": [
+    0.53,
+    0.37,
+    1,
+    0.99
+   ],
+   "why": "red earth and palm tree"
+  }
+ ],
+ "gh-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0.05,
+    0.39,
+    0.92,
+    0.95
+   ],
+   "why": "white lines and right traffic"
+  },
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.43,
+    0.98,
+    0.85
+   ],
+   "why": "white dashed lines right traffic"
+  }
+ ],
+ "gh-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0.52,
+    0.46,
+    0.66,
+    0.54
+   ],
+   "why": "clear English shop sign mybet"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.26,
+    0.5,
+    0.47,
+    0.73
+   ],
+   "why": "clear English kiosk poster text"
+  }
+ ],
+ "gi-kennzeichen": [],
+ "gi-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.01,
+    0.46,
+    0.98,
+    0.96
+   ],
+   "why": "white lane lines right traffic"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.01,
+    0.45,
+    0.99,
+    0.91
+   ],
+   "why": "white lines right carriageway"
+  }
+ ],
+ "gi-sprache": [
+  {
+   "n": 8,
+   "box": [
+    0.52,
+    0.55,
+    0.6,
+    0.7
+   ],
+   "why": "English Gibraltar Police plaques"
+  }
+ ],
+ "gl-architektur": [
+  {
+   "n": 7,
+   "box": [
+    0.12,
+    0.33,
+    0.85,
+    0.69
+   ],
+   "why": "colorful wooden houses treeless ground"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.01,
+    0.46,
+    0.99,
+    0.64
+   ],
+   "why": "colorful buildings on barren rock"
+  }
+ ],
+ "gl-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0.63,
+    0.15,
+    0.83,
+    0.33
+   ],
+   "why": "Danish shop sign Ishuset"
+  }
+ ],
+ "gr-kennzeichen": [],
+ "gr-markierungen": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.68,
+    0.99,
+    1
+   ],
+   "why": "solid white outer edge lines"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.08,
+    0.59,
+    0.94,
+    1
+   ],
+   "why": "clear white outer edge lines"
+  }
+ ],
+ "gr-schilder": [
+  {
+   "n": 1,
+   "box": [
+    0.77,
+    0.41,
+    0.87,
+    0.63
+   ],
+   "why": "yellow red triangular warning signs"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.73,
+    0.08,
+    0.81,
+    0.2
+   ],
+   "why": "yellow red triangular warning sign"
+  }
+ ],
+ "gr-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0.05,
+    0.55,
+    0.3,
+    0.71
+   ],
+   "why": "Large sharp Greek car lettering"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.06,
+    0.58,
+    0.25,
+    0.65
+   ],
+   "why": "Clear Greek alphabet shop sign"
+  }
+ ],
+ "gr-vegetation": [],
+ "gr-wegweiser": [
+  {
+   "n": 2,
+   "box": [
+    0.76,
+    0.48,
+    0.89,
+    0.56
+   ],
+   "why": "Sharp blue bilingual directional sign"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.77,
+    0.49,
+    0.9,
+    0.57
+   ],
+   "why": "Blue sign Greek over Latin"
+  }
+ ],
+ "gt-fahrzeuge": [
+  {
+   "n": 7,
+   "box": [
+    0.44,
+    0.57,
+    0.55,
+    0.8
+   ],
+   "why": "Colorful painted chicken bus ahead"
+  }
+ ],
+ "gt-kennzeichen": [],
+ "gt-landschaft": [],
+ "gt-markierungen": [
+  {
+   "n": 6,
+   "box": [
+    0.34,
+    0.84,
+    0.47,
+    0.95
+   ],
+   "why": "Clear yellow center road line"
+  }
+ ],
+ "gt-sprache": [
+  {
+   "n": 8,
+   "box": [
+    0.69,
+    0.16,
+    0.74,
+    0.28
+   ],
+   "why": "Sharp red ALTO stop sign"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.14,
+    0,
+    0.3,
+    0.41
+   ],
+   "why": "Large Spanish gas station sign"
+  }
+ ],
+ "gu-kennzeichen": [],
+ "gu-markierungen": [],
+ "gu-sprache": [],
+ "hk-kennzeichen": [],
+ "hk-markierungen": [],
+ "hk-sprache": [
+  {
+   "n": 8,
+   "box": [
+    0.2,
+    0,
+    1,
+    0.58
+   ],
+   "why": "Dense skyscrapers with bilingual signs"
+  }
+ ],
+ "hr-kennzeichen": [],
+ "hr-markierungen": [
+  {
+   "n": 7,
+   "box": [
+    0.07,
+    0.62,
+    0.65,
+    0.92
+   ],
+   "why": "Clear white center edge lines"
+  },
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.61,
+    0.78,
+    0.84
+   ],
+   "why": "Crisp white highway lane markings"
+  }
+ ],
+ "hr-sprache": [
+  {
+   "n": 3,
+   "box": [
+    0.73,
+    0.46,
+    0.79,
+    0.59
+   ],
+   "why": "Sign shows Croatian letter ć"
+  }
+ ],
+ "hu-kennzeichen": [],
+ "hu-landschaft": [],
+ "hu-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.68,
+    0.82,
+    0.88
+   ],
+   "why": "Clear white road intersection markings"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.42,
+    0.79,
+    0.75,
+    0.99
+   ],
+   "why": "White center and edge lines"
+  }
+ ],
+ "hu-masten": [
+  {
+   "n": 5,
+   "box": [
+    0.56,
+    0,
+    0.62,
+    0.61
+   ],
+   "why": "Close concrete pole with holes"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.05,
+    0.26,
+    0.1,
+    0.58
+   ],
+   "why": "Crisp holed concrete utility pole"
+  }
+ ],
+ "hu-sprache": [
+  {
+   "n": 3,
+   "box": [
+    0.73,
+    0.62,
+    1,
+    0.76
+   ],
+   "why": "Banner shows Hungarian letter ő"
+  }
+ ],
+ "id-fahrzeuge": [
+  {
+   "n": 5,
+   "box": [
+    0.13,
+    0.53,
+    0.59,
+    0.8
+   ],
+   "why": "Multiple mopeds on city road"
+  }
+ ],
+ "id-kennzeichen": [],
+ "id-markierungen": [],
+ "id-sprache": [],
+ "ie-kennzeichen": [],
+ "ie-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.37,
+    0.63,
+    0.98,
+    1
+   ],
+   "why": "White center, yellow dashed edges"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.16,
+    0.45,
+    0.85,
+    0.69
+   ],
+   "why": "White center, yellow dashed edges"
+  }
+ ],
+ "ie-schilder": [
+  {
+   "n": 7,
+   "box": [
+    0.11,
+    0.41,
+    0.19,
+    0.53
+   ],
+   "why": "Yellow diamond warning sign, left-hand"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.03,
+    0.2,
+    0.11,
+    0.32
+   ],
+   "why": "Yellow diamond pedestrian sign, left"
+  }
+ ],
+ "ie-sprache": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.27,
+    0.1,
+    0.48
+   ],
+   "why": "Bilingual Irish-English motorway sign, accents"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.12,
+    0.27,
+    0.21,
+    0.38
+   ],
+   "why": "Bilingual Irish-English sign, left traffic"
+  }
+ ],
+ "ie-wegweiser": [
+  {
+   "n": 2,
+   "box": [
+    0.27,
+    0.55,
+    0.34,
+    0.59
+   ],
+   "why": "Italic Irish above English name"
+  },
+  {
+   "n": 3,
+   "box": [
+    0,
+    0,
+    0.18,
+    0.22
+   ],
+   "why": "Bilingual fingerposts, italic Irish, km"
+  }
+ ],
+ "il-kennzeichen": [],
+ "il-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0.18,
+    0.52,
+    0.9,
+    0.84
+   ],
+   "why": "White lane lines, yellow edge"
+  }
+ ],
+ "il-sprache": [
+  {
+   "n": 2,
+   "box": [
+    0.03,
+    0.36,
+    0.13,
+    0.53
+   ],
+   "why": "Hebrew, Arabic, English directional sign"
+  }
+ ],
+ "il-strassen": [
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.25,
+    0.48,
+    0.78
+   ],
+   "why": "Red and white painted curb"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.57,
+    0.55,
+    1,
+    0.69
+   ],
+   "why": "Red-white curb along right side"
+  }
+ ],
+ "im-kennzeichen": [],
+ "im-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0.29,
+    0.6,
+    0.99,
+    0.94
+   ],
+   "why": "White center dashes left traffic"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.4,
+    0.68,
+    0.98,
+    0.91
+   ],
+   "why": "White lines with left-side traffic"
+  }
+ ],
+ "im-sprache": [],
+ "in-fahrzeuge": [],
+ "in-kennzeichen": [],
+ "in-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.48,
+    0.99,
+    0.99
+   ],
+   "why": "Left-hand traffic faint white line"
+  }
+ ],
+ "in-sprache": [
+  {
+   "n": 6,
+   "box": [
+    0.386,
+    0.514,
+    0.525,
+    0.562
+   ],
+   "why": "Regional script and English sign"
+  }
+ ],
+ "is-kennzeichen": [],
+ "is-landschaft": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.55,
+    1,
+    0.87
+   ],
+   "why": "Treeless volcanic rock gravel road"
+  },
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.5,
+    1,
+    0.82
+   ],
+   "why": "Treeless mossy hills gravel road"
+  }
+ ],
+ "is-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.58,
+    0.72,
+    0.87
+   ],
+   "why": "White edge and center lines"
+  },
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.54,
+    0.72,
+    0.85
+   ],
+   "why": "White edge and dashed center"
+  }
+ ],
+ "is-schilder": [
+  {
+   "n": 3,
+   "box": [
+    0.619,
+    0.067,
+    0.692,
+    0.197
+   ],
+   "why": "Yellow warning triangle red border"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.703,
+    0.422,
+    0.761,
+    0.502
+   ],
+   "why": "Yellow curve sign red border"
+  }
+ ],
+ "is-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0.728,
+    0.653,
+    0.851,
+    0.688
+   ],
+   "why": "Yellow sign showing Icelandic ð"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.766,
+    0.711,
+    0.922,
+    0.765
+   ],
+   "why": "Road sign with Icelandic ð"
+  }
+ ],
+ "it-architektur": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.25,
+    0.21,
+    0.56
+   ],
+   "why": "Ochre house with wooden shutters"
+  }
+ ],
+ "it-architektur-geschlossene-holzlaeden": [],
+ "it-architektur-grauer-bruchstein": [
+  {
+   "n": 8,
+   "box": [
+    0.38,
+    0.43,
+    0.62,
+    0.59
+   ],
+   "why": "Grey stone houses slate roofs"
+  }
+ ],
+ "it-architektur-helle-flachdachhaeuser": [],
+ "it-architektur-kanaele-statt-strassen": [],
+ "it-architektur-kegeldaecher-stein": [],
+ "it-architektur-unverputzter-backstein": [],
+ "it-architektur-weiss-holz-gebirge": [],
+ "it-chevrons-weiss-schwarz": [],
+ "it-kennzeichen": [],
+ "it-landschaft-bergumrahmte-ebene-raster": [],
+ "it-landschaft-flache-ebene-dunst": [],
+ "it-landschaft-graue-granitfelsen": [],
+ "it-landschaft-grosser-vulkan-osten": [],
+ "it-landschaft-hohes-gebirge-taeler": [
+  {
+   "n": 2,
+   "box": [
+    0,
+    0,
+    1,
+    0.55
+   ],
+   "why": "High snowy peaks and deep valley"
+  }
+ ],
+ "it-landschaft-huegel-taeler": [],
+ "it-landschaft-nichtvulkanische-insel-felskamm": [],
+ "it-landschaft-oliven-rote-erde": [],
+ "it-landschaft-schwarze-vulkanmauern-flechten": [],
+ "it-landschaft-trocken-huegelig-felsen": [],
+ "it-landschaft-vulkan-kuestenebene": [],
+ "it-landschaft-vulkaninseln-weisse-villen": [],
+ "it-landschaft-weisser-streifen-vulkanhang": [],
+ "it-landschaft-zwillingsvulkane-tal": [],
+ "it-leitplanken-doppelt": [
+  {
+   "n": 5,
+   "box": [
+    0.52,
+    0.64,
+    1,
+    0.83
+   ],
+   "why": "Double stacked metal highway guardrail"
+  }
+ ],
+ "it-leitplanken-flaches-ende": [],
+ "it-leitplanken-roter-reflektor": [],
+ "it-markierungen": [],
+ "it-masten-dreizack-beton": [],
+ "it-masten-holz-aufkleber": [],
+ "it-masten-rundbeton": [
+  {
+   "n": 8,
+   "box": [
+    0.03,
+    0.22,
+    0.11,
+    0.67
+   ],
+   "why": "Smooth round roadside concrete pole"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.67,
+    0,
+    0.74,
+    0.82
+   ],
+   "why": "Round concrete pole by roadside"
+  }
+ ],
+ "it-poller-dreieck-schwarz": [],
+ "it-schilder-fussgaenger-fuenf-streifen": [
+  {
+   "n": 1,
+   "box": [
+    0.83,
+    0.17,
+    0.93,
+    0.34
+   ],
+   "why": "Sharp sign with five stripes"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.86,
+    0.4,
+    0.92,
+    0.48
+   ],
+   "why": "Clear five-stripe pedestrian sign"
+  }
+ ],
+ "it-schilder-kilometerstein": [],
+ "it-schilder-passo-carrabile": [],
+ "it-schilder-rueckseite-schwarz": [
+  {
+   "n": 2,
+   "box": [
+    0.2,
+    0.28,
+    0.24,
+    0.34
+   ],
+   "why": "Dark grey traffic sign back"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.25,
+    0.33,
+    0.37,
+    0.42
+   ],
+   "why": "Dark backs of gantry signs"
+  }
+ ],
+ "it-schilder-strassennamen-blauer-rand": [],
+ "it-schilder-strassennummern": [],
+ "it-sonstiges-regionalflaggen": [],
+ "it-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0.73,
+    0.37,
+    0.95,
+    0.52
+   ],
+   "why": "Italian sign with Via Petrarca"
+  }
+ ],
+ "it-sprache-zweisprachig-deutsch": [
+  {
+   "n": 7,
+   "box": [
+    0.1,
+    0.3,
+    0.19,
+    0.44
+   ],
+   "why": "bilingual German Italian road sign"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.1,
+    0.56,
+    0.18,
+    0.67
+   ],
+   "why": "bilingual German Italian direction signs"
+  }
+ ],
+ "it-sprache-zweisprachig-franzoesisch": [
+  {
+   "n": 6,
+   "box": [
+    0.83,
+    0.04,
+    1,
+    0.13
+   ],
+   "why": "bilingual Italian French road sign"
+  }
+ ],
+ "it-sprache-zweisprachig-slowenisch": [],
+ "it-vegetation-kakteen-sueden": [
+  {
+   "n": 1,
+   "box": [
+    0.75,
+    0.45,
+    0.99,
+    0.72
+   ],
+   "why": "prickly pear cacti beside highway"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.64,
+    0.53,
+    1,
+    0.8
+   ],
+   "why": "prickly pear cacti along roadside"
+  }
+ ],
+ "it-vegetation-reisfelder": [],
+ "it-vegetation-zitrusplantagen": [],
+ "it-wegweiser": [
+  {
+   "n": 3,
+   "box": [
+    0.82,
+    0.29,
+    0.98,
+    0.37
+   ],
+   "why": "green Italian motorway exit sign"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.85,
+    0.47,
+    0.96,
+    0.6
+   ],
+   "why": "blue uppercase directional road signs"
+  }
+ ],
+ "je-kennzeichen": [],
+ "je-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.63,
+    0.28,
+    0.99,
+    1
+   ],
+   "why": "White and yellow left-traffic markings"
+  }
+ ],
+ "je-sprache": [
+  {
+   "n": 5,
+   "box": [
+    0.66,
+    0.8,
+    0.71,
+    0.85
+   ],
+   "why": "Street sign reading La Grande Rue"
+  }
+ ],
+ "jo-architektur": [
+  {
+   "n": 6,
+   "box": [
+    0.08,
+    0.21,
+    0.83,
+    0.76
+   ],
+   "why": "Light limestone cube-shaped house"
+  },
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.36,
+    0.99,
+    0.72
+   ],
+   "why": "Limestone cube houses in barren hills"
+  }
+ ],
+ "jo-kennzeichen": [],
+ "jo-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0.54,
+    0.49,
+    0.72,
+    0.67
+   ],
+   "why": "White dashed lane markings"
+  }
+ ],
+ "jo-sprache": [
+  {
+   "n": 3,
+   "box": [
+    0.59,
+    0.18,
+    0.87,
+    0.35
+   ],
+   "why": "Bilingual Arabic and English shop sign"
+  }
+ ],
+ "jp-kennzeichen": [],
+ "jp-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0.41,
+    0.76,
+    0.57,
+    1
+   ],
+   "why": "Yellow no-passing centerline, left traffic"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.52,
+    0.99,
+    1
+   ],
+   "why": "White dashed centerline and lane markings"
+  }
+ ],
+ "jp-masten": [],
+ "jp-schilder": [
+  {
+   "n": 6,
+   "box": [
+    0.24,
+    0.12,
+    0.32,
+    0.24
+   ],
+   "why": "Red inverted triangle stop sign"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.15,
+    0.3,
+    0.22,
+    0.39
+   ],
+   "why": "Yellow diamond curve warning sign"
+  }
+ ],
+ "jp-sprache": [],
+ "ke-kennzeichen": [],
+ "ke-landschaft": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.52,
+    1,
+    1
+   ],
+   "why": "Red laterite earth beside road"
+  }
+ ],
+ "ke-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0.05,
+    0.54,
+    0.98,
+    0.84
+   ],
+   "why": "Left-hand highway with white markings"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.18,
+    0.33,
+    0.94,
+    0.99
+   ],
+   "why": "Traffic driving on left side"
+  }
+ ],
+ "ke-sprache": [],
+ "kg-kennzeichen": [],
+ "kg-landschaft": [],
+ "kg-markierungen": [
+  {
+   "n": 7,
+   "box": [
+    0.03,
+    0.53,
+    0.93,
+    0.99
+   ],
+   "why": "White center and edge lines"
+  },
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.46,
+    0.77,
+    0.74
+   ],
+   "why": "White dashed and solid lines"
+  }
+ ],
+ "kg-sprache": [],
+ "kh-kennzeichen": [],
+ "kh-landschaft": [],
+ "kh-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0.16,
+    0.63,
+    0.71,
+    0.94
+   ],
+   "why": "Unmarked road, right-hand traffic"
+  }
+ ],
+ "kh-sprache": [],
+ "kr-kennzeichen": [],
+ "kr-markierungen": [],
+ "kr-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.13,
+    0.5,
+    0.22
+   ],
+   "why": "large sharp Hangul storefront sign"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.81,
+    0.41,
+    0.97,
+    0.52
+   ],
+   "why": "legible green Hangul highway sign"
+  }
+ ],
+ "kz-kennzeichen": [],
+ "kz-landschaft": [
+  {
+   "n": 6,
+   "box": [
+    0.18,
+    0.62,
+    1,
+    0.85
+   ],
+   "why": "flat dry open steppe horizon"
+  }
+ ],
+ "kz-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.56,
+    0.72,
+    0.85
+   ],
+   "why": "clear white center and edge lines"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.24,
+    0.8,
+    0.95,
+    0.92
+   ],
+   "why": "crisp white dashed lane lines"
+  }
+ ],
+ "kz-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.37,
+    0.41,
+    0.65
+   ],
+   "why": "Kazakh special Cyrillic and Russian signs"
+  }
+ ],
+ "la-kennzeichen": [],
+ "la-landschaft": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.35,
+    1,
+    0.99
+   ],
+   "why": "lush green mountainous landscape"
+  },
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.25,
+    1,
+    0.96
+   ],
+   "why": "green mountains with village houses"
+  }
+ ],
+ "la-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0.18,
+    0.55,
+    0.72,
+    0.88
+   ],
+   "why": "paved street without road markings"
+  }
+ ],
+ "la-sprache": [],
+ "lb-sprache": [],
+ "li-kennzeichen": [],
+ "li-markierungen": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.67,
+    0.7,
+    0.9
+   ],
+   "why": "white center and edge lines"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.26,
+    0.71,
+    0.92,
+    0.92
+   ],
+   "why": "white highway lane and edge lines"
+  }
+ ],
+ "li-sprache": [],
+ "lk-fahrzeuge": [
+  {
+   "n": 1,
+   "box": [
+    0.28,
+    0.38,
+    0.66,
+    0.56
+   ],
+   "why": "two clear three-wheeled tuk-tuks"
+  }
+ ],
+ "lk-kennzeichen": [],
+ "lk-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.51,
+    0.99,
+    0.95
+   ],
+   "why": "Left traffic, white lane lines"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.06,
+    0.71,
+    0.9,
+    0.99
+   ],
+   "why": "Left traffic, white markings"
+  }
+ ],
+ "lk-sprache": [],
+ "ls-kennzeichen": [],
+ "ls-landschaft": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.26,
+    1,
+    0.65
+   ],
+   "why": "Thatched round hut, treeless mountains"
+  }
+ ],
+ "ls-markierungen": [
+  {
+   "n": 5,
+   "box": [
+    0.24,
+    0.63,
+    0.99,
+    1
+   ],
+   "why": "Yellow left edge, white center"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.35,
+    0.58,
+    0.99,
+    1
+   ],
+   "why": "Yellow left edge, left lane"
+  }
+ ],
+ "ls-sprache": [
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.16,
+    0.19,
+    0.35
+   ],
+   "why": "Billboard in English and Sesotho"
+  }
+ ],
+ "lt-kennzeichen": [],
+ "lt-markierungen": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.72,
+    0.56,
+    1
+   ],
+   "why": "White dashed center and edge"
+  },
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.75,
+    0.87,
+    1
+   ],
+   "why": "White center and edge lines"
+  }
+ ],
+ "lt-sprache": [],
+ "lu-kennzeichen": [],
+ "lu-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.01,
+    0.66,
+    0.85,
+    0.88
+   ],
+   "why": "White lane, edge, chevron lines"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.24,
+    0.65,
+    0.73,
+    0.87
+   ],
+   "why": "White center and edge lines"
+  }
+ ],
+ "lu-sprache": [],
+ "lv-kennzeichen": [],
+ "lv-markierungen": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.84,
+    0.5,
+    1
+   ],
+   "why": "White edge and dashed lines"
+  }
+ ],
+ "lv-sprache": [],
+ "mc-kennzeichen": [],
+ "mc-markierungen": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.68,
+    0.99,
+    0.95
+   ],
+   "why": "White crosswalk in dense city"
+  },
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.66,
+    1,
+    0.99
+   ],
+   "why": "White urban highway lane lines"
+  }
+ ],
+ "mc-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0.66,
+    0.21,
+    0.77,
+    0.45
+   ],
+   "why": "Crisp French banner in Monaco"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.5,
+    0,
+    0.87,
+    0.56
+   ],
+   "why": "French museum facade and banners"
+  }
+ ],
+ "me-kennzeichen": [],
+ "me-markierungen": [
+  {
+   "n": 4,
+   "box": [
+    0.01,
+    0.66,
+    0.59,
+    0.91
+   ],
+   "why": "clear white center and edge lines"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.01,
+    0.65,
+    0.66,
+    0.93
+   ],
+   "why": "white center and edge markings"
+  }
+ ],
+ "me-sprache": [],
+ "mg-sprache": [
+  {
+   "n": 6,
+   "box": [
+    0.85,
+    0.49,
+    0.97,
+    0.76
+   ],
+   "why": "legible sign with Malagasy text"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.04,
+    0.79,
+    0.11,
+    0.94
+   ],
+   "why": "sign with long Malagasy name"
+  }
+ ],
+ "mk-kennzeichen": [],
+ "mk-markierungen": [
+  {
+   "n": 5,
+   "box": [
+    0.23,
+    0.73,
+    0.68,
+    0.96
+   ],
+   "why": "clear white road edge lines"
+  }
+ ],
+ "mk-sprache": [],
+ "mn-kennzeichen": [
+  {
+   "n": 4,
+   "box": [
+    0.51,
+    0.58,
+    0.56,
+    0.61
+   ],
+   "why": "white rear plate on SUV"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.45,
+    0.6,
+    0.49,
+    0.62
+   ],
+   "why": "white rear plate on car"
+  }
+ ],
+ "mn-landschaft": [],
+ "mn-markierungen": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.54,
+    0.72,
+    0.79
+   ],
+   "why": "white dashed and edge lines"
+  },
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.48,
+    0.48,
+    0.74
+   ],
+   "why": "white double center road lines"
+  }
+ ],
+ "mn-sprache": [
+  {
+   "n": 2,
+   "box": [
+    0.23,
+    0.3,
+    0.57,
+    0.44
+   ],
+   "why": "large Cyrillic sign with ү"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.21,
+    0.39,
+    0.4,
+    0.44
+   ],
+   "why": "Cyrillic sign with ө and ү"
+  }
+ ],
+ "mo-kennzeichen": [],
+ "mo-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0.28,
+    0.62,
+    0.76,
+    0.9
+   ],
+   "why": "white lane markings left traffic"
+  }
+ ],
+ "mo-sprache": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.11,
+    1,
+    0.27
+   ],
+   "why": "Zweisprachiges Banner Chinesisch und Portugiesisch"
+  }
+ ],
+ "mp-kennzeichen": [],
+ "mp-markierungen": [],
+ "mp-sprache": [],
+ "mt-architektur": [
+  {
+   "n": 4,
+   "box": [
+    0.04,
+    0,
+    0.99,
+    0.85
+   ],
+   "why": "Kalksteinhäuser mit bunten geschlossenen Holzbalkonen"
+  }
+ ],
+ "mt-kennzeichen": [],
+ "mt-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.02,
+    0.56,
+    0.99,
+    0.95
+   ],
+   "why": "Weiße Linien und Linksverkehr deutlich"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.16,
+    0.59,
+    0.99,
+    0.96
+   ],
+   "why": "Linksverkehr zwischen weißen Fahrbahnmarkierungen"
+  }
+ ],
+ "mt-sprache": [
+  {
+   "n": 2,
+   "box": [
+    0.25,
+    0.67,
+    0.36,
+    0.78
+   ],
+   "why": "Maltesisches Schild mit Sonderzeichen ħ"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.93,
+    0.46,
+    0.99,
+    0.55
+   ],
+   "why": "Wegweiser mit Ż und ħ"
+  }
+ ],
+ "mx-architektur": [],
+ "mx-kennzeichen": [],
+ "mx-landschaft-bajacalifornia": [],
+ "mx-landschaft-yucatan": [
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.2,
+    1,
+    0.76
+   ],
+   "why": "Flaches Gelände mit niedrigem Wald"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.36,
+    1,
+    0.76
+   ],
+   "why": "Flache Straße durch niedrigen Wald"
+  }
+ ],
+ "mx-markierungen": [
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.6,
+    0.72,
+    0.81
+   ],
+   "why": "Yellow center, white edge lines"
+  }
+ ],
+ "mx-schilder": [
+  {
+   "n": 8,
+   "box": [
+    0.91,
+    0.32,
+    0.97,
+    0.44
+   ],
+   "why": "Clear red ALTO stop sign"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.32,
+    0.44,
+    0.38,
+    0.55
+   ],
+   "why": "Red ALTO sign at intersection"
+  }
+ ],
+ "mx-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0.65,
+    0.61,
+    0.97,
+    0.8
+   ],
+   "why": "Wall-painted Spanish sign with av."
+  }
+ ],
+ "my-kennzeichen": [],
+ "my-markierungen": [],
+ "my-sprache": [],
+ "my-vegetation": [],
+ "ng-kennzeichen": [],
+ "ng-markierungen": [
+  {
+   "n": 7,
+   "box": [
+    0.22,
+    0.78,
+    0.63,
+    1
+   ],
+   "why": "Right-hand traffic, faded road lines"
+  }
+ ],
+ "ng-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0.3,
+    0.25,
+    0.62,
+    0.37
+   ],
+   "why": "Clear English government building sign"
+  }
+ ],
+ "nl-architektur": [],
+ "nl-kennzeichen": [],
+ "nl-landschaft": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.5,
+    1,
+    0.99
+   ],
+   "why": "Flat fields, dike road, ditch"
+  }
+ ],
+ "nl-markierungen": [
+  {
+   "n": 4,
+   "box": [
+    0.06,
+    0.54,
+    0.9,
+    0.99
+   ],
+   "why": "Large white shark teeth, dashes"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.01,
+    0.55,
+    0.5,
+    0.99
+   ],
+   "why": "White shark teeth, dashed lane"
+  }
+ ],
+ "nl-masten": [
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.3,
+    1,
+    0.9
+   ],
+   "why": "Residential street without utility poles"
+  },
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.35,
+    1,
+    0.9
+   ],
+   "why": "Town road without overhead wires"
+  }
+ ],
+ "nl-sprache": [],
+ "nl-strassen": [],
+ "nl-wegweiser": [
+  {
+   "n": 2,
+   "box": [
+    0.36,
+    0,
+    0.77,
+    0.22
+   ],
+   "why": "Blue highway gantry direction signs"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.33,
+    0,
+    0.82,
+    0.15
+   ],
+   "why": "Large blue highway overhead signs"
+  }
+ ],
+ "no-architektur-dichte-holzstadt": [],
+ "no-architektur-grasdaecher": [],
+ "no-architektur-holzhaeuser": [],
+ "no-architektur-weisse-holzhaeuser": [],
+ "no-chevrons-gelb-schwarz": [],
+ "no-kennzeichen-gruen-nutzfahrzeuge": [],
+ "no-kennzeichen-weiss-flagge": [],
+ "no-landschaft-ackerland-jaeren": [],
+ "no-landschaft-ackerland-suedosten": [],
+ "no-landschaft-ackerland-trondheim": [],
+ "no-landschaft-birken-hochebene": [],
+ "no-landschaft-felskueste-kiefern": [],
+ "no-landschaft-feucht-neblig-birken": [],
+ "no-landschaft-fjorde-berge": [],
+ "no-landschaft-gipfel-inseln": [],
+ "no-landschaft-karges-hochland": [],
+ "no-landschaft-norden-kuestengras": [],
+ "no-landschaft-tiefe-fjorde": [],
+ "no-leitplanken-holzpfosten": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.55,
+    0.38,
+    0.72
+   ],
+   "why": "Guardrail on round wooden posts"
+  }
+ ],
+ "no-leitplanken-rostig-kueste": [
+  {
+   "n": 5,
+   "box": [
+    0.53,
+    0.47,
+    1,
+    0.89
+   ],
+   "why": "Rusty brown metal guardrail right"
+  }
+ ],
+ "no-markierungen-gelb-weiss-punkte": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.63,
+    0.99,
+    1
+   ],
+   "why": "Yellow centerline and white edges"
+  },
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.54,
+    0.77,
+    0.92
+   ],
+   "why": "Yellow centerline and white edges"
+  }
+ ],
+ "no-masten-holz-kappe-bolzen": [],
+ "no-masten-polplatten-suedosten": [],
+ "no-masten-rote-streifen-laterne": [],
+ "no-poller-schneestangen": [
+  {
+   "n": 7,
+   "box": [
+    0.71,
+    0.26,
+    0.78,
+    0.91
+   ],
+   "why": "Wooden snow pole white ring"
+  }
+ ],
+ "no-poller-schwarze-schneestangen": [],
+ "no-poller-weiss-schwarzes-band": [],
+ "no-schilder-ausweichstelle-m": [
+  {
+   "n": 7,
+   "box": [
+    0.75,
+    0.57,
+    0.785,
+    0.625
+   ],
+   "why": "Blue M passing place sign"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.745,
+    0.6,
+    0.775,
+    0.648
+   ],
+   "why": "Blue M passing place sign"
+  }
+ ],
+ "no-schilder-baustelle-gelb": [
+  {
+   "n": 6,
+   "box": [
+    0.66,
+    0.24,
+    0.8,
+    0.39
+   ],
+   "why": "Bright yellow roadworks warning sign"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.61,
+    0.5,
+    0.69,
+    0.66
+   ],
+   "why": "Yellow construction warning signs"
+  }
+ ],
+ "no-schilder-bushaltestelle": [],
+ "no-schilder-fussgaenger": [
+  {
+   "n": 3,
+   "box": [
+    0.74,
+    0.398,
+    0.806,
+    0.515
+   ],
+   "why": "Clear blue crosswalk sign four stripes"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.697,
+    0.488,
+    0.745,
+    0.548
+   ],
+   "why": "Sharp blue crosswalk sign stick figure"
+  }
+ ],
+ "no-schilder-sone-tempolimit": [
+  {
+   "n": 6,
+   "box": [
+    0.081,
+    0.346,
+    0.135,
+    0.436
+   ],
+   "why": "White Sone sign with 30 limit"
+  }
+ ],
+ "no-schilder-vier-bolzen": [],
+ "no-schilder-weiss-roter-rand": [
+  {
+   "n": 4,
+   "box": [
+    0.706,
+    0.278,
+    0.774,
+    0.376
+   ],
+   "why": "White warning triangle with red border"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.668,
+    0.606,
+    0.722,
+    0.668
+   ],
+   "why": "Clear white warning sign red border"
+  }
+ ],
+ "no-sonstiges-eisbaer-inseln": [
+  {
+   "n": 2,
+   "box": [
+    0.13,
+    0.408,
+    0.217,
+    0.54
+   ],
+   "why": "Black polar bear sign arctic landscape"
+  }
+ ],
+ "no-sonstiges-gruene-hydranten": [
+  {
+   "n": 3,
+   "box": [
+    0.902,
+    0.602,
+    0.985,
+    0.87
+   ],
+   "why": "Large green Bergen hydrant on sidewalk"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.713,
+    0.578,
+    0.75,
+    0.692
+   ],
+   "why": "Clear green hydrant on right sidewalk"
+  }
+ ],
+ "no-sprache-kyrillisch-grenze": [],
+ "no-sprache-samisch-zweisprachig": [],
+ "no-sprache-sonderzeichen": [
+  {
+   "n": 8,
+   "box": [
+    0.395,
+    0.19,
+    0.57,
+    0.334
+   ],
+   "why": "Trail sign clearly showing letter Å"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.808,
+    0.14,
+    0.892,
+    0.326
+   ],
+   "why": "Esso sign showing Åpen til 22"
+  }
+ ],
+ "no-sprache-strassennamen": [
+  {
+   "n": 8,
+   "box": [
+    0.431,
+    0.125,
+    0.625,
+    0.283
+   ],
+   "why": "Sign showing attached -vegen suffix"
+  }
+ ],
+ "no-vegetation-adlerfarn": [],
+ "no-vegetation-eichen-ahorne": [],
+ "no-vegetation-fichten-kiefern": [],
+ "no-vegetation-leuchtendes-moos": [],
+ "no-wegweiser-entfernung-r-f": [],
+ "no-wegweiser-gelb-schwarz": [
+  {
+   "n": 5,
+   "box": [
+    0.415,
+    0.083,
+    0.561,
+    0.153
+   ],
+   "why": "Yellow black-bordered sign white number box"
+  }
+ ],
+ "no-wegweiser-nummern-nord-sued": [],
+ "no-wegweiser-strassenschild-mittig": [],
+ "nz-kennzeichen": [],
+ "nz-landschaft": [
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.43,
+    1,
+    0.96
+   ],
+   "why": "Green rolling hills and pastures"
+  }
+ ],
+ "nz-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0.29,
+    0.72,
+    1,
+    0.98
+   ],
+   "why": "Left-hand traffic between white lines"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.41,
+    0.63,
+    1,
+    0.85
+   ],
+   "why": "Left lane with white lines"
+  }
+ ],
+ "nz-poller": [],
+ "nz-schilder": [
+  {
+   "n": 4,
+   "box": [
+    0.14,
+    0.49,
+    0.25,
+    0.63
+   ],
+   "why": "Yellow diamond curve warning sign"
+  },
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.37,
+    0.12,
+    0.53
+   ],
+   "why": "Yellow diamond pedestrian warning sign"
+  }
+ ],
+ "nz-sprache": [],
+ "om-sprache": [
+  {
+   "n": 8,
+   "box": [
+    0.39,
+    0.6,
+    0.57,
+    0.74
+   ],
+   "why": "Arabic-English highway sign in desert"
+  }
+ ],
+ "pa-kennzeichen": [],
+ "pa-markierungen": [
+  {
+   "n": 6,
+   "box": [
+    0.22,
+    0.68,
+    0.46,
+    0.88
+   ],
+   "why": "Gelbe Mittellinie auf tropischer Straße"
+  }
+ ],
+ "pa-sprache": [
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.21,
+    0.45,
+    0.41
+   ],
+   "why": "Spanisches Schild und tropisches Grün"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.31,
+    0.14,
+    0.67,
+    0.25
+   ],
+   "why": "Großes spanisches Ladenschild mit Hochhäusern"
+  }
+ ],
+ "pe-fahrzeuge": [],
+ "pe-kennzeichen": [],
+ "pe-landschaft": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.28,
+    1,
+    0.96
+   ],
+   "why": "Karge trockene Hochlandlandschaft bei Arequipa"
+  }
+ ],
+ "pe-markierungen": [],
+ "pe-sprache": [
+  {
+   "n": 5,
+   "box": [
+    0.34,
+    0.34,
+    0.49,
+    0.44
+   ],
+   "why": "Klares spanisches Ladenschild an Fassade"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.63,
+    0.49,
+    0.77,
+    0.61
+   ],
+   "why": "Spanischer Text direkt auf Hausmauer"
+  }
+ ],
+ "ph-fahrzeuge": [
+  {
+   "n": 3,
+   "box": [
+    0.2,
+    0.43,
+    0.31,
+    0.63
+   ],
+   "why": "Deutliches Motorrad mit überdachtem Beiwagen"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.38,
+    0.71,
+    0.44,
+    0.8
+   ],
+   "why": "Tricycle mit Beiwagen auf Fahrbahn"
+  }
+ ],
+ "ph-kennzeichen": [],
+ "ph-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0.19,
+    0.73,
+    0.34,
+    0.92
+   ],
+   "why": "Gelbe gestrichelte Mittellinie bei Rechtsverkehr"
+  }
+ ],
+ "ph-sprache": [
+  {
+   "n": 1,
+   "box": [
+    0.46,
+    0.18,
+    0.72,
+    0.43
+   ],
+   "why": "Werbeschilder auf Englisch und Filipino"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.27,
+    0.53,
+    0.36,
+    0.67
+   ],
+   "why": "Englisches Parkverbotsschild am Straßenrand"
+  }
+ ],
+ "pl-architektur": [],
+ "pl-architektur-danzig": [],
+ "pl-architektur-holzhaeuser": [],
+ "pl-chevrons": [
+  {
+   "n": 2,
+   "box": [
+    0.1,
+    0.47,
+    0.22,
+    0.54
+   ],
+   "why": "Wide white-red chevron curve band"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.1,
+    0.59,
+    0.19,
+    0.66
+   ],
+   "why": "White-red chevron sign in curve"
+  }
+ ],
+ "pl-kennzeichen": [],
+ "pl-landschaft-flach": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.48,
+    1,
+    0.85
+   ],
+   "why": "Flat agricultural fields both sides"
+  },
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.54,
+    1,
+    0.82
+   ],
+   "why": "Flat green crop fields roadside"
+  }
+ ],
+ "pl-landschaft-sueden": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.34,
+    0.55,
+    0.55
+   ],
+   "why": "Forested mountain ridges in background"
+  }
+ ],
+ "pl-landschaft-tatra": [],
+ "pl-leitplanken": [],
+ "pl-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.25,
+    0.55,
+    0.56,
+    0.96
+   ],
+   "why": "Double white centerline and edgelines"
+  },
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.56,
+    0.6,
+    0.99
+   ],
+   "why": "All-white double centerline and crosswalk"
+  }
+ ],
+ "pl-masten-gelb": [],
+ "pl-masten-laternen": [],
+ "pl-masten-loecher": [
+  {
+   "n": 3,
+   "box": [
+    0.04,
+    0,
+    0.13,
+    0.64
+   ],
+   "why": "Narrow concrete pole with holes"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.65,
+    0.17,
+    0.71,
+    0.82
+   ],
+   "why": "Concrete pole showing rectangular openings"
+  }
+ ],
+ "pl-masten-schwarz": [],
+ "pl-masten-weiss": [],
+ "pl-poller": [],
+ "pl-schilder": [
+  {
+   "n": 4,
+   "box": [
+    0.8,
+    0.21,
+    0.91,
+    0.34
+   ],
+   "why": "Clear yellow warning triangle sign"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.83,
+    0.57,
+    0.9,
+    0.69
+   ],
+   "why": "Yellow curve triangle thin border"
+  }
+ ],
+ "pl-schilder-bialystok": [],
+ "pl-schilder-fussgaenger": [
+  {
+   "n": 2,
+   "box": [
+    0.7,
+    0.4,
+    0.76,
+    0.5
+   ],
+   "why": "Pedestrian sign single horizontal line"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.75,
+    0.13,
+    0.82,
+    0.22
+   ],
+   "why": "Large crosswalk sign single stripe"
+  }
+ ],
+ "pl-schilder-ortsschild": [
+  {
+   "n": 8,
+   "box": [
+    0.82,
+    0.14,
+    1,
+    0.37
+   ],
+   "why": "Green town sign and skyline"
+  }
+ ],
+ "pl-schilder-poznan": [],
+ "pl-schilder-szczecin": [],
+ "pl-schilder-verbot": [
+  {
+   "n": 2,
+   "box": [
+    0.62,
+    0.36,
+    0.72,
+    0.64
+   ],
+   "why": "White round prohibition signs 60"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.83,
+    0.17,
+    0.95,
+    0.32
+   ],
+   "why": "Large white 70 speed sign"
+  }
+ ],
+ "pl-schilder-zweisprachig": [],
+ "pl-sonstiges-bildstoecke": [],
+ "pl-sprache": [
+  {
+   "n": 1,
+   "box": [
+    0.73,
+    0.08,
+    0.87,
+    0.27
+   ],
+   "why": "Polish gantry sign with Łódź"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.9,
+    0.22,
+    1,
+    0.36
+   ],
+   "why": "Polish sign showing Łódź, Katowice"
+  }
+ ],
+ "pl-sprache-ortsnamen": [],
+ "pl-strassen-baumalleen": [],
+ "pl-strassen-gehwege": [
+  {
+   "n": 1,
+   "box": [
+    0.53,
+    0.67,
+    1,
+    0.96
+   ],
+   "why": "Grey interlocking paved sidewalk"
+  }
+ ],
+ "pl-strassen-hel": [],
+ "pl-vegetation-obstgaerten": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.29,
+    0.48,
+    0.56
+   ],
+   "why": "Low orchard rows along road"
+  }
+ ],
+ "pl-wegweiser": [],
+ "pl-wegweiser-dreistellig": [
+  {
+   "n": 6,
+   "box": [
+    0.78,
+    0.42,
+    0.99,
+    0.56
+   ],
+   "why": "Yellow 3-digit road number 877"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.83,
+    0.49,
+    0.93,
+    0.57
+   ],
+   "why": "Green sign with yellow 877"
+  }
+ ],
+ "pl-wegweiser-gruen": [
+  {
+   "n": 4,
+   "box": [
+    0.58,
+    0.59,
+    0.7,
+    0.72
+   ],
+   "why": "Blue motorway sign, green inset"
+  }
+ ],
+ "pr-kennzeichen": [],
+ "pr-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.16,
+    0.75,
+    0.87,
+    0.95
+   ],
+   "why": "Yellow center, white edge lines"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.25,
+    0.65,
+    0.97,
+    0.86
+   ],
+   "why": "Double yellow center, white edge"
+  }
+ ],
+ "pr-schilder": [
+  {
+   "n": 4,
+   "box": [
+    0.91,
+    0.55,
+    0.98,
+    0.64
+   ],
+   "why": "Red octagonal PARE stop sign"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.1,
+    0.47,
+    0.15,
+    0.58
+   ],
+   "why": "Red octagonal PARE sign"
+  }
+ ],
+ "pr-sprache": [],
+ "ps-kennzeichen": [],
+ "ps-markierungen": [],
+ "ps-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0.67,
+    0.48,
+    0.81,
+    0.64
+   ],
+   "why": "Green road sign with Arabic"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.68,
+    0.45,
+    0.93,
+    0.67
+   ],
+   "why": "Large sign with Arabic script"
+  }
+ ],
+ "pt-kennzeichen": [],
+ "pt-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.66,
+    0.88,
+    0.94
+   ],
+   "why": "White center and edge lines"
+  },
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.76,
+    0.82,
+    1
+   ],
+   "why": "White centerline and edge lines"
+  }
+ ],
+ "pt-sprache": [],
+ "pt-strassen": [],
+ "pt-vegetation": [],
+ "qa-kennzeichen": [],
+ "qa-markierungen": [
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.59,
+    0.89,
+    0.9
+   ],
+   "why": "White lane and edge lines"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.02,
+    0.54,
+    1,
+    0.95
+   ],
+   "why": "White dashed and edge lines"
+  }
+ ],
+ "qa-sprache": [
+  {
+   "n": 2,
+   "box": [
+    0.66,
+    0.43,
+    0.74,
+    0.61
+   ],
+   "why": "Bilingual Arabic English highway sign"
+  }
+ ],
+ "re-kennzeichen": [],
+ "re-markierungen": [
+  {
+   "n": 1,
+   "box": [
+    0.01,
+    0.54,
+    0.64,
+    0.85
+   ],
+   "why": "French dashed white road markings"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.01,
+    0.55,
+    0.45,
+    0.82
+   ],
+   "why": "French white lines tropical mountains"
+  }
+ ],
+ "re-sprache": [],
+ "ro-kennzeichen": [],
+ "ro-markierungen": [
+  {
+   "n": 5,
+   "box": [
+    0.02,
+    0.73,
+    0.56,
+    0.94
+   ],
+   "why": "Clear white dashed road markings"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.16,
+    0.67,
+    0.55,
+    0.75
+   ],
+   "why": "White urban crosswalk road markings"
+  }
+ ],
+ "ro-masten": [
+  {
+   "n": 5,
+   "box": [
+    0.87,
+    0.01,
+    0.97,
+    0.85
+   ],
+   "why": "Concrete utility pole with holes"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.28,
+    0.23,
+    0.36,
+    0.73
+   ],
+   "why": "Holey concrete pole with streetlamp"
+  }
+ ],
+ "ro-sprache": [],
+ "rs-kennzeichen": [],
+ "rs-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0.16,
+    0.57,
+    0.55,
+    0.99
+   ],
+   "why": "White center and edge markings"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.01,
+    0.49,
+    0.69,
+    0.91
+   ],
+   "why": "White edge and center lines"
+  }
+ ],
+ "rs-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0.86,
+    0.33,
+    0.98,
+    0.67
+   ],
+   "why": "Cyrillic and Latin road sign"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.75,
+    0.36,
+    0.82,
+    0.58
+   ],
+   "why": "Bilingual Cyrillic Latin highway sign"
+  }
+ ],
+ "ru-architektur-backstein-und-kalkstein": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.27,
+    0.47,
+    0.68
+   ],
+   "why": "Pale limestone brick wall buildings"
+  },
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.26,
+    0.28,
+    0.58
+   ],
+   "why": "Pale limestone brick mountain house"
+  }
+ ],
+ "ru-architektur-fensterrahmen": [],
+ "ru-architektur-gruene-daecher": [],
+ "ru-architektur-holzhaeuser": [],
+ "ru-architektur-moscheen": [],
+ "ru-architektur-nordische-fundamente": [],
+ "ru-architektur-plattenbau": [
+  {
+   "n": 3,
+   "box": [
+    0.03,
+    0.5,
+    0.55,
+    0.65
+   ],
+   "why": "Rectangular concrete city apartment blocks"
+  }
+ ],
+ "ru-fahrzeuge-fernerosten": [],
+ "ru-kennzeichen-regionscodes": [],
+ "ru-kennzeichen-weiss": [],
+ "ru-landschaft-altai-tuwa": [
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.2,
+    1,
+    0.98
+   ],
+   "why": "Mountain highway through green valley"
+  }
+ ],
+ "ru-landschaft-burjatien-baikal": [],
+ "ru-landschaft-jakutien-kolyma": [],
+ "ru-landschaft-kamtschatka": [],
+ "ru-landschaft-kaspische-steppe": [
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.25,
+    1,
+    0.78
+   ],
+   "why": "dry sparse mountain steppe landscape"
+  },
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.28,
+    0.92,
+    0.72
+   ],
+   "why": "dry hills early spring scrub"
+  }
+ ],
+ "ru-landschaft-kaukasus": [],
+ "ru-landschaft-omsk": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.5,
+    1,
+    0.78
+   ],
+   "why": "wide fields isolated birch groves"
+  }
+ ],
+ "ru-landschaft-primorje": [],
+ "ru-landschaft-sand-und-roter-boden": [],
+ "ru-landschaft-taiga": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.37,
+    0.98,
+    0.62
+   ],
+   "why": "conifer taiga and wooden houses"
+  },
+  {
+   "n": 4,
+   "box": [
+    0,
+    0.19,
+    1,
+    0.68
+   ],
+   "why": "larch and conifer taiga forest"
+  }
+ ],
+ "ru-landschaft-tundra-und-felsen": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.34,
+    1,
+    0.64
+   ],
+   "why": "barren tundra hill sparse conifers"
+  }
+ ],
+ "ru-leitplanken-regionale-zaeune": [],
+ "ru-leitplanken-schwarz-weiss": [],
+ "ru-markierungen-randlinien-gestrichelt": [],
+ "ru-markierungen-zebrastreifen": [
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.6,
+    0.71,
+    0.72
+   ],
+   "why": "alternating white yellow crosswalk stripes"
+  },
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.55,
+    0.72,
+    0.65
+   ],
+   "why": "white and yellow zebra stripes"
+  }
+ ],
+ "ru-masten-ausleger-und-gitter": [],
+ "ru-masten-beton-viereckig": [
+  {
+   "n": 7,
+   "box": [
+    0.455,
+    0,
+    0.525,
+    0.57
+   ],
+   "why": "Solid square concrete pole closeup"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.865,
+    0.115,
+    0.935,
+    0.565
+   ],
+   "why": "Concrete utility pole beside highway"
+  }
+ ],
+ "ru-masten-streifen-schilder": [],
+ "ru-masten-stuetzbloecke": [
+  {
+   "n": 1,
+   "box": [
+    0.085,
+    0,
+    0.15,
+    0.78
+   ],
+   "why": "Wooden pole raised on concrete"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.71,
+    0,
+    0.79,
+    0.81
+   ],
+   "why": "Concrete stub supporting wooden pole"
+  }
+ ],
+ "ru-poller-drei-typen": [],
+ "ru-poller-duenn-osten": [],
+ "ru-poller-graues-rechteck": [],
+ "ru-poller-kreuzungen": [],
+ "ru-schilder-fussgaenger": [
+  {
+   "n": 3,
+   "box": [
+    0.845,
+    0.21,
+    0.91,
+    0.33
+   ],
+   "why": "Yellow-bordered three-stripe pedestrian sign"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.725,
+    0.305,
+    0.78,
+    0.36
+   ],
+   "why": "Clear yellow-framed pedestrian crossing sign"
+  }
+ ],
+ "ru-schilder-kantenclips": [],
+ "ru-schilder-regionale-halterungen": [
+  {
+   "n": 1,
+   "box": [
+    0.8,
+    0,
+    0.89,
+    0.165
+   ],
+   "why": "Chelyabinsk U-hook sign bracket"
+  }
+ ],
+ "ru-schilder-schwarzer-fuss": [],
+ "se-architektur": [
+  {
+   "n": 5,
+   "box": [
+    0.32,
+    0.52,
+    0.45,
+    0.65
+   ],
+   "why": "Red wooden house white corners"
+  }
+ ],
+ "se-kennzeichen": [],
+ "se-markierungen": [
+  {
+   "n": 6,
+   "box": [
+    0.06,
+    0.59,
+    0.87,
+    0.96
+   ],
+   "why": "White center and dashed edges"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.02,
+    0.54,
+    0.71,
+    0.79
+   ],
+   "why": "White center and edge lines"
+  }
+ ],
+ "se-poller": [],
+ "se-schilder": [
+  {
+   "n": 1,
+   "box": [
+    0.84,
+    0.45,
+    0.92,
+    0.58
+   ],
+   "why": "Yellow triangle warning sign"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.83,
+    0.46,
+    0.9,
+    0.55
+   ],
+   "why": "Yellow red-bordered warning sign"
+  }
+ ],
+ "se-sprache": [
+  {
+   "n": 2,
+   "box": [
+    0.34,
+    0.54,
+    0.47,
+    0.6
+   ],
+   "why": "Swedish sign with letter ä"
+  },
+  {
+   "n": 7,
+   "box": [
+    0.88,
+    0.54,
+    0.97,
+    0.65
+   ],
+   "why": "Swedish sign with ö å"
+  }
+ ],
+ "sg-kennzeichen": [],
+ "sg-markierungen": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.46,
+    1,
+    0.98
+   ],
+   "why": "Left traffic white lines greenery"
+  },
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.46,
+    1,
+    0.98
+   ],
+   "why": "Left traffic clean green roadside"
+  }
+ ],
+ "sg-sprache": [
+  {
+   "n": 8,
+   "box": [
+    0.65,
+    0.25,
+    1,
+    0.58
+   ],
+   "why": "English signs and street sign"
+  },
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.42,
+    0.25,
+    0.66
+   ],
+   "why": "English street and rental signs"
+  }
+ ],
+ "si-kennzeichen": [],
+ "si-markierungen": [
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.67,
+    0.9,
+    1
+   ],
+   "why": "Sharp white center edge lines"
+  },
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.58,
+    0.75,
+    0.93
+   ],
+   "why": "White road center edge lines"
+  }
+ ],
+ "si-sprache": [
+  {
+   "n": 8,
+   "box": [
+    0.75,
+    0.27,
+    0.85,
+    0.58
+   ],
+   "why": "Slovenian sign with š ž"
+  }
+ ],
+ "sk-kennzeichen": [],
+ "sk-landschaft": [
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.45,
+    1,
+    0.78
+   ],
+   "why": "Flat farmland and distant hills"
+  },
+  {
+   "n": 7,
+   "box": [
+    0,
+    0.36,
+    1,
+    0.72
+   ],
+   "why": "Forested Slovak hills behind road"
+  }
+ ],
+ "sk-markierungen": [
+  {
+   "n": 6,
+   "box": [
+    0.15,
+    0.67,
+    0.8,
+    0.99
+   ],
+   "why": "White center and edge lines"
+  }
+ ],
+ "sk-poller": [
+  {
+   "n": 6,
+   "box": [
+    0.84,
+    0.49,
+    0.89,
+    0.66
+   ],
+   "why": "White bollard with dark cap"
+  }
+ ],
+ "sk-sprache": [],
+ "sm-kennzeichen": [],
+ "sm-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.56,
+    0.72,
+    0.92
+   ],
+   "why": "White center and edge lines"
+  },
+  {
+   "n": 1,
+   "box": [
+    0,
+    0.6,
+    0.91,
+    1
+   ],
+   "why": "White dashed center solid edges"
+  }
+ ],
+ "sm-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0.07,
+    0,
+    0.47,
+    0.56
+   ],
+   "why": "Italian sign and Monte Titano"
+  },
+  {
+   "n": 5,
+   "box": [
+    0.18,
+    0.27,
+    0.84,
+    0.42
+   ],
+   "why": "Monte Titano and Italian sign"
+  }
+ ],
+ "sn-kennzeichen": [],
+ "sn-landschaft": [],
+ "sn-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.09,
+    0.68,
+    0.71,
+    0.86
+   ],
+   "why": "White center and edge lines"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.32,
+    0.44,
+    0.85,
+    0.99
+   ],
+   "why": "White center and edge lines"
+  }
+ ],
+ "sn-sprache": [
+  {
+   "n": 6,
+   "box": [
+    0.03,
+    0.08,
+    0.13,
+    0.29
+   ],
+   "why": "French billboard says bonne route"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.11,
+    0.16,
+    0.22,
+    0.31
+   ],
+   "why": "Wolof poster text on billboard"
+  }
+ ],
+ "st-sprache": [
+  {
+   "n": 7,
+   "box": [
+    0.08,
+    0.22,
+    0.25,
+    0.44
+   ],
+   "why": "Portuguese billboard among tropical trees"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.77,
+    0.23,
+    0.88,
+    0.42
+   ],
+   "why": "Portuguese church banner among palms"
+  }
+ ],
+ "sz-kennzeichen": [],
+ "sz-landschaft": [
+  {
+   "n": 3,
+   "box": [
+    0,
+    0.54,
+    1,
+    0.95
+   ],
+   "why": "Green hills and lush valley"
+  },
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.52,
+    1,
+    0.95
+   ],
+   "why": "Green rolling hills under clouds"
+  }
+ ],
+ "sz-markierungen": [],
+ "sz-sprache": [],
+ "th-kennzeichen": [],
+ "th-markierungen": [
+  {
+   "n": 8,
+   "box": [
+    0.3,
+    0.45,
+    0.84,
+    0.86
+   ],
+   "why": "Yellow center, left-hand traffic"
+  }
+ ],
+ "th-masten": [
+  {
+   "n": 7,
+   "box": [
+    0.16,
+    0,
+    0.41,
+    0.72
+   ],
+   "why": "Concrete poles with dense cables"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.06,
+    0,
+    0.18,
+    0.73
+   ],
+   "why": "Concrete pole with thick cables"
+  }
+ ],
+ "th-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0.01,
+    0.69,
+    0.18,
+    0.84
+   ],
+   "why": "Thai script loops on banner"
+  }
+ ],
+ "tn-architektur": [
+  {
+   "n": 7,
+   "box": [
+    0.09,
+    0.58,
+    0.42,
+    0.86
+   ],
+   "why": "House with light blue door"
+  },
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.1,
+    0.5,
+    0.61
+   ],
+   "why": "Whitewashed house with blue door"
+  }
+ ],
+ "tn-kennzeichen": [],
+ "tn-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0.07,
+    0.76,
+    0.62,
+    1
+   ],
+   "why": "Crisp white road marking lines"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.3,
+    0.57,
+    0.48,
+    0.85
+   ],
+   "why": "Dashed white center road line"
+  }
+ ],
+ "tn-sprache": [
+  {
+   "n": 8,
+   "box": [
+    0.13,
+    0.25,
+    0.22,
+    0.37
+   ],
+   "why": "Bilingual Arabic and French sign"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.77,
+    0.24,
+    0.93,
+    0.48
+   ],
+   "why": "Bilingual Arabic and French sign"
+  }
+ ],
+ "tr-kennzeichen": [],
+ "tr-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0.07,
+    0.73,
+    0.65,
+    0.96
+   ],
+   "why": "Crisp white center and edges"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.37,
+    0.72,
+    0.92,
+    0.92
+   ],
+   "why": "White lane and edge lines"
+  }
+ ],
+ "tr-sprache": [
+  {
+   "n": 3,
+   "box": [
+    0.76,
+    0.3,
+    0.93,
+    0.45
+   ],
+   "why": "Turkish sign showing letter ğ"
+  }
+ ],
+ "tw-fahrzeuge": [
+  {
+   "n": 1,
+   "box": [
+    0.06,
+    0.67,
+    0.89,
+    0.85
+   ],
+   "why": "Many scooters lining both sides"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.27,
+    0.67,
+    0.64,
+    0.83
+   ],
+   "why": "Several scooters riding narrow street"
+  }
+ ],
+ "tw-kennzeichen": [],
+ "tw-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0.36,
+    0.77,
+    0.78,
+    0.94
+   ],
+   "why": "Double yellow center and scooter lane"
+  }
+ ],
+ "tw-sprache": [
+  {
+   "n": 5,
+   "box": [
+    0.42,
+    0.37,
+    0.71,
+    0.53
+   ],
+   "why": "Traditional Chinese signs with romanization"
+  },
+  {
+   "n": 1,
+   "box": [
+    0.41,
+    0.51,
+    0.57,
+    0.57
+   ],
+   "why": "Sharp Traditional Chinese highway gantry"
+  }
+ ],
+ "ua-kennzeichen": [],
+ "ua-markierungen": [
+  {
+   "n": 2,
+   "box": [
+    0.19,
+    0.55,
+    0.55,
+    0.87
+   ],
+   "why": "White center and edge lines"
+  }
+ ],
+ "ua-sprache": [],
+ "ug-fahrzeuge": [],
+ "ug-kennzeichen": [],
+ "ug-markierungen": [
+  {
+   "n": 3,
+   "box": [
+    0.26,
+    0.67,
+    0.71,
+    0.99
+   ],
+   "why": "Truck driving on left side"
+  }
+ ],
+ "ug-sprache": [
+  {
+   "n": 1,
+   "box": [
+    0.7,
+    0.17,
+    0.95,
+    0.54
+   ],
+   "why": "English shop kiosk signage"
+  },
+  {
+   "n": 4,
+   "box": [
+    0.09,
+    0.49,
+    0.29,
+    0.58
+   ],
+   "why": "English painted shopfront sign"
+  }
+ ],
+ "us-chevrons": [
+  {
+   "n": 8,
+   "box": [
+    0.72,
+    0.46,
+    0.78,
+    0.54
+   ],
+   "why": "Sharp yellow sign black chevron"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.91,
+    0.27,
+    0.99,
+    0.39
+   ],
+   "why": "Yellow black chevron on curve"
+  }
+ ],
+ "us-kennzeichen": [],
+ "us-kennzeichen-florida": [],
+ "us-kennzeichen-kalifornien": [],
+ "us-kennzeichen-newyork": [],
+ "us-landschaft-hawaii": [],
+ "us-landschaft-mittlererwesten": [
+  {
+   "n": 7,
+   "box": [
+    0.1,
+    0.27,
+    1,
+    0.99
+   ],
+   "why": "Tall cornfield along straight road"
+  },
+  {
+   "n": 8,
+   "box": [
+    0,
+    0.7,
+    1,
+    0.99
+   ],
+   "why": "Flat crop fields straight grid road"
+  }
+ ],
+ "us-landschaft-sudwesten": [],
+ "us-markierungen": [
+  {
+   "n": 5,
+   "box": [
+    0,
+    0.41,
+    0.81,
+    1
+   ],
+   "why": "Double yellow center white edges"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.02,
+    0.46,
+    0.81,
+    1
+   ],
+   "why": "Double yellow center white edges"
+  }
+ ],
+ "us-markierungen-kalifornien": [],
+ "us-masten": [
+  {
+   "n": 4,
+   "box": [
+    0.74,
+    0.12,
+    0.81,
+    0.53
+   ],
+   "why": "Wooden pole with three transformers"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.34,
+    0,
+    0.4,
+    0.36
+   ],
+   "why": "Tall wooden utility pole"
+  }
+ ],
+ "us-schilder": [
+  {
+   "n": 2,
+   "box": [
+    0.43,
+    0.31,
+    0.63,
+    0.91
+   ],
+   "why": "Yellow diamond and MPH sign"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.66,
+    0.58,
+    0.73,
+    0.69
+   ],
+   "why": "White Speed Limit 25 sign"
+  }
+ ],
+ "us-sprache": [
+  {
+   "n": 1,
+   "box": [
+    0.7,
+    0.51,
+    0.88,
+    0.63
+   ],
+   "why": "English roadside business signs"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.76,
+    0.59,
+    0.84,
+    0.69
+   ],
+   "why": "English Amvets Post sign"
+  }
+ ],
+ "us-wegweiser": [
+  {
+   "n": 5,
+   "box": [
+    0.7,
+    0.47,
+    0.78,
+    0.56
+   ],
+   "why": "Green highway exit guide sign"
+  },
+  {
+   "n": 6,
+   "box": [
+    0.68,
+    0.52,
+    0.78,
+    0.56
+   ],
+   "why": "Green directional road sign"
+  }
+ ],
+ "us-wegweiser-texas": [],
+ "uy-kennzeichen": [],
+ "uy-markierungen": [],
+ "uy-sprache": [
+  {
+   "n": 4,
+   "box": [
+    0.72,
+    0.6,
+    0.8,
+    0.67
+   ],
+   "why": "Spanish sign in flat countryside"
+  },
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.44,
+    0.25,
+    0.57
+   ],
+   "why": "Spanish customer parking building sign"
+  }
+ ],
+ "va-kennzeichen": [],
+ "vi-kennzeichen": [],
+ "vi-markierungen": [],
+ "vi-sprache": [],
+ "vn-fahrzeuge": [
+  {
+   "n": 6,
+   "box": [
+    0.47,
+    0.66,
+    0.99,
+    0.99
+   ],
+   "why": "Many mopeds riding in traffic"
+  },
+  {
+   "n": 2,
+   "box": [
+    0.18,
+    0.56,
+    0.44,
+    0.68
+   ],
+   "why": "Row of parked mopeds"
+  }
+ ],
+ "vn-sprache": [
+  {
+   "n": 2,
+   "box": [
+    0.44,
+    0.08,
+    0.87,
+    0.31
+   ],
+   "why": "Vietnamese sign with stacked diacritics"
+  },
+  {
+   "n": 3,
+   "box": [
+    0.47,
+    0.11,
+    0.77,
+    0.25
+   ],
+   "why": "Vietnamese shop sign with diacritics"
+  }
+ ],
+ "za-kennzeichen": [],
+ "za-landschaft": [
+  {
+   "n": 2,
+   "box": [
+    0,
+    0.41,
+    1,
+    0.66
+   ],
+   "why": "Dry open Highveld grassland"
+  },
+  {
+   "n": 8,
+   "box": [
+    0.25,
+    0.65,
+    0.89,
+    0.9
+   ],
+   "why": "Houses behind high white walls"
+  }
+ ],
+ "za-markierungen": [],
+ "za-sprache": [
+  {
+   "n": 6,
+   "box": [
+    0,
+    0.36,
+    0.27,
+    0.68
+   ],
+   "why": "Multilingual English and Afrikaans sign"
   }
  ]
 }

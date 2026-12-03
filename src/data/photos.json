@@ -1,4 +1,1538 @@
 {
+  "ad-architektur-steinhaeuser": [
+    {
+      "src": "photos/ad-architektur-steinhaeuser-1.webp",
+      "clue": [
+        0.5,
+        0.31,
+        0.85,
+        0.82
+      ],
+      "credit": "egofer",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=845210612744434"
+    }
+  ],
+  "ad-landschaft-hauptstadt-gebirgskessel": [
+    {
+      "src": "photos/ad-landschaft-hauptstadt-gebirgskessel-1.webp",
+      "clue": [
+        0,
+        0,
+        1,
+        0.72
+      ],
+      "credit": "robot8a",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=281091254960410"
+    },
+    {
+      "src": "photos/ad-landschaft-hauptstadt-gebirgskessel-2.webp",
+      "clue": [
+        0,
+        0,
+        1,
+        0.65
+      ],
+      "credit": "joostjakob",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1266162580659668"
+    }
+  ],
+  "ad-landschaft-pyrenaeen-taeler-ski": [
+    {
+      "src": "photos/ad-landschaft-pyrenaeen-taeler-ski-1.webp",
+      "clue": [
+        0,
+        0,
+        1,
+        0.65
+      ],
+      "credit": "joostjakob",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=6208090445965077"
+    }
+  ],
+  "ad-markierungen-weisse-linien": [
+    {
+      "src": "photos/ad-markierungen-weisse-linien-1.webp",
+      "clue": [
+        0,
+        0.45,
+        1,
+        1
+      ],
+      "credit": "joostjakob",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3276106806053192"
+    },
+    {
+      "src": "photos/ad-markierungen-weisse-linien-2.webp",
+      "clue": [
+        0,
+        0.7,
+        0.8,
+        1
+      ],
+      "credit": "egofer",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=457307335568128"
+    }
+  ],
+  "ad-schilder-fussgaenger-8-streifen": [
+    {
+      "src": "photos/ad-schilder-fussgaenger-8-streifen-1.webp",
+      "clue": [
+        0.545,
+        0.333,
+        0.785,
+        0.666
+      ],
+      "credit": "vst",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=520518457810653"
+    },
+    {
+      "src": "photos/ad-schilder-fussgaenger-8-streifen-2.webp",
+      "clue": [
+        0.398,
+        0.363,
+        0.602,
+        0.636
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2353014895515005"
+    }
+  ],
+  "ad-sprache-katalanisch": [
+    {
+      "src": "photos/ad-sprache-katalanisch-1.webp",
+      "clue": [
+        0.345,
+        0.333,
+        0.656,
+        0.666
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2595159467556082"
+    },
+    {
+      "src": "photos/ad-sprache-katalanisch-2.webp",
+      "clue": [
+        0.59,
+        0.51,
+        0.99,
+        0.67
+      ],
+      "credit": "egofer",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=284886423098136"
+    }
+  ],
+  "ad-telefon-domain-vorwahl-domain": [
+    {
+      "src": "photos/ad-telefon-domain-vorwahl-domain-1.webp",
+      "clue": [
+        0.352,
+        0.334,
+        0.648,
+        0.668
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2305305069876789"
+    }
+  ],
+  "ae-markierungen": [
+    {
+      "src": "photos/ae-markierungen-1.webp",
+      "clue": [
+        0,
+        0.71,
+        0.52,
+        0.96
+      ],
+      "credit": "countzero5",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=183243863667351"
+    },
+    {
+      "src": "photos/ae-markierungen-2.webp",
+      "clue": [
+        0,
+        0.23,
+        0.56,
+        0.82
+      ],
+      "credit": "countzero5",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1426760809215076"
+    }
+  ],
+  "ae-sprache": [
+    {
+      "src": "photos/ae-sprache-1.webp",
+      "clue": [
+        0.59,
+        0.398,
+        0.923,
+        0.603
+      ],
+      "credit": "countzero5",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=147503554039777"
+    },
+    {
+      "src": "photos/ae-sprache-2.webp",
+      "clue": [
+        0.334,
+        0.364,
+        0.667,
+        0.637
+      ],
+      "credit": "countzero5",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=760092391330077"
+    }
+  ],
+  "al-landschaft-bucht-halbinsel-insel": [
+    {
+      "src": "photos/al-landschaft-bucht-halbinsel-insel-1.webp",
+      "clue": [
+        0.49,
+        0.42,
+        1,
+        0.72
+      ],
+      "credit": "denisju_osm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1236727728457350"
+    }
+  ],
+  "al-leitplanken-doppel-gebirge": [
+    {
+      "src": "photos/al-leitplanken-doppel-gebirge-1.webp",
+      "clue": [
+        0,
+        0.54,
+        0.626,
+        0.69
+      ],
+      "credit": "denisju_osm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=219847909584807"
+    }
+  ],
+  "al-markierungen-doppelte-aussenlinie": [
+    {
+      "src": "photos/al-markierungen-doppelte-aussenlinie-1.webp",
+      "clue": [
+        0.253,
+        0.51,
+        0.746,
+        0.93
+      ],
+      "credit": "freddouhelk",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=517624116041836"
+    },
+    {
+      "src": "photos/al-markierungen-doppelte-aussenlinie-2.webp",
+      "clue": [
+        0.266,
+        0.51,
+        0.733,
+        0.93
+      ],
+      "credit": "freddouhelk",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=329246071883638"
+    }
+  ],
+  "al-masten-dreieck": [
+    {
+      "src": "photos/al-masten-dreieck-1.webp",
+      "clue": [
+        0.417,
+        0.371,
+        0.584,
+        0.629
+      ],
+      "credit": "denisju_osm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1123372854812006"
+    },
+    {
+      "src": "photos/al-masten-dreieck-2.webp",
+      "clue": [
+        0.433,
+        0.4,
+        0.567,
+        0.6
+      ],
+      "credit": "denisju_osm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=311171487185379"
+    }
+  ],
+  "al-masten-querbalken": [
+    {
+      "src": "photos/al-masten-querbalken-1.webp",
+      "clue": [
+        0.384,
+        0.375,
+        0.617,
+        0.625
+      ],
+      "credit": "kaart_3",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1725325184318100"
+    }
+  ],
+  "al-schilder-rueckseite": [
+    {
+      "src": "photos/al-schilder-rueckseite-1.webp",
+      "clue": [
+        0.409,
+        0.395,
+        0.592,
+        0.606
+      ],
+      "credit": "denisju_osm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=961054437770848"
+    },
+    {
+      "src": "photos/al-schilder-rueckseite-2.webp",
+      "clue": [
+        0.409,
+        0.35,
+        0.592,
+        0.65
+      ],
+      "credit": "ervisisufi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=832063364070356"
+    }
+  ],
+  "al-schilder-stop-s": [
+    {
+      "src": "photos/al-schilder-stop-s-1.webp",
+      "clue": [
+        0.367,
+        0.243,
+        0.633,
+        0.576
+      ],
+      "credit": "denisju_osm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=142667181175121"
+    }
+  ],
+  "al-schilder-tempo-fett": [
+    {
+      "src": "photos/al-schilder-tempo-fett-1.webp",
+      "clue": [
+        0.605,
+        0.334,
+        0.876,
+        0.667
+      ],
+      "credit": "denisju_osm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=878143438462252"
+    },
+    {
+      "src": "photos/al-schilder-tempo-fett-2.webp",
+      "clue": [
+        0.217,
+        0.349,
+        0.427,
+        0.649
+      ],
+      "credit": "kaart_3",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=175883541113491"
+    }
+  ],
+  "ar-sprache": [
+    {
+      "src": "photos/ar-sprache-1.webp",
+      "clue": [
+        0.333,
+        0.416,
+        0.666,
+        0.582
+      ],
+      "credit": "kanpaidaisuki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=677802764797719"
+    }
+  ],
+  "as-markierungen": [
+    {
+      "src": "photos/as-markierungen-1.webp",
+      "clue": [
+        0.49,
+        0.413,
+        0.72,
+        1
+      ],
+      "credit": "mgeorge2382",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=974133248528942"
+    }
+  ],
+  "as-sprache": [
+    {
+      "src": "photos/as-sprache-1.webp",
+      "clue": [
+        0.779,
+        0.333,
+        0.956,
+        0.666
+      ],
+      "credit": "mgeorge2382",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1250289553976197"
+    }
+  ],
+  "at-landschaft": [
+    {
+      "src": "photos/at-landschaft-1.webp",
+      "clue": [
+        0,
+        0.2,
+        0.65,
+        0.55
+      ],
+      "credit": "viavista",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1965347110488049"
+    },
+    {
+      "src": "photos/at-landschaft-2.webp",
+      "clue": [
+        0,
+        0.35,
+        1,
+        0.65
+      ],
+      "credit": "suriv",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=503654320835286"
+    }
+  ],
+  "at-markierungen": [
+    {
+      "src": "photos/at-markierungen-1.webp",
+      "clue": [
+        0,
+        0.64,
+        0.72,
+        0.85
+      ],
+      "credit": "schermy_at",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=155729076503537"
+    },
+    {
+      "src": "photos/at-markierungen-2.webp",
+      "clue": [
+        0,
+        0.57,
+        0.96,
+        0.87
+      ],
+      "credit": "heetENkoel",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1244356824482759"
+    }
+  ],
+  "at-poller": [
+    {
+      "src": "photos/at-poller-1.webp",
+      "clue": [
+        0.46,
+        0.333,
+        0.539,
+        0.666
+      ],
+      "credit": "suriv",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=190285682944273"
+    },
+    {
+      "src": "photos/at-poller-2.webp",
+      "clue": [
+        0.907,
+        0.625,
+        0.981,
+        0.958
+      ],
+      "credit": "stefan147",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=820266258920577"
+    }
+  ],
+  "au-landschaft-tasmanien": [
+    {
+      "src": "photos/au-landschaft-tasmanien-1.webp",
+      "clue": [
+        0,
+        0.15,
+        1,
+        0.85
+      ],
+      "credit": "tastrax",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2204674609663082"
+    },
+    {
+      "src": "photos/au-landschaft-tasmanien-2.webp",
+      "clue": [
+        0,
+        0.122,
+        1,
+        0.79
+      ],
+      "credit": "launceston",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=220580352741508"
+    }
+  ],
+  "au-landschaft-westernaustralia": [
+    {
+      "src": "photos/au-landschaft-westernaustralia-1.webp",
+      "clue": [
+        0,
+        0.5,
+        1,
+        0.93
+      ],
+      "credit": "bob3bob3",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=470328648515060"
+    },
+    {
+      "src": "photos/au-landschaft-westernaustralia-2.webp",
+      "clue": [
+        0,
+        0.45,
+        1,
+        0.9
+      ],
+      "credit": "bob3bob3",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=516013794019637"
+    }
+  ],
+  "au-masten-southaustralia": [
+    {
+      "src": "photos/au-masten-southaustralia-1.webp",
+      "clue": [
+        0.74,
+        0.18,
+        0.83,
+        0.61
+      ],
+      "credit": "HarryD",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=881169797873663"
+    },
+    {
+      "src": "photos/au-masten-southaustralia-2.webp",
+      "clue": [
+        0.787,
+        0.04,
+        0.907,
+        0.73
+      ],
+      "credit": "didz",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=299737764943880"
+    }
+  ],
+  "ba-sprache": [
+    {
+      "src": "photos/ba-sprache-1.webp",
+      "clue": [
+        0.333,
+        0.365,
+        0.666,
+        0.635
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=225351922264736"
+    },
+    {
+      "src": "photos/ba-sprache-2.webp",
+      "clue": [
+        0.103,
+        0.384,
+        0.436,
+        0.615
+      ],
+      "credit": "mcbih1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=279134073940087"
+    }
+  ],
+  "bd-fahrzeuge": [
+    {
+      "src": "photos/bd-fahrzeuge-1.webp",
+      "clue": [
+        0.319,
+        0.551,
+        0.507,
+        0.884
+      ],
+      "credit": "mapdhaka",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=495626178247418"
+    }
+  ],
+  "bd-markierungen": [
+    {
+      "src": "photos/bd-markierungen-1.webp",
+      "clue": [
+        0.25,
+        0.46,
+        0.99,
+        0.99
+      ],
+      "credit": "sawanshariar",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=503505072032886"
+    },
+    {
+      "src": "photos/bd-markierungen-2.webp",
+      "clue": [
+        0.23,
+        0.43,
+        0.8,
+        0.99
+      ],
+      "credit": "mmahmud",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3553671098190855"
+    }
+  ],
+  "bd-sprache": [
+    {
+      "src": "photos/bd-sprache-1.webp",
+      "clue": [
+        0.417,
+        0.367,
+        0.584,
+        0.633
+      ],
+      "credit": "al_jaber",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=936816183814169"
+    },
+    {
+      "src": "photos/bd-sprache-2.webp",
+      "clue": [
+        0.737,
+        0.334,
+        1,
+        0.667
+      ],
+      "credit": "infolimon",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=793428401281131"
+    }
+  ],
+  "be-architektur": [
+    {
+      "src": "photos/be-architektur-1.webp",
+      "clue": [
+        0,
+        0,
+        0.613,
+        0.64
+      ],
+      "credit": "vinisa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1062669471386281"
+    },
+    {
+      "src": "photos/be-architektur-2.webp",
+      "clue": [
+        0,
+        0.284,
+        0.46,
+        0.716
+      ],
+      "credit": "jygpronse",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1066580139745932"
+    }
+  ],
+  "be-markierungen": [
+    {
+      "src": "photos/be-markierungen-1.webp",
+      "clue": [
+        0,
+        0.54,
+        0.933,
+        0.81
+      ],
+      "credit": "madel",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1682547118888950"
+    },
+    {
+      "src": "photos/be-markierungen-2.webp",
+      "clue": [
+        0,
+        0.53,
+        1,
+        0.79
+      ],
+      "credit": "vinisa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=675155781377016"
+    }
+  ],
+  "be-sprache": [
+    {
+      "src": "photos/be-sprache-1.webp",
+      "clue": [
+        0.47,
+        0.333,
+        0.549,
+        0.667
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1055300863386810"
+    }
+  ],
+  "be-strassen": [
+    {
+      "src": "photos/be-strassen-1.webp",
+      "clue": [
+        0.24,
+        0.16,
+        0.99,
+        0.99
+      ],
+      "credit": "koninklijke",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1012988866842540"
+    },
+    {
+      "src": "photos/be-strassen-2.webp",
+      "clue": [
+        0,
+        0.44,
+        0.99,
+        0.988
+      ],
+      "credit": "filipc",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1719309742747725"
+    }
+  ],
+  "bg-markierungen": [
+    {
+      "src": "photos/bg-markierungen-1.webp",
+      "clue": [
+        0,
+        0.45,
+        1,
+        0.99
+      ],
+      "credit": "bct",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=28096225526627958"
+    },
+    {
+      "src": "photos/bg-markierungen-2.webp",
+      "clue": [
+        0,
+        0.46,
+        1,
+        0.96
+      ],
+      "credit": "puky",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1101669788580379"
+    }
+  ],
+  "bm-architektur": [
+    {
+      "src": "photos/bm-architektur-1.webp",
+      "clue": [
+        0,
+        0.28,
+        1,
+        0.48
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=497741954996545"
+    },
+    {
+      "src": "photos/bm-architektur-2.webp",
+      "clue": [
+        0.027,
+        0.21,
+        0.947,
+        0.47
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1914098912071809"
+    }
+  ],
+  "bm-markierungen": [
+    {
+      "src": "photos/bm-markierungen-1.webp",
+      "clue": [
+        0,
+        0.48,
+        0.827,
+        0.82
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=469977384240381"
+    }
+  ],
+  "bm-sprache": [
+    {
+      "src": "photos/bm-sprache-1.webp",
+      "clue": [
+        0.14,
+        0.16,
+        0.86,
+        0.35
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=160395599275229"
+    },
+    {
+      "src": "photos/bm-sprache-2.webp",
+      "clue": [
+        0.333,
+        0.26,
+        0.667,
+        0.31
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2591783967784172"
+    }
+  ],
+  "bo-landschaft": [
+    {
+      "src": "photos/bo-landschaft-1.webp",
+      "clue": [
+        0,
+        0.46,
+        1,
+        0.76
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=937001694263722"
+    }
+  ],
+  "bo-sprache": [
+    {
+      "src": "photos/bo-sprache-1.webp",
+      "clue": [
+        0.4,
+        0.667,
+        0.6,
+        1
+      ],
+      "credit": "jjiglesias",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=889022558384969"
+    },
+    {
+      "src": "photos/bo-sprache-2.webp",
+      "clue": [
+        0.349,
+        0.412,
+        0.649,
+        0.587
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=463677151591848"
+    }
+  ],
+  "br-landschaft": [
+    {
+      "src": "photos/br-landschaft-1.webp",
+      "clue": [
+        0.4,
+        0,
+        1,
+        0.5
+      ],
+      "credit": "HOUER",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=782847857552142"
+    }
+  ],
+  "br-markierungen": [
+    {
+      "src": "photos/br-markierungen-1.webp",
+      "clue": [
+        0.04,
+        0.649,
+        0.77,
+        1
+      ],
+      "credit": "Guilhermello",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1115351544249013"
+    }
+  ],
+  "br-masten": [
+    {
+      "src": "photos/br-masten-1.webp",
+      "clue": [
+        0.14,
+        0,
+        0.31,
+        0.693
+      ],
+      "credit": "raphaelmirc",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=4364519807154239"
+    },
+    {
+      "src": "photos/br-masten-2.webp",
+      "clue": [
+        0.48,
+        0,
+        0.587,
+        0.84
+      ],
+      "credit": "kaart_1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=483269316261808"
+    }
+  ],
+  "br-vegetation-suden": [
+    {
+      "src": "photos/br-vegetation-suden-1.webp",
+      "clue": [
+        0.333,
+        0.333,
+        0.667,
+        0.667
+      ],
+      "credit": "projevias",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=302632158157848"
+    }
+  ],
+  "bt-architektur": [
+    {
+      "src": "photos/bt-architektur-1.webp",
+      "clue": [
+        0,
+        0,
+        0.56,
+        0.64
+      ],
+      "credit": "roadroid",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=169691508816490"
+    },
+    {
+      "src": "photos/bt-architektur-2.webp",
+      "clue": [
+        0.03,
+        0.465,
+        0.364,
+        0.677
+      ],
+      "credit": "supersubra",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=887990995095136"
+    }
+  ],
+  "bw-landschaft": [
+    {
+      "src": "photos/bw-landschaft-1.webp",
+      "clue": [
+        0,
+        0.45,
+        1,
+        0.77
+      ],
+      "credit": "elphix",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=317654639726637"
+    },
+    {
+      "src": "photos/bw-landschaft-2.webp",
+      "clue": [
+        0,
+        0.48,
+        0.35,
+        0.88
+      ],
+      "credit": "elphix",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=244707557392735"
+    }
+  ],
+  "bw-markierungen": [
+    {
+      "src": "photos/bw-markierungen-1.webp",
+      "clue": [
+        0.38,
+        0.57,
+        0.79,
+        0.82
+      ],
+      "credit": "elphix",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=372633044140264"
+    },
+    {
+      "src": "photos/bw-markierungen-2.webp",
+      "clue": [
+        0.38,
+        0.68,
+        0.99,
+        0.94
+      ],
+      "credit": "elphix",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=232857785276465"
+    }
+  ],
+  "bw-sprache": [
+    {
+      "src": "photos/bw-sprache-1.webp",
+      "clue": [
+        0.349,
+        0.384,
+        0.649,
+        0.617
+      ],
+      "credit": "elphix",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=965906707491810"
+    }
+  ],
+  "ca-landschaft-prarie": [
+    {
+      "src": "photos/ca-landschaft-prarie-1.webp",
+      "clue": [
+        0,
+        0.5,
+        1,
+        0.78
+      ],
+      "credit": "Welop7257",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1086806723785345"
+    }
+  ],
+  "ca-markierungen": [
+    {
+      "src": "photos/ca-markierungen-1.webp",
+      "clue": [
+        0.013,
+        0.67,
+        0.92,
+        0.87
+      ],
+      "credit": "davidmetcalfe",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=392789993489527"
+    }
+  ],
+  "ca-masten": [
+    {
+      "src": "photos/ca-masten-1.webp",
+      "clue": [
+        0.56,
+        0,
+        0.667,
+        0.48
+      ],
+      "credit": "Encrypted",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1609540326495616"
+    },
+    {
+      "src": "photos/ca-masten-2.webp",
+      "clue": [
+        0.16,
+        0,
+        0.23,
+        0.49
+      ],
+      "credit": "alexthepuffin",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=153977919941486"
+    }
+  ],
+  "ca-schilder": [
+    {
+      "src": "photos/ca-schilder-1.webp",
+      "clue": [
+        0.674,
+        0.289,
+        0.941,
+        0.623
+      ],
+      "credit": "myusernameatmapillary",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=338371188458946"
+    },
+    {
+      "src": "photos/ca-schilder-2.webp",
+      "clue": [
+        0.417,
+        0.399,
+        0.584,
+        0.599
+      ],
+      "credit": "myusernameatmapillary",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=120680293797115"
+    }
+  ],
+  "ca-sprache": [
+    {
+      "src": "photos/ca-sprache-1.webp",
+      "clue": [
+        0.367,
+        0.363,
+        0.634,
+        0.638
+      ],
+      "credit": "michelcouturemotomcm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=154556370918573"
+    },
+    {
+      "src": "photos/ca-sprache-2.webp",
+      "clue": [
+        0,
+        0.364,
+        0.267,
+        0.637
+      ],
+      "credit": "pfbreton",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=996682309900536"
+    }
+  ],
+  "ch-landschaft": [
+    {
+      "src": "photos/ch-landschaft-1.webp",
+      "clue": [
+        0,
+        0.15,
+        1,
+        0.99
+      ],
+      "credit": "bct",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1329757205577946"
+    },
+    {
+      "src": "photos/ch-landschaft-2.webp",
+      "clue": [
+        0,
+        0.25,
+        1,
+        0.99
+      ],
+      "credit": "vvschmerikon",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=490577248949618"
+    }
+  ],
+  "ch-markierungen": [
+    {
+      "src": "photos/ch-markierungen-1.webp",
+      "clue": [
+        0,
+        0.43,
+        0.933,
+        1
+      ],
+      "credit": "bct",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=894077663356524"
+    },
+    {
+      "src": "photos/ch-markierungen-2.webp",
+      "clue": [
+        0.173,
+        0.63,
+        0.947,
+        0.76
+      ],
+      "credit": "vinisa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=736739518566217"
+    }
+  ],
+  "ch-wegweiser": [
+    {
+      "src": "photos/ch-wegweiser-1.webp",
+      "clue": [
+        0.351,
+        0.388,
+        0.651,
+        0.613
+      ],
+      "credit": "fcignat",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=699161499175558"
+    }
+  ],
+  "cl-landschaft": [
+    {
+      "src": "photos/cl-landschaft-1.webp",
+      "clue": [
+        0,
+        0.12,
+        1,
+        0.99
+      ],
+      "credit": "AMYT",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1288893492416529"
+    }
+  ],
+  "cl-markierungen": [
+    {
+      "src": "photos/cl-markierungen-1.webp",
+      "clue": [
+        0.013,
+        0.7,
+        0.92,
+        0.99
+      ],
+      "credit": "jptolosa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1110154749496897"
+    },
+    {
+      "src": "photos/cl-markierungen-2.webp",
+      "clue": [
+        0,
+        0.53,
+        0.64,
+        0.99
+      ],
+      "credit": "bct",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1028436750342107"
+    }
+  ],
+  "co-landschaft": [
+    {
+      "src": "photos/co-landschaft-1.webp",
+      "clue": [
+        0,
+        0.02,
+        1,
+        0.58
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1394603927639273"
+    }
+  ],
+  "co-markierungen": [
+    {
+      "src": "photos/co-markierungen-1.webp",
+      "clue": [
+        0.16,
+        0.64,
+        0.84,
+        0.86
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1522466631472015"
+    }
+  ],
+  "co-schilder": [
+    {
+      "src": "photos/co-schilder-1.webp",
+      "clue": [
+        0.4,
+        0.364,
+        0.6,
+        0.634
+      ],
+      "credit": "angoca",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=203855345620672"
+    },
+    {
+      "src": "photos/co-schilder-2.webp",
+      "clue": [
+        0.397,
+        0.333,
+        0.601,
+        0.666
+      ],
+      "credit": "kaart_4",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=232533575566153"
+    }
+  ],
+  "cr-markierungen": [
+    {
+      "src": "photos/cr-markierungen-1.webp",
+      "clue": [
+        0.01,
+        0.56,
+        0.78,
+        0.91
+      ],
+      "credit": "estebanarias",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=514925686179938"
+    },
+    {
+      "src": "photos/cr-markierungen-2.webp",
+      "clue": [
+        0.153,
+        0.73,
+        0.846,
+        0.93
+      ],
+      "credit": "kaart_1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=819154623420939"
+    }
+  ],
+  "cr-sprache": [
+    {
+      "src": "photos/cr-sprache-1.webp",
+      "clue": [
+        0,
+        0.14,
+        1,
+        0.78
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=306301501934357"
+    }
+  ],
+  "cw-landschaft": [
+    {
+      "src": "photos/cw-landschaft-1.webp",
+      "clue": [
+        0.82,
+        0,
+        1,
+        0.55
+      ],
+      "credit": "guyutetube",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=420739329741224"
+    },
+    {
+      "src": "photos/cw-landschaft-2.webp",
+      "clue": [
+        0,
+        0.42,
+        0.25,
+        0.78
+      ],
+      "credit": "guyutetube",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1060048044834448"
+    }
+  ],
+  "cw-markierungen": [
+    {
+      "src": "photos/cw-markierungen-1.webp",
+      "clue": [
+        0.02,
+        0.65,
+        0.66,
+        0.85
+      ],
+      "credit": "guyutetube",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=219016793638933"
+    },
+    {
+      "src": "photos/cw-markierungen-2.webp",
+      "clue": [
+        0.18,
+        0.65,
+        0.63,
+        0.87
+      ],
+      "credit": "guyutetube",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=622800138839821"
+    }
+  ],
+  "cw-sprache": [
+    {
+      "src": "photos/cw-sprache-1.webp",
+      "clue": [
+        0.373,
+        0.333,
+        0.627,
+        0.666
+      ],
+      "credit": "guyutetube",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1095302574626463"
+    }
+  ],
+  "cx-markierungen": [
+    {
+      "src": "photos/cx-markierungen-1.webp",
+      "clue": [
+        0.39,
+        0.334,
+        0.611,
+        0.667
+      ],
+      "credit": "flashkiwi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2952752244940954"
+    },
+    {
+      "src": "photos/cx-markierungen-2.webp",
+      "clue": [
+        0,
+        0.49,
+        1,
+        0.86
+      ],
+      "credit": "flashkiwi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=907922353397657"
+    }
+  ],
+  "cx-sprache": [
+    {
+      "src": "photos/cx-sprache-1.webp",
+      "clue": [
+        0.334,
+        0.388,
+        0.667,
+        0.612
+      ],
+      "credit": "flashkiwi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=965856284171501"
+    },
+    {
+      "src": "photos/cx-sprache-2.webp",
+      "clue": [
+        0.412,
+        0.387,
+        0.589,
+        0.614
+      ],
+      "credit": "flashkiwi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=383035656305113"
+    }
+  ],
+  "cz-markierungen": [
+    {
+      "src": "photos/cz-markierungen-1.webp",
+      "clue": [
+        0.06,
+        0.62,
+        0.8,
+        0.89
+      ],
+      "credit": "faroliska",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=793626091342593"
+    },
+    {
+      "src": "photos/cz-markierungen-2.webp",
+      "clue": [
+        0.08,
+        0.72,
+        0.72,
+        1
+      ],
+      "credit": "fell3",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1246018494358695"
+    }
+  ],
+  "cz-schilder": [
+    {
+      "src": "photos/cz-schilder-1.webp",
+      "clue": [
+        0.389,
+        0.333,
+        0.612,
+        0.666
+      ],
+      "credit": "fell3",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=735644395958431"
+    },
+    {
+      "src": "photos/cz-schilder-2.webp",
+      "clue": [
+        0.4,
+        0.384,
+        0.6,
+        0.617
+      ],
+      "credit": "fell3",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1428758751848943"
+    }
+  ],
+  "cz-wegweiser": [
+    {
+      "src": "photos/cz-wegweiser-1.webp",
+      "clue": [
+        0.333,
+        0.39,
+        0.667,
+        0.609
+      ],
+      "credit": "bct",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1777177189678534"
+    },
+    {
+      "src": "photos/cz-wegweiser-2.webp",
+      "clue": [
+        0.722,
+        0.556,
+        1,
+        0.889
+      ],
+      "credit": "CBradioCZ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1613469639223398"
+    }
+  ],
   "de-leitplanken-profil-ab": [
     {
       "src": "photos/de-leitplanken-profil-ab-1.webp",
@@ -261,6 +1795,5852 @@
       "credit": "zuse",
       "license": "CC BY-SA 4.0",
       "page": "https://www.mapillary.com/app/?pKey=4699838503376006"
+    }
+  ],
+  "dk-landschaft": [
+    {
+      "src": "photos/dk-landschaft-1.webp",
+      "clue": [
+        0,
+        0.65,
+        1,
+        0.88
+      ],
+      "credit": "SnowBoat",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=381998161525528"
+    }
+  ],
+  "dk-markierungen": [
+    {
+      "src": "photos/dk-markierungen-1.webp",
+      "clue": [
+        0,
+        0.51,
+        0.54,
+        1
+      ],
+      "credit": "Rudersdal",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=850026196827809"
+    },
+    {
+      "src": "photos/dk-markierungen-2.webp",
+      "clue": [
+        0.03,
+        0.62,
+        0.47,
+        0.89
+      ],
+      "credit": "elgaard",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=221549196011612"
+    }
+  ],
+  "do-markierungen": [
+    {
+      "src": "photos/do-markierungen-1.webp",
+      "clue": [
+        0,
+        0.82,
+        0.56,
+        1
+      ],
+      "credit": "tiger65",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2156166134552580"
+    },
+    {
+      "src": "photos/do-markierungen-2.webp",
+      "clue": [
+        0,
+        0.67,
+        0.61,
+        0.88
+      ],
+      "credit": "mapeosantiago",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1104846946669166"
+    }
+  ],
+  "do-sprache": [
+    {
+      "src": "photos/do-sprache-1.webp",
+      "clue": [
+        0.57,
+        0.24,
+        1,
+        0.82
+      ],
+      "credit": "mapeosantiago",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=501074704638940"
+    },
+    {
+      "src": "photos/do-sprache-2.webp",
+      "clue": [
+        0.367,
+        0.366,
+        0.634,
+        0.633
+      ],
+      "credit": "mapeosantiago",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=176681604358507"
+    }
+  ],
+  "ec-markierungen": [
+    {
+      "src": "photos/ec-markierungen-1.webp",
+      "clue": [
+        0.307,
+        0.9,
+        0.693,
+        0.99
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=744868007122241"
+    }
+  ],
+  "ec-sprache": [
+    {
+      "src": "photos/ec-sprache-1.webp",
+      "clue": [
+        0.627,
+        0.64,
+        0.973,
+        0.88
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1677329849383770"
+    }
+  ],
+  "ee-markierungen": [
+    {
+      "src": "photos/ee-markierungen-1.webp",
+      "clue": [
+        0,
+        0.72,
+        1,
+        0.99
+      ],
+      "credit": "ESTmapper1001",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=741334017825237"
+    },
+    {
+      "src": "photos/ee-markierungen-2.webp",
+      "clue": [
+        0.107,
+        0.68,
+        0.894,
+        0.95
+      ],
+      "credit": "jorrarro",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=240893974474784"
+    }
+  ],
+  "eg-sprache": [
+    {
+      "src": "photos/eg-sprache-1.webp",
+      "clue": [
+        0.435,
+        0.333,
+        0.609,
+        0.667
+      ],
+      "credit": "mbayan",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=381037400109121"
+    },
+    {
+      "src": "photos/eg-sprache-2.webp",
+      "clue": [
+        0.433,
+        0.351,
+        0.566,
+        0.65
+      ],
+      "credit": "demiurge",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=357143309264642"
+    }
+  ],
+  "es-architektur-ceuta-melilla": [
+    {
+      "src": "photos/es-architektur-ceuta-melilla-1.webp",
+      "clue": [
+        0.613,
+        0.59,
+        1,
+        0.92
+      ],
+      "credit": "MiguelyPepito",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=660657518867419"
+    },
+    {
+      "src": "photos/es-architektur-ceuta-melilla-2.webp",
+      "clue": [
+        0,
+        0,
+        1,
+        0.65
+      ],
+      "credit": "agtejeo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=513542296672890"
+    }
+  ],
+  "es-fahrzeuge-busse-madrid": [
+    {
+      "src": "photos/es-fahrzeuge-busse-madrid-1.webp",
+      "clue": [
+        0,
+        0.4,
+        0.147,
+        0.74
+      ],
+      "credit": "m_esp_32",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1445890720333892"
+    }
+  ],
+  "es-landschaft-balearen": [
+    {
+      "src": "photos/es-landschaft-balearen-1.webp",
+      "clue": [
+        0,
+        0,
+        1,
+        0.65
+      ],
+      "credit": "noel",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=306155371034990"
+    }
+  ],
+  "es-landschaft-extremadura-dehesa": [
+    {
+      "src": "photos/es-landschaft-extremadura-dehesa-1.webp",
+      "clue": [
+        0,
+        0.58,
+        0.938,
+        0.86
+      ],
+      "credit": "sanjorgepinho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3015706798658653"
+    }
+  ],
+  "es-landschaft-gruener-norden": [
+    {
+      "src": "photos/es-landschaft-gruener-norden-1.webp",
+      "clue": [
+        0,
+        0.45,
+        1,
+        0.85
+      ],
+      "credit": "javitum",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=331460765011962"
+    },
+    {
+      "src": "photos/es-landschaft-gruener-norden-2.webp",
+      "clue": [
+        0,
+        0.45,
+        1,
+        0.75
+      ],
+      "credit": "sanchi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3323577011208438"
+    }
+  ],
+  "es-landschaft-kanaren-vulkan": [
+    {
+      "src": "photos/es-landschaft-kanaren-vulkan-1.webp",
+      "clue": [
+        0,
+        0.03,
+        1,
+        0.75
+      ],
+      "credit": "AR88",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=851977994584883"
+    },
+    {
+      "src": "photos/es-landschaft-kanaren-vulkan-2.webp",
+      "clue": [
+        0,
+        0,
+        1,
+        0.78
+      ],
+      "credit": "mikelo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1086079910204069"
+    }
+  ],
+  "es-landschaft-kastilien-ebenen": [
+    {
+      "src": "photos/es-landschaft-kastilien-ebenen-1.webp",
+      "clue": [
+        0,
+        0.35,
+        1,
+        0.72
+      ],
+      "credit": "sanchi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2565851123724592"
+    },
+    {
+      "src": "photos/es-landschaft-kastilien-ebenen-2.webp",
+      "clue": [
+        0.36,
+        0.56,
+        1,
+        0.76
+      ],
+      "credit": "sanjorgepinho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=762672256547694"
+    }
+  ],
+  "es-landschaft-mediterran-ueberblick": [
+    {
+      "src": "photos/es-landschaft-mediterran-ueberblick-1.webp",
+      "clue": [
+        0,
+        0.44,
+        1,
+        0.76
+      ],
+      "credit": "vinisa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1830972901605262"
+    }
+  ],
+  "es-landschaft-murcia-alicante": [
+    {
+      "src": "photos/es-landschaft-murcia-alicante-1.webp",
+      "clue": [
+        0,
+        0.28,
+        0.75,
+        0.49
+      ],
+      "credit": "soulcover",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1017357777668546"
+    },
+    {
+      "src": "photos/es-landschaft-murcia-alicante-2.webp",
+      "clue": [
+        0,
+        0.32,
+        0.46,
+        0.5
+      ],
+      "credit": "soulcover",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=938795079177023"
+    }
+  ],
+  "es-masten-leiter-franzoesisch": [
+    {
+      "src": "photos/es-masten-leiter-franzoesisch-1.webp",
+      "clue": [
+        0.451,
+        0.334,
+        0.549,
+        0.667
+      ],
+      "credit": "Duro",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1667402580893866"
+    },
+    {
+      "src": "photos/es-masten-leiter-franzoesisch-2.webp",
+      "clue": [
+        0.59,
+        0.07,
+        0.69,
+        0.5
+      ],
+      "credit": "joostjakob",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=366724735072381"
+    }
+  ],
+  "es-poller-gelb-orange": [
+    {
+      "src": "photos/es-poller-gelb-orange-1.webp",
+      "clue": [
+        0.686,
+        0.399,
+        0.759,
+        0.732
+      ],
+      "credit": "sanchi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1942812485872610"
+    }
+  ],
+  "es-schilder-roter-rand-flach": [
+    {
+      "src": "photos/es-schilder-roter-rand-flach-1.webp",
+      "clue": [
+        0.442,
+        0.333,
+        0.558,
+        0.667
+      ],
+      "credit": "leteristo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=165084892421316"
+    },
+    {
+      "src": "photos/es-schilder-roter-rand-flach-2.webp",
+      "clue": [
+        0.655,
+        0.334,
+        0.773,
+        0.667
+      ],
+      "credit": "familiapicarol",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=257633712715646"
+    }
+  ],
+  "es-schilder-stopp-klein": [
+    {
+      "src": "photos/es-schilder-stopp-klein-1.webp",
+      "clue": [
+        0.679,
+        0.334,
+        0.951,
+        0.667
+      ],
+      "credit": "xevi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=883912565499126"
+    },
+    {
+      "src": "photos/es-schilder-stopp-klein-2.webp",
+      "clue": [
+        0.485,
+        0.333,
+        0.758,
+        0.667
+      ],
+      "credit": "toniserra",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1300456198429616"
+    }
+  ],
+  "es-schilder-zebrastreifen-8": [
+    {
+      "src": "photos/es-schilder-zebrastreifen-8-1.webp",
+      "clue": [
+        0.394,
+        0.334,
+        0.624,
+        0.667
+      ],
+      "credit": "m_esp_32",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1046008128360825"
+    },
+    {
+      "src": "photos/es-schilder-zebrastreifen-8-2.webp",
+      "clue": [
+        0.389,
+        0.344,
+        0.612,
+        0.654
+      ],
+      "credit": "m_esp_32",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1155872070086750"
+    }
+  ],
+  "es-sprache-baskisch": [
+    {
+      "src": "photos/es-sprache-baskisch-1.webp",
+      "clue": [
+        0.354,
+        0.334,
+        0.646,
+        0.667
+      ],
+      "credit": "mikelo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=468646967575493"
+    }
+  ],
+  "es-sprache-katalanisch": [
+    {
+      "src": "photos/es-sprache-katalanisch-1.webp",
+      "clue": [
+        0.402,
+        0.334,
+        0.599,
+        0.667
+      ],
+      "credit": "mcliquid",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=838044254363322"
+    },
+    {
+      "src": "photos/es-sprache-katalanisch-2.webp",
+      "clue": [
+        0.344,
+        0.334,
+        0.657,
+        0.667
+      ],
+      "credit": "jacekb",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1059579073250621"
+    }
+  ],
+  "es-wegweiser-blau-weiss": [
+    {
+      "src": "photos/es-wegweiser-blau-weiss-1.webp",
+      "clue": [
+        0.334,
+        0.286,
+        0.667,
+        0.536
+      ],
+      "credit": "normanm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1435902546844184"
+    }
+  ],
+  "fi-chevrons-schwarz-gelb": [
+    {
+      "src": "photos/fi-chevrons-schwarz-gelb-1.webp",
+      "clue": [
+        0.417,
+        0.433,
+        0.584,
+        0.566
+      ],
+      "credit": "kino",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2214736659265317"
+    },
+    {
+      "src": "photos/fi-chevrons-schwarz-gelb-2.webp",
+      "clue": [
+        0.7,
+        0.384,
+        1,
+        0.617
+      ],
+      "credit": "jaakkoh",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=792807378032491"
+    }
+  ],
+  "fi-landschaft-ackerland-kueste": [
+    {
+      "src": "photos/fi-landschaft-ackerland-kueste-1.webp",
+      "clue": [
+        0,
+        0.72,
+        1,
+        0.96
+      ],
+      "credit": "teemu_m",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=473427803713789"
+    }
+  ],
+  "fi-markierungen-durchgezogene-randlinie": [
+    {
+      "src": "photos/fi-markierungen-durchgezogene-randlinie-1.webp",
+      "clue": [
+        0.333,
+        0.64,
+        0.707,
+        1
+      ],
+      "credit": "teemu_m",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=301781484889257"
+    },
+    {
+      "src": "photos/fi-markierungen-durchgezogene-randlinie-2.webp",
+      "clue": [
+        0.55,
+        0.63,
+        0.77,
+        0.99
+      ],
+      "credit": "infrap01",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=167313879759182"
+    }
+  ],
+  "fi-markierungen-mittellinien-weiss-gelb": [
+    {
+      "src": "photos/fi-markierungen-mittellinien-weiss-gelb-1.webp",
+      "clue": [
+        0,
+        0.48,
+        0.46,
+        0.78
+      ],
+      "credit": "esario",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=378943103391341"
+    },
+    {
+      "src": "photos/fi-markierungen-mittellinien-weiss-gelb-2.webp",
+      "clue": [
+        0.161,
+        0.624,
+        0.495,
+        0.839
+      ],
+      "credit": "houtari",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1455262629123294"
+    }
+  ],
+  "fi-masten-holzmasten": [
+    {
+      "src": "photos/fi-masten-holzmasten-1.webp",
+      "clue": [
+        0.02,
+        0.22,
+        0.11,
+        0.61
+      ],
+      "credit": "ujalka",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=303190828120813"
+    }
+  ],
+  "fi-schilder-fussgaenger-fuenf-streifen": [
+    {
+      "src": "photos/fi-schilder-fussgaenger-fuenf-streifen-1.webp",
+      "clue": [
+        0.4,
+        0.349,
+        0.6,
+        0.649
+      ],
+      "credit": "joukuvainen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=132337575525425"
+    },
+    {
+      "src": "photos/fi-schilder-fussgaenger-fuenf-streifen-2.webp",
+      "clue": [
+        0.533,
+        0.349,
+        0.767,
+        0.649
+      ],
+      "credit": "tniemine",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=254525033314319"
+    }
+  ],
+  "fi-schilder-gelber-aussenrand": [
+    {
+      "src": "photos/fi-schilder-gelber-aussenrand-1.webp",
+      "clue": [
+        0.334,
+        0.383,
+        0.467,
+        0.617
+      ],
+      "credit": "houtari",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2878909902437458"
+    },
+    {
+      "src": "photos/fi-schilder-gelber-aussenrand-2.webp",
+      "clue": [
+        0.426,
+        0.27,
+        0.574,
+        0.604
+      ],
+      "credit": "bluecross",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1971192523019118"
+    }
+  ],
+  "fi-schilder-gelber-hintergrund": [
+    {
+      "src": "photos/fi-schilder-gelber-hintergrund-1.webp",
+      "clue": [
+        0.348,
+        0.334,
+        0.651,
+        0.667
+      ],
+      "credit": "jaakkoh",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=520427272303976"
+    },
+    {
+      "src": "photos/fi-schilder-gelber-hintergrund-2.webp",
+      "clue": [
+        0.444,
+        0.334,
+        0.75,
+        0.667
+      ],
+      "credit": "kulmalukko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=461593856929600"
+    }
+  ],
+  "fi-sprache-doppelbuchstaben-ae-oe": [
+    {
+      "src": "photos/fi-sprache-doppelbuchstaben-ae-oe-1.webp",
+      "clue": [
+        0.388,
+        0.334,
+        0.611,
+        0.667
+      ],
+      "credit": "ainki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=921644055591887"
+    }
+  ],
+  "fi-sprache-zweisprachig-schwedisch": [
+    {
+      "src": "photos/fi-sprache-zweisprachig-schwedisch-1.webp",
+      "clue": [
+        0.719,
+        0.334,
+        1,
+        0.667
+      ],
+      "credit": "pfmlb",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1078000751743131"
+    },
+    {
+      "src": "photos/fi-sprache-zweisprachig-schwedisch-2.webp",
+      "clue": [
+        0.537,
+        0.38,
+        0.87,
+        0.62
+      ],
+      "credit": "esario",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1137824960062975"
+    }
+  ],
+  "fi-vegetation-birken-kiefern": [
+    {
+      "src": "photos/fi-vegetation-birken-kiefern-1.webp",
+      "clue": [
+        0,
+        0,
+        0.72,
+        0.73
+      ],
+      "credit": "Inari1899",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1047423923632015"
+    }
+  ],
+  "fi-wegweiser-blaue-richtungsschilder": [
+    {
+      "src": "photos/fi-wegweiser-blaue-richtungsschilder-1.webp",
+      "clue": [
+        0.383,
+        0.351,
+        0.617,
+        0.651
+      ],
+      "credit": "houtari",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=735713531380451"
+    },
+    {
+      "src": "photos/fi-wegweiser-blaue-richtungsschilder-2.webp",
+      "clue": [
+        0.4,
+        0.388,
+        0.6,
+        0.613
+      ],
+      "credit": "infrap02",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=203992848211568"
+    }
+  ],
+  "fo-landschaft": [
+    {
+      "src": "photos/fo-landschaft-1.webp",
+      "clue": [
+        0,
+        0.12,
+        1,
+        0.56
+      ],
+      "credit": "peterneubauer",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=289441192677825"
+    },
+    {
+      "src": "photos/fo-landschaft-2.webp",
+      "clue": [
+        0,
+        0.14,
+        1,
+        0.62
+      ],
+      "credit": "peterneubauer",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1227846091083460"
+    }
+  ],
+  "fo-markierungen": [
+    {
+      "src": "photos/fo-markierungen-1.webp",
+      "clue": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "credit": "peterneubauer",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=6085662528125800"
+    },
+    {
+      "src": "photos/fo-markierungen-2.webp",
+      "clue": [
+        0.08,
+        0.45,
+        1,
+        0.88
+      ],
+      "credit": "eneerhut",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=618153739580137"
+    }
+  ],
+  "fr-architektur-kamine-steinrahmen": [
+    {
+      "src": "photos/fr-architektur-kamine-steinrahmen-1.webp",
+      "clue": [
+        0.333,
+        0.25,
+        0.666,
+        0.466
+      ],
+      "credit": "josmougn",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1409086574601049"
+    },
+    {
+      "src": "photos/fr-architektur-kamine-steinrahmen-2.webp",
+      "clue": [
+        0,
+        0.3,
+        0.15,
+        0.67
+      ],
+      "credit": "pgiraud",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=499827334389168"
+    }
+  ],
+  "fr-architektur-nord-backstein": [
+    {
+      "src": "photos/fr-architektur-nord-backstein-1.webp",
+      "clue": [
+        0,
+        0.078,
+        1,
+        0.758
+      ],
+      "credit": "melimmergis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=532720851445172"
+    },
+    {
+      "src": "photos/fr-architektur-nord-backstein-2.webp",
+      "clue": [
+        0,
+        0.282,
+        0.43,
+        0.717
+      ],
+      "credit": "melimmergis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=970055320488312"
+    }
+  ],
+  "fr-architektur-schieferdaecher": [
+    {
+      "src": "photos/fr-architektur-schieferdaecher-1.webp",
+      "clue": [
+        0.483,
+        0,
+        0.987,
+        0.27
+      ],
+      "credit": "bufonto",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=930564001055048"
+    },
+    {
+      "src": "photos/fr-architektur-schieferdaecher-2.webp",
+      "clue": [
+        0.333,
+        0.397,
+        0.666,
+        0.603
+      ],
+      "credit": "bct",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2621531931534500"
+    }
+  ],
+  "fr-architektur-steinhaeuser": [
+    {
+      "src": "photos/fr-architektur-steinhaeuser-1.webp",
+      "clue": [
+        0,
+        0.368,
+        0.333,
+        0.631
+      ],
+      "credit": "pgiraud",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=161739235875854"
+    }
+  ],
+  "fr-fahrzeuge-automarken": [
+    {
+      "src": "photos/fr-fahrzeuge-automarken-1.webp",
+      "clue": [
+        0.475,
+        0.797,
+        0.808,
+        0.97
+      ],
+      "credit": "fpm",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1472982107472729"
+    }
+  ],
+  "fr-landschaft-topografie": [
+    {
+      "src": "photos/fr-landschaft-topografie-1.webp",
+      "clue": [
+        0,
+        0.36,
+        1,
+        0.68
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1026781046851664"
+    },
+    {
+      "src": "photos/fr-landschaft-topografie-2.webp",
+      "clue": [
+        0,
+        0.55,
+        1,
+        0.8
+      ],
+      "credit": "lluc",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=307623607657410"
+    }
+  ],
+  "fr-leitplanken-a-typ": [
+    {
+      "src": "photos/fr-leitplanken-a-typ-1.webp",
+      "clue": [
+        0,
+        0.48,
+        0.45,
+        0.63
+      ],
+      "credit": "stephanep",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=540438833848978"
+    },
+    {
+      "src": "photos/fr-leitplanken-a-typ-2.webp",
+      "clue": [
+        0.57,
+        0.46,
+        1,
+        0.66
+      ],
+      "credit": "soulcover",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2449812335446662"
+    }
+  ],
+  "fr-markierungen-randlinien": [
+    {
+      "src": "photos/fr-markierungen-randlinien-1.webp",
+      "clue": [
+        0.05,
+        0.63,
+        0.68,
+        1
+      ],
+      "credit": "jerome_pietri",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3722356384530004"
+    }
+  ],
+  "fr-masten-holz-metall": [
+    {
+      "src": "photos/fr-masten-holz-metall-1.webp",
+      "clue": [
+        0.65,
+        0,
+        0.69,
+        0.73
+      ],
+      "credit": "roptat",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=489230252275904"
+    },
+    {
+      "src": "photos/fr-masten-holz-metall-2.webp",
+      "clue": [
+        0.18,
+        0.17,
+        0.22,
+        0.53
+      ],
+      "credit": "paulinus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=292374979201014"
+    }
+  ],
+  "fr-masten-leitermast": [
+    {
+      "src": "photos/fr-masten-leitermast-1.webp",
+      "clue": [
+        0.6,
+        0,
+        0.653,
+        0.41
+      ],
+      "credit": "si3p0",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1281690495864825"
+    }
+  ],
+  "fr-poller-zwei-ringe": [
+    {
+      "src": "photos/fr-poller-zwei-ringe-1.webp",
+      "clue": [
+        0.827,
+        0.35,
+        0.95,
+        0.648
+      ],
+      "credit": "sogefi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2954502718158983"
+    }
+  ],
+  "fr-schilder-flache-pfosten": [
+    {
+      "src": "photos/fr-schilder-flache-pfosten-1.webp",
+      "clue": [
+        0.14,
+        0.4,
+        0.274,
+        0.733
+      ],
+      "credit": "Mabjo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1096953521035206"
+    },
+    {
+      "src": "photos/fr-schilder-flache-pfosten-2.webp",
+      "clue": [
+        0.451,
+        0.333,
+        0.549,
+        0.666
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1279881112434157"
+    }
+  ],
+  "fr-schilder-fussgaenger": [
+    {
+      "src": "photos/fr-schilder-fussgaenger-1.webp",
+      "clue": [
+        0.487,
+        0,
+        0.771,
+        0.333
+      ],
+      "credit": "lluc",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=950097509121191"
+    },
+    {
+      "src": "photos/fr-schilder-fussgaenger-2.webp",
+      "clue": [
+        0.369,
+        0.335,
+        0.631,
+        0.668
+      ],
+      "credit": "lluc",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=749147129090664"
+    }
+  ],
+  "fr-schilder-roter-rand": [
+    {
+      "src": "photos/fr-schilder-roter-rand-1.webp",
+      "clue": [
+        0.399,
+        0.333,
+        0.602,
+        0.666
+      ],
+      "credit": "lcarrier",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=4218494384839390"
+    },
+    {
+      "src": "photos/fr-schilder-roter-rand-2.webp",
+      "clue": [
+        0.805,
+        0.332,
+        0.998,
+        0.666
+      ],
+      "credit": "sogefi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=311743836994100"
+    }
+  ],
+  "fr-sprache-endung-u-iu": [
+    {
+      "src": "photos/fr-sprache-endung-u-iu-1.webp",
+      "clue": [
+        0.39,
+        0.351,
+        0.61,
+        0.651
+      ],
+      "credit": "thetornado76",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1563313198677644"
+    },
+    {
+      "src": "photos/fr-sprache-endung-u-iu-2.webp",
+      "clue": [
+        0.423,
+        0.407,
+        0.576,
+        0.594
+      ],
+      "credit": "thetornado76",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1046381707972699"
+    }
+  ],
+  "fr-wegweiser-d-nummer": [
+    {
+      "src": "photos/fr-wegweiser-d-nummer-1.webp",
+      "clue": [
+        0.509,
+        0.276,
+        0.842,
+        0.592
+      ],
+      "credit": "eric_s",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=321295733453381"
+    },
+    {
+      "src": "photos/fr-wegweiser-d-nummer-2.webp",
+      "clue": [
+        0.667,
+        0.357,
+        1,
+        0.644
+      ],
+      "credit": "sogefi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1414882215548495"
+    }
+  ],
+  "fr-wegweiser-farben-pfeile": [
+    {
+      "src": "photos/fr-wegweiser-farben-pfeile-1.webp",
+      "clue": [
+        0.673,
+        0.17,
+        1,
+        0.58
+      ],
+      "credit": "sogefi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=949856919140000"
+    }
+  ],
+  "gb-architektur-roter-backstein": [
+    {
+      "src": "photos/gb-architektur-roter-backstein-1.webp",
+      "clue": [
+        0.23,
+        0.14,
+        1,
+        0.77
+      ],
+      "credit": "tonys999",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=827893099189606"
+    }
+  ],
+  "gb-landschaft-felsige-huegel-mauern": [
+    {
+      "src": "photos/gb-landschaft-felsige-huegel-mauern-1.webp",
+      "clue": [
+        0,
+        0.25,
+        1,
+        0.7
+      ],
+      "credit": "IpswichEdits",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1552550609301411"
+    },
+    {
+      "src": "photos/gb-landschaft-felsige-huegel-mauern-2.webp",
+      "clue": [
+        0,
+        0.04,
+        1,
+        0.56
+      ],
+      "credit": "IpswichEdits",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=933850152538581"
+    }
+  ],
+  "gb-landschaft-gruene-hecken": [
+    {
+      "src": "photos/gb-landschaft-gruene-hecken-1.webp",
+      "clue": [
+        0,
+        0.37,
+        1,
+        0.98
+      ],
+      "credit": "fluffyduck",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=957560555049755"
+    },
+    {
+      "src": "photos/gb-landschaft-gruene-hecken-2.webp",
+      "clue": [
+        0,
+        0.339,
+        1,
+        0.98
+      ],
+      "credit": "southglos",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1233237248211254"
+    }
+  ],
+  "gb-markierungen-araf-fahrbahn": [
+    {
+      "src": "photos/gb-markierungen-araf-fahrbahn-1.webp",
+      "clue": [
+        0.128,
+        0.589,
+        0.461,
+        0.73
+      ],
+      "credit": "southglos",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=873298054249180"
+    }
+  ],
+  "gb-markierungen-lange-striche-katzenaugen": [
+    {
+      "src": "photos/gb-markierungen-lange-striche-katzenaugen-1.webp",
+      "clue": [
+        0.339,
+        0.517,
+        0.661,
+        0.851
+      ],
+      "credit": "IpswichEdits",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1203727985062757"
+    }
+  ],
+  "gb-masten-gelbes-klebeband-farbe": [
+    {
+      "src": "photos/gb-masten-gelbes-klebeband-farbe-1.webp",
+      "clue": [
+        0.45,
+        0.399,
+        0.55,
+        0.599
+      ],
+      "credit": "laye",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=212029613826850"
+    },
+    {
+      "src": "photos/gb-masten-gelbes-klebeband-farbe-2.webp",
+      "clue": [
+        0.45,
+        0.418,
+        0.55,
+        0.584
+      ],
+      "credit": "mr1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1368426828825686"
+    }
+  ],
+  "gb-masten-holzmasten-steigbuegel": [
+    {
+      "src": "photos/gb-masten-holzmasten-steigbuegel-1.webp",
+      "clue": [
+        0.917,
+        0,
+        0.976,
+        0.333
+      ],
+      "credit": "southglos",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=762172751142309"
+    },
+    {
+      "src": "photos/gb-masten-holzmasten-steigbuegel-2.webp",
+      "clue": [
+        0.345,
+        0.048,
+        0.405,
+        0.381
+      ],
+      "credit": "swinetown",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1025004149910737"
+    }
+  ],
+  "gb-poller-schwarz-weiss-rot": [
+    {
+      "src": "photos/gb-poller-schwarz-weiss-rot-1.webp",
+      "clue": [
+        0.067,
+        0.455,
+        0.141,
+        1
+      ],
+      "credit": "smsm1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=756066868412688"
+    }
+  ],
+  "gb-schilder-dreieck-warnschilder": [
+    {
+      "src": "photos/gb-schilder-dreieck-warnschilder-1.webp",
+      "clue": [
+        0.396,
+        0.366,
+        0.603,
+        0.632
+      ],
+      "credit": "southglos",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=206902391252337"
+    },
+    {
+      "src": "photos/gb-schilder-dreieck-warnschilder-2.webp",
+      "clue": [
+        0.441,
+        0.422,
+        0.558,
+        0.579
+      ],
+      "credit": "southglos",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2802336083287034"
+    }
+  ],
+  "gb-schilder-give-way": [
+    {
+      "src": "photos/gb-schilder-give-way-1.webp",
+      "clue": [
+        0.39,
+        0.36,
+        0.61,
+        0.639
+      ],
+      "credit": "IpswichEdits",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2061203811195172"
+    },
+    {
+      "src": "photos/gb-schilder-give-way-2.webp",
+      "clue": [
+        0.445,
+        0.416,
+        0.556,
+        0.584
+      ],
+      "credit": "IpswichEdits",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1004208255451850"
+    }
+  ],
+  "gb-schilder-schwarz-weisse-schrift": [
+    {
+      "src": "photos/gb-schilder-schwarz-weisse-schrift-1.webp",
+      "clue": [
+        0.389,
+        0.434,
+        0.612,
+        0.569
+      ],
+      "credit": "IpswichEdits",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=702762462551605"
+    }
+  ],
+  "gb-sprache-keltisch-ll-w": [
+    {
+      "src": "photos/gb-sprache-keltisch-ll-w-1.webp",
+      "clue": [
+        0.258,
+        0.2,
+        0.48,
+        0.533
+      ],
+      "credit": "laye",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1349444439175503"
+    },
+    {
+      "src": "photos/gb-sprache-keltisch-ll-w-2.webp",
+      "clue": [
+        0.333,
+        0.394,
+        0.666,
+        0.605
+      ],
+      "credit": "rac_uk2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1741223170621791"
+    }
+  ],
+  "gb-strassen-linksverkehr": [
+    {
+      "src": "photos/gb-strassen-linksverkehr-1.webp",
+      "clue": [
+        0.113,
+        0.48,
+        0.887,
+        0.87
+      ],
+      "credit": "IpswichEdits",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1434566504847162"
+    },
+    {
+      "src": "photos/gb-strassen-linksverkehr-2.webp",
+      "clue": [
+        0.127,
+        0.4,
+        0.873,
+        0.68
+      ],
+      "credit": "RyanBush",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3377797979020490"
+    }
+  ],
+  "gb-wegweiser-farben-nummern": [
+    {
+      "src": "photos/gb-wegweiser-farben-nummern-1.webp",
+      "clue": [
+        0.046,
+        0,
+        0.379,
+        0.286
+      ],
+      "credit": "cuttlebug",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2929309270683048"
+    },
+    {
+      "src": "photos/gb-wegweiser-farben-nummern-2.webp",
+      "clue": [
+        0.413,
+        0.333,
+        0.588,
+        0.666
+      ],
+      "credit": "mainlymazza",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=515294299602063"
+    }
+  ],
+  "gh-landschaft": [
+    {
+      "src": "photos/gh-landschaft-1.webp",
+      "clue": [
+        0.53,
+        0.37,
+        1,
+        0.99
+      ],
+      "credit": "mawutor",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=464804207928908"
+    }
+  ],
+  "gh-markierungen": [
+    {
+      "src": "photos/gh-markierungen-1.webp",
+      "clue": [
+        0.05,
+        0.39,
+        0.92,
+        0.95
+      ],
+      "credit": "mawutor",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=172811138101587"
+    },
+    {
+      "src": "photos/gh-markierungen-2.webp",
+      "clue": [
+        0,
+        0.43,
+        0.98,
+        0.85
+      ],
+      "credit": "mawutor",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=825668931636561"
+    }
+  ],
+  "gh-sprache": [
+    {
+      "src": "photos/gh-sprache-1.webp",
+      "clue": [
+        0.334,
+        0.404,
+        0.667,
+        0.594
+      ],
+      "credit": "ralebipim",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1046435002561883"
+    },
+    {
+      "src": "photos/gh-sprache-2.webp",
+      "clue": [
+        0.348,
+        0.333,
+        0.652,
+        0.666
+      ],
+      "credit": "ralebipim",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=822570498377941"
+    }
+  ],
+  "gi-markierungen": [
+    {
+      "src": "photos/gi-markierungen-1.webp",
+      "clue": [
+        0.01,
+        0.46,
+        0.98,
+        0.96
+      ],
+      "credit": "soulcover",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2241573493278995"
+    },
+    {
+      "src": "photos/gi-markierungen-2.webp",
+      "clue": [
+        0.01,
+        0.45,
+        0.99,
+        0.91
+      ],
+      "credit": "soulcover",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2459285577596935"
+    }
+  ],
+  "gi-sprache": [
+    {
+      "src": "photos/gi-sprache-1.webp",
+      "clue": [
+        0.382,
+        0.333,
+        0.619,
+        0.667
+      ],
+      "credit": "rsandu",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=256083066050354"
+    }
+  ],
+  "gl-architektur": [
+    {
+      "src": "photos/gl-architektur-1.webp",
+      "clue": [
+        0.12,
+        0.33,
+        0.85,
+        0.69
+      ],
+      "credit": "sermersooq",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=937683520331765"
+    },
+    {
+      "src": "photos/gl-architektur-2.webp",
+      "clue": [
+        0.01,
+        0.46,
+        0.99,
+        0.64
+      ],
+      "credit": "mwinstrup",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2886527881615232"
+    }
+  ],
+  "gl-sprache": [
+    {
+      "src": "photos/gl-sprache-1.webp",
+      "clue": [
+        0.383,
+        0.25,
+        0.717,
+        0.55
+      ],
+      "credit": "baffioso",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=144350714257866"
+    }
+  ],
+  "gr-markierungen": [
+    {
+      "src": "photos/gr-markierungen-1.webp",
+      "clue": [
+        0,
+        0.679,
+        0.99,
+        1
+      ],
+      "credit": "George_210",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1516445386031570"
+    },
+    {
+      "src": "photos/gr-markierungen-2.webp",
+      "clue": [
+        0,
+        0.59,
+        1,
+        1
+      ],
+      "credit": "nglf",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3430804343887044"
+    }
+  ],
+  "gr-schilder": [
+    {
+      "src": "photos/gr-schilder-1.webp",
+      "clue": [
+        0.652,
+        0.333,
+        0.803,
+        0.666
+      ],
+      "credit": "nglf",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=590057887505840"
+    },
+    {
+      "src": "photos/gr-schilder-2.webp",
+      "clue": [
+        0.367,
+        0.2,
+        0.633,
+        0.5
+      ],
+      "credit": "ptptgmail2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=523806476005466"
+    }
+  ],
+  "gr-sprache": [
+    {
+      "src": "photos/gr-sprache-1.webp",
+      "clue": [
+        0.067,
+        0.55,
+        0.4,
+        0.71
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=379675213296329"
+    },
+    {
+      "src": "photos/gr-sprache-2.webp",
+      "clue": [
+        0.105,
+        0.454,
+        0.439,
+        0.546
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=157214683019019"
+    }
+  ],
+  "gr-wegweiser": [
+    {
+      "src": "photos/gr-wegweiser-1.webp",
+      "clue": [
+        0.385,
+        0.398,
+        0.718,
+        0.603
+      ],
+      "credit": "wazer",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=893601227876050"
+    },
+    {
+      "src": "photos/gr-wegweiser-2.webp",
+      "clue": [
+        0.41,
+        0.397,
+        0.744,
+        0.602
+      ],
+      "credit": "wazer",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=750348912335420"
+    }
+  ],
+  "gt-fahrzeuge": [
+    {
+      "src": "photos/gt-fahrzeuge-1.webp",
+      "clue": [
+        0.394,
+        0.377,
+        0.606,
+        0.71
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1063394341431058"
+    }
+  ],
+  "gt-markierungen": [
+    {
+      "src": "photos/gt-markierungen-1.webp",
+      "clue": [
+        0.333,
+        0.59,
+        0.667,
+        0.872
+      ],
+      "credit": "jaas",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=574212974768896"
+    }
+  ],
+  "gt-sprache": [
+    {
+      "src": "photos/gt-sprache-1.webp",
+      "clue": [
+        0.417,
+        0.35,
+        0.584,
+        0.65
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=942461653546203"
+    },
+    {
+      "src": "photos/gt-sprache-2.webp",
+      "clue": [
+        0.187,
+        0,
+        0.4,
+        0.41
+      ],
+      "credit": "kaart_1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1908836559592822"
+    }
+  ],
+  "hk-sprache": [
+    {
+      "src": "photos/hk-sprache-1.webp",
+      "clue": [
+        0.2,
+        0,
+        1,
+        0.58
+      ],
+      "credit": "luftwright",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1281755588979806"
+    }
+  ],
+  "hr-markierungen": [
+    {
+      "src": "photos/hr-markierungen-1.webp",
+      "clue": [
+        0.093,
+        0.62,
+        0.867,
+        0.92
+      ],
+      "credit": "hbogner",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=443460462064565"
+    },
+    {
+      "src": "photos/hr-markierungen-2.webp",
+      "clue": [
+        0,
+        0.61,
+        1,
+        0.84
+      ],
+      "credit": "hbogner",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=461601178236555"
+    }
+  ],
+  "hr-sprache": [
+    {
+      "src": "photos/hr-sprache-1.webp",
+      "clue": [
+        0.423,
+        0.333,
+        0.577,
+        0.667
+      ],
+      "credit": "kietlak",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2190995701068629"
+    }
+  ],
+  "hu-markierungen": [
+    {
+      "src": "photos/hu-markierungen-1.webp",
+      "clue": [
+        0,
+        0.68,
+        0.82,
+        0.88
+      ],
+      "credit": "teamwork",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=460808996941890"
+    },
+    {
+      "src": "photos/hu-markierungen-2.webp",
+      "clue": [
+        0.414,
+        0.788,
+        0.748,
+        0.99
+      ],
+      "credit": "grozsa11",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=444583578389996"
+    }
+  ],
+  "hu-masten": [
+    {
+      "src": "photos/hu-masten-1.webp",
+      "clue": [
+        0.56,
+        0,
+        0.62,
+        0.61
+      ],
+      "credit": "kolesajr",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=155303189859027"
+    },
+    {
+      "src": "photos/hu-masten-2.webp",
+      "clue": [
+        0.052,
+        0.271,
+        0.104,
+        0.604
+      ],
+      "credit": "kolesajr",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=734966133837053"
+    }
+  ],
+  "hu-sprache": [
+    {
+      "src": "photos/hu-sprache-1.webp",
+      "clue": [
+        0.667,
+        0.531,
+        1,
+        0.704
+      ],
+      "credit": "teamwork",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=989834036095105"
+    }
+  ],
+  "id-fahrzeuge": [
+    {
+      "src": "photos/id-fahrzeuge-1.webp",
+      "clue": [
+        0.173,
+        0.53,
+        0.787,
+        0.8
+      ],
+      "credit": "Kaart---FRONT",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=858055036583494"
+    }
+  ],
+  "ie-markierungen": [
+    {
+      "src": "photos/ie-markierungen-1.webp",
+      "clue": [
+        0.16,
+        0.63,
+        0.973,
+        1
+      ],
+      "credit": "dave683",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=257065192831891"
+    },
+    {
+      "src": "photos/ie-markierungen-2.webp",
+      "clue": [
+        0.16,
+        0.45,
+        0.85,
+        0.69
+      ],
+      "credit": "toho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1543696723703627"
+    }
+  ],
+  "ie-schilder": [
+    {
+      "src": "photos/ie-schilder-1.webp",
+      "clue": [
+        0.306,
+        0.334,
+        0.528,
+        0.667
+      ],
+      "credit": "annekaro",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=645053450058411"
+    },
+    {
+      "src": "photos/ie-schilder-2.webp",
+      "clue": [
+        0.1,
+        0.35,
+        0.367,
+        0.65
+      ],
+      "credit": "yannakis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=459170622815907"
+    }
+  ],
+  "ie-sprache": [
+    {
+      "src": "photos/ie-sprache-1.webp",
+      "clue": [
+        0,
+        0.333,
+        0.159,
+        0.667
+      ],
+      "credit": "yannakis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=678269031504940"
+    },
+    {
+      "src": "photos/ie-sprache-2.webp",
+      "clue": [
+        0.364,
+        0.333,
+        0.636,
+        0.666
+      ],
+      "credit": "yannakis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1448665462807872"
+    }
+  ],
+  "ie-wegweiser": [
+    {
+      "src": "photos/ie-wegweiser-1.webp",
+      "clue": [
+        0.383,
+        0.433,
+        0.616,
+        0.567
+      ],
+      "credit": "noelb",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2182979899219873"
+    },
+    {
+      "src": "photos/ie-wegweiser-2.webp",
+      "clue": [
+        0,
+        0,
+        0.273,
+        0.333
+      ],
+      "credit": "noelb",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=771616160392553"
+    }
+  ],
+  "il-markierungen": [
+    {
+      "src": "photos/il-markierungen-1.webp",
+      "clue": [
+        0.18,
+        0.52,
+        0.9,
+        0.84
+      ],
+      "credit": "tapil",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=5339902879375662"
+    }
+  ],
+  "il-sprache": [
+    {
+      "src": "photos/il-sprache-1.webp",
+      "clue": [
+        0.078,
+        0.333,
+        0.34,
+        0.667
+      ],
+      "credit": "bct",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=957079096952923"
+    }
+  ],
+  "il-strassen": [
+    {
+      "src": "photos/il-strassen-1.webp",
+      "clue": [
+        0,
+        0.25,
+        0.48,
+        0.78
+      ],
+      "credit": "ulabs1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=549716569379505"
+    },
+    {
+      "src": "photos/il-strassen-2.webp",
+      "clue": [
+        0.57,
+        0.55,
+        1,
+        0.69
+      ],
+      "credit": "kobykarin",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=779275929377154"
+    }
+  ],
+  "im-markierungen": [
+    {
+      "src": "photos/im-markierungen-1.webp",
+      "clue": [
+        0.053,
+        0.6,
+        0.987,
+        0.94
+      ],
+      "credit": "mappo2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1194927156025920"
+    },
+    {
+      "src": "photos/im-markierungen-2.webp",
+      "clue": [
+        0.2,
+        0.68,
+        0.973,
+        0.91
+      ],
+      "credit": "mappo2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1592756662493432"
+    }
+  ],
+  "in-markierungen": [
+    {
+      "src": "photos/in-markierungen-1.webp",
+      "clue": [
+        0,
+        0.48,
+        0.99,
+        0.99
+      ],
+      "credit": "iammy",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=753235568693442"
+    }
+  ],
+  "in-sprache": [
+    {
+      "src": "photos/in-sprache-1.webp",
+      "clue": [
+        0.333,
+        0.442,
+        0.667,
+        0.557
+      ],
+      "credit": "Anjasasok",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=755688525464431"
+    }
+  ],
+  "is-landschaft": [
+    {
+      "src": "photos/is-landschaft-1.webp",
+      "clue": [
+        0,
+        0.55,
+        1,
+        0.87
+      ],
+      "credit": "canadarunner",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=886958410698071"
+    },
+    {
+      "src": "photos/is-landschaft-2.webp",
+      "clue": [
+        0,
+        0.5,
+        1,
+        0.82
+      ],
+      "credit": "tobiaso",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=148380893971811"
+    }
+  ],
+  "is-markierungen": [
+    {
+      "src": "photos/is-markierungen-1.webp",
+      "clue": [
+        0,
+        0.58,
+        0.72,
+        0.87
+      ],
+      "credit": "derzornigemarkus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2047874348711526"
+    },
+    {
+      "src": "photos/is-markierungen-2.webp",
+      "clue": [
+        0,
+        0.54,
+        0.72,
+        0.85
+      ],
+      "credit": "derzornigemarkus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=930461294469469"
+    }
+  ],
+  "is-schilder": [
+    {
+      "src": "photos/is-schilder-1.webp",
+      "clue": [
+        0.379,
+        0.167,
+        0.623,
+        0.492
+      ],
+      "credit": "kjarrval",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=141107734703617"
+    },
+    {
+      "src": "photos/is-schilder-2.webp",
+      "clue": [
+        0.403,
+        0.367,
+        0.597,
+        0.634
+      ],
+      "credit": "derzornigemarkus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1951264488362653"
+    }
+  ],
+  "is-sprache": [
+    {
+      "src": "photos/is-sprache-1.webp",
+      "clue": [
+        0.333,
+        0.453,
+        0.666,
+        0.548
+      ],
+      "credit": "thulemaps",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1106546580258040"
+    },
+    {
+      "src": "photos/is-sprache-2.webp",
+      "clue": [
+        0.5,
+        0.442,
+        0.833,
+        0.558
+      ],
+      "credit": "xdTAGCLAN",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1090551137349471"
+    }
+  ],
+  "it-architektur": [
+    {
+      "src": "photos/it-architektur-1.webp",
+      "clue": [
+        0,
+        0.269,
+        0.226,
+        0.602
+      ],
+      "credit": "ale_zena_it",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=925868191535125"
+    }
+  ],
+  "it-architektur-grauer-bruchstein": [
+    {
+      "src": "photos/it-architektur-grauer-bruchstein-1.webp",
+      "clue": [
+        0.333,
+        0.389,
+        0.666,
+        0.611
+      ],
+      "credit": "peterneubauer",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=470386047404842"
+    }
+  ],
+  "it-landschaft-hohes-gebirge-taeler": [
+    {
+      "src": "photos/it-landschaft-hohes-gebirge-taeler-1.webp",
+      "clue": [
+        0,
+        0,
+        1,
+        0.55
+      ],
+      "credit": "maxim752",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1580956819416250"
+    }
+  ],
+  "it-leitplanken-doppelt": [
+    {
+      "src": "photos/it-leitplanken-doppelt-1.webp",
+      "clue": [
+        0.52,
+        0.64,
+        1,
+        0.83
+      ],
+      "credit": "mircozorzo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=637953951953067"
+    }
+  ],
+  "it-masten-rundbeton": [
+    {
+      "src": "photos/it-masten-rundbeton-1.webp",
+      "clue": [
+        0.04,
+        0.22,
+        0.147,
+        0.67
+      ],
+      "credit": "ale_zena_it",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2222266171240082"
+    },
+    {
+      "src": "photos/it-masten-rundbeton-2.webp",
+      "clue": [
+        0.56,
+        0,
+        0.653,
+        0.82
+      ],
+      "credit": "ale_zena_it",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2848079672070360"
+    }
+  ],
+  "it-schilder-fussgaenger-fuenf-streifen": [
+    {
+      "src": "photos/it-schilder-fussgaenger-fuenf-streifen-1.webp",
+      "clue": [
+        0.555,
+        0.334,
+        0.817,
+        0.667
+      ],
+      "credit": "mikki65",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=278899087306666"
+    },
+    {
+      "src": "photos/it-schilder-fussgaenger-fuenf-streifen-2.webp",
+      "clue": [
+        0.533,
+        0.367,
+        0.733,
+        0.634
+      ],
+      "credit": "canfe",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1136478847719016"
+    }
+  ],
+  "it-schilder-rueckseite-schwarz": [
+    {
+      "src": "photos/it-schilder-rueckseite-schwarz-1.webp",
+      "clue": [
+        0.433,
+        0.399,
+        0.566,
+        0.599
+      ],
+      "credit": "voschix",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=294041880406050"
+    },
+    {
+      "src": "photos/it-schilder-rueckseite-schwarz-2.webp",
+      "clue": [
+        0.334,
+        0.374,
+        0.667,
+        0.624
+      ],
+      "credit": "musuruan",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=4608610456133416"
+    }
+  ],
+  "it-sprache": [
+    {
+      "src": "photos/it-sprache-1.webp",
+      "clue": [
+        0.591,
+        0.386,
+        0.924,
+        0.613
+      ],
+      "credit": "odiug",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1353479710131732"
+    }
+  ],
+  "it-sprache-zweisprachig-deutsch": [
+    {
+      "src": "photos/it-sprache-zweisprachig-deutsch-1.webp",
+      "clue": [
+        0.238,
+        0.333,
+        0.452,
+        0.666
+      ],
+      "credit": "enrico77",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=288020729627782"
+    },
+    {
+      "src": "photos/it-sprache-zweisprachig-deutsch-2.webp",
+      "clue": [
+        0.333,
+        0.363,
+        0.6,
+        0.638
+      ],
+      "credit": "bct",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=707398498694081"
+    }
+  ],
+  "it-sprache-zweisprachig-franzoesisch": [
+    {
+      "src": "photos/it-sprache-zweisprachig-franzoesisch-1.webp",
+      "clue": [
+        0.667,
+        0.078,
+        1,
+        0.255
+      ],
+      "credit": "musuruan",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=999435688168315"
+    }
+  ],
+  "it-vegetation-kakteen-sueden": [
+    {
+      "src": "photos/it-vegetation-kakteen-sueden-1.webp",
+      "clue": [
+        0.653,
+        0.427,
+        0.986,
+        0.708
+      ],
+      "credit": "bct",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2572532093144937"
+    },
+    {
+      "src": "photos/it-vegetation-kakteen-sueden-2.webp",
+      "clue": [
+        0.52,
+        0.53,
+        1,
+        0.8
+      ],
+      "credit": "ale_zena_it",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=286980782883435"
+    }
+  ],
+  "it-wegweiser": [
+    {
+      "src": "photos/it-wegweiser-1.webp",
+      "clue": [
+        0.625,
+        0.417,
+        0.958,
+        0.584
+      ],
+      "credit": "asev",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=857397744851369"
+    },
+    {
+      "src": "photos/it-wegweiser-2.webp",
+      "clue": [
+        0.546,
+        0.352,
+        0.879,
+        0.647
+      ],
+      "credit": "jrachi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2160429254340076"
+    }
+  ],
+  "je-markierungen": [
+    {
+      "src": "photos/je-markierungen-1.webp",
+      "clue": [
+        0.63,
+        0.28,
+        0.99,
+        1
+      ],
+      "credit": "malta_dinger",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=367721921276736"
+    }
+  ],
+  "je-sprache": [
+    {
+      "src": "photos/je-sprache-1.webp",
+      "clue": [
+        0.416,
+        0.416,
+        0.583,
+        0.583
+      ],
+      "credit": "ptmap",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=973281806831330"
+    }
+  ],
+  "jo-architektur": [
+    {
+      "src": "photos/jo-architektur-1.webp",
+      "clue": [
+        0,
+        0.21,
+        1,
+        0.76
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=895270794654495"
+    },
+    {
+      "src": "photos/jo-architektur-2.webp",
+      "clue": [
+        0,
+        0.36,
+        1,
+        0.72
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=179953197365297"
+    }
+  ],
+  "jo-markierungen": [
+    {
+      "src": "photos/jo-markierungen-1.webp",
+      "clue": [
+        0.334,
+        0.333,
+        0.666,
+        0.666
+      ],
+      "credit": "nadavs23",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1078025851282280"
+    }
+  ],
+  "jo-sprache": [
+    {
+      "src": "photos/jo-sprache-1.webp",
+      "clue": [
+        0.453,
+        0.18,
+        0.827,
+        0.35
+      ],
+      "credit": "kaart_1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1101662106987971"
+    }
+  ],
+  "jp-markierungen": [
+    {
+      "src": "photos/jp-markierungen-1.webp",
+      "clue": [
+        0.351,
+        0.667,
+        0.648,
+        1
+      ],
+      "credit": "kojiroucircle",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=282817436818023"
+    },
+    {
+      "src": "photos/jp-markierungen-2.webp",
+      "clue": [
+        0,
+        0.52,
+        0.99,
+        1
+      ],
+      "credit": "tometome",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=173484217916954"
+    }
+  ],
+  "jp-schilder": [
+    {
+      "src": "photos/jp-schilder-1.webp",
+      "clue": [
+        0.366,
+        0.3,
+        0.633,
+        0.6
+      ],
+      "credit": "jmmapiranger",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=189729702983089"
+    },
+    {
+      "src": "photos/jp-schilder-2.webp",
+      "clue": [
+        0.383,
+        0.351,
+        0.617,
+        0.651
+      ],
+      "credit": "tom_g3x",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=157451672927433"
+    }
+  ],
+  "ke-landschaft": [
+    {
+      "src": "photos/ke-landschaft-1.webp",
+      "clue": [
+        0,
+        0.52,
+        1,
+        1
+      ],
+      "credit": "jozef020",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=321665816079888"
+    }
+  ],
+  "ke-markierungen": [
+    {
+      "src": "photos/ke-markierungen-1.webp",
+      "clue": [
+        0.05,
+        0.54,
+        0.98,
+        0.84
+      ],
+      "credit": "Sally-Mlingi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2052506775509748"
+    },
+    {
+      "src": "photos/ke-markierungen-2.webp",
+      "clue": [
+        0,
+        0.33,
+        1,
+        0.99
+      ],
+      "credit": "reggie",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3025744734376470"
+    }
+  ],
+  "kg-markierungen": [
+    {
+      "src": "photos/kg-markierungen-1.webp",
+      "clue": [
+        0.03,
+        0.53,
+        0.93,
+        0.99
+      ],
+      "credit": "chrisbeddow",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3544963865729537"
+    },
+    {
+      "src": "photos/kg-markierungen-2.webp",
+      "clue": [
+        0,
+        0.46,
+        0.77,
+        0.74
+      ],
+      "credit": "haliuna",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1163597117447301"
+    }
+  ],
+  "kh-markierungen": [
+    {
+      "src": "photos/kh-markierungen-1.webp",
+      "clue": [
+        0.133,
+        0.63,
+        0.867,
+        0.94
+      ],
+      "credit": "ThailandCambodia",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=4263117210634179"
+    }
+  ],
+  "kr-sprache": [
+    {
+      "src": "photos/kr-sprache-1.webp",
+      "clue": [
+        0,
+        0.13,
+        0.5,
+        0.22
+      ],
+      "credit": "dohoon_84",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1819031752574122"
+    },
+    {
+      "src": "photos/kr-sprache-2.webp",
+      "clue": [
+        0.604,
+        0.385,
+        0.937,
+        0.614
+      ],
+      "credit": "eneerhut",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=281074557581495"
+    }
+  ],
+  "kz-landschaft": [
+    {
+      "src": "photos/kz-landschaft-1.webp",
+      "clue": [
+        0.18,
+        0.62,
+        1,
+        0.85
+      ],
+      "credit": "Number",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1509808887653396"
+    }
+  ],
+  "kz-markierungen": [
+    {
+      "src": "photos/kz-markierungen-1.webp",
+      "clue": [
+        0,
+        0.56,
+        0.72,
+        0.85
+      ],
+      "credit": "Daulet-78",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1111477155006785"
+    },
+    {
+      "src": "photos/kz-markierungen-2.webp",
+      "clue": [
+        0.24,
+        0.8,
+        0.95,
+        0.92
+      ],
+      "credit": "Areke",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1814262029727092"
+    }
+  ],
+  "kz-sprache": [
+    {
+      "src": "photos/kz-sprache-1.webp",
+      "clue": [
+        0,
+        0.37,
+        0.41,
+        0.65
+      ],
+      "credit": "nurzhan",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=257686396066724"
+    }
+  ],
+  "la-landschaft": [
+    {
+      "src": "photos/la-landschaft-1.webp",
+      "clue": [
+        0,
+        0.35,
+        1,
+        0.99
+      ],
+      "credit": "_khamla_phimmasone__",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2802442873401672"
+    },
+    {
+      "src": "photos/la-landschaft-2.webp",
+      "clue": [
+        0,
+        0.25,
+        1,
+        0.96
+      ],
+      "credit": "_khamla_phimmasone__",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2986205934946976"
+    }
+  ],
+  "la-markierungen": [
+    {
+      "src": "photos/la-markierungen-1.webp",
+      "clue": [
+        0.18,
+        0.55,
+        0.72,
+        0.88
+      ],
+      "credit": "PepsiLTEC",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=817091441338641"
+    }
+  ],
+  "li-markierungen": [
+    {
+      "src": "photos/li-markierungen-1.webp",
+      "clue": [
+        0,
+        0.67,
+        0.933,
+        0.9
+      ],
+      "credit": "fcignat",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1938957463611660"
+    },
+    {
+      "src": "photos/li-markierungen-2.webp",
+      "clue": [
+        0.06,
+        0.71,
+        0.94,
+        0.92
+      ],
+      "credit": "fcignat",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=25012047075048028"
+    }
+  ],
+  "lk-fahrzeuge": [
+    {
+      "src": "photos/lk-fahrzeuge-1.webp",
+      "clue": [
+        0.28,
+        0.38,
+        0.66,
+        0.56
+      ],
+      "credit": "susantha",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=289135075992886"
+    }
+  ],
+  "lk-markierungen": [
+    {
+      "src": "photos/lk-markierungen-1.webp",
+      "clue": [
+        0,
+        0.51,
+        1,
+        0.95
+      ],
+      "credit": "ZihanZarouk",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2245279675679349"
+    },
+    {
+      "src": "photos/lk-markierungen-2.webp",
+      "clue": [
+        0,
+        0.71,
+        1,
+        0.99
+      ],
+      "credit": "coreagc",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=313906066893503"
+    }
+  ],
+  "ls-landschaft": [
+    {
+      "src": "photos/ls-landschaft-1.webp",
+      "clue": [
+        0,
+        0.26,
+        1,
+        0.65
+      ],
+      "credit": "kupie",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=391384481925436"
+    }
+  ],
+  "ls-markierungen": [
+    {
+      "src": "photos/ls-markierungen-1.webp",
+      "clue": [
+        0,
+        0.63,
+        1,
+        1
+      ],
+      "credit": "dacor",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=582144816028525"
+    },
+    {
+      "src": "photos/ls-markierungen-2.webp",
+      "clue": [
+        0.13,
+        0.58,
+        0.987,
+        1
+      ],
+      "credit": "dacor",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=271181084752265"
+    }
+  ],
+  "ls-sprache": [
+    {
+      "src": "photos/ls-sprache-1.webp",
+      "clue": [
+        0,
+        0.281,
+        0.333,
+        0.614
+      ],
+      "credit": "amohelang53",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=183056067011232"
+    }
+  ],
+  "lt-markierungen": [
+    {
+      "src": "photos/lt-markierungen-1.webp",
+      "clue": [
+        0,
+        0.72,
+        0.56,
+        1
+      ],
+      "credit": "Mecislovas_M_Rytu",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=26283600561311449"
+    },
+    {
+      "src": "photos/lt-markierungen-2.webp",
+      "clue": [
+        0,
+        0.75,
+        0.87,
+        1
+      ],
+      "credit": "DariusM_Rytu",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1474595551465139"
+    }
+  ],
+  "lu-markierungen": [
+    {
+      "src": "photos/lu-markierungen-1.webp",
+      "clue": [
+        0,
+        0.66,
+        1,
+        0.88
+      ],
+      "credit": "Vergilz",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=959485270104324"
+    },
+    {
+      "src": "photos/lu-markierungen-2.webp",
+      "clue": [
+        0.174,
+        0.65,
+        0.827,
+        0.87
+      ],
+      "credit": "Vergilz",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1042308308779018"
+    }
+  ],
+  "lv-markierungen": [
+    {
+      "src": "photos/lv-markierungen-1.webp",
+      "clue": [
+        0,
+        0.84,
+        0.5,
+        1
+      ],
+      "credit": "richlv",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=844090379641938"
+    }
+  ],
+  "mc-markierungen": [
+    {
+      "src": "photos/mc-markierungen-1.webp",
+      "clue": [
+        0,
+        0.68,
+        1,
+        0.95
+      ],
+      "credit": "jopparn",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=126374726405782"
+    },
+    {
+      "src": "photos/mc-markierungen-2.webp",
+      "clue": [
+        0,
+        0.66,
+        1,
+        0.99
+      ],
+      "credit": "ccournede",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=756572431683173"
+    }
+  ],
+  "mc-sprache": [
+    {
+      "src": "photos/mc-sprache-1.webp",
+      "clue": [
+        0.528,
+        0.292,
+        0.681,
+        0.625
+      ],
+      "credit": "marcuscalabresus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=181014307221459"
+    },
+    {
+      "src": "photos/mc-sprache-2.webp",
+      "clue": [
+        0.5,
+        0,
+        0.87,
+        0.56
+      ],
+      "credit": "marcuscalabresus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1369349663445371"
+    }
+  ],
+  "me-markierungen": [
+    {
+      "src": "photos/me-markierungen-1.webp",
+      "clue": [
+        0.013,
+        0.66,
+        0.787,
+        0.91
+      ],
+      "credit": "smajser1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2516565588874015"
+    },
+    {
+      "src": "photos/me-markierungen-2.webp",
+      "clue": [
+        0.013,
+        0.65,
+        0.88,
+        0.93
+      ],
+      "credit": "rdnnk",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=857372145950317"
+    }
+  ],
+  "mg-sprache": [
+    {
+      "src": "photos/mg-sprache-1.webp",
+      "clue": [
+        0.753,
+        0.37,
+        0.951,
+        0.704
+      ],
+      "credit": "tinasrn44",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2084929904980103"
+    },
+    {
+      "src": "photos/mg-sprache-2.webp",
+      "clue": [
+        0.133,
+        0.571,
+        0.367,
+        0.877
+      ],
+      "credit": "adsrn44",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=471121687278820"
+    }
+  ],
+  "mk-markierungen": [
+    {
+      "src": "photos/mk-markierungen-1.webp",
+      "clue": [
+        0.23,
+        0.73,
+        0.68,
+        0.96
+      ],
+      "credit": "Spasenovski",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=515155627866722"
+    }
+  ],
+  "mn-kennzeichen": [
+    {
+      "src": "photos/mn-kennzeichen-1.webp",
+      "clue": [
+        0.416,
+        0.451,
+        0.583,
+        0.551
+      ],
+      "credit": "ganzorig",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=760133922299286"
+    },
+    {
+      "src": "photos/mn-kennzeichen-2.webp",
+      "clue": [
+        0.433,
+        0.468,
+        0.566,
+        0.534
+      ],
+      "credit": "Byamba23",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=535574021994172"
+    }
+  ],
+  "mn-markierungen": [
+    {
+      "src": "photos/mn-markierungen-1.webp",
+      "clue": [
+        0,
+        0.54,
+        0.72,
+        0.79
+      ],
+      "credit": "haliuna",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1177045783314443"
+    },
+    {
+      "src": "photos/mn-markierungen-2.webp",
+      "clue": [
+        0,
+        0.48,
+        0.48,
+        0.74
+      ],
+      "credit": "haliuna",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1167248007614142"
+    }
+  ],
+  "mn-sprache": [
+    {
+      "src": "photos/mn-sprache-1.webp",
+      "clue": [
+        0.23,
+        0.3,
+        0.57,
+        0.44
+      ],
+      "credit": "ganbold",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=971319233639811"
+    },
+    {
+      "src": "photos/mn-sprache-2.webp",
+      "clue": [
+        0.333,
+        0.456,
+        0.667,
+        0.544
+      ],
+      "credit": "ganzorig",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=911835433356261"
+    }
+  ],
+  "mo-markierungen": [
+    {
+      "src": "photos/mo-markierungen-1.webp",
+      "clue": [
+        0.18,
+        0.62,
+        0.82,
+        0.9
+      ],
+      "credit": "hcyen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=576157502085488"
+    }
+  ],
+  "mo-sprache": [
+    {
+      "src": "photos/mo-sprache-1.webp",
+      "clue": [
+        0,
+        0.147,
+        1,
+        0.36
+      ],
+      "credit": "illimited",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=575680751306088"
+    }
+  ],
+  "mt-architektur": [
+    {
+      "src": "photos/mt-architektur-1.webp",
+      "clue": [
+        0,
+        0,
+        1,
+        0.85
+      ],
+      "credit": "ramap",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1338738719839373"
+    }
+  ],
+  "mt-markierungen": [
+    {
+      "src": "photos/mt-markierungen-1.webp",
+      "clue": [
+        0.02,
+        0.487,
+        0.99,
+        0.942
+      ],
+      "credit": "richlv",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=698697053251262"
+    },
+    {
+      "src": "photos/mt-markierungen-2.webp",
+      "clue": [
+        0.16,
+        0.522,
+        0.99,
+        0.953
+      ],
+      "credit": "richlv",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1333461181514821"
+    }
+  ],
+  "mt-sprache": [
+    {
+      "src": "photos/mt-sprache-1.webp",
+      "clue": [
+        0.333,
+        0.334,
+        0.666,
+        0.667
+      ],
+      "credit": "richlv",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=260503649134349"
+    },
+    {
+      "src": "photos/mt-sprache-2.webp",
+      "clue": [
+        0.767,
+        0.388,
+        0.967,
+        0.613
+      ],
+      "credit": "ArthurL",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1781310115687450"
+    }
+  ],
+  "mx-landschaft-yucatan": [
+    {
+      "src": "photos/mx-landschaft-yucatan-1.webp",
+      "clue": [
+        0,
+        0.2,
+        1,
+        0.76
+      ],
+      "credit": "asturksever",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1408952350220476"
+    },
+    {
+      "src": "photos/mx-landschaft-yucatan-2.webp",
+      "clue": [
+        0,
+        0.36,
+        1,
+        0.76
+      ],
+      "credit": "asturksever",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1628112104530129"
+    }
+  ],
+  "mx-markierungen": [
+    {
+      "src": "photos/mx-markierungen-1.webp",
+      "clue": [
+        0,
+        0.6,
+        0.96,
+        0.81
+      ],
+      "credit": "BulkHabbit",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=305935768461541"
+    }
+  ],
+  "mx-schilder": [
+    {
+      "src": "photos/mx-schilder-1.webp",
+      "clue": [
+        0.7,
+        0.351,
+        0.9,
+        0.651
+      ],
+      "credit": "z0rg",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=497180051470941"
+    },
+    {
+      "src": "photos/mx-schilder-2.webp",
+      "clue": [
+        0.4,
+        0.362,
+        0.6,
+        0.637
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=476704743664314"
+    }
+  ],
+  "mx-sprache": [
+    {
+      "src": "photos/mx-sprache-1.webp",
+      "clue": [
+        0.533,
+        0.61,
+        0.96,
+        0.8
+      ],
+      "credit": "kaart_1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=752346342316572"
+    }
+  ],
+  "ng-markierungen": [
+    {
+      "src": "photos/ng-markierungen-1.webp",
+      "clue": [
+        0.22,
+        0.78,
+        0.63,
+        1
+      ],
+      "credit": "ife0luwa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=716852740260155"
+    }
+  ],
+  "ng-sprache": [
+    {
+      "src": "photos/ng-sprache-1.webp",
+      "clue": [
+        0.313,
+        0.26,
+        0.646,
+        0.385
+      ],
+      "credit": "Aneehat_precious",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1330651245404589"
+    }
+  ],
+  "nl-landschaft": [
+    {
+      "src": "photos/nl-landschaft-1.webp",
+      "clue": [
+        0,
+        0.5,
+        1,
+        0.99
+      ],
+      "credit": "ankeric",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=558636965120454"
+    }
+  ],
+  "nl-markierungen": [
+    {
+      "src": "photos/nl-markierungen-1.webp",
+      "clue": [
+        0,
+        0.54,
+        1,
+        0.99
+      ],
+      "credit": "teddy73",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=946347174303350"
+    },
+    {
+      "src": "photos/nl-markierungen-2.webp",
+      "clue": [
+        0.013,
+        0.55,
+        0.667,
+        0.99
+      ],
+      "credit": "teddy73",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=797879949242815"
+    }
+  ],
+  "nl-masten": [
+    {
+      "src": "photos/nl-masten-1.webp",
+      "clue": [
+        0,
+        0.3,
+        1,
+        0.9
+      ],
+      "credit": "thewizard",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1004809655332720"
+    },
+    {
+      "src": "photos/nl-masten-2.webp",
+      "clue": [
+        0,
+        0.35,
+        1,
+        0.9
+      ],
+      "credit": "thewizard",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1384517996469634"
+    }
+  ],
+  "nl-wegweiser": [
+    {
+      "src": "photos/nl-wegweiser-1.webp",
+      "clue": [
+        0.227,
+        0,
+        0.773,
+        0.22
+      ],
+      "credit": "thewizard",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1628003321410278"
+    },
+    {
+      "src": "photos/nl-wegweiser-2.webp",
+      "clue": [
+        0.173,
+        0,
+        0.826,
+        0.15
+      ],
+      "credit": "thewizard",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1196531641480273"
+    }
+  ],
+  "no-leitplanken-holzpfosten": [
+    {
+      "src": "photos/no-leitplanken-holzpfosten-1.webp",
+      "clue": [
+        0,
+        0.55,
+        0.38,
+        0.72
+      ],
+      "credit": "derzornigemarkus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=481560872959474"
+    }
+  ],
+  "no-leitplanken-rostig-kueste": [
+    {
+      "src": "photos/no-leitplanken-rostig-kueste-1.webp",
+      "clue": [
+        0.373,
+        0.47,
+        1,
+        0.89
+      ],
+      "credit": "ToreH",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1168585595138762"
+    }
+  ],
+  "no-markierungen-gelb-weiss-punkte": [
+    {
+      "src": "photos/no-markierungen-gelb-weiss-punkte-1.webp",
+      "clue": [
+        0,
+        0.63,
+        0.99,
+        1
+      ],
+      "credit": "volucris",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=168864101792544"
+    },
+    {
+      "src": "photos/no-markierungen-gelb-weiss-punkte-2.webp",
+      "clue": [
+        0,
+        0.54,
+        0.77,
+        0.92
+      ],
+      "credit": "catoandersen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=369728464723057"
+    }
+  ],
+  "no-poller-schneestangen": [
+    {
+      "src": "photos/no-poller-schneestangen-1.webp",
+      "clue": [
+        0.71,
+        0.26,
+        0.78,
+        0.91
+      ],
+      "credit": "derzornigemarkus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=760793334579226"
+    }
+  ],
+  "no-schilder-ausweichstelle-m": [
+    {
+      "src": "photos/no-schilder-ausweichstelle-m-1.webp",
+      "clue": [
+        0.441,
+        0.431,
+        0.558,
+        0.568
+      ],
+      "credit": "thewizard",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=753737854217925"
+    },
+    {
+      "src": "photos/no-schilder-ausweichstelle-m-2.webp",
+      "clue": [
+        0.451,
+        0.441,
+        0.551,
+        0.561
+      ],
+      "credit": "thewizard",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1825895828012342"
+    }
+  ],
+  "no-schilder-baustelle-gelb": [
+    {
+      "src": "photos/no-schilder-baustelle-gelb-1.webp",
+      "clue": [
+        0.345,
+        0.333,
+        0.656,
+        0.666
+      ],
+      "credit": "suschtenname",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=807287190171691"
+    },
+    {
+      "src": "photos/no-schilder-baustelle-gelb-2.webp",
+      "clue": [
+        0.416,
+        0.334,
+        0.583,
+        0.667
+      ],
+      "credit": "derzornigemarkus",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=313350173710554"
+    }
+  ],
+  "no-schilder-fussgaenger": [
+    {
+      "src": "photos/no-schilder-fussgaenger-1.webp",
+      "clue": [
+        0.39,
+        0.355,
+        0.61,
+        0.647
+      ],
+      "credit": "oyvind",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=405621630787293"
+    },
+    {
+      "src": "photos/no-schilder-fussgaenger-2.webp",
+      "clue": [
+        0.419,
+        0.4,
+        0.579,
+        0.6
+      ],
+      "credit": "oyvind",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=439203658161287"
+    }
+  ],
+  "no-schilder-sone-tempolimit": [
+    {
+      "src": "photos/no-schilder-sone-tempolimit-1.webp",
+      "clue": [
+        0.27,
+        0.35,
+        0.45,
+        0.65
+      ],
+      "credit": "kokoshi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=4024834790917468"
+    }
+  ],
+  "no-schilder-weiss-roter-rand": [
+    {
+      "src": "photos/no-schilder-weiss-roter-rand-1.webp",
+      "clue": [
+        0.386,
+        0.378,
+        0.613,
+        0.623
+      ],
+      "credit": "ToreH",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2116785822503916"
+    },
+    {
+      "src": "photos/no-schilder-weiss-roter-rand-2.webp",
+      "clue": [
+        0.411,
+        0.397,
+        0.591,
+        0.603
+      ],
+      "credit": "kino",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1245307413710435"
+    }
+  ],
+  "no-sonstiges-eisbaer-inseln": [
+    {
+      "src": "photos/no-sonstiges-eisbaer-inseln-1.webp",
+      "clue": [
+        0.328,
+        0.333,
+        0.548,
+        0.667
+      ],
+      "credit": "alexander2010",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1210585839976731"
+    }
+  ],
+  "no-sonstiges-gruene-hydranten": [
+    {
+      "src": "photos/no-sonstiges-gruene-hydranten-1.webp",
+      "clue": [
+        0.878,
+        0.505,
+        0.981,
+        0.838
+      ],
+      "credit": "kristianamlie",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=546316206635259"
+    },
+    {
+      "src": "photos/no-sonstiges-gruene-hydranten-2.webp",
+      "clue": [
+        0.446,
+        0.333,
+        0.554,
+        0.666
+      ],
+      "credit": "catoandersen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3712071549018535"
+    }
+  ],
+  "no-sprache-sonderzeichen": [
+    {
+      "src": "photos/no-sprache-sonderzeichen-1.webp",
+      "clue": [
+        0.333,
+        0.362,
+        0.666,
+        0.637
+      ],
+      "credit": "zidel",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1198189094263208"
+    },
+    {
+      "src": "photos/no-sprache-sonderzeichen-2.webp",
+      "clue": [
+        0.656,
+        0.251,
+        0.806,
+        0.584
+      ],
+      "credit": "pbb",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=761206574479091"
+    }
+  ],
+  "no-sprache-strassennamen": [
+    {
+      "src": "photos/no-sprache-strassennamen-1.webp",
+      "clue": [
+        0.334,
+        0.215,
+        0.667,
+        0.486
+      ],
+      "credit": "zidel",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3589199568072405"
+    }
+  ],
+  "no-wegweiser-gelb-schwarz": [
+    {
+      "src": "photos/no-wegweiser-gelb-schwarz-1.webp",
+      "clue": [
+        0.333,
+        0.189,
+        0.667,
+        0.349
+      ],
+      "credit": "ways",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1093173191205213"
+    }
+  ],
+  "nz-landschaft": [
+    {
+      "src": "photos/nz-landschaft-1.webp",
+      "clue": [
+        0,
+        0.43,
+        1,
+        0.96
+      ],
+      "credit": "elphix",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=371212664338931"
+    }
+  ],
+  "nz-markierungen": [
+    {
+      "src": "photos/nz-markierungen-1.webp",
+      "clue": [
+        0.29,
+        0.719,
+        1,
+        0.98
+      ],
+      "credit": "elphix",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=4120674758227195"
+    },
+    {
+      "src": "photos/nz-markierungen-2.webp",
+      "clue": [
+        0.213,
+        0.63,
+        1,
+        0.85
+      ],
+      "credit": "dreadond",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1030171930722573"
+    }
+  ],
+  "nz-schilder": [
+    {
+      "src": "photos/nz-schilder-1.webp",
+      "clue": [
+        0.333,
+        0.333,
+        0.595,
+        0.666
+      ],
+      "credit": "elphix",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=466085357815323"
+    },
+    {
+      "src": "photos/nz-schilder-2.webp",
+      "clue": [
+        0,
+        0.333,
+        0.25,
+        0.666
+      ],
+      "credit": "marklt",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=429098586207653"
+    }
+  ],
+  "om-sprache": [
+    {
+      "src": "photos/om-sprache-1.webp",
+      "clue": [
+        0.333,
+        0.371,
+        0.667,
+        0.63
+      ],
+      "credit": "countzero5",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=405090821054435"
+    }
+  ],
+  "pa-markierungen": [
+    {
+      "src": "photos/pa-markierungen-1.webp",
+      "clue": [
+        0.305,
+        0.667,
+        0.639,
+        0.875
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1151883099309014"
+    }
+  ],
+  "pa-sprache": [
+    {
+      "src": "photos/pa-sprache-1.webp",
+      "clue": [
+        0,
+        0.21,
+        0.45,
+        0.41
+      ],
+      "credit": "edward",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=28827318956854958"
+    },
+    {
+      "src": "photos/pa-sprache-2.webp",
+      "clue": [
+        0.26,
+        0.14,
+        0.74,
+        0.25
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1654402008420508"
+    }
+  ],
+  "pe-landschaft": [
+    {
+      "src": "photos/pe-landschaft-1.webp",
+      "clue": [
+        0,
+        0.28,
+        1,
+        0.96
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=279638234484579"
+    }
+  ],
+  "pe-sprache": [
+    {
+      "src": "photos/pe-sprache-1.webp",
+      "clue": [
+        0.333,
+        0.417,
+        0.667,
+        0.584
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=726280215861526"
+    },
+    {
+      "src": "photos/pe-sprache-2.webp",
+      "clue": [
+        0.333,
+        0.393,
+        0.666,
+        0.607
+      ],
+      "credit": "kaart5",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=909566610497450"
+    }
+  ],
+  "ph-fahrzeuge": [
+    {
+      "src": "photos/ph-fahrzeuge-1.webp",
+      "clue": [
+        0.378,
+        0.333,
+        0.622,
+        0.666
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1458055107982593"
+    },
+    {
+      "src": "photos/ph-fahrzeuge-2.webp",
+      "clue": [
+        0.399,
+        0.388,
+        0.6,
+        0.613
+      ],
+      "credit": "kaart_4",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1841465512999943"
+    }
+  ],
+  "ph-markierungen": [
+    {
+      "src": "photos/ph-markierungen-1.webp",
+      "clue": [
+        0.333,
+        0.551,
+        0.666,
+        0.867
+      ],
+      "credit": "Kaart---FRONT",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1550273836008311"
+    }
+  ],
+  "ph-sprache": [
+    {
+      "src": "photos/ph-sprache-1.webp",
+      "clue": [
+        0.327,
+        0.18,
+        0.674,
+        0.43
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=543007070864653"
+    },
+    {
+      "src": "photos/ph-sprache-2.webp",
+      "clue": [
+        0.357,
+        0.334,
+        0.642,
+        0.667
+      ],
+      "credit": "kaart_3",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1534861090859541"
+    }
+  ],
+  "pl-chevrons": [
+    {
+      "src": "photos/pl-chevrons-1.webp",
+      "clue": [
+        0.278,
+        0.428,
+        0.611,
+        0.573
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=473124687278649"
+    },
+    {
+      "src": "photos/pl-chevrons-2.webp",
+      "clue": [
+        0.334,
+        0.382,
+        0.634,
+        0.616
+      ],
+      "credit": "czadzik",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=263228855495254"
+    }
+  ],
+  "pl-landschaft-flach": [
+    {
+      "src": "photos/pl-landschaft-flach-1.webp",
+      "clue": [
+        0,
+        0.48,
+        1,
+        0.85
+      ],
+      "credit": "flohoff",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2003998743322515"
+    },
+    {
+      "src": "photos/pl-landschaft-flach-2.webp",
+      "clue": [
+        0,
+        0.54,
+        1,
+        0.82
+      ],
+      "credit": "edc22",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1258240059587959"
+    }
+  ],
+  "pl-landschaft-sueden": [
+    {
+      "src": "photos/pl-landschaft-sueden-1.webp",
+      "clue": [
+        0,
+        0.34,
+        0.733,
+        0.55
+      ],
+      "credit": "sorbovit",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=311967970303327"
+    }
+  ],
+  "pl-markierungen": [
+    {
+      "src": "photos/pl-markierungen-1.webp",
+      "clue": [
+        0.25,
+        0.55,
+        0.56,
+        0.96
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=174146047963093"
+    },
+    {
+      "src": "photos/pl-markierungen-2.webp",
+      "clue": [
+        0,
+        0.56,
+        0.6,
+        0.99
+      ],
+      "credit": "czecko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1537888221341979"
+    }
+  ],
+  "pl-masten-loecher": [
+    {
+      "src": "photos/pl-masten-loecher-1.webp",
+      "clue": [
+        0.04,
+        0,
+        0.13,
+        0.64
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1895323438534952"
+    },
+    {
+      "src": "photos/pl-masten-loecher-2.webp",
+      "clue": [
+        0.543,
+        0.17,
+        0.622,
+        0.82
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=4676673385693627"
+    }
+  ],
+  "pl-schilder": [
+    {
+      "src": "photos/pl-schilder-1.webp",
+      "clue": [
+        0.487,
+        0.333,
+        0.769,
+        0.667
+      ],
+      "credit": "romanshikin",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=325340295673899"
+    },
+    {
+      "src": "photos/pl-schilder-2.webp",
+      "clue": [
+        0.433,
+        0.351,
+        0.666,
+        0.65
+      ],
+      "credit": "czadzik",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=808828233381560"
+    }
+  ],
+  "pl-schilder-fussgaenger": [
+    {
+      "src": "photos/pl-schilder-fussgaenger-1.webp",
+      "clue": [
+        0.4,
+        0.384,
+        0.6,
+        0.617
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=983985722283021"
+    },
+    {
+      "src": "photos/pl-schilder-fussgaenger-2.webp",
+      "clue": [
+        0.383,
+        0.351,
+        0.616,
+        0.651
+      ],
+      "credit": "kietlak",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=538909011116368"
+    }
+  ],
+  "pl-schilder-ortsschild": [
+    {
+      "src": "photos/pl-schilder-ortsschild-1.webp",
+      "clue": [
+        0.739,
+        0.203,
+        1,
+        0.536
+      ],
+      "credit": "ritter",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=138415088204646"
+    }
+  ],
+  "pl-schilder-verbot": [
+    {
+      "src": "photos/pl-schilder-verbot-1.webp",
+      "clue": [
+        0.421,
+        0.333,
+        0.58,
+        0.667
+      ],
+      "credit": "podnad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=786116229374576"
+    },
+    {
+      "src": "photos/pl-schilder-verbot-2.webp",
+      "clue": [
+        0.622,
+        0.334,
+        0.889,
+        0.667
+      ],
+      "credit": "bacza",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=296335065449746"
+    }
+  ],
+  "pl-sprache": [
+    {
+      "src": "photos/pl-sprache-1.webp",
+      "clue": [
+        0.368,
+        0.14,
+        0.696,
+        0.474
+      ],
+      "credit": "sorbovit",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1398230343882815"
+    },
+    {
+      "src": "photos/pl-sprache-2.webp",
+      "clue": [
+        0.762,
+        0.334,
+        1,
+        0.667
+      ],
+      "credit": "ireun",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1724899041679705"
+    }
+  ],
+  "pl-strassen-gehwege": [
+    {
+      "src": "photos/pl-strassen-gehwege-1.webp",
+      "clue": [
+        0.53,
+        0.67,
+        1,
+        0.96
+      ],
+      "credit": "fundacja_geolife",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3996656753721998"
+    }
+  ],
+  "pl-vegetation-obstgaerten": [
+    {
+      "src": "photos/pl-vegetation-obstgaerten-1.webp",
+      "clue": [
+        0,
+        0.29,
+        0.64,
+        0.56
+      ],
+      "credit": "awizonosz",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=184806643642412"
+    }
+  ],
+  "pl-wegweiser-dreistellig": [
+    {
+      "src": "photos/pl-wegweiser-dreistellig-1.webp",
+      "clue": [
+        0.651,
+        0.389,
+        0.984,
+        0.611
+      ],
+      "credit": "czecko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=276126740821266"
+    },
+    {
+      "src": "photos/pl-wegweiser-dreistellig-2.webp",
+      "clue": [
+        0.433,
+        0.367,
+        0.767,
+        0.633
+      ],
+      "credit": "czecko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=833756843908618"
+    }
+  ],
+  "pl-wegweiser-gruen": [
+    {
+      "src": "photos/pl-wegweiser-gruen-1.webp",
+      "clue": [
+        0.333,
+        0.368,
+        0.666,
+        0.632
+      ],
+      "credit": "masterofnoroad",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=988244055741050"
+    }
+  ],
+  "pr-markierungen": [
+    {
+      "src": "photos/pr-markierungen-1.webp",
+      "clue": [
+        0.16,
+        0.75,
+        0.87,
+        0.95
+      ],
+      "credit": "pakunoda",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1661325627803743"
+    },
+    {
+      "src": "photos/pr-markierungen-2.webp",
+      "clue": [
+        0.25,
+        0.65,
+        0.97,
+        0.86
+      ],
+      "credit": "pakunoda",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1271935980897779"
+    }
+  ],
+  "pr-schilder": [
+    {
+      "src": "photos/pr-schilder-1.webp",
+      "clue": [
+        0.7,
+        0.351,
+        0.933,
+        0.651
+      ],
+      "credit": "guyutetube",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=799441004886437"
+    },
+    {
+      "src": "photos/pr-schilder-2.webp",
+      "clue": [
+        0.303,
+        0.333,
+        0.454,
+        0.666
+      ],
+      "credit": "guyutetube",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1619188875523612"
+    }
+  ],
+  "ps-sprache": [
+    {
+      "src": "photos/ps-sprache-1.webp",
+      "clue": [
+        0.354,
+        0.333,
+        0.645,
+        0.666
+      ],
+      "credit": "nadavs23",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1750743075585171"
+    },
+    {
+      "src": "photos/ps-sprache-2.webp",
+      "clue": [
+        0.573,
+        0.353,
+        0.907,
+        0.647
+      ],
+      "credit": "nadavs23",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1767083563999107"
+    }
+  ],
+  "pt-markierungen": [
+    {
+      "src": "photos/pt-markierungen-1.webp",
+      "clue": [
+        0,
+        0.66,
+        1,
+        0.94
+      ],
+      "credit": "sanjorgepinho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=511914499839756"
+    },
+    {
+      "src": "photos/pt-markierungen-2.webp",
+      "clue": [
+        0,
+        0.76,
+        1,
+        1
+      ],
+      "credit": "ozflor",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=504919380655718"
+    }
+  ],
+  "qa-markierungen": [
+    {
+      "src": "photos/qa-markierungen-1.webp",
+      "clue": [
+        0,
+        0.59,
+        1,
+        0.9
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=259521712867716"
+    },
+    {
+      "src": "photos/qa-markierungen-2.webp",
+      "clue": [
+        0,
+        0.54,
+        1,
+        0.95
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1361210031004452"
+    }
+  ],
+  "qa-sprache": [
+    {
+      "src": "photos/qa-sprache-1.webp",
+      "clue": [
+        0.401,
+        0.333,
+        0.599,
+        0.667
+      ],
+      "credit": "kaart_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=468883544680080"
+    }
+  ],
+  "re-markierungen": [
+    {
+      "src": "photos/re-markierungen-1.webp",
+      "clue": [
+        0.013,
+        0.54,
+        0.853,
+        0.85
+      ],
+      "credit": "vandecasteele",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=511468223209824"
+    },
+    {
+      "src": "photos/re-markierungen-2.webp",
+      "clue": [
+        0.01,
+        0.55,
+        0.45,
+        0.82
+      ],
+      "credit": "vinisa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1112178796545877"
+    }
+  ],
+  "ro-markierungen": [
+    {
+      "src": "photos/ro-markierungen-1.webp",
+      "clue": [
+        0.027,
+        0.73,
+        0.747,
+        0.94
+      ],
+      "credit": "tavi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=916163928946623"
+    },
+    {
+      "src": "photos/ro-markierungen-2.webp",
+      "clue": [
+        0.16,
+        0.67,
+        0.55,
+        0.75
+      ],
+      "credit": "tavi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1633339404084811"
+    }
+  ],
+  "ro-masten": [
+    {
+      "src": "photos/ro-masten-1.webp",
+      "clue": [
+        0.827,
+        0.01,
+        0.96,
+        0.85
+      ],
+      "credit": "tavi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=756304695067856"
+    },
+    {
+      "src": "photos/ro-masten-2.webp",
+      "clue": [
+        0.373,
+        0.23,
+        0.48,
+        0.73
+      ],
+      "credit": "tavi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=381991593138219"
+    }
+  ],
+  "rs-markierungen": [
+    {
+      "src": "photos/rs-markierungen-1.webp",
+      "clue": [
+        0.213,
+        0.57,
+        0.733,
+        0.99
+      ],
+      "credit": "smajser1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1746452439803928"
+    },
+    {
+      "src": "photos/rs-markierungen-2.webp",
+      "clue": [
+        0.013,
+        0.49,
+        0.92,
+        0.91
+      ],
+      "credit": "tomislavzen12",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1516681163362676"
+    }
+  ],
+  "rs-sprache": [
+    {
+      "src": "photos/rs-sprache-1.webp",
+      "clue": [
+        0.813,
+        0.33,
+        0.973,
+        0.67
+      ],
+      "credit": "smajser1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2382362752282222"
+    },
+    {
+      "src": "photos/rs-sprache-2.webp",
+      "clue": [
+        0.495,
+        0.333,
+        0.636,
+        0.666
+      ],
+      "credit": "brackone",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=977064883628949"
+    }
+  ],
+  "ru-architektur-backstein-und-kalkstein": [
+    {
+      "src": "photos/ru-architektur-backstein-und-kalkstein-1.webp",
+      "clue": [
+        0,
+        0.27,
+        0.627,
+        0.68
+      ],
+      "credit": "azimuth",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=233950225988050"
+    },
+    {
+      "src": "photos/ru-architektur-backstein-und-kalkstein-2.webp",
+      "clue": [
+        0,
+        0.26,
+        0.373,
+        0.58
+      ],
+      "credit": "azimuth",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=233951515163294"
+    }
+  ],
+  "ru-architektur-plattenbau": [
+    {
+      "src": "photos/ru-architektur-plattenbau-1.webp",
+      "clue": [
+        0.03,
+        0.5,
+        0.55,
+        0.65
+      ],
+      "credit": "tiger65",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=299983108371706"
+    }
+  ],
+  "ru-landschaft-altai-tuwa": [
+    {
+      "src": "photos/ru-landschaft-altai-tuwa-1.webp",
+      "clue": [
+        0,
+        0.2,
+        1,
+        0.98
+      ],
+      "credit": "AKarty",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2314980655917659"
+    }
+  ],
+  "ru-landschaft-kaspische-steppe": [
+    {
+      "src": "photos/ru-landschaft-kaspische-steppe-1.webp",
+      "clue": [
+        0,
+        0.25,
+        1,
+        0.78
+      ],
+      "credit": "azimuth",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1602746030200558"
+    },
+    {
+      "src": "photos/ru-landschaft-kaspische-steppe-2.webp",
+      "clue": [
+        0,
+        0.28,
+        1,
+        0.72
+      ],
+      "credit": "azimuth",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=261040422990034"
+    }
+  ],
+  "ru-landschaft-omsk": [
+    {
+      "src": "photos/ru-landschaft-omsk-1.webp",
+      "clue": [
+        0,
+        0.5,
+        1,
+        0.78
+      ],
+      "credit": "shuternay",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2936879609890747"
+    }
+  ],
+  "ru-landschaft-taiga": [
+    {
+      "src": "photos/ru-landschaft-taiga-1.webp",
+      "clue": [
+        0,
+        0.37,
+        0.98,
+        0.62
+      ],
+      "credit": "iovan",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=215258786693973"
+    },
+    {
+      "src": "photos/ru-landschaft-taiga-2.webp",
+      "clue": [
+        0,
+        0.19,
+        1,
+        0.68
+      ],
+      "credit": "iovan",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=472176414230031"
+    }
+  ],
+  "ru-landschaft-tundra-und-felsen": [
+    {
+      "src": "photos/ru-landschaft-tundra-und-felsen-1.webp",
+      "clue": [
+        0,
+        0.34,
+        1,
+        0.64
+      ],
+      "credit": "brano",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=205505757879109"
+    }
+  ],
+  "ru-markierungen-zebrastreifen": [
+    {
+      "src": "photos/ru-markierungen-zebrastreifen-1.webp",
+      "clue": [
+        0,
+        0.467,
+        0.71,
+        0.627
+      ],
+      "credit": "phoneuploader",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=267794511702445"
+    },
+    {
+      "src": "photos/ru-markierungen-zebrastreifen-2.webp",
+      "clue": [
+        0,
+        0.433,
+        0.72,
+        0.567
+      ],
+      "credit": "phoneuploader",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=196854498952736"
+    }
+  ],
+  "ru-masten-beton-viereckig": [
+    {
+      "src": "photos/ru-masten-beton-viereckig-1.webp",
+      "clue": [
+        0.455,
+        0,
+        0.525,
+        0.57
+      ],
+      "credit": "pash",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2929564143931214"
+    },
+    {
+      "src": "photos/ru-masten-beton-viereckig-2.webp",
+      "clue": [
+        0.82,
+        0.115,
+        0.913,
+        0.565
+      ],
+      "credit": "slsmda",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=293400333239295"
+    }
+  ],
+  "ru-masten-stuetzbloecke": [
+    {
+      "src": "photos/ru-masten-stuetzbloecke-1.webp",
+      "clue": [
+        0.113,
+        0,
+        0.2,
+        0.78
+      ],
+      "credit": "okhtis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=813137949627670"
+    },
+    {
+      "src": "photos/ru-masten-stuetzbloecke-2.webp",
+      "clue": [
+        0.613,
+        0,
+        0.72,
+        0.81
+      ],
+      "credit": "okhtis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=296359795308998"
+    }
+  ],
+  "ru-schilder-fussgaenger": [
+    {
+      "src": "photos/ru-schilder-fussgaenger-1.webp",
+      "clue": [
+        0.483,
+        0.349,
+        0.7,
+        0.649
+      ],
+      "credit": "azimuth",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=301662158195834"
+    },
+    {
+      "src": "photos/ru-schilder-fussgaenger-2.webp",
+      "clue": [
+        0.408,
+        0.379,
+        0.592,
+        0.623
+      ],
+      "credit": "phoneuploader",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=333205681729483"
+    }
+  ],
+  "ru-schilder-regionale-halterungen": [
+    {
+      "src": "photos/ru-schilder-regionale-halterungen-1.webp",
+      "clue": [
+        0.461,
+        0,
+        0.704,
+        0.333
+      ],
+      "credit": "shoorick",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=979675069469713"
+    }
+  ],
+  "se-architektur": [
+    {
+      "src": "photos/se-architektur-1.webp",
+      "clue": [
+        0.333,
+        0.376,
+        0.667,
+        0.626
+      ],
+      "credit": "roadroid",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1274619154118256"
+    }
+  ],
+  "se-markierungen": [
+    {
+      "src": "photos/se-markierungen-1.webp",
+      "clue": [
+        0,
+        0.59,
+        1,
+        0.96
+      ],
+      "credit": "roadroid",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=297112518663801"
+    },
+    {
+      "src": "photos/se-markierungen-2.webp",
+      "clue": [
+        0.027,
+        0.54,
+        0.947,
+        0.79
+      ],
+      "credit": "roadroid",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1329185960808993"
+    }
+  ],
+  "se-schilder": [
+    {
+      "src": "photos/se-schilder-1.webp",
+      "clue": [
+        0.466,
+        0.337,
+        0.733,
+        0.662
+      ],
+      "credit": "roadroid",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1064847574401806"
+    },
+    {
+      "src": "photos/se-schilder-2.webp",
+      "clue": [
+        0.433,
+        0.35,
+        0.666,
+        0.65
+      ],
+      "credit": "andreas_p",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=869981710527423"
+    }
+  ],
+  "se-sprache": [
+    {
+      "src": "photos/se-sprache-1.webp",
+      "clue": [
+        0.333,
+        0.423,
+        0.667,
+        0.577
+      ],
+      "credit": "dracola",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=208824808786045"
+    },
+    {
+      "src": "photos/se-sprache-2.webp",
+      "clue": [
+        0.6,
+        0.362,
+        0.9,
+        0.637
+      ],
+      "credit": "thewizard",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=476939875052675"
+    }
+  ],
+  "sg-markierungen": [
+    {
+      "src": "photos/sg-markierungen-1.webp",
+      "clue": [
+        0,
+        0.46,
+        1,
+        0.98
+      ],
+      "credit": "ashishgrab",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1376010462779027"
+    },
+    {
+      "src": "photos/sg-markierungen-2.webp",
+      "clue": [
+        0,
+        0.46,
+        1,
+        0.98
+      ],
+      "credit": "ashishgrab",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=381822866535043"
+    }
+  ],
+  "sg-sprache": [
+    {
+      "src": "photos/sg-sprache-1.webp",
+      "clue": [
+        0.533,
+        0.25,
+        1,
+        0.58
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=518321325860831"
+    },
+    {
+      "src": "photos/sg-sprache-2.webp",
+      "clue": [
+        0,
+        0.42,
+        0.333,
+        0.66
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=313579366837471"
+    }
+  ],
+  "si-markierungen": [
+    {
+      "src": "photos/si-markierungen-1.webp",
+      "clue": [
+        0,
+        0.67,
+        0.9,
+        1
+      ],
+      "credit": "igorzo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=552425536608342"
+    },
+    {
+      "src": "photos/si-markierungen-2.webp",
+      "clue": [
+        0,
+        0.58,
+        0.75,
+        0.93
+      ],
+      "credit": "igorzo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1476761334193775"
+    }
+  ],
+  "si-sprache": [
+    {
+      "src": "photos/si-sprache-1.webp",
+      "clue": [
+        0.731,
+        0.29,
+        0.839,
+        0.623
+      ],
+      "credit": "patrik6761",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=156969336373618"
+    }
+  ],
+  "sk-landschaft": [
+    {
+      "src": "photos/sk-landschaft-1.webp",
+      "clue": [
+        0,
+        0.45,
+        1,
+        0.78
+      ],
+      "credit": "martin_zdila",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=515615282797670"
+    },
+    {
+      "src": "photos/sk-landschaft-2.webp",
+      "clue": [
+        0,
+        0.36,
+        1,
+        0.72
+      ],
+      "credit": "bct",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=716754354414771"
+    }
+  ],
+  "sk-markierungen": [
+    {
+      "src": "photos/sk-markierungen-1.webp",
+      "clue": [
+        0.119,
+        0.67,
+        0.881,
+        0.99
+      ],
+      "credit": "istefanos",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=575568964740720"
+    }
+  ],
+  "sk-poller": [
+    {
+      "src": "photos/sk-poller-1.webp",
+      "clue": [
+        0.686,
+        0.333,
+        0.784,
+        0.666
+      ],
+      "credit": "durko_freemap",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=455339592423467"
+    }
+  ],
+  "sm-markierungen": [
+    {
+      "src": "photos/sm-markierungen-1.webp",
+      "clue": [
+        0,
+        0.56,
+        0.72,
+        0.92
+      ],
+      "credit": "omfg_notpr",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=28858070437161297"
+    },
+    {
+      "src": "photos/sm-markierungen-2.webp",
+      "clue": [
+        0,
+        0.6,
+        0.91,
+        1
+      ],
+      "credit": "canfe",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1031239376225046"
+    }
+  ],
+  "sm-sprache": [
+    {
+      "src": "photos/sm-sprache-1.webp",
+      "clue": [
+        0.07,
+        0,
+        0.47,
+        0.56
+      ],
+      "credit": "asturksever",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=993305738077762"
+    },
+    {
+      "src": "photos/sm-sprache-2.webp",
+      "clue": [
+        0.18,
+        0.27,
+        0.84,
+        0.42
+      ],
+      "credit": "mapfool",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1217981932968368"
+    }
+  ],
+  "sn-markierungen": [
+    {
+      "src": "photos/sn-markierungen-1.webp",
+      "clue": [
+        0.09,
+        0.68,
+        0.712,
+        0.86
+      ],
+      "credit": "kevinHB_98",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=800203755362012"
+    },
+    {
+      "src": "photos/sn-markierungen-2.webp",
+      "clue": [
+        0.147,
+        0.44,
+        0.853,
+        0.99
+      ],
+      "credit": "ibou1003",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=485367262577803"
+    }
+  ],
+  "sn-sprache": [
+    {
+      "src": "photos/sn-sprache-1.webp",
+      "clue": [
+        0.063,
+        0.127,
+        0.275,
+        0.46
+      ],
+      "credit": "ibou1003",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=951288639022934"
+    },
+    {
+      "src": "photos/sn-sprache-2.webp",
+      "clue": [
+        0.326,
+        0.333,
+        0.652,
+        0.666
+      ],
+      "credit": "ibou1003",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=233490575247579"
+    }
+  ],
+  "st-sprache": [
+    {
+      "src": "photos/st-sprache-1.webp",
+      "clue": [
+        0.157,
+        0.323,
+        0.49,
+        0.647
+      ],
+      "credit": "roadroid",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=8414313942028951"
+    },
+    {
+      "src": "photos/st-sprache-2.webp",
+      "clue": [
+        0.462,
+        0.333,
+        0.719,
+        0.666
+      ],
+      "credit": "oosterkamp",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=2925842664402173"
+    }
+  ],
+  "sz-landschaft": [
+    {
+      "src": "photos/sz-landschaft-1.webp",
+      "clue": [
+        0,
+        0.54,
+        1,
+        0.95
+      ],
+      "credit": "ankeric",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=374345103844394"
+    },
+    {
+      "src": "photos/sz-landschaft-2.webp",
+      "clue": [
+        0,
+        0.52,
+        1,
+        0.95
+      ],
+      "credit": "ankeric",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1366383740401129"
+    }
+  ],
+  "th-markierungen": [
+    {
+      "src": "photos/th-markierungen-1.webp",
+      "clue": [
+        0.14,
+        0.45,
+        0.86,
+        0.86
+      ],
+      "credit": "ThailandCambodia",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1331648208825736"
+    }
+  ],
+  "th-masten": [
+    {
+      "src": "photos/th-masten-1.webp",
+      "clue": [
+        0.213,
+        0,
+        0.547,
+        0.72
+      ],
+      "credit": "ThailandCambodia",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1088480619923590"
+    },
+    {
+      "src": "photos/th-masten-2.webp",
+      "clue": [
+        0.08,
+        0,
+        0.24,
+        0.73
+      ],
+      "credit": "ThailandCambodia",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=24121620147506658"
+    }
+  ],
+  "th-sprache": [
+    {
+      "src": "photos/th-sprache-1.webp",
+      "clue": [
+        0.02,
+        0.392,
+        0.353,
+        0.686
+      ],
+      "credit": "sisaket",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1073787853490427"
+    }
+  ],
+  "tn-architektur": [
+    {
+      "src": "photos/tn-architektur-1.webp",
+      "clue": [
+        0.091,
+        0.576,
+        0.424,
+        0.859
+      ],
+      "credit": "borhanal",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=832933110969278"
+    },
+    {
+      "src": "photos/tn-architektur-2.webp",
+      "clue": [
+        0,
+        0.1,
+        0.5,
+        0.61
+      ],
+      "credit": "ahmeds",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=301352941469144"
+    }
+  ],
+  "tn-markierungen": [
+    {
+      "src": "photos/tn-markierungen-1.webp",
+      "clue": [
+        0.093,
+        0.76,
+        0.827,
+        1
+      ],
+      "credit": "ghassen98",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=316020467065054"
+    },
+    {
+      "src": "photos/tn-markierungen-2.webp",
+      "clue": [
+        0.357,
+        0.488,
+        0.643,
+        0.821
+      ],
+      "credit": "aksentini",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1573297969808884"
+    }
+  ],
+  "tn-sprache": [
+    {
+      "src": "photos/tn-sprache-1.webp",
+      "clue": [
+        0.351,
+        0.349,
+        0.651,
+        0.649
+      ],
+      "credit": "aksentini",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=714469813734817"
+    },
+    {
+      "src": "photos/tn-sprache-2.webp",
+      "clue": [
+        0.574,
+        0.333,
+        0.87,
+        0.666
+      ],
+      "credit": "naoufel1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=911080236266213"
+    }
+  ],
+  "tr-markierungen": [
+    {
+      "src": "photos/tr-markierungen-1.webp",
+      "clue": [
+        0.093,
+        0.73,
+        0.867,
+        0.96
+      ],
+      "credit": "cbsordu",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3956629471051489"
+    },
+    {
+      "src": "photos/tr-markierungen-2.webp",
+      "clue": [
+        0.16,
+        0.72,
+        0.893,
+        0.92
+      ],
+      "credit": "unen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1340866960587986"
+    }
+  ],
+  "tr-sprache": [
+    {
+      "src": "photos/tr-sprache-1.webp",
+      "clue": [
+        0.529,
+        0.352,
+        0.863,
+        0.646
+      ],
+      "credit": "chrisbeddow",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=309956977423621"
+    }
+  ],
+  "tw-fahrzeuge": [
+    {
+      "src": "photos/tw-fahrzeuge-1.webp",
+      "clue": [
+        0,
+        0.67,
+        1,
+        0.85
+      ],
+      "credit": "hcyen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1854448988791204"
+    },
+    {
+      "src": "photos/tw-fahrzeuge-2.webp",
+      "clue": [
+        0.253,
+        0.67,
+        0.747,
+        0.83
+      ],
+      "credit": "hcyen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1206694164811043"
+    }
+  ],
+  "tw-markierungen": [
+    {
+      "src": "photos/tw-markierungen-1.webp",
+      "clue": [
+        0.22,
+        0.77,
+        0.78,
+        0.94
+      ],
+      "credit": "hcyen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3183585338463643"
+    }
+  ],
+  "tw-sprache": [
+    {
+      "src": "photos/tw-sprache-1.webp",
+      "clue": [
+        0.307,
+        0.37,
+        0.693,
+        0.53
+      ],
+      "credit": "hcyen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1511220509833154"
+    },
+    {
+      "src": "photos/tw-sprache-2.webp",
+      "clue": [
+        0.333,
+        0.427,
+        0.667,
+        0.573
+      ],
+      "credit": "alllenwang",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1579797793510676"
+    }
+  ],
+  "ua-markierungen": [
+    {
+      "src": "photos/ua-markierungen-1.webp",
+      "clue": [
+        0.19,
+        0.55,
+        0.55,
+        0.87
+      ],
+      "credit": "pavolg",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=4182862221777375"
+    }
+  ],
+  "ug-markierungen": [
+    {
+      "src": "photos/ug-markierungen-1.webp",
+      "clue": [
+        0.26,
+        0.67,
+        0.71,
+        0.99
+      ],
+      "credit": "bagonzars",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=4499213160346385"
+    }
+  ],
+  "ug-sprache": [
+    {
+      "src": "photos/ug-sprache-1.webp",
+      "clue": [
+        0.6,
+        0.17,
+        0.933,
+        0.54
+      ],
+      "credit": "bukenya",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1223030054797457"
+    },
+    {
+      "src": "photos/ug-sprache-2.webp",
+      "clue": [
+        0.15,
+        0.425,
+        0.483,
+        0.575
+      ],
+      "credit": "shamillah",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=812490369673839"
+    }
+  ],
+  "us-chevrons": [
+    {
+      "src": "photos/us-chevrons-1.webp",
+      "clue": [
+        0.4,
+        0.366,
+        0.6,
+        0.632
+      ],
+      "credit": "bennieboy",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1300163161883165"
+    },
+    {
+      "src": "photos/us-chevrons-2.webp",
+      "clue": [
+        0.75,
+        0.334,
+        0.972,
+        0.667
+      ],
+      "credit": "asellars",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3828014140658121"
+    }
+  ],
+  "us-landschaft-mittlererwesten": [
+    {
+      "src": "photos/us-landschaft-mittlererwesten-1.webp",
+      "clue": [
+        0,
+        0.27,
+        1,
+        0.99
+      ],
+      "credit": "jbthemilker",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=3971932162899188"
+    },
+    {
+      "src": "photos/us-landschaft-mittlererwesten-2.webp",
+      "clue": [
+        0,
+        0.7,
+        1,
+        0.99
+      ],
+      "credit": "Montrose_Lyle",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1030158589662649"
+    }
+  ],
+  "us-markierungen": [
+    {
+      "src": "photos/us-markierungen-1.webp",
+      "clue": [
+        0,
+        0.41,
+        1,
+        1
+      ],
+      "credit": "WR2_2023",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=585657961241693"
+    },
+    {
+      "src": "photos/us-markierungen-2.webp",
+      "clue": [
+        0,
+        0.46,
+        1,
+        1
+      ],
+      "credit": "WR2_2023",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1014132290911234"
+    }
+  ],
+  "us-masten": [
+    {
+      "src": "photos/us-masten-1.webp",
+      "clue": [
+        0.653,
+        0.12,
+        0.747,
+        0.53
+      ],
+      "credit": "WR2_2023",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=719431024191315"
+    },
+    {
+      "src": "photos/us-masten-2.webp",
+      "clue": [
+        0.34,
+        0,
+        0.4,
+        0.401
+      ],
+      "credit": "adotgis",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=570409347264041"
+    }
+  ],
+  "us-schilder": [
+    {
+      "src": "photos/us-schilder-1.webp",
+      "clue": [
+        0.366,
+        0.31,
+        0.633,
+        0.91
+      ],
+      "credit": "WR2_2023",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=702539289606200"
+    },
+    {
+      "src": "photos/us-schilder-2.webp",
+      "clue": [
+        0.394,
+        0.333,
+        0.607,
+        0.666
+      ],
+      "credit": "AmericanMapper",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1607869700803700"
+    }
+  ],
+  "us-sprache": [
+    {
+      "src": "photos/us-sprache-1.webp",
+      "clue": [
+        0.444,
+        0.388,
+        0.778,
+        0.61
+      ],
+      "credit": "i_drive_alot",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=381788973100626"
+    },
+    {
+      "src": "photos/us-sprache-2.webp",
+      "clue": [
+        0.367,
+        0.332,
+        0.634,
+        0.666
+      ],
+      "credit": "Montrose_Lyle",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=358668870528199"
+    }
+  ],
+  "us-wegweiser": [
+    {
+      "src": "photos/us-wegweiser-1.webp",
+      "clue": [
+        0.367,
+        0.422,
+        0.633,
+        0.577
+      ],
+      "credit": "lordsutch",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=603239644652259"
+    },
+    {
+      "src": "photos/us-wegweiser-2.webp",
+      "clue": [
+        0.333,
+        0.433,
+        0.667,
+        0.567
+      ],
+      "credit": "jbthemilker",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=236704488211846"
+    }
+  ],
+  "uy-sprache": [
+    {
+      "src": "photos/uy-sprache-1.webp",
+      "clue": [
+        0.367,
+        0.413,
+        0.634,
+        0.588
+      ],
+      "credit": "viniv",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1069855923860847"
+    },
+    {
+      "src": "photos/uy-sprache-2.webp",
+      "clue": [
+        0,
+        0.413,
+        0.333,
+        0.586
+      ],
+      "credit": "freesoft_Uy",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1108743914649839"
+    }
+  ],
+  "vn-fahrzeuge": [
+    {
+      "src": "photos/vn-fahrzeuge-1.webp",
+      "clue": [
+        0.47,
+        0.66,
+        0.99,
+        0.99
+      ],
+      "credit": "sg_front_3",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=828631079838677"
+    },
+    {
+      "src": "photos/vn-fahrzeuge-2.webp",
+      "clue": [
+        0.231,
+        0.436,
+        0.564,
+        0.59
+      ],
+      "credit": "sg_front_1",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=957989779651718"
+    }
+  ],
+  "vn-sprache": [
+    {
+      "src": "photos/vn-sprache-1.webp",
+      "clue": [
+        0.44,
+        0.08,
+        0.87,
+        0.311
+      ],
+      "credit": "hn_right_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1250822923189038"
+    },
+    {
+      "src": "photos/vn-sprache-2.webp",
+      "clue": [
+        0.411,
+        0.123,
+        0.744,
+        0.279
+      ],
+      "credit": "hn_right_2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1102731355324076"
+    }
+  ],
+  "za-landschaft": [
+    {
+      "src": "photos/za-landschaft-1.webp",
+      "clue": [
+        0,
+        0.41,
+        1,
+        0.66
+      ],
+      "credit": "patrick_dalais",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=152356670233506"
+    },
+    {
+      "src": "photos/za-landschaft-2.webp",
+      "clue": [
+        0.074,
+        0.65,
+        0.927,
+        0.9
+      ],
+      "credit": "kaartcam",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=1130739067401823"
+    }
+  ],
+  "za-sprache": [
+    {
+      "src": "photos/za-sprache-1.webp",
+      "clue": [
+        0,
+        0.333,
+        0.282,
+        0.667
+      ],
+      "credit": "giscoe",
+      "license": "CC BY-SA 4.0",
+      "page": "https://www.mapillary.com/app/?pKey=480889973221247"
     }
   ]
 }

@@ -3,6 +3,7 @@
 // Usage: node tools/fetch-photos.mjs candidates <cc> [<cc> ...] [--redo]
 //        node tools/fetch-photos.mjs candidates all [--redo]
 //        node tools/fetch-photos.mjs build
+import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join, resolve } from 'node:path';
@@ -12,6 +13,7 @@ import { VectorTile } from '@mapbox/vector-tile';
 import sharp from 'sharp';
 
 const API = 'https://graph.mapillary.com/';
+const TILES_API = 'https://tiles.mapillary.com/maps/vtp/mly1_public/2';
 const METAS_DIR = 'src/data/metas';
 const COUNTRIES_GEO = 'public/geo/countries.json';
 const REGIONS_GEO_DIR = 'public/geo/regions';
@@ -22,13 +24,17 @@ const PHOTOS_JSON = 'src/data/photos.json';
 const PHOTOS_DIR = 'public/photos';
 const CACHE_DIR = '.photo-cache';
 const SHEETS_DIR = '.photo-cache/sheets';
+const TILES_DIR = '.photo-cache/tiles';
+const SEEDS_DIR = '.photo-cache/seeds';
 
 const MAX_CANDIDATES = 8;
 const MAX_BOXES = 60;
 const BOX_SIZE = 0.09; // 0.09 x 0.09 = 0.0081 sq deg (strictly < 0.01 limit)
+const MAX_TILES = 80;
+const MAX_SEEDS = 5000;
 const MIN_DET_WIDTH = 0.03;
-const CONCURRENCY = 24;
-const PARALLEL_METAS = 8;
+const CONCURRENCY = 64;
+const PARALLEL_METAS = 24;
 const PARALLEL_BOXES = 4; // map_features takes 1.5-7 s per call
 const TILE_W = 480;
 const TILE_H = 360;
@@ -65,6 +71,18 @@ export function regionParts(region) {
     .split(' / ')
     .map((part) => part.trim())
     .filter(Boolean);
+}
+
+export function lngLatToTile(lng, lat, z) {
+  const n = 2 ** z;
+  const clampedLat = Math.max(-85.05112878, Math.min(85.05112878, lat));
+  const latRad = (clampedLat * Math.PI) / 180;
+  const x = Math.max(0, Math.min(n - 1, Math.floor(((lng + 180) / 360) * n)));
+  const y = Math.max(
+    0,
+    Math.min(n - 1, Math.floor(((1 - Math.log(Math.tan(latRad) + 1 / Math.cos(latRad)) / Math.PI) / 2) * n)),
+  );
+  return { x, y };
 }
 
 // Point in polygon (ray casting) on GeoJSON rings, copied from src/lib/geo.ts
@@ -192,6 +210,18 @@ function makeApiClient(token) {
       ),
     detections: (id) => get(`${id}/detections?fields=value,geometry`, `detections ${id}`),
     download: (url, label) => fetchWithRetry(url, 'buffer', label),
+    coverageTile: async (z, x, y) => {
+      try {
+        return await fetchWithRetry(
+          `${TILES_API}/${z}/${x}/${y}?access_token=${encodeURIComponent(token)}`,
+          'buffer',
+          `tile ${z}/${x}/${y}`,
+        );
+      } catch (err) {
+        if (/\bHTTP 404\b/.test(err?.message ?? '')) return Buffer.alloc(0);
+        throw err;
+      }
+    },
   };
 }
 
@@ -277,19 +307,25 @@ function areaGeometries(cc, meta, geo, query) {
       const name = String(f.properties?.name ?? '').toLowerCase();
       return parts.has(de) || parts.has(name);
     });
-    if (matched.length > 0) return matched.map((f) => f.geometry);
+    if (matched.length > 0) {
+      const regionNames = [...new Set(matched.map((f) => String(f.properties?.name ?? f.properties?.de ?? '').trim()).filter(Boolean))].sort();
+      return { geometries: matched.map((f) => f.geometry), regionNames };
+    }
   }
   const country = geo.countryById.get(cc);
-  if (country) return [country.geometry];
+  if (country) return { geometries: [country.geometry], regionNames: [] };
   const pt = EXTRA_POINTS[cc];
-  if (!pt) return [];
+  if (!pt) return { geometries: [], regionNames: [] };
   const [lng, lat] = pt;
-  return [
-    {
-      type: 'Polygon',
-      coordinates: [[[lng - 0.15, lat - 0.15], [lng + 0.15, lat - 0.15], [lng + 0.15, lat + 0.15], [lng - 0.15, lat + 0.15], [lng - 0.15, lat - 0.15]]],
-    },
-  ];
+  return {
+    geometries: [
+      {
+        type: 'Polygon',
+        coordinates: [[[lng - 0.15, lat - 0.15], [lng + 0.15, lat - 0.15], [lng + 0.15, lat + 0.15], [lng - 0.15, lat + 0.15], [lng - 0.15, lat - 0.15]]],
+      },
+    ],
+    regionNames: [],
+  };
 }
 
 function geometryBounds(geometries) {
@@ -311,7 +347,135 @@ function geometryBounds(geometries) {
   return [w, s, e, n];
 }
 
-function randomBoxInArea(geometries, bounds) {
+const seedPromises = new Map();
+const tilePromises = new Map();
+
+function areaCacheKey(cc, regionNames) {
+  if (!regionNames || regionNames.length === 0) return `${cc}-country`;
+  const normalized = [...new Set(regionNames.map((r) => r.trim().toLowerCase()).filter(Boolean))].sort();
+  if (normalized.length === 0) return `${cc}-country`;
+  const slug = normalized.join('_').replace(/[<>:"/\\|?*\x00-\x1f\s]+/g, '_');
+  if (slug.length <= 80) return `${cc}-${slug}`;
+  const hash = createHash('sha1').update(normalized.join('\0')).digest('hex').slice(0, 10);
+  return `${cc}-${slug.slice(0, 60)}-${hash}`;
+}
+
+function tileRangeForBounds(bounds, z) {
+  const [w, s, e, n] = bounds;
+  const tl = lngLatToTile(w, n, z);
+  const br = lngLatToTile(e, s, z);
+  const x0 = Math.min(tl.x, br.x);
+  const x1 = Math.max(tl.x, br.x);
+  const y0 = Math.min(tl.y, br.y);
+  const y1 = Math.max(tl.y, br.y);
+  return { z, x0, y0, x1, y1, count: (x1 - x0 + 1) * (y1 - y0 + 1) };
+}
+
+function selectTileRange(bounds) {
+  for (const z of [7, 6, 5]) {
+    const range = tileRangeForBounds(bounds, z);
+    if (range.count <= MAX_TILES || z === 5) return range;
+  }
+}
+
+async function loadCoverageTile(api, z, x, y) {
+  const key = `${z}-${x}-${y}`;
+  if (tilePromises.has(key)) return tilePromises.get(key);
+  const promise = (async () => {
+    const tilePath = join(TILES_DIR, `${key}.pbf`);
+    if (existsSync(tilePath)) return readFileSync(tilePath);
+    const buf = await api.coverageTile(z, x, y);
+    mkdirSync(TILES_DIR, { recursive: true });
+    writeFileSync(tilePath, buf);
+    return buf;
+  })().finally(() => {
+    tilePromises.delete(key);
+  });
+  tilePromises.set(key, promise);
+  return promise;
+}
+
+function extractTilePoints(buf, z, x, y, geometries) {
+  if (!buf || buf.length === 0) return [];
+  // z6+ tiles have photo routes (sequence), z5 only points (overview)
+  const tile = new VectorTile(new Pbf(buf));
+  const layer = tile.layers.sequence ?? tile.layers.overview;
+  if (!layer) return [];
+  const pts = [];
+  for (let i = 0; i < layer.length; i++) {
+    const geom = layer.feature(i).toGeoJSON(x, y, z).geometry;
+    if (!geom) continue;
+    const lines =
+      geom.type === 'Point'
+        ? [[geom.coordinates]]
+        : geom.type === 'LineString'
+        ? [geom.coordinates]
+        : geom.type === 'MultiLineString'
+          ? geom.coordinates
+          : [];
+    for (const line of lines) {
+      for (const [lng, lat] of line) {
+        if (geometries.some((g) => pointInGeometry(g, lng, lat))) {
+          pts.push([Math.round(lng * 1e6) / 1e6, Math.round(lat * 1e6) / 1e6]);
+        }
+      }
+    }
+  }
+  return pts;
+}
+
+async function seedPoints(cc, geometries, bounds, api, regionNames = []) {
+  const key = areaCacheKey(cc, regionNames);
+  if (seedPromises.has(key)) return seedPromises.get(key);
+
+  const promise = (async () => {
+    const seedPath = join(SEEDS_DIR, `${key}.json`);
+    if (existsSync(seedPath)) return JSON.parse(readFileSync(seedPath, 'utf8'));
+
+    // across the date line (Russia, USA) the box would span the globe: use the biggest polygon only
+    const polys = geometries.flatMap((g) => (g.type === 'Polygon' ? [g.coordinates] : g.coordinates));
+    const main = polys.reduce((a, b) => (b[0].length > a[0].length ? b : a), polys[0]);
+    const tileBounds = bounds[2] - bounds[0] > 180 ? geometryBounds([{ type: 'Polygon', coordinates: main }]) : bounds;
+    const { z, x0, y0, x1, y1 } = selectTileRange(tileBounds);
+    const coords = [];
+    for (let x = x0; x <= x1; x++) {
+      for (let y = y0; y <= y1; y++) coords.push([x, y]);
+    }
+    const perTile = await Promise.all(
+      coords.map(async ([x, y]) => extractTilePoints(await loadCoverageTile(api, z, x, y), z, x, y, geometries)),
+    );
+    const points = perTile.flat();
+    if (points.length > MAX_SEEDS) {
+      for (let i = 0; i < MAX_SEEDS; i++) {
+        const j = i + Math.floor(Math.random() * (points.length - i));
+        [points[i], points[j]] = [points[j], points[i]];
+      }
+      points.length = MAX_SEEDS;
+    }
+    mkdirSync(SEEDS_DIR, { recursive: true });
+    writeFileSync(seedPath, JSON.stringify(points));
+    return points;
+  })();
+
+  seedPromises.set(key, promise);
+  try {
+    return await promise;
+  } catch (err) {
+    seedPromises.delete(key);
+    throw err;
+  }
+}
+
+export function randomBoxInArea(geometries, bounds, seeds = []) {
+  if (seeds && seeds.length > 0) {
+    const [lng, lat] = seeds[Math.floor(Math.random() * seeds.length)];
+    const half = BOX_SIZE / 2;
+    const west = Math.max(-180, lng - half);
+    const south = Math.max(-90, lat - half);
+    const east = Math.min(180, lng + half);
+    const north = Math.min(90, lat + half);
+    return `${west.toFixed(6)},${south.toFixed(6)},${east.toFixed(6)},${north.toFixed(6)}`;
+  }
   const [w, s, e, n] = bounds;
   for (let i = 0; i < 2000; i++) {
     const lng = w + Math.random() * (e - w);
@@ -377,7 +541,7 @@ async function pickFeatureCandidate(api, feature, seenImages, seenSequences) {
   return best;
 }
 
-async function collectFeatureCandidates(api, geometries, bounds, values) {
+async function collectFeatureCandidates(api, geometries, bounds, values, seeds) {
   const candidates = [];
   const seenImages = new Set();
   const seenSequences = new Set();
@@ -386,7 +550,7 @@ async function collectFeatureCandidates(api, geometries, bounds, values) {
 
   while (candidates.length < MAX_CANDIDATES && boxesTried < MAX_BOXES) {
     if (pending.length === 0) {
-      const bboxes = Array.from({ length: PARALLEL_BOXES }, () => randomBoxInArea(geometries, bounds)).filter(Boolean);
+      const bboxes = Array.from({ length: PARALLEL_BOXES }, () => randomBoxInArea(geometries, bounds, seeds)).filter(Boolean);
       if (bboxes.length === 0) break;
       boxesTried += bboxes.length;
       pending.push(...(await Promise.all(bboxes.map((b) => api.mapFeatures(b, values).catch(() => ({}))))));
@@ -405,7 +569,7 @@ async function collectFeatureCandidates(api, geometries, bounds, values) {
   return { candidates, boxesTried };
 }
 
-async function collectSceneCandidates(api, geometries, bounds) {
+async function collectSceneCandidates(api, geometries, bounds, seeds) {
   const candidates = [];
   const seenImages = new Set();
   const seenSequences = new Set();
@@ -415,7 +579,7 @@ async function collectSceneCandidates(api, geometries, bounds) {
   while (candidates.length < MAX_CANDIDATES && boxesTried < MAX_BOXES) {
     // only photos that see a road object, so no ski lifts, hikes or indoor shots
     if (pending.length === 0) {
-      const bboxes = Array.from({ length: PARALLEL_BOXES }, () => randomBoxInArea(geometries, bounds)).filter(Boolean);
+      const bboxes = Array.from({ length: PARALLEL_BOXES }, () => randomBoxInArea(geometries, bounds, seeds)).filter(Boolean);
       if (bboxes.length === 0) break;
       boxesTried += bboxes.length;
       pending.push(...(await Promise.all(bboxes.map((b) => api.mapFeatures(b, ROAD_OBJECTS).catch(() => ({}))))));
@@ -535,15 +699,16 @@ async function runCandidates(args) {
       const query = customQueries[meta.id];
       if (query?.skip) return;
 
-      const geometries = areaGeometries(cc, meta, geo, query);
+      const { geometries, regionNames } = areaGeometries(cc, meta, geo, query);
       if (geometries.length === 0) throw new Error(`No search area geometry for ${meta.id}`);
       const bounds = geometryBounds(geometries);
       const values = query ? (query.values ?? []) : (defaults[meta.category] ?? []);
+      const seeds = await seedPoints(cc, geometries, bounds, api, regionNames);
 
       const { candidates, boxesTried } =
         values.length > 0
-          ? await collectFeatureCandidates(api, geometries, bounds, values)
-          : await collectSceneCandidates(api, geometries, bounds);
+          ? await collectFeatureCandidates(api, geometries, bounds, values, seeds)
+          : await collectSceneCandidates(api, geometries, bounds, seeds);
 
       mkdirSync(metaCacheDir, { recursive: true });
       const records = [];
@@ -557,7 +722,7 @@ async function runCandidates(args) {
       writeFileSync(candPath, JSON.stringify(records, null, 2) + '\n');
       await renderContactSheet(meta, records, metaCacheDir, join(SHEETS_DIR, `${meta.id}.jpg`));
 
-      console.log(`${meta.id} ${records.length}/${MAX_CANDIDATES} (${boxesTried} boxes)`);
+      console.log(`${meta.id} ${records.length}/${MAX_CANDIDATES} (${boxesTried} boxes, ${seeds.length} seeds)`);
       done++;
       if (records.length === 0) empty++;
     }
