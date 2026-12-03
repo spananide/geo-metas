@@ -497,6 +497,19 @@ if (existsSync(photosFile)) {
   }
 }
 
+// region guides (src/data/regions.json): ids from UNITS in src/lib/lessons.ts, valid country codes, short Schnellcheck
+const unitIds = [...readFileSync(join(dataDir, '..', 'lib', 'lessons.ts'), 'utf8').matchAll(/\{ id: '([^']+)', name: '/g)].map((m) => m[1]);
+const regionsGuide = readJson(join(dataDir, 'regions.json'), 'regions.json') ?? {};
+const knownCountries = new Set((countries ?? []).map((c) => c.id));
+for (const id of unitIds) if (!regionsGuide[id]) errors.push(`regions.json: Region "${id}" fehlt.`);
+for (const [id, r] of Object.entries(regionsGuide)) {
+  if (!unitIds.includes(id)) errors.push(`regions.json: unbekannte Region "${id}".`);
+  if (!isNonEmptyString(r.intro)) errors.push(`regions.json (${id}): "intro" fehlt.`);
+  if (!Array.isArray(r.quick) || r.quick.length < 1 || r.quick.length > 6) errors.push(`regions.json (${id}): 1–6 Schnellcheck-Zeilen.`);
+  for (const q of r.quick ?? []) for (const c of q.c ?? []) if (!knownCountries.has(c)) errors.push(`regions.json (${id}): unbekanntes Land "${c}".`);
+  if (!Array.isArray(r.sources) || !r.sources.every((s) => /^https:\/\//.test(s))) errors.push(`regions.json (${id}): Quellen müssen https-Links sein.`);
+}
+
 if (warnings.length > 0) {
   console.warn(`WARNUNGEN (${warnings.length}):`);
   for (const w of warnings) console.warn(`  - ${w}`);

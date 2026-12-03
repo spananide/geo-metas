@@ -91,13 +91,11 @@ const NAV_ITEMS = [
   },
 ];
 
-// logo: the priority-road diamond, yellow with white edge
+// logo: the spanani.de mark (public/favicon.svg, same file as the browser icon)
 function Wordmark() {
   return (
     <NavLink to="/" className="flex items-center gap-3 text-[19px] font-extrabold tracking-tight text-white">
-      <span className="grid h-8 w-8 place-items-center" aria-hidden="true">
-        <span className="block h-[22px] w-[22px] rotate-45 rounded-[3px] bg-signyellow outline-2 outline-offset-[-5px] outline-white ring-2 ring-white" />
-      </span>
+      <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="h-8 w-8" />
       <span>Metawissen</span>
     </NavLink>
   );

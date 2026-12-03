@@ -8,6 +8,7 @@ import Land from './pages/Land.tsx';
 import LernenStart from './pages/LernenStart.tsx';
 import NichtGefunden from './pages/NichtGefunden.tsx';
 import Rangliste from './pages/Rangliste.tsx';
+import Region from './pages/Region.tsx';
 import Tageslektion from './pages/Tageslektion.tsx';
 import Training from './pages/Training.tsx';
 import Vergleich from './pages/Vergleich.tsx';
@@ -48,6 +49,7 @@ export default function App() {
           <Route path="/kartenspiel" element={<Kartenspiel />} />
           <Route path="/entdecken" element={<Entdecken />} />
           <Route path="/rangliste" element={<Rangliste />} />
+          <Route path="/region/:id" element={<Region />} />
           <Route path="/laender" element={<Laender />} />
           <Route path="/laender/:id" element={<Land />} />
           <Route path="/vergleich" element={<Vergleich />} />

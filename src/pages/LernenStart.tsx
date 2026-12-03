@@ -63,6 +63,8 @@ export default function LernenStart() {
   const days = streak(progress.days, day);
   const dailyScore = progress.daily[day];
   const placementOpen = !progress.placement && !skipped;
+  // first region not fully learned yet
+  const nextUnit = units.find((u) => u.learned < u.total) ?? units[0];
 
   // countries grouped by learning region
   const byRegion = useMemo(() => {
@@ -86,32 +88,39 @@ export default function LernenStart() {
             Erkenne jedes Land an Pollern, Schildern und Strichen.
           </h1>
           <div className="mt-7 divide-y-2 divide-white/50 border-t-[3px] border-white">
+            <SignRow to={`/region/${nextUnit.id}`} arrow="up" label="Region anschauen" info={nextUnit.name} />
             <SignRow
               to="/training"
-              arrow="up"
+              arrow="upRight"
               label="Training"
               info={due > 0 ? `${due} wiederholen` : fresh > 0 ? `${fresh} neue Metas` : 'üben'}
             />
             <SignRow
               to={dailyScore === undefined ? '/tageslektion' : '/rangliste'}
-              arrow="upRight"
+              arrow="right"
               label="Tageslektion"
               info={dailyScore === undefined ? '10 Fotos' : `heute ${dailyScore}/10`}
             />
-            <SignRow to="/kartenspiel" arrow="right" label="Kartenspiel" info="5 Fotos" />
-            {placementOpen && <SignRow to="/einstufung" arrow="downRight" label="Einstufungstest" info="3 Min" />}
+            <SignRow to="/kartenspiel" arrow="downRight" label="Kartenspiel" info="5 Fotos" />
           </div>
           {placementOpen && (
-            <button
-              type="button"
-              onClick={() => {
-                skipPlacement();
-                setSkipped(true);
-              }}
-              className="mt-2 text-sm font-bold text-white/70 hover:text-white"
-            >
-              Ohne Test bei null anfangen
-            </button>
+            <p className="mt-3 text-sm font-bold text-white/80">
+              Schon Erfahrung?{' '}
+              <Link to="/einstufung" className="text-white underline underline-offset-2">
+                Einstufungstest
+              </Link>{' '}
+              ·{' '}
+              <button
+                type="button"
+                onClick={() => {
+                  skipPlacement();
+                  setSkipped(true);
+                }}
+                className="hover:text-white"
+              >
+                ausblenden
+              </button>
+            </p>
           )}
         </div>
 
@@ -156,7 +165,7 @@ export default function LernenStart() {
             return (
               <Link
                 key={u.id}
-                to={`/training?einheit=${u.id}`}
+                to={`/region/${u.id}`}
                 className="hard group block overflow-hidden rounded-[14px] border-2 border-asphalt bg-white transition-transform duration-150 hover:-translate-y-0.5"
               >
                 {img ? <img src={img} alt="" loading="lazy" className="aspect-[16/8] w-full object-cover" /> : (

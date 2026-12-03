@@ -1,0 +1,239 @@
+{
+  "alpen": {
+    "intro": "Drei deutschsprachige Länder, die sich auf den ersten Blick gleichen. Kennzeichen, Wegweiser und das „ß“ trennen sie fast immer.",
+    "quick": [
+      { "c": ["de"], "t": "Gelbe Wegweiser und gelbe Ortstafeln, Leitpfosten weiß mit schwarzem Band und schräger Spitze." },
+      { "c": ["at", "ch"], "t": "Blaue Wegweiser, grüne Autobahnschilder: Österreich oder Schweiz, nicht Deutschland." },
+      { "c": ["at"], "t": "Kennzeichen mit rot-weiß-rotem Streifen oben und unten, Leitpfosten mit rotem statt weißem Reflektor." },
+      { "c": ["ch"], "t": "Kennzeichen ohne blaues EU-Band, und „Strasse“ mit Doppel-s statt „ß“." },
+      { "c": ["li"], "t": "Schwarzes Kennzeichen mit „FL“, sonst wie die Schweiz." }
+    ],
+    "sources": ["https://www.plonkit.net/germany", "https://www.plonkit.net/austria", "https://www.plonkit.net/switzerland"]
+  },
+  "benelux": {
+    "intro": "Flaches Land im Norden, Hügel im Süden. Das Kennzeichen sagt hier meist schon alles.",
+    "quick": [
+      { "c": ["nl"], "t": "Gelbes Kennzeichen, rote Radwege und Haifischzähne auf der Fahrbahn." },
+      { "c": ["lu"], "t": "Auch gelbes Kennzeichen, aber Hügel, Wald und französische Schilder." },
+      { "c": ["be"], "t": "Kennzeichen mit roter Schrift auf Weiß, oft Straßen aus Betonplatten." },
+      { "c": ["fr"], "t": "Kennzeichen mit blauem Band links und rechts, kleine gelbe Schilder mit „D“-Straßennummer." },
+      { "c": ["mc"], "t": "Dicht bebaute Steilküste und ein kurzes weißes Kennzeichen mit Wappen." }
+    ],
+    "sources": ["https://www.plonkit.net/netherlands", "https://www.plonkit.net/belgium", "https://www.geometas.com/metas/regions/western_europe"]
+  },
+  "britische-inseln": {
+    "intro": "Überall Linksverkehr. Kennzeichen und Randlinien zeigen, auf welcher Insel du bist.",
+    "quick": [
+      { "c": ["gb"], "t": "Vorne weißes, hinten gelbes Kennzeichen, Poller schwarz mit weißem Band." },
+      { "c": ["ie"], "t": "Gelbe Warnrauten statt Dreiecke und gelbe Randlinien." },
+      { "c": ["ie"], "t": "Wegweiser zweisprachig, das Irische kursiv. Kennzeichen beginnen mit Jahr und Grafschaft." },
+      { "c": ["im"], "t": "Sieht britisch aus, aber Kennzeichen mit „MN“ oder „MAN“ und Manx-Ortsnamen." },
+      { "c": ["je"], "t": "Kennzeichen nur „J“ plus Nummer, Straßennamen auf Französisch." }
+    ],
+    "sources": ["https://www.plonkit.net/united-kingdom", "https://www.plonkit.net/ireland"]
+  },
+  "iberien": {
+    "intro": "Spanien und Portugal sehen sich ähnlich, die Sprache und die Poller verraten den Unterschied.",
+    "quick": [
+      { "c": ["pt"], "t": "Gelbes Band rechts am Kennzeichen (ältere Autos), Wörter mit „ã“ und „õ“, „Rua“." },
+      { "c": ["es"], "t": "Leitpfosten weiß mit gelb-orangem Reflektor, Zebrastreifenschild mit acht Streifen." },
+      { "c": ["es", "pt"], "t": "Spanisch „Calle“ und „ñ“, Portugiesisch „Rua“ und „ç“." },
+      { "c": ["ad"], "t": "Enge Pyrenäentäler, Steinhäuser mit Schieferdach, Kennzeichen mit orangem Punkt." },
+      { "c": ["gi"], "t": "Ein einziger Felsen mit britischen Schildern, aber Rechtsverkehr." }
+    ],
+    "sources": ["https://www.plonkit.net/spain", "https://www.plonkit.net/portugal", "https://knowt.com/flashcards/f92e6293-ab0d-403b-872f-2b815673ccb9"]
+  },
+  "mittelmeer": {
+    "intro": "Italien, Griechenland und die Kleinstaaten. Schrift und Kennzeichen trennen sie schnell.",
+    "quick": [
+      { "c": ["it"], "t": "Kennzeichen mit blauem Band links und rechts, dreieckige weiße Poller mit schwarzer Kappe." },
+      { "c": ["gr"], "t": "Griechisches Alphabet und gelbe Warnschilder." },
+      { "c": ["mt"], "t": "Linksverkehr, Kalksteinhäuser mit bunten Holzbalkonen und „Triq“ auf den Schildern." },
+      { "c": ["sm"], "t": "Italien-Look auf einem Berg, Kennzeichen mit Wappen und „RSM“." },
+      { "c": ["va"], "t": "Nur Fußgängeraufnahmen rund um den Petersdom." }
+    ],
+    "sources": ["https://www.plonkit.net/italy", "https://www.plonkit.net/greece", "https://www.plonkit.net/malta"]
+  },
+  "skandinavien": {
+    "intro": "Die Warnschilder teilen den Norden in zwei Hälften. Danach helfen Randlinien, Wegweiser und Sonderbuchstaben.",
+    "quick": [
+      { "c": ["se", "fi"], "t": "Warnschild mit gelbem Grund: Schweden oder Finnland. Weißer Grund: Norwegen oder Dänemark." },
+      { "c": ["no"], "t": "Gelbe Wegweiser und kaum Leitpfosten." },
+      { "c": ["se"], "t": "Gestrichelte weiße Randlinien mit langen Lücken, Wegweiser weiß auf blau mit dünnen Pfeilen." },
+      { "c": ["fi"], "t": "Durchgezogene Randlinien, Doppelvokale wie „aa“ und „ää“, sehr lange Wörter." },
+      { "c": ["dk"], "t": "Weiße Wegweiser mit Metallrand, kurze Randstriche, Buchstaben å, æ, ø." },
+      { "c": ["is", "fo"], "t": "Keine Bäume: Island (flach, „Þ“ und „ð“) oder Färöer (steile grüne Berge)." }
+    ],
+    "sources": ["https://geometas.com/learn/nordics", "https://www.plonkit.net/sweden"]
+  },
+  "mittelosteuropa": {
+    "intro": "Polen, Tschechien, Slowakei, Ungarn und das Baltikum. Wegweiserfarbe und Sonderbuchstaben sind der schnellste Weg.",
+    "quick": [
+      { "c": ["pl"], "t": "Poller mit einem breiten roten Streifen, grüne Wegweiser." },
+      { "c": ["hu"], "t": "Auch grüne Wegweiser, aber Wörter mit „ő“ und „ű“." },
+      { "c": ["cz", "sk"], "t": "Blaue Wegweiser. Tschechisch hat „ř“, „ě“ und „ů“, Slowakisch „ä“, „ô“ und „ľ“." },
+      { "c": ["ee"], "t": "Estland: „õ“ und „ä“, runde Poller, Kurventafeln weiß auf rot." },
+      { "c": ["lv"], "t": "Lettland: Warnschilder mit dickem roten Rand, Zebrastreifenschild mit fünf Streifen." },
+      { "c": ["lt"], "t": "Litauen: Kilometertafeln in V-Form, orange Reflektoren an den Leitplanken." }
+    ],
+    "sources": ["https://geometas.com/learn/baltics", "https://geometas.com/learn/eastern_europe"]
+  },
+  "balkan": {
+    "intro": "Neun Länder auf engem Raum. Zuerst die Schrift, dann die Farbe der Wegweiser, dann die Sonderbuchstaben.",
+    "quick": [
+      { "c": ["bg"], "t": "Nur Kyrillisch: Bulgarien." },
+      { "c": ["rs", "mk", "me", "ba"], "t": "Kyrillisch und Latein gemischt: Serbien, Nordmazedonien (mehr Kyrillisch), Montenegro und Bosnien (mehr Latein)." },
+      { "c": ["si", "hr", "rs", "me", "mk"], "t": "Gelbe Wegweiser: Slowenien, Kroatien, Serbien, Montenegro oder Nordmazedonien. Blaue: Rumänien, Bulgarien, Albanien." },
+      { "c": ["hr", "si"], "t": "Kroatien hat „ć“ und „đ“ und ein Schachbrett-Wappen auf dem Kennzeichen. Slowenien nur „č“, „š“, „ž“." },
+      { "c": ["ro"], "t": "Rumänien: „ș“, „ț“, „ă“, Betonmasten mit Löchern, kaum Leitpfosten." },
+      { "c": ["al"], "t": "Albanien: „ë“ in fast jedem Wort und italienische Poller mit schwarzer Kappe." }
+    ],
+    "sources": ["https://geometas.com/learn/eastern_europe", "https://www.reddit.com/r/geoguessr/comments/ku42rn/help_with_differentiating_central_european/"]
+  },
+  "osteuropa": {
+    "intro": "Kyrillisch überall. Die Sonderbuchstaben und die Landschaft trennen Russland von seinen Nachbarn.",
+    "quick": [
+      { "c": ["ua", "ru"], "t": "Ukrainisch hat „і“, „ї“ und „є“, Russisch „ы“, „э“ und „ъ“." },
+      { "c": ["ru"], "t": "Rein weiße Kennzeichen mit Regionsnummer rechts, viele Leitpfosten an Kreuzungen." },
+      { "c": ["ua"], "t": "Kennzeichen mit blau-gelbem Band." },
+      { "c": ["kz"], "t": "Endlose flache Steppe, Buchstaben „ә“, „қ“ und „ғ“." },
+      { "c": ["kg"], "t": "Hohe Berge, Buchstaben „ң“, „ө“ und „ү“." },
+      { "c": ["mn"], "t": "Steppe mit Jurten und fast keinen Bäumen." }
+    ],
+    "sources": ["https://geometas.com/learn/eastern_europe", "https://www.plonkit.net/russia"]
+  },
+  "nordamerika": {
+    "intro": "USA, Kanada und Mexiko teilen gelbe Mittellinien. Sprache und Tempo-Schilder trennen sie.",
+    "quick": [
+      { "c": ["mx"], "t": "Stoppschild „ALTO“, Spanisch, Flachdächer mit herausstehenden Bewehrungsstäben." },
+      { "c": ["ca"], "t": "Tempo in km/h mit „MAXIMUM“, teils Französisch." },
+      { "c": ["us"], "t": "„SPEED LIMIT“ in Meilen, Kennzeichen oft nur hinten." },
+      { "c": ["gl"], "t": "Bunte Holzhäuser auf nacktem Fels, sehr lange Wörter mit vielen „q“." },
+      { "c": ["bm"], "t": "Linksverkehr, schmale Straßen und weiße, gestufte Dächer." }
+    ],
+    "sources": ["https://geotips.net/north-america/", "https://www.plonkit.net/canada"]
+  },
+  "suedamerika": {
+    "intro": "Brasilien spricht Portugiesisch, der Rest Spanisch. Danach helfen die Fahrbahnlinien.",
+    "quick": [
+      { "c": ["br"], "t": "Portugiesisch mit „ã“ und „ç“, Schildrückseiten schwarz, doppelte gelbe Mittellinie." },
+      { "c": ["ar"], "t": "Weiße gestrichelte Mitte neben einer gelben durchgezogenen Linie, rot-weiße Kurventafeln." },
+      { "c": ["uy"], "t": "Dreifachlinie: zwei gelbe mit weißen Strichen dazwischen, flaches Grasland, oft bewölkt." },
+      { "c": ["cl"], "t": "Oft komplett gelbe Linien, eckige Betonmasten mit Einkerbungen." },
+      { "c": ["ar", "uy"], "t": "Schwarzes Google-Auto im Bild: Argentinien oder Uruguay." }
+    ],
+    "sources": ["https://geometas.com/learn/latin_america"]
+  },
+  "andenlaender": {
+    "intro": "Vier spanischsprachige Andenländer. Kennzeichen, Pfosten und Fahrzeuge trennen sie.",
+    "quick": [
+      { "c": ["co"], "t": "Gelbe Kennzeichen und hohe grüne Kilometertafeln mit „PR“." },
+      { "c": ["pe"], "t": "Mototaxis, Wüste an der Küste, schwarz-weiß gestreifte Schildpfosten." },
+      { "c": ["ec"], "t": "Doppelte Leitplanken, runde Poller mit zwei roten Streifen, Taxis mit orangem Kennzeichen." },
+      { "c": ["bo"], "t": "Kahle Hochebene (Altiplano) und dicke, unbemalte Schildpfosten." }
+    ],
+    "sources": ["https://geometas.com/learn/latin_america"]
+  },
+  "mittelamerika": {
+    "intro": "Kleine Länder mit wenig Abdeckung. Das Stoppschild trennt das Festland von den Inseln.",
+    "quick": [
+      { "c": ["gt", "cr", "pa", "pr", "do"], "t": "„ALTO“ auf dem Stoppschild: Mittelamerika. „PARE“: Puerto Rico oder Dominikanische Republik." },
+      { "c": ["gt"], "t": "Bunte „Chicken Buses“, Vulkane, Kennzeichen beginnt mit „P“." },
+      { "c": ["pr"], "t": "US-Schilder und US-Kennzeichen, aber auf Spanisch." },
+      { "c": ["vi"], "t": "Linksverkehr mit amerikanischen Autos." },
+      { "c": ["cw"], "t": "Trocken mit Kakteen, bunte Häuser, Niederländisch und Papiamentu." },
+      { "c": ["do"], "t": "Kennzeichen mit „REPÚBLICA DOMINICANA“." }
+    ],
+    "sources": ["https://geotips.net/north-america/", "https://www.plonkit.net/guatemala"]
+  },
+  "ostasien": {
+    "intro": "Die Fahrseite halbiert die Auswahl sofort, danach entscheidet die Schrift.",
+    "quick": [
+      { "c": ["jp", "hk", "kr", "tw"], "t": "Linksverkehr: Japan oder Hongkong. Rechtsverkehr: Südkorea oder Taiwan." },
+      { "c": ["jp"], "t": "Kanji mit runden Hiragana, kleine weiße Kennzeichen mit grüner Schrift." },
+      { "c": ["kr"], "t": "Hangul aus Kreisen und Strichen, gelbe Mittellinie." },
+      { "c": ["tw"], "t": "Nur chinesische Zeichen, Rechtsverkehr und sehr viele Roller." },
+      { "c": ["hk"], "t": "Chinesisch und Englisch, Kennzeichen vorne weiß und hinten gelb." },
+      { "c": ["mo"], "t": "Chinesisch und Portugiesisch, schwarze Kennzeichen." }
+    ],
+    "sources": ["https://geotips.net/asia/", "https://geomastr.com/bollards/asia/"]
+  },
+  "suedostasien": {
+    "intro": "Acht Länder, zwei Fahrseiten, viele eigene Schriften. Fahrseite und Schrift lösen das meiste.",
+    "quick": [
+      { "c": ["th", "my", "id", "sg"], "t": "Linksverkehr: Thailand, Malaysia, Indonesien, Singapur. Rechts: Vietnam, Kambodscha, Laos, Philippinen." },
+      { "c": ["th"], "t": "Thai-Schrift mit kleinen Kringeln, eckige schwarz-weiße Poller." },
+      { "c": ["my"], "t": "Nie gelbe Fahrbahnlinien, Stoppschild „BERHENTI“." },
+      { "c": ["id"], "t": "Viele Satellitenschüsseln, Masten mit rot-weißem Fuß." },
+      { "c": ["kh"], "t": "Khmer-Schrift mit Häkchen oben, Holzhäuser auf Stelzen." },
+      { "c": ["ph"], "t": "Rechtsverkehr, Motorräder mit Seitenwagen, Straßen aus Betonplatten." }
+    ],
+    "sources": ["https://geometas.com/learn/south_east_asia"]
+  },
+  "suedasien": {
+    "intro": "Überall Linksverkehr. Die Schrift zeigt dir das Land.",
+    "quick": [
+      { "c": ["in"], "t": "Devanagari oder andere indische Schriften, Autorikschas, gelbe Kennzeichen bei Gewerbe." },
+      { "c": ["bd"], "t": "Bengalische Schrift: auch mit Oberlinie, aber runder als Devanagari. Viele Fahrradrikschas." },
+      { "c": ["lk"], "t": "Runde Kringelschrift (Singhalesisch), Tuk-Tuks, Palmen und roter Boden." },
+      { "c": ["bt"], "t": "Steile Bergstraßen und Häuser mit bemalten Fensterrahmen." }
+    ],
+    "sources": ["https://geometas.com/learn/south_east_asia", "https://www.plonkit.net/india"]
+  },
+  "naher-osten": {
+    "intro": "Arabische Schrift fast überall. Zweite Sprache und Bauweise trennen die Länder.",
+    "quick": [
+      { "c": ["il"], "t": "Hebräische Schrift und gelbe Kennzeichen." },
+      { "c": ["tr"], "t": "Lateinische Schrift mit „ı“, „ğ“ und „ş“, EU-ähnliche Kennzeichen mit „TR“." },
+      { "c": ["jo"], "t": "Würfelförmige Häuser aus hellem Kalkstein, Arabisch und Englisch." },
+      { "c": ["lb"], "t": "Arabisch und Französisch auf den Schildern." },
+      { "c": ["ae", "qa", "om"], "t": "Arabisch und Englisch, breite neue Straßen in der Wüste: Golfstaaten." }
+    ],
+    "sources": ["https://www.plonkit.net/israel", "https://www.plonkit.net/jordan"]
+  },
+  "ozeanien": {
+    "intro": "Australien und Neuseeland plus kleine Inseln. Poller und Pflanzen trennen die großen zwei.",
+    "quick": [
+      { "c": ["au"], "t": "Weiße Poller mit rotem Reflektor vorne, Eukalyptus mit weißer Rinde, rote Erde." },
+      { "c": ["nz"], "t": "Poller mit rotem Band oben, Farne, grüne Hügel, blaue oder grüne Straßennamenschilder." },
+      { "c": ["au", "nz"], "t": "Tempo auf weißem Rechteck: Australien. Rundes Tempo-Schild: Neuseeland." },
+      { "c": ["gu", "mp"], "t": "Gelbe Mittellinie und US-Kennzeichen im Pazifik: Guam oder Nördliche Marianen." },
+      { "c": ["as"], "t": "Offene Fale-Häuser ohne Wände." },
+      { "c": ["cc", "cx"], "t": "Winzige Inseln mit australischen Schildern: Kokos- oder Weihnachtsinsel." }
+    ],
+    "sources": ["https://geometas.com/learn/australia_new_zealand"]
+  },
+  "suedliches-afrika": {
+    "intro": "Alle vier fahren links. Landschaft und Straßennummern trennen sie.",
+    "quick": [
+      { "c": ["za"], "t": "Straßennummern mit „N“, „M“ oder „R“, rot-weiße Kurventafeln." },
+      { "c": ["bw"], "t": "Flach, trocken, gute Straßen, Nummern mit „A“." },
+      { "c": ["ls"], "t": "Kahle Tafelberge ohne Bäume, runde Hütten mit Strohdach." },
+      { "c": ["sz"], "t": "Grün und sehr hügelig, Straßennummern mit „MR“." }
+    ],
+    "sources": ["https://geometas.com/learn/south_african_countries"]
+  },
+  "ostafrika": {
+    "intro": "Kenia und Uganda fahren links, Ruanda rechts. Das Google-Auto verrät oft den Rest.",
+    "quick": [
+      { "c": ["ke"], "t": "Schnorchel vorne am Google-Auto, hinteres Kennzeichen gelb mit „K“." },
+      { "c": ["ug"], "t": "Hinten gelbes Kennzeichen mit „U“, viele Boda-Boda-Mopeds." },
+      { "c": ["rw"], "t": "Rechtsverkehr, sehr gute Straßen mit schwarz-weißen Bordsteinen." },
+      { "c": ["mg"], "t": "Madagassische Wörter auf den Schildern." },
+      { "c": ["re"], "t": "Französische Kennzeichen und Markierungen mitten in den Tropen." }
+    ],
+    "sources": ["https://geometas.com/learn/central_africa"]
+  },
+  "westafrika": {
+    "intro": "Alle fahren rechts. Sprache und Google-Auto trennen die Länder.",
+    "quick": [
+      { "c": ["sn"], "t": "Französisch, Sand und Baobabs." },
+      { "c": ["gh"], "t": "Englisch, rote Erde und Palmen, Dachträger mit schwarzem Klebeband." },
+      { "c": ["ng"], "t": "Fast immer fährt ein Polizeiauto hinter dem Google-Auto." },
+      { "c": ["tn"], "t": "Weiße Häuser mit blauen Türen, Arabisch und Französisch." },
+      { "c": ["eg"], "t": "Nur Sehenswürdigkeiten, Arabisch." },
+      { "c": ["st"], "t": "Kleine Tropeninsel, Portugiesisch." }
+    ],
+    "sources": ["https://geometas.com/learn/central_africa"]
+  }
+}
